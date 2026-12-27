@@ -1,0 +1,66 @@
+{
+ "episode_num": 34,
+ "episode_id": "ep_17f929718bcd",
+ "titre": "La menace de l'étoile de mer",
+ "plans": 0,
+ "sha256": "f3555b5142a493d87fb1bff9a0073e63f002dbbaad73d2da7d55b9c8c24ade70",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Petit dodo rond au bec crochu massif, peau nue autour des yeux, ailes vestigiales minuscules plaquées contre le corps, pattes courtes mais visiblement robustes, touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "bec crochu et peau nue autour des yeux orange-pêche",
+     "duvet bleu ciel vif sur tête, dos et petites ailes",
+     "poitrine blanche en plumes superposées façon coquillage",
+     "touffe de plumes bouclées en guise de queue"
+    ],
+    "proportions": "Silhouette bébé/chibi : tête et yeux surdimensionnés, corps rond et potelé, pattes courtes mais lisibles comme solides -- jamais les proportions fines d'un dodo adulte.",
+    "expression_range": "Émerveillement joueur en ouverture, intrigue silencieuse devant la plaque blanchie, sursaut de douleur bref sans peur durable après la piqûre, concentration patiente et inhabituelle en guidant le Triton, tendresse calme en reposant l'étoile solitaire dans la scène finale.",
+    "consistency_prompt": "A baby dodo bird character (Raphus cucullatus anatomy): large heavy downward-hooked orange-peach beak, bare wrinkled orange-peach skin patch around each big round dark brown eye, bright sky-blue downy plumage on head/neck/back/tiny vestigial wings pinned flat to the sides, bright white chest and belly in layered scalloped feathers, short sturdy orange-peach legs, small curly tail-feather tuft. In this episode, wading through shallow reef-flat tide pools, legs and belly feathers damp and sand-flecked, expression shifting from playful wonder to focused concern to gentle patience. Turquoise Réunion Island lagoon, white coral sand and vivid living coral heads visible through the shallow water. 3D Pixar/DreamWorks CGI movie-quality render, hyper-detailed photoreal feather texture, extremely vivid rainbow-saturated colors, adorable kawaii character design, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Silhouette compacte de paille-en-queue, tête ronde surdimensionnée, capuchon bleu ciel duveteux, face blanche, long bec orange robuste légèrement incurvé, ailes repliées en dégradé bleu-violet-magenta, poitrine puffée en position de meneuse.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "capuchon bleu ciel duveteux couvrant crâne et nuque",
+     "face blanche sans masque ni bande sombre autour de l'œil",
+     "bec orange robuste légèrement incurvé vers le bas",
+     "plumes des ailes en dégradé bleu-violet-magenta, rondes et superposées comme un éventail"
+    ],
+    "proportions": "Corps rond et compact, tête surdimensionnée, silhouette toujours fière et légèrement penchée en avant, prête à s'élancer -- jamais une posture affaissée même au repos.",
+    "expression_range": "Malice et légèreté au jeu d'ouverture, bascule nette vers un sérieux inhabituel devant l'ampleur du récif menacé, détermination protectrice après la piqûre de Dodoli, énergie de meneuse pendant le survol de ralliement, soulagement chaleureux et tendresse discrète en clôture.",
+    "consistency_prompt": "A bold baby paille-en-queue (red-tailed tropicbird) character: round compact body, oversized head, soft sky-blue downy hood over crown and nape, snow-white face with round dark eyes and no eye-mask, stout warm-orange beak gently curved down, white throat and chest in soft scalloped feathers, folded wings in a vivid gradient from sky-blue at the shoulder through violet to vibrant magenta-pink at the longest feathers, sturdy orange legs. In this episode, alternating between soaring high above a turquoise Réunion Island lagoon scanning the reef below, and perched close to the water beside Dodoli with a serious, protective expression. 3D Pixar/DreamWorks CGI movie-quality render, hyper-detailed photoreal feather texture, extremely vivid rainbow-saturated colors, adorable kawaii character design, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Tritons",
+    "silhouette": "Grand coquillage marin en spirale (triton géant, Charonia tritonis), coquille conique s'évasant en large ouverture en trompette, pied musculeux et rond, deux courts pédoncules oculaires, mouvement toujours lent et rectiligne.",
+    "palette": [
+     "#D9B382",
+     "#7A4B2A",
+     "#1CA9C9"
+    ],
+    "signature_traits": [
+     "coquille en spirale zébrée de motifs crème et châtain chaud (motif canon exact repris de series_bible.json)",
+     "large ouverture en trompette évasée, source des résonances de conque de sa voix",
+     "pied souple et rond avançant avec une lenteur constante, jamais brusque",
+     "petits pédoncules oculaires qui pivotent lentement pour balayer le terrain"
+    ],
+    "proportions": "Masse imposante proche d'un rocher mobile, largement plus grande que Dodoli -- l'échelle doit se lire immédiatement comme celle d'un gardien ancien du récif, pas d'une simple créature parmi d'autres.",
+    "expression_range": "Calme absolu et inébranlable en toute circonstance -- aucune peur, aucune précipitation, même face à l'ampleur de la pullulation d'étoiles de mer. Seule variation visible : un léger sursaut de vitesse (imperceptible mais réel) une fois la mission de sauvetage du récif comprise en s9.",
+    "consistency_prompt": "A slow, determined giant Triton's trumpet sea snail (triton) character: a magnificent spiral shell patterned in warm mottled cream and chestnut-brown swirls (#D9B382 / #7A4B2A), flaring into a wide trumpet-like opening tinged with turquoise accent (#1CA9C9) at the inner lip, a soft round foot with tiny eye-stalks peeking out, moving with slow unstoppable purpose across a Réunion Island coral reef flat. In this episode, shown both alone on the deeper reef drop-off grazing calmly on a single crown-of-thorns starfish, and later converging in a small group toward a threatened coral head. Sunlit turquoise lagoon water and vivid coral formations around. Extremely vivid, bright, rainbow-saturated colors -- stylised animation render, richly saturated -- cinematic soft underwater lighting, shallow depth of field, adorable yet dignified 3D Pixar/DreamWorks CGI character design, clean studio-quality render, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Conserver la même échelle relative Dodoli < Zaza < Triton dans tous les plans qui les réunissent (s6, s7, s9, s10) -- les Tritons doivent toujours lire visuellement comme des gardiens massifs et anciens du récif, jamais comme de simples coquillages décoratifs. La coquille du Triton garde le même motif crème/châtain zébré et le même liseré turquoise à l'ouverture sur tous les individus montrés (s6 solitaire, s10 groupe) -- c'est une espèce cohérente, pas des designs isolés."
+ }
+}

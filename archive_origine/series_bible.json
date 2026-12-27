@@ -1,0 +1,509 @@
+{
+  "series_id": "dodoli",
+  "title": "Dodoli — Le Petit Dodo de l'Île Bourbon",
+  "format": {
+    "seasons": 3,
+    "episodes_per_season": 24,
+    "total_episodes": 72,
+    "episode_duration_min": 20,
+    "target_audience": "4-9 ans + écoute familiale",
+    "animation_style": "stylised 3D CGI render in the Pixar/DreamWorks tradition, soft cinematic lighting, round warm huggable shapes, smooth stylised fur and feather textures with clean readable silhouettes, bright fully saturated colours, gentle storybook palette suited for very young children (ages 4-9)"
+  },
+  "mission": "Mission écologique déguisée en conte merveilleux : enchanter par l'aventure, éduquer subtilement sur la géographie réunionnaise et l'écologie insulaire, inspirer le respect du vivant, célébrer la culture créole.",
+  "golden_rules": [
+    "MONTRER, NE PAS DIRE - les leçons écologiques surgissent de l'action, jamais de dialogues moralisateurs",
+    "FAIRE RIRE - humour visuel et physique (slapstick gentil), jamais verbal/sarcastique",
+    "LAISSER RESPIRER - alterner action intense et moments contemplatifs",
+    "RESPECTER LES ENFANTS - pas de condescendance",
+    "AUTHENTICITÉ RÉUNIONNAISE - décors, sons, personnages réels de l'île"
+  ],
+  "pacing": {
+    "teaser_sec": 30,
+    "acte_1_min": [
+      0,
+      5
+    ],
+    "acte_2_min": [
+      5,
+      15
+    ],
+    "acte_3_min": [
+      15,
+      20
+    ],
+    "generique_sec": 60,
+    "emotional_structure": [
+      "0-5 min: JOY + curiosity",
+      "5-12 min: TENSION + apprentissage",
+      "12-18 min: CLIMAX + résolution",
+      "18-20 min: SATISFACTION + teaser"
+    ]
+  },
+  "dialogue_rules": {
+    "max_words_per_line": 10,
+    "no_exposition_dumps": true,
+    "creole_accent": "subtil, non stéréotypé"
+  },
+  "characters": {
+    "Dodoli": {
+      "role": "héros principal, le jeune dodo",
+      "traits": [
+        "naïf",
+        "optimiste",
+        "maladroit physiquement",
+        "empathique"
+      ],
+      "force": "pureté de cœur, apprentissage rapide",
+      "faiblesse": "inexpérience, précipitation",
+      "arc": "d'enfant-dodo naïf (Ép.1) à Gardien Éternel (Ép.72)",
+      "voice": "curieux, direct, phrases courtes",
+      "backstory": "Éclot d'un œuf magique découvert par Ti-Jacques à la Roche Écrite (Ép.1), sous le regard silencieux de Mano le Papangue. Grandit d'aventure en aventure jusqu'à devenir le Gardien Éternel de l'île (Ép.72).",
+      "pitch_factor": 1.18,
+      "canon_id": "dodoli"
+    },
+    "Ti-Jacques": {
+      "role": "caméléon, meilleur ami de Dodoli",
+      "traits": [
+        "pragmatique",
+        "casanier",
+        "très prudent"
+      ],
+      "signature": "change de couleur avec ses émotions (rouge=panique, bleu=sérénité)",
+      "force": "analyse fine des dangers",
+      "faiblesse": "paranoïa, manque d'audace",
+      "arc": "apprend à lâcher prise et embrasser l'aventure",
+      "voice": "nerveux, hésitant, jamais de longues explications verbales - la couleur montre l'émotion",
+      "backstory": "C'est lui qui découvre l'œuf magique et veille dessus malgré sa peur — premier ami de Dodoli, avant même sa naissance. Casanier des Hauts, il n'avait jamais quitté ses trois arbres familiers avant de suivre Dodoli.",
+      "pitch_factor": 1.06,
+      "canon_id": "ti_jacques"
+    },
+    "Zaza": {
+      "role": "paille-en-queue, intrépide",
+      "traits": [
+        "audacieuse",
+        "rapide",
+        "leader"
+      ],
+      "introduced_episode": 13,
+      "voice": "directe, encourageante, garde son indépendance",
+      "backstory": "Paille-en-queue des falaises, blessée et secourue par Dodoli et Ti-Jacques au-dessus de Mafate (Ép.13). Vole en solitaire depuis toujours ; le groupe est la première attache qu'elle s'autorise, sans jamais renoncer à son ciel.",
+      "pitch_factor": 1.14,
+      "canon_id": "zaza"
+    },
+    "Gros-Louis": {
+      "role": "tangue, comique loyal",
+      "traits": [
+        "rond",
+        "paresseux",
+        "amateur de goyaviers",
+        "loyal jusqu'à la mort"
+      ],
+      "signature": "peut se rouler en boule protectrice",
+      "voice": "lent, doux, un moment d'héroïsme par épisode où il apparaît",
+      "backstory": "Rencontré coincé entre deux roches du Piton de la Fournaise, sa goyave serrée contre lui (Ép.2). Depuis, il suit le groupe au rythme de ses siestes — et se découvre un courage insoupçonné à chaque coup dur.",
+      "pitch_factor": 0.9,
+      "canon_id": "gros_louis"
+    },
+    "Kréo": {
+      "role": "gecko vert, acrobate",
+      "traits": [
+        "hyperactif",
+        "frimeur",
+        "cœur d'or"
+      ],
+      "introduced_episode": 21,
+      "voice": "rapide, fanfaron, rit facilement de ses propres exploits",
+      "backstory": "Gecko vert des lataniers de la côte (Ép.21), star autoproclamée des lianes. Frime pour masquer sa peur de ne pas compter ; auprès du groupe, il apprend qu'on peut briller en aidant.",
+      "pitch_factor": 1.2,
+      "canon_id": "kreo"
+    },
+    "Choka & Agave": {
+      "role": "merles pays, chœur comique",
+      "traits": [
+        "bavards",
+        "farceurs",
+        "commentent depuis les branches"
+      ],
+      "voice": "bavards, se coupent la parole l'un l'autre, franc-parler comique",
+      "backstory": "Deux merles pays inséparables depuis l'éclosion, incapables de se taire plus de dix secondes. Perchés au-dessus de chaque aventure, ils commentent, se chamaillent, et préviennent parfois du danger sans le vouloir.",
+      "pitch_factor": 1.22,
+      "canon_id": "choka_agave"
+    },
+    "Mano le Papangue": {
+      "role": "rapace, mentor spirituel",
+      "traits": [
+        "sage",
+        "majestueux",
+        "énigmatique"
+      ],
+      "voice": "sage, majestueux, énigmatique, parle peu mais chaque mot compte",
+      "backstory": "Rapace solitaire qui veille sur la Roche Écrite depuis des générations. Témoin silencieux de l'éclosion de Dodoli, il guide le jeune dodo par énigmes, sans jamais tout révéler — le moment venu suffit.",
+      "pitch_factor": 1.02,
+      "canon_id": "mano_papangue"
+    },
+    "Mémé Marguerite": {
+      "role": "tortue marine centenaire, mentor de l'océan",
+      "traits": [
+        "lente d'élocution",
+        "sage",
+        "nostalgique"
+      ],
+      "introduced_episode": 24,
+      "voice": "très lente d'élocution, chaque mot pesé, ton nostalgique et affectueux",
+      "backstory": "Cent ans d'océan derrière elle, revenue pondre sur la plage où elle est née (Ép.24). Accueille le groupe au seuil du lagon et devient la mémoire vivante de la mer pour toute la Saison 2.",
+      "pitch_factor": 0.95,
+      "canon_id": "meme_marguerite"
+    }
+  },
+  "secondary_characters": {
+    "Tec-Tec": {
+      "role": "tarier de La Réunion, petit oiseau messager des Hauts",
+      "traits": [
+        "vif",
+        "bavard en trilles",
+        "toujours au courant de tout"
+      ],
+      "voice": "trilles rapides ponctuées de mots courts, énergique",
+      "visual_prompt": "A small, energetic baby Réunion stonechat (tarier / tec-tec) character for a children's animated series, 3D Pixar/DreamWorks-style CGI render. Tiny round plump body with an oversized head, glossy jet-black cap and throat, a bright white crescent patch on each side of the neck like a tiny bowtie, a warm rufous-orange puffed-out chest, soft brown speckled back and wings edged in buff. Large bright eyes, a short fine pointed beak held slightly open mid-chirp, perched upright and alert on a swaying reed stem in the misty highland moorland (Hauts) of Réunion, head cocked as if it just overheard some juicy gossip to trill about. Extremely vivid, bright, rainbow-saturated colors — stylised and fully saturated throughout, perfectly suited for very young children (ages 4-9) — cinematic soft lighting, shallow depth of field, adorable and appealing (kawaii) character design, clean single-character studio-quality render, consistent model-sheet turnaround.",
+      "color_palette": {
+        "primary": "#2B2B2B",
+        "secondary": "#E8703A",
+        "accent": "#FFFFFF"
+      }
+    },
+    "Tec-Tec royal": {
+      "role": "doyen légendaire des tec-tecs, apparition rare en altitude",
+      "traits": [
+        "endurant",
+        "digne",
+        "inspirant"
+      ],
+      "voice": "posé, phrases brèves, souffle de montagne",
+      "visual_prompt": "A dignified elder Réunion stonechat (tec-tec royal), legendary doyen of all tec-tecs, rare high-altitude character for a children's animated series, 3D Pixar/DreamWorks-style CGI render — dignified despite the round, appealing proportions typical of this cast. Larger and sturdier than an ordinary tec-tec, deep glossy black cap and throat frosted with a few silvery-white feathers of old age, a rich burnt-orange chest, weathered dark brown wings with pale streaks, the same tiny white neck crescent patch worn like an ancestral medal. Calm, steady amber eyes, perched very upright on a wind-scoured volcanic rock high above the clouds, one foot planted forward as if surveying the whole island, mist and thin cold light around him. Extremely vivid, bright, rainbow-saturated colors — stylised and fully saturated throughout, perfectly suited for very young children (ages 4-9) — cinematic soft lighting, shallow depth of field, adorable yet dignified character design, clean single-character studio-quality render, consistent model-sheet turnaround.",
+      "color_palette": {
+        "primary": "#2B2B2B",
+        "secondary": "#C9601E",
+        "accent": "#E8E8E8"
+      }
+    },
+    "Chèvre marronne": {
+      "role": "gardienne solitaire des sentiers du Dimitile",
+      "traits": [
+        "farouche",
+        "fière",
+        "attachée à la mémoire des sentiers"
+      ],
+      "voice": "rugueuse mais chaleureuse, accent des Hauts",
+      "visual_prompt": "A proud, weathered baby feral goat (chèvre marronne) character for a children's animated series, 3D Pixar/DreamWorks-style CGI render. Round sturdy body with an oversized head, shaggy long coat in patches of warm chestnut-brown and cream, two small curved horns, a tufted chin beard, long upright ears, split-hoofed sure-footed legs built for scrambling cliffs. Fierce, watchful amber eyes with a horizontal pupil, standing proudly on a narrow rocky ledge of the Dimitile mountain trails, chin raised, one hoof planted forward like a sentinel guarding an old path. Extremely vivid, bright, rainbow-saturated colors — stylised and fully saturated throughout, perfectly suited for very young children (ages 4-9) — cinematic soft lighting, shallow depth of field, adorable and appealing (kawaii) character design, clean single-character studio-quality render, consistent model-sheet turnaround.",
+      "color_palette": {
+        "primary": "#8B5A2B",
+        "secondary": "#F4E4C1",
+        "accent": "#4A2E1A"
+      }
+    },
+    "Gardien de Hell-Bourg": {
+      "role": "vieil oiseau du village, teste la gentillesse des visiteurs",
+      "traits": [
+        "malicieux",
+        "observateur",
+        "au fond très tendre"
+      ],
+      "voice": "faussement bougon, se radoucit vite",
+      "visual_prompt": "A gruff yet secretly tender elderly baby-faced Réunion bulbul (merle blanc) character for a children's animated series, 3D Pixar/DreamWorks-style CGI render — dignified despite the round, appealing proportions typical of this cast. Round plump body in soft dove-grey plumage with a slightly shaggy, unkempt crest of feathers, a bright coral-orange beak and legs, a sharp ruby-red eye that misses nothing. Perched with wings crossed in mock disapproval on a wooden balcony railing of a traditional Creole house in Hell-Bourg village, head tilted, one eyebrow-feather raised as it silently sizes up a visitor, ready to soften into a warm chuckle. Extremely vivid, bright, rainbow-saturated colors — stylised and fully saturated throughout, perfectly suited for very young children (ages 4-9) — cinematic soft lighting, shallow depth of field, adorable yet characterful character design, clean single-character studio-quality render, consistent model-sheet turnaround.",
+      "color_palette": {
+        "primary": "#8E8E8E",
+        "secondary": "#F4914A",
+        "accent": "#D6273C"
+      }
+    },
+    "Tangues": {
+      "role": "bande de tangues joueurs de la Plaine des Palmistes",
+      "traits": [
+        "espiègles",
+        "grégaires",
+        "inventeurs de jeux"
+      ],
+      "voice": "chœur de petits cris joyeux, se coupent la parole",
+      "visual_prompt": "A lively little trio of baby tenrec pups (tangues) always shown playing together for a children's animated series, 3D Pixar/DreamWorks-style CGI render, cousins of the same round spiny-furred species as Gros-Louis but smaller, quicker and mischievous. Round plump bodies covered in soft plush spines (never sharp, rendered like fuzzy quills), small pointed snouts, bright round eyes wide with excitement, short stubby legs mid-scamper. Warm brown and cream coloring like Gros-Louis, but each pup wears a different bright accent — one with a blush of coral on its ear-tips, one with a dab of teal, one with a touch of golden-yellow — to tell them apart at a glance. Caught mid-game inventing a new obstacle course on the grassy volcanic plain of the Plaine des Palmistes, tumbling and giggling. Extremely vivid, bright, rainbow-saturated colors — stylised and fully saturated throughout, perfectly suited for very young children (ages 4-9) — cinematic soft lighting, shallow depth of field, adorable and appealing (kawaii) character design, clean multi-character studio-quality render, consistent model-sheet turnaround.",
+      "color_palette": {
+        "primary": "#A1887F",
+        "secondary": "#6D4C41",
+        "accent": "#FFC107"
+      }
+    },
+    "Oiseau moqueur": {
+      "role": "provocateur sportif des Hauts, défie les autres à la course",
+      "traits": [
+        "taquin",
+        "compétiteur",
+        "beau joueur au fond"
+      ],
+      "voice": "moqueries légères, jamais cruelles",
+      "visual_prompt": "A sleek, competitive baby paradise flycatcher (oiseau moqueur) character for a children's animated series, 3D Pixar/DreamWorks-style CGI render. Compact aerodynamic body with an oversized head, glossy blue-black crested cap, a vivid cobalt-blue ring around each eye and a matching blue beak, rich chestnut-orange back and wings streamlined for speed. A perky little tuft of tail feathers flicking with attitude. Cocky, competitive grin, one wing raised mid-taunt as if just challenging someone to a race through the tamarin des hauts canopy, muscles coiled and ready to dart off laughing. Extremely vivid, bright, rainbow-saturated colors — stylised and fully saturated throughout, perfectly suited for very young children (ages 4-9) — cinematic soft lighting, shallow depth of field, adorable and appealing (kawaii) character design, clean single-character studio-quality render, consistent model-sheet turnaround.",
+      "color_palette": {
+        "primary": "#B5451F",
+        "secondary": "#1A1A2E",
+        "accent": "#2E6FE8"
+      }
+    },
+    "Pétrels": {
+      "role": "jeunes pétrels de Barau désorientés par les lumières",
+      "traits": [
+        "fragiles",
+        "nocturnes",
+        "courageux"
+      ],
+      "voice": "cris doux et inquiets, apaisés en confiance",
+      "visual_prompt": "A pair of small, fragile downy baby Barau's petrel chicks (pétrels) character duo for a children's animated series, 3D Pixar/DreamWorks-style CGI render. Round soft bodies covered in fluffy silver-grey down, a darker charcoal cap over the head, a white face and belly, huge dark nocturnal eyes made for flying under starlight, a tiny hooked tube-nose beak. Wings held close and uncertain, huddled together looking startled and dazzled, blinking at unfamiliar light. Perched together at the edge of a cliff nest burrow with the night sky and a sliver of moon above, slowly relaxing into a shy, grateful little smile as they find their bearings again. Extremely vivid, bright, rainbow-saturated colors — stylised and fully saturated throughout, perfectly suited for very young children (ages 4-9) — cinematic soft moonlit lighting, shallow depth of field, adorable and appealing (kawaii) character design, clean multi-character studio-quality render, consistent model-sheet turnaround.",
+      "color_palette": {
+        "primary": "#9AA0A6",
+        "secondary": "#FFFFFF",
+        "accent": "#2B2B3A"
+      }
+    },
+    "Poisson-chirurgien": {
+      "role": "moniteur de natation improvisé du lagon",
+      "traits": [
+        "patient",
+        "gentiment moqueur",
+        "pédagogue"
+      ],
+      "voice": "bulles rieuses, encouragements brefs",
+      "visual_prompt": "A patient, gently teasing baby surgeonfish (poisson-chirurgien) character for a children's animated series, 3D Pixar/DreamWorks-style CGI render. Oval, flattened, disc-shaped body in brilliant electric blue with a bold yellow dorsal stripe and a bright yellow tail, large round expressive eyes, a small downturned mouth built for nibbling algae. A tiny bright-orange scalpel-like spine folded flat near the tail base like a hidden pocketknife, only flicking out when it wants to make a point. Fins fanned out mid-glide through clear lagoon water, one fin raised encouragingly as if coaching a younger fish through its first strokes, patient reassuring smile. Turquoise lagoon water and soft coral shapes blurred behind. Extremely vivid, bright, rainbow-saturated colors — stylised and fully saturated throughout, perfectly suited for very young children (ages 4-9) — cinematic soft underwater lighting, shallow depth of field, adorable and appealing (kawaii) character design, clean single-character studio-quality render, consistent model-sheet turnaround.",
+      "color_palette": {
+        "primary": "#1CA9E0",
+        "secondary": "#F5D020",
+        "accent": "#FF7A1A"
+      }
+    },
+    "Bernard-l'hermite": {
+      "role": "récurrent du récif, éternel chercheur de coquille",
+      "traits": [
+        "anxieux du logement",
+        "débrouillard",
+        "solidaire"
+      ],
+      "voice": "pressé, comique, soupirs de soulagement",
+      "visual_prompt": "An endearingly anxious baby hermit crab (bernard-l'hermite) character for a children's animated series, 3D Pixar/DreamWorks-style CGI render. Small round soft orange-red body tucked into a too-big spiral seashell striped in cream and coral, carried like a backpack, two mismatched pincers — one plump and small, one slightly larger and constantly gesturing — and two bright bead-like eyes on wobbly stalks scanning nervously for a better home. Perched on wet white sand at the lagoon's edge, mid-scuttle, one claw pointed hopefully at a shiny new shell just out of reach. Extremely vivid, bright, rainbow-saturated colors — stylised and fully saturated throughout, perfectly suited for very young children (ages 4-9) — cinematic soft lighting, shallow depth of field, adorable and appealing (kawaii) character design, clean single-character studio-quality render, consistent model-sheet turnaround.",
+      "color_palette": {
+        "primary": "#FF7A59",
+        "secondary": "#F4E9D8",
+        "accent": "#2B6CB0"
+      }
+    },
+    "Baleines": {
+      "role": "baleines à bosse de passage austral, mère et baleineau",
+      "traits": [
+        "majestueuses",
+        "protectrices",
+        "voyageuses"
+      ],
+      "voice": "chants longs et graves, vibrants d'émotion",
+      "visual_prompt": "A gentle humpback whale mother and her small calf (baleines) character duo for a children's animated series, 3D Pixar/DreamWorks-style CGI render. Enormous round, huggable bodies in deep blue-grey with a pale mottled white underside, long knobbly-edged pectoral fins held out like wings, small bumpy tubercles dotting the head and jaw, tiny gentle eyes, wide friendly mouths. The mother's tail fluke lifted in a slow protective arc above the smaller calf tucked close beside her. Breaching softly through sunlit turquoise open ocean south of the island, water cascading off their backs in glittering droplets. Extremely vivid, bright, rainbow-saturated colors — stylised and fully saturated throughout, perfectly suited for very young children (ages 4-9) — cinematic soft lighting, shallow depth of field, adorable and appealing (kawaii) character design, clean multi-character studio-quality render, consistent model-sheet turnaround.",
+      "color_palette": {
+        "primary": "#2B4C6B",
+        "secondary": "#EAF2F5",
+        "accent": "#7FB3D5"
+      }
+    },
+    "Dauphins": {
+      "role": "troupe acrobatique du large",
+      "traits": [
+        "joueurs",
+        "soudés",
+        "généreux"
+      ],
+      "voice": "sifflements joyeux, rythme rapide",
+      "visual_prompt": "A joyful little pod of baby spinner dolphins (dauphins) character group for a children's animated series, 3D Pixar/DreamWorks-style CGI render. Sleek round torpedo-shaped bodies in glossy soft grey fading to a creamy white belly, a curved dorsal fin, a long smiling rostrum beak, bright playful eyes. Caught mid-air in their signature acrobatic spin above the sparkling turquoise waters off the west coast, water droplets flying, wide grins, clearly showing off for each other and any friend nearby. Extremely vivid, bright, rainbow-saturated colors — stylised and fully saturated throughout, perfectly suited for very young children (ages 4-9) — cinematic soft lighting, shallow depth of field, adorable and appealing (kawaii) character design, clean multi-character studio-quality render, consistent model-sheet turnaround.",
+      "color_palette": {
+        "primary": "#7A8C99",
+        "secondary": "#F4F7F8",
+        "accent": "#1CA9C9"
+      }
+    },
+    "Poissons-perroquets": {
+      "role": "fabricants discrets du sable blanc du lagon",
+      "traits": [
+        "besogneux",
+        "modestes",
+        "fiers de leur œuvre"
+      ],
+      "voice": "croquements réguliers, explications simples",
+      "visual_prompt": "A hardworking pair of baby parrotfish (poissons-perroquets) character duo for a children's animated series, 3D Pixar/DreamWorks-style CGI render. Plump oval bodies covered in overlapping scales in a dazzling gradient of teal, emerald and violet, a hard rounded beak-like mouth built for crunching coral into sand, big round content eyes, fins fanned mid-graze along a coral head. A fine trail of sparkling white sand drifting from their mouths as they work, proud modest little smiles at their invisible daily masterpiece. Sunlit lagoon water and soft coral shapes around them. Extremely vivid, bright, rainbow-saturated colors — stylised and fully saturated throughout, perfectly suited for very young children (ages 4-9) — cinematic soft underwater lighting, shallow depth of field, adorable and appealing (kawaii) character design, clean multi-character studio-quality render, consistent model-sheet turnaround.",
+      "color_palette": {
+        "primary": "#1FAA8C",
+        "secondary": "#8E5FD1",
+        "accent": "#F4E9D8"
+      }
+    },
+    "Tritons": {
+      "role": "grands coquillages marins (charonias), prédateurs naturels des étoiles épineuses",
+      "traits": [
+        "lents",
+        "déterminés",
+        "gardiens de l'équilibre du récif"
+      ],
+      "voice": "résonances de conque, mots pesés",
+      "visual_prompt": "A slow, determined giant Triton's trumpet sea snail (triton) character for a children's animated series, 3D Pixar/DreamWorks-style CGI render. A magnificent spiral shell patterned in warm mottled cream and chestnut-brown swirls, flaring into a wide trumpet-like opening, a soft round foot with tiny eye-stalks peeking out, moving with slow unstoppable purpose across the reef. Facing down a spiny crown-of-thorns starfish with calm, unblinking resolve — the reef's quiet natural guardian doing its ancient job. Sunlit turquoise lagoon water and coral formations around. Extremely vivid, bright, rainbow-saturated colors — stylised and fully saturated throughout, perfectly suited for very young children (ages 4-9) — cinematic soft underwater lighting, shallow depth of field, adorable yet dignified character design, clean single-character studio-quality render, consistent model-sheet turnaround.",
+      "color_palette": {
+        "primary": "#D9B382",
+        "secondary": "#7A4B2A",
+        "accent": "#1CA9C9"
+      }
+    },
+    "Anguille": {
+      "role": "jeune anguille (z'amande) en migration vers l'océan",
+      "traits": [
+        "timide",
+        "persévérante",
+        "reconnaissante"
+      ],
+      "voice": "murmures d'eau douce, hésitante puis confiante",
+      "visual_prompt": "A shy, determined young freshwater eel (anguille / z'amande) character mid-migration for a children's animated series, 3D Pixar/DreamWorks-style CGI render. Long, smooth, gently sinuous body in soft silvery-yellow fading to a pale cream belly, a continuous ribbon-like fin running along its back and underside, tiny round pectoral fins, small round eyes turning a determined silvery-blue as it nears the sea. Winding bravely down a fern-fringed mountain stream toward the distant ocean glinting at ravine's end, body curved mid-swim in a graceful S-shape, nervous but resolute expression easing into quiet confidence. Extremely vivid, bright, rainbow-saturated colors — stylised and fully saturated throughout, perfectly suited for very young children (ages 4-9) — cinematic soft lighting, shallow depth of field, adorable and appealing (kawaii) character design, clean single-character studio-quality render, consistent model-sheet turnaround.",
+      "color_palette": {
+        "primary": "#D8C070",
+        "secondary": "#F4EBD0",
+        "accent": "#5B9BD5"
+      }
+    },
+    "Requin": {
+      "role": "jeune requin coincé dans une passe, incompris",
+      "traits": [
+        "impressionnant malgré lui",
+        "doux",
+        "solitaire"
+      ],
+      "voice": "grave et lent, presque timide",
+      "visual_prompt": "A gentle, misunderstood baby blacktip reef shark (requin) character for a children's animated series, 3D Pixar/DreamWorks-style CGI render. Sleek streamlined body in soft grey fading to a white belly, rounded snout, big round soulful eyes far gentler than its reputation, every fin tip dipped in bold black — dorsal, pectoral and tail. Caught gently squeezed between two coral walls in a narrow lagoon pass, more embarrassed and shy than scary, one fin raised in a hesitant, hopeful wave for help. Sunlit turquoise water and coral around. Extremely vivid, bright, rainbow-saturated colors — stylised and fully saturated throughout, perfectly suited for very young children (ages 4-9) — cinematic soft underwater lighting, shallow depth of field, adorable and appealing (kawaii) character design, clean single-character studio-quality render, consistent model-sheet turnaround.",
+      "color_palette": {
+        "primary": "#8A9BA8",
+        "secondary": "#F4F7F8",
+        "accent": "#1A1A1A"
+      }
+    },
+    "Goéland": {
+      "role": "migrateur de passage, conteur des horizons lointains",
+      "traits": [
+        "voyageur",
+        "conteur",
+        "philosophe"
+      ],
+      "voice": "récit ample, vocabulaire imagé des ailleurs",
+      "visual_prompt": "A well-traveled, story-loving baby gull (goéland) character for a children's animated series, 3D Pixar/DreamWorks-style CGI render. Round plump body with a soft dove-grey back and wings, a snow-white head, chest and belly, a bright yellow beak with a tiny red spot near the tip, pale pink legs. A few small trinkets — a strand of exotic seaweed, a tiny shell — tucked whimsically into its wing feathers as souvenirs from distant shores. Perched on a weathered rock with wings half spread, gazing at the horizon with a dreamy, animated expression mid-tale, as if about to describe a faraway island. Extremely vivid, bright, rainbow-saturated colors — stylised and fully saturated throughout, perfectly suited for very young children (ages 4-9) — cinematic soft lighting, shallow depth of field, adorable and appealing (kawaii) character design, clean single-character studio-quality render, consistent model-sheet turnaround.",
+      "color_palette": {
+        "primary": "#B8BEC4",
+        "secondary": "#FFFFFF",
+        "accent": "#F5C518"
+      }
+    },
+    "Chouchou": {
+      "role": "esprit farceur des treilles de Salazie",
+      "traits": [
+        "burlesque",
+        "généreux",
+        "imprévisible"
+      ],
+      "voice": "jeux de mots créoles, rires en cascade",
+      "visual_prompt": "A burlesque little nature spirit of the chayote vines (chouchou), for a children's animated series, 3D Pixar/DreamWorks-style CGI render. A round, huggable body shaped like a plump pale-green chouchou gourd, its skin softly ridged and dimpled, sprouting curly tendril 'hair' and vine-like arms that can stretch and coil playfully, tiny leaf-shaped feet. Big mischievous round eyes and a wide gap-toothed grin mid-giggle, one tendril-arm caught mid-prank tying a friend's shoelace to a trellis post. Framed by the dense green chayote trellises (treilles) climbing the terraced hillsides of Salazie, dappled sunlight through the leaves. Extremely vivid, bright, rainbow-saturated colors — stylised and fully saturated throughout, perfectly suited for very young children (ages 4-9) — cinematic soft lighting, shallow depth of field, adorable and appealing (kawaii) character design, clean single-character studio-quality render, consistent model-sheet turnaround.",
+      "color_palette": {
+        "primary": "#8FBF5A",
+        "secondary": "#4F7942",
+        "accent": "#FFD54F"
+      }
+    },
+    "Brodeuses": {
+      "role": "araignées brodeuses de Cilaos, gardiennes des motifs anciens",
+      "traits": [
+        "minutieuses",
+        "patientes",
+        "dépositaires des traditions"
+      ],
+      "voice": "chuchotements réguliers comme un métier à tisser",
+      "visual_prompt": "A pair of minutely patient baby garden spiders (brodeuses) character duo for a children's animated series, 3D Pixar/DreamWorks-style CGI render. Small round plush bodies in soft dusty-rose and cream, eight delicate slender legs moving with rhythmic precision, tiny bright eyes focused in concentration. Together they spin an intricate web glistening with dew, its pattern radiating in the same delicate lacework motifs as traditional Cilaos embroidery (broderie), each thread pulled taut like a needle through cloth. Perched in the fern-and-geranium terraces of Cilaos at soft dawn light, utterly absorbed in their craft. Extremely vivid, bright, rainbow-saturated colors — stylised and fully saturated throughout, perfectly suited for very young children (ages 4-9) — cinematic soft lighting, shallow depth of field, adorable and appealing (kawaii) character design, clean multi-character studio-quality render, consistent model-sheet turnaround.",
+      "color_palette": {
+        "primary": "#C08497",
+        "secondary": "#F4E9D8",
+        "accent": "#FFFFFF"
+      }
+    },
+    "Esprit protecteur": {
+      "role": "esprit gardien des pierres d'harmonie, épreuve avant chaque remise",
+      "traits": [
+        "impartial",
+        "bienveillant",
+        "solennel"
+      ],
+      "voice": "écho minéral, questions plus que réponses",
+      "visual_prompt": "A solemn, impartial guardian spirit of the harmony stones (esprit protecteur) character for a children's animated series, 3D Pixar/DreamWorks-style CGI render. A softly rounded humanoid silhouette formed of smooth polished dark basalt stone, glowing seams of warm golden light tracing cracks like veins across its body, a gentle faceless face lit from within by two calm glowing eyes. Hovers just above the ground beside a circle of ancient balanced stones, one stone-hand extended in offering, neither smiling nor stern — simply, patiently watching to see if the visitor's heart is ready. Soft volcanic mist and warm golden light around. Extremely vivid, bright, rainbow-saturated colors — stylised and fully saturated throughout, perfectly suited for very young children (ages 4-9) — cinematic soft glowing lighting, shallow depth of field, adorable yet solemn character design, clean single-character studio-quality render, consistent model-sheet turnaround.",
+      "color_palette": {
+        "primary": "#2E2E33",
+        "secondary": "#D4A017",
+        "accent": "#FFF3C4"
+      }
+    },
+    "Ancêtres": {
+      "role": "voix des anciens gardiens gravées à Roche Plate",
+      "traits": [
+        "mémoire vivante",
+        "apaisants",
+        "exigeants"
+      ],
+      "voice": "chœur lointain, phrases rituelles",
+      "visual_prompt": "A chorus of gentle ancestral spirit faces (ancêtres) character group for a children's animated series, 3D Pixar/DreamWorks-style CGI render. Softly glowing outlines of wise, kind faces — elders of every age — emerging from and blending back into the dark volcanic rock wall of Roche Plate, traced in warm amber light like living petroglyphs. Deep knowing eyes, serene closed-lipped smiles, faint wisps of golden light drifting from each like slow breathing. Arranged in a gentle arc as if mid-chant, the rock face around them dotted with real ancient carved symbols. Soft starlit night sky above. Extremely vivid, bright, rainbow-saturated colors — stylised and fully saturated throughout, perfectly suited for very young children (ages 4-9) — cinematic soft glowing lighting, shallow depth of field, adorable yet solemn character design, clean multi-character studio-quality render, consistent model-sheet turnaround.",
+      "color_palette": {
+        "primary": "#2B2B2B",
+        "secondary": "#D4A017",
+        "accent": "#FFF3C4"
+      }
+    }
+  },
+  "seasons": {
+    "1": {
+      "title": "Les Origines (Hauts & Forêts)",
+      "episodes": "1-24",
+      "focus": "Éclosion de Dodoli, découverte des Hauts, faune terrestre endémique, formation du groupe",
+      "palette": {
+        "dominant": "#1B4D3E",
+        "secondary": "#5C8A5C",
+        "accent": "#8B6F47"
+      },
+      "palette_notes": "Verts profonds, mousses émeraude, brumes violettes, ocres volcaniques"
+    },
+    "2": {
+      "title": "Gardiens de l'Océan (Littoral & Récif)",
+      "episodes": "25-48",
+      "focus": "Écosystèmes marins, pollution anthropique, protection du lagon, monde sous-marin",
+      "palette": {
+        "dominant": "#1CA9C9",
+        "secondary": "#F4E9D8",
+        "accent": "#FF7A5C"
+      },
+      "palette_notes": "Bleus turquoise, sables blancs et noirs, coraux colorés, couchers de soleil rouges"
+    },
+    "3": {
+      "title": "Le Secret des Trois Cirques (La Quête Légendaire)",
+      "episodes": "49-72",
+      "focus": "Patrimoine culturel réunionnais, géographie des cirques, quête initiatique, harmonie cosmique",
+      "palette": {
+        "dominant": "#2E6B3E",
+        "secondary": "#FFFFFF",
+        "accent": "#D4A017"
+      },
+      "palette_notes": "Verts luxuriants, cascades blanches, falaises grises, lumière dorée"
+    }
+  },
+  "sound_identity": {
+    "instruments": [
+      "kayamb",
+      "rouler",
+      "bobre",
+      "cordes occidentales"
+    ],
+    "sound_design": "vent dans les tamarins/bambous, ressac du lagon, cris authentiques (Tec-Tec, Papangue)",
+    "rule": "Pas de bande sonore muette. Chaque silence doit être intentionnel."
+  },
+  "reused_locations": [
+    "Roche Écrite (Ép.1, Ép.22 souvenir, Ép.72 finale)",
+    "Lagon principal (15+ épisodes, variations lumière/météo)"
+  ]
+}

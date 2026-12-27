@@ -1,0 +1,51 @@
+{
+ "episode_num": 42,
+ "episode_id": "ep_5581e3a8ea91",
+ "titre": "L'arche d'Anse Cascade",
+ "plans": 0,
+ "sha256": "23177d641594ceb3faf881a1f7d7b9e7644906feb00de8425fe0e9a7984d2599",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant claire et haute, timbre rond et chaleureux",
+    "age_range": "5-7 ans (voix enfantine)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité sans filtre",
+     "enthousiasme physique",
+     "naïveté joyeuse"
+    ],
+    "direction_notes": "Toujours au bord du rire ou de l'exclamation — chaque découverte sensorielle (eau glacée, eau qui porte) doit sonner comme une première fois absolue. Aucune trace de peur résiduelle après le sauvetage : Dodoli rebondit immédiatement, sans dramatiser sa propre frayeur.",
+    "tts_hint": "pitch élevé, débit vif, légère montée d'intonation en fin de phrase"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix fluette et nerveuse, qui se pose et s'affermit sur la fin",
+    "age_range": "6-8 ans (voix enfantine, plus posée que Dodoli)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence sincère jamais ridiculisée",
+     "peur réelle avant le saut",
+     "fierté discrète en fin d'épisode"
+    ],
+    "direction_notes": "Sa réplique s1 sur les arches est un trait d'humour involontaire, à jouer sérieux, jamais en clin d'œil complice. Le cri 'DODOLI ! LE COURANT !' est une vraie panique, pas une simple alerte. La réplique finale sur les arches doit sonner comme une petite victoire personnelle, presque étonnée d'elle-même.",
+    "tts_hint": "pitch moyen-haut, débit hésitant qui s'accélère sous stress, respiration audible avant 's9'"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix claire et assurée, légèrement plus grave que les deux autres",
+    "age_range": "9-11 ans (voix pré-adolescente, posée)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "autorité naturelle sans dureté",
+     "encouragement direct",
+     "aisance physique dans l'eau et les airs"
+    ],
+    "direction_notes": "Zaza ne hausse jamais le ton, même dans le sauvetage — son calme contraste avec la panique de Ti-Jacques et doit rassurer l'auditeur autant que Dodoli. La dernière ligne ('À la prochaine anse, alors ?') est un sourire dans la voix, pas une question réelle.",
+    "tts_hint": "pitch moyen, débit assuré et régulier, aucune hésitation même sur les lignes de tension"
+   }
+  ],
+  "recording_notes": "Épisode contemplatif à dominante sonore aquatique : prévoir un lit constant de cascade + ressac sous les dialogues, jamais coupé net. La scène s8-s9 (tension/sauvetage) est le seul moment où les voix doivent monter au-dessus de ce lit sonore ; partout ailleurs, les répliques restent posées, presque chuchotées par endroits (s3, s10). Accent créole réunionnais à garder subtil sur les trois voix, jamais appuyé, conformément à dialogue_rules.creole_accent de la bible."
+ }
+}

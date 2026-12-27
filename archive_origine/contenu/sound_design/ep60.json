@@ -1,0 +1,233 @@
+{
+ "episode_num": 60,
+ "episode_id": "ep_e09edab6c9b6",
+ "titre": "La deuxième pierre d'harmonie",
+ "plans": 0,
+ "sha256": "118937db581c097b2612c575d3631616cb4505d5e71117ce4570374877aa9d63",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre léger"
+     ],
+     "tone": "ascension déterminée, vapeur soufrée",
+     "timing_note": "rythme de marche régulier, léger et clair, sans lourdeur"
+    },
+    "sfx": [
+     "pas sur granit et racines",
+     "sifflement discret de vapeur soufrée",
+     "battements d'ailes de Zaza en vol bas"
+    ],
+    "ambiance": "sentier de montagne au-dessus des sources thermales",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales (accord suspendu)"
+     ],
+     "tone": "arrivée perplexe, calme trompeur",
+     "timing_note": "un seul accord tenu très bas, sans résolution, pour souligner l'apparente banalité du lieu"
+    },
+    "sfx": [
+     "écho léger de pas sur la roche",
+     "vent contenu dans l'amphithéâtre"
+    ],
+    "ambiance": "rebord de l'amphithéâtre rocheux, ombre matinale",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "bobre (notes isolées et espacées)"
+     ],
+     "tone": "attente suspendue, patience testée",
+     "timing_note": "quasi-silence ponctué de notes uniques très espacées, comme un compte à rebours sans urgence"
+    },
+    "sfx": [
+     "ronflement léger de Gros-Louis",
+     "pas nerveux de Zaza sur la roche",
+     "goutte-à-goutte lointain"
+    ],
+    "ambiance": "rebord de la vasque, milieu de matinée figé",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales (crescendo très progressif)"
+     ],
+     "tone": "imminence retenue, tension douce",
+     "timing_note": "montée à peine perceptible qui accompagne le glissement de la ligne de lumière"
+    },
+    "sfx": [
+     "frottement léger de la peau de Ti-Jacques qui se redresse",
+     "silence soudain du vent"
+    ],
+    "ambiance": "rebord de la vasque, lumière en mouvement",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "chœur a cappella lointain",
+      "bobre grave"
+     ],
+     "tone": "révélation solennelle, souffle suspendu",
+     "timing_note": "swell orchestral bref et ample synchronisé exactement à l'instant où le rayon frappe le centre, puis coupure nette vers un silence quasi total à l'éveil complet de l'Esprit"
+    },
+    "sfx": [
+     "grondement minéral sourd et bref à l'éveil du basalte",
+     "silence du vent qui semble retenir son souffle"
+    ],
+    "ambiance": "centre de la vasque, instant zénithal",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales (accord tenu très bas)"
+     ],
+     "tone": "invitation silencieuse, séparation acceptée",
+     "timing_note": "un seul accord suspendu, presque inaudible, sous le murmure de Ti-Jacques"
+    },
+    "sfx": [
+     "pas hésitants de Dodoli sur la roche",
+     "silence du groupe resté au rebord"
+    ],
+    "ambiance": "vasque éclairée, seuil de l'épreuve",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [],
+     "tone": "tentation simple, premier doute du cœur",
+     "timing_note": "musique totalement absente — seul le filet d'eau et le silence portent la scène"
+    },
+    "sfx": [
+     "filet d'eau ténu qui sourd de la pierre",
+     "souffle court de Dodoli"
+    ],
+    "ambiance": "centre du cercle de pierres, source naissante",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "bobre (une note isolée à chaque partage)"
+     ],
+     "tone": "générosité silencieuse, cœur de l'épreuve",
+     "timing_note": "trois notes uniques et espacées, une à chaque fois que Dodoli offre l'eau à un ami, rien de plus"
+    },
+    "sfx": [
+     "pas réguliers de Dodoli montant et descendant la pente",
+     "clapotis minuscule de l'eau en coupe",
+     "souffle apaisé de chaque ami qui boit"
+    ],
+    "ambiance": "pente entre le centre éclairé et le rebord ombragé",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "bobre grave (une seule note longue)"
+     ],
+     "tone": "reconnaissance silencieuse, offrande",
+     "timing_note": "note unique et tenue introduite au moment exact où la main de pierre s'ouvre sur la pierre du Soleil"
+    },
+    "sfx": [
+     "grincement minéral très doux de la main qui s'ouvre"
+    ],
+    "ambiance": "centre de la vasque, offrande silencieuse",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "chœur a cappella lointain (très bas)"
+     ],
+     "tone": "parole rare et solennelle, retour au silence minéral",
+     "timing_note": "présence à peine audible sous la voix de l'Esprit, qui s'efface complètement à son dernier mot"
+    },
+    "sfx": [
+     "écho minéral de la voix de l'Esprit",
+     "craquement très doux du basalte qui se referme en pierre"
+    ],
+    "ambiance": "centre de la vasque, lumière qui décline",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre",
+      "cordes occidentales chaleureuses"
+     ],
+     "tone": "retrouvailles émues, joie discrète",
+     "timing_note": "reprise douce et chaleureuse, plus intime que triomphale, qui monte progressivement avec le rire de Zaza"
+    },
+    "sfx": [
+     "rire clair de Zaza qui résonne contre les parois",
+     "froissement de plumes",
+     "mastication légère de goyave"
+    ],
+    "ambiance": "rebord de la vasque, après-midi retrouvé",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "bobre",
+      "kayamb (fondu final)"
+     ],
+     "tone": "clôture émotionnelle, promesse tournée vers l'avenir",
+     "timing_note": "thème de la quête des Pierres d'Harmonie (introduit Épisode 49) résolu une deuxième fois, plus ample que la première, puis fondu lent sur le coucher de soleil"
+    },
+    "sfx": [
+     "vent léger de crête",
+     "silence progressif du soir qui s'installe"
+    ],
+    "ambiance": "crête surplombant Cilaos, coucher de soleil",
+    "silence_intentionnel": true
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Quête des Pierres d'Harmonie",
+    "description": "Thème introduit à l'Épisode 49, résolu une première fois à l'Épisode 54 ; trouve ici sa deuxième résolution, plus ample et plus mûre, en s12 — deux tiers de la quête acquis, une dernière variation attend Mafate."
+   },
+   {
+    "character_or_theme": "L'épreuve du cœur silencieux",
+    "description": "Motif propre à cet épisode : quasi-absence totale de musique de s5 à s10, rompue seulement par des notes isolées et espacées qui marquent chaque geste de partage (s8) et chaque étape de la remise (s9-s10) — le silence choisi devient la vraie partition de l'épreuve, jamais démenti par une emphase orchestrale."
+   },
+   {
+    "character_or_theme": "L'Esprit protecteur",
+    "description": "Voix d'écho minéral fortement réverbérée, jamais accompagnée d'un thème mélodique propre — seulement un chœur a cappella lointain et un grondement grave ponctuel, distincts de tout autre motif de la série, pour marquer son apparition unique et son détachement du temps ordinaire."
+   },
+   {
+    "character_or_theme": "La pierre du Soleil",
+    "description": "Comme la Pierre de la Terre à l'Épisode 54, sa remise ne déclenche jamais de musique triomphale immédiate — seulement une note tenue et grave en s9, pour que sa modestie sensorielle (chaleur discrète, aucune lumière ni vibration) ne soit jamais trahie par une emphase musicale qui la contredirait."
+   },
+   {
+    "character_or_theme": "Gros-Louis et la goyave",
+    "description": "Continuité directe du motif comique et chaleureux établi à l'Épisode 54 — sa générosité silencieuse trouve un écho sonore léger et affectueux en s11, jamais appuyé, toujours en clin d'œil discret au spectateur fidèle."
+   }
+  ]
+ }
+}

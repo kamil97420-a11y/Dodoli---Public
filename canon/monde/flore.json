@@ -1,0 +1,407 @@
+{
+ "domain": "flore",
+ "title": "Flore de l'Île de la Réunion",
+ "keywords": [
+  "endemic cloud forest",
+  "tree ferns",
+  "screwpine",
+  "sugarcane",
+  "flamboyant tree",
+  "Bourbon vanilla",
+  "geranium fields"
+ ],
+ "entries": [
+  {
+   "id": "tamarin_des_hauts",
+   "name": "Tamarin des hauts",
+   "aliases": [
+    "tamarin des hauts",
+    "Acacia heterophylla",
+    "highland tamarind"
+   ],
+   "keywords": [
+    "endemic highland cloud-forest hardwood",
+    "massive twisted trunks",
+    "silvery lichen-draped bark",
+    "fine feathery foliage",
+    "misty cloud forest of Bébour-Bélouve"
+   ],
+   "prompt_block": "Highland cloud-forest tree — the endemic highland cloud-forest tree of Réunion's cloud forests (Bébour-Bélouve, Bélouve plateau): massive twisted trunks draped in silvery lichen and moss, fine feathery blue-green foliage, whole groves wreathed in drifting mist. Ancient, magical, uniquely Réunionese: a broad twisted hardwood.",
+   "location_tags": [
+    "forêt",
+    "tamarins",
+    "hauts",
+    "Roche Écrite",
+    "Bélouve",
+    "plateau"
+   ],
+   "default": true,
+   "staging": "foreground: a massive twisted lichen-draped trunk, fine feathery foliage | midground: the grove, trunks receding, dappled ground | background: mist wrapping the far trees into silhouettes | motion: fine foliage trembling, mist drifting between the trunks"
+  },
+  {
+   "id": "fanjan",
+   "name": "Fanjan (fougère arborescente)",
+   "aliases": [
+    "fanjan",
+    "tree fern",
+    "Cyathea",
+    "fougère arborescente"
+   ],
+   "keywords": [
+    "tall tree fern",
+    "unfurling crozier fronds",
+    "fibrous dark trunk",
+    "understory of the cloud forest",
+    "dripping wet"
+   ],
+   "prompt_block": "Fanjan — tall tree ferns filling the humid understory of the highland forest, a slender fibrous dark trunk crowned with a rosette of huge arching fronds and tightly coiled unfurling croziers, everything glistening with mist and dripping water.",
+   "location_tags": [
+    "forêt",
+    "tamarins",
+    "hauts",
+    "ravine",
+    "cascade",
+    "plateau"
+   ],
+   "default": false
+  },
+  {
+   "id": "vacoa",
+   "name": "Vacoa (pandanus)",
+   "aliases": [
+    "vacoa",
+    "vacois",
+    "screwpine",
+    "Pandanus utilis",
+    "pimpin"
+   ],
+   "keywords": [
+    "screwpine",
+    "stilt prop roots",
+    "spiral of long spiky leaves",
+    "coastal and forest",
+    "woven into hats and bags"
+   ],
+   "prompt_block": "Vacoa — screwpine (pandanus), instantly recognisable with its cluster of stilt-like prop roots lifting the trunk off the ground and a spiral crown of long, stiff, spiny strap-leaves; grows on the coast and in the forest, its leaves woven into the island's traditional hats and bags.",
+   "location_tags": [
+    "côte",
+    "plage",
+    "littoral",
+    "forêt",
+    "sentier"
+   ],
+   "default": false
+  },
+  {
+   "id": "flamboyant",
+   "name": "Flamboyant",
+   "aliases": [
+    "flamboyant",
+    "flame tree",
+    "Delonix regia"
+   ],
+   "keywords": [
+    "spreading flame tree",
+    "blazing scarlet-orange canopy",
+    "summer bloom December-January",
+    "fern-like leaves"
+   ],
+   "prompt_block": "Flamboyant — the flame tree, a wide spreading crown that bursts into a blaze of scarlet-orange flowers in the southern summer (December–January), delicate fern-like leaves; a signature splash of fire-red over Creole villages and roadsides.",
+   "location_tags": [
+    "case",
+    "village",
+    "jardin",
+    "ville",
+    "route",
+    "bord de mer"
+   ],
+   "default": false
+  },
+  {
+   "id": "choka",
+   "name": "Choka",
+   "aliases": [
+    "choka",
+    "choca",
+    "Furcraea foetida",
+    "Mauritius hemp"
+   ],
+   "keywords": [
+    "giant agave rosette",
+    "tall dramatic flower stalk",
+    "dry sunny slopes",
+    "sword-shaped leaves"
+   ],
+   "prompt_block": "Choka — a giant agave-like rosette of thick sword-shaped leaves on the dry sunny slopes (the leeward 'Ouest' and the Grand Brûlé), sending up a spectacular tall branching flower stalk several metres high.",
+   "location_tags": [
+    "ouest",
+    "pente sèche",
+    "savane",
+    "littoral",
+    "coulée"
+   ],
+   "default": false
+  },
+  {
+   "id": "canne_a_sucre",
+   "name": "Canne à sucre",
+   "aliases": [
+    "canne à sucre",
+    "sugarcane",
+    "champs de canne"
+   ],
+   "keywords": [
+    "rolling green sugarcane fields",
+    "tall waving stalks",
+    "mid-slope landscape",
+    "silvery flowering plumes in autumn"
+   ],
+   "prompt_block": "Champs de canne — the rolling green sugarcane fields that blanket Réunion's mid-slopes and coastal plains, tall stalks waving in the trade wind, silvery feathery flowering plumes ('les flèches') in autumn; the working, cultivated face of the island.",
+   "location_tags": [
+    "plaine",
+    "mi-pente",
+    "campagne",
+    "village",
+    "route",
+    "bord de mer"
+   ],
+   "default": false
+  },
+  {
+   "id": "vanille_bourbon",
+   "name": "Vanille Bourbon",
+   "aliases": [
+    "vanille Bourbon",
+    "Bourbon vanilla",
+    "Vanilla planifolia"
+   ],
+   "keywords": [
+    "climbing vanilla orchid",
+    "green vanilla pods",
+    "understory of the east",
+    "pale orchid flowers",
+    "hand-pollinated"
+   ],
+   "prompt_block": "Vanille Bourbon — the famous vanilla orchid, a green climbing vine trained on support trees in the humid shaded 'east' (Saint-Philippe, Sainte-Suzanne), pale delicate flowers and long green pods; a proud, fragrant Réunion signature.",
+   "location_tags": [
+    "est",
+    "sous-bois",
+    "plantation",
+    "jardin"
+   ],
+   "default": false
+  },
+  {
+   "id": "geranium_rosat",
+   "name": "Géranium rosat",
+   "aliases": [
+    "géranium rosat",
+    "rose geranium",
+    "Pelargonium"
+   ],
+   "keywords": [
+    "terraced geranium fields of the west highlands",
+    "grey-green aromatic leaves",
+    "essential-oil crop",
+    "Petite France Maïdo"
+   ],
+   "prompt_block": "Géranium rosat — the aromatic rose-geranium terraces of the western highlands (Petite France, on the road to Maïdo), rows of grey-green fragrant bushes worked for essential oil, small pink flowers, mist rolling in from the cirque below.",
+   "location_tags": [
+    "Maïdo",
+    "hauts de l'ouest",
+    "Petite France",
+    "terrasse",
+    "plateau"
+   ],
+   "default": false
+  },
+  {
+   "id": "chouchou",
+   "name": "Chouchou (christophine)",
+   "aliases": [
+    "chouchou",
+    "chayote",
+    "christophine",
+    "Sechium edule"
+   ],
+   "keywords": [
+    "climbing chayote vine on trellises",
+    "pale green pear-shaped fruit",
+    "terraced hillside plots",
+    "Entre-Deux and Salazie",
+    "heart-shaped leaves"
+   ],
+   "prompt_block": "Chouchou — chayote vines trained over wide wooden trellises on steep terraced plots (Entre-Deux, Salazie), heart-shaped leaves and curling tendrils shading pale green pear-shaped fruit hanging in clusters; a humble, hard-working crop of the mid-slopes.",
+   "location_tags": [
+    "hauts",
+    "terrasse",
+    "campagne",
+    "Entre-Deux",
+    "Salazie",
+    "jardin"
+   ],
+   "default": false,
+   "staging": "foreground: broad chayote leaves and hanging fruit on an overhead trellis | midground: the tunnel of trellises receding, dappled green shade | background: the valley walls of Salazie beyond the plantation | motion: leaves and hanging fruit swaying, light dappling through"
+  },
+  {
+   "id": "letchis",
+   "name": "Letchis (vergers de Saint-Joseph)",
+   "aliases": [
+    "letchi",
+    "lychee",
+    "letchis"
+   ],
+   "keywords": [
+    "lychee orchards of the south",
+    "clusters of rough red fruit",
+    "glossy dark green leaves",
+    "December harvest season"
+   ],
+   "prompt_block": "Letchis — lychee orchards of the south (Saint-Joseph, Petite-Île), glossy dark green trees hung with bright clusters of rough-skinned red fruit at December harvest, baskets piled high at roadside stalls, a sweet perfume in the warm summer air.",
+   "location_tags": [
+    "sud",
+    "verger",
+    "campagne",
+    "jardin",
+    "marché"
+   ],
+   "default": false
+  },
+  {
+   "id": "bois_de_couleurs",
+   "name": "Forêt de bois de couleurs des bas",
+   "aliases": [
+    "bois de couleurs",
+    "lowland native forest",
+    "bois de nèfles",
+    "bois de fer"
+   ],
+   "keywords": [
+    "native lowland forest remnant",
+    "diverse hardwood trees",
+    "colourful trunks and berries",
+    "understory lianas",
+    "Mare Longue Saint-Philippe"
+   ],
+   "prompt_block": "Bois de couleurs — a rare surviving remnant of native lowland forest (Mare Longue, Saint-Philippe), a dense tangle of diverse endemic hardwoods with colourfully mottled trunks, hanging lianas and small bright berries, utterly different from the highland cloud forest above — the island's near-vanished original lowland green.",
+   "location_tags": [
+    "forêt",
+    "bas",
+    "sud",
+    "Saint-Philippe",
+    "réserve"
+   ],
+   "default": false,
+   "staging": "foreground: varied leaf shapes and bark textures crowding the frame | midground: slender multi-species trunks, epiphytes and mosses | background: dense layered canopy, light filtering green | motion: leaves stirring, light shifting through the canopy"
+  },
+  {
+   "id": "songe",
+   "name": "Songe (taro)",
+   "aliases": [
+    "songe",
+    "taro",
+    "Colocasia esculenta"
+   ],
+   "keywords": [
+    "broad heart-shaped taro leaves",
+    "wet shaded understory and stream banks",
+    "cultivated in the humid east",
+    "glossy rain-beaded leaves"
+   ],
+   "prompt_block": "Songe — broad glossy heart-shaped taro leaves crowding wet shaded stream banks and cultivated plots in the humid east, each leaf beading and shedding raindrops like quicksilver; a lush, dripping, deep-green understory plant.",
+   "location_tags": [
+    "est",
+    "forêt",
+    "rivière",
+    "sous-bois",
+    "jardin",
+    "campagne"
+   ],
+   "default": false
+  },
+  {
+   "id": "bambouseraie",
+   "name": "Bambouseraie",
+   "aliases": [
+    "bambou",
+    "bamboo grove",
+    "bambouseraie"
+   ],
+   "keywords": [
+    "tall swaying bamboo grove",
+    "dappled green light",
+    "creaking stems in the wind",
+    "wet eastern ravines"
+   ],
+   "prompt_block": "Bambouseraie — a tall swaying grove of bamboo in a humid eastern ravine, slender green canes arching overhead into a dappled tunnel of light, stems creaking and knocking softly together in the trade wind.",
+   "location_tags": [
+    "est",
+    "ravine",
+    "forêt",
+    "rivière",
+    "sentier"
+   ],
+   "default": false,
+   "staging": "foreground: tall green bamboo culms filling the frame vertically | midground: the grove's ordered ranks, ground clear of undergrowth | background: green light diffusing between the stems | motion: culms swaying and knocking together, leaves rustling above"
+  },
+  {
+   "id": "vegetation_littorale",
+   "name": "Végétation côtière",
+   "aliases": [
+    "végétation côtière",
+    "vegetation cotiere",
+    "littoral",
+    "bord de mer"
+   ],
+   "keywords": [
+    "filaos casuarina with needle foliage",
+    "vacoas on stilt roots",
+    "patate à Durand purple creeper",
+    "veloutier with silvery leaves",
+    "salt-burnt wind-combed growth"
+   ],
+   "prompt_block": "Végétation côtière — the coastal fringe of Réunion: tall filaos (casuarina) with drooping needle foliage hissing in the trade wind, vacoas standing on their stilt roots, the purple-flowered creeper 'patate à Durand' running flat over the sand, silvery-leaved veloutier. Everything combed inland by the wind and salt-burnt on the seaward side: low, open and sparse.",
+   "location_tags": [
+    "littoral",
+    "plage",
+    "mer",
+    "côte",
+    "vacoa",
+    "filao",
+    "lagon"
+   ],
+   "default": false,
+   "staging": "foreground: purple-flowered creeper running flat over sand, silvery veloutier leaves | midground: vacoas on stilt roots, filaos with drooping needle foliage | background: the sea line, bright and hazy | motion: everything combed inland by the wind, needles hissing"
+  },
+  {
+   "id": "zone_humide_etang",
+   "name": "Zone humide / étang littoral",
+   "aliases": [
+    "mangrove",
+    "zone humide",
+    "étang",
+    "etang",
+    "marais",
+    "roselière"
+   ],
+   "keywords": [
+    "coastal freshwater étang behind a pebble bar",
+    "dense beds of reeds and papyrus",
+    "still tea-coloured water",
+    "herons and moorhens",
+    "half-submerged roots and floating leaves"
+   ],
+   "prompt_block": "Zone humide — a Réunion coastal wetland (Étang de Saint-Paul, Étang du Gol): a still sheet of tea-coloured fresh water held behind a pebble bar, ringed by dense beds of reeds and papyrus taller than a person, half-submerged roots, floating leaves, herons and moorhens picking through the shallows, dragonflies over the surface. IMPORTANT: the Réunion wetland look is reed bed and still étang — freshwater reeds and papyrus rooted straight in the mud.",
+   "location_tags": [
+    "mangrove",
+    "étang",
+    "marais",
+    "zone humide",
+    "littoral",
+    "rivière"
+   ],
+   "default": false,
+   "staging": "foreground: reeds and papyrus taller than a person, half-submerged roots | midground: still tea-coloured water, floating leaves, a heron in the shallows | background: the pebble bar and the sea beyond it | motion: dragonflies over the surface, reeds swaying, slow ripples"
+  }
+ ]
+}

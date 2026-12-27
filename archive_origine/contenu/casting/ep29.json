@@ -1,0 +1,48 @@
+{
+ "episode_num": 29,
+ "episode_id": "ep_05b93c3db2e6",
+ "titre": "Le chant des Baleines",
+ "plans": 0,
+ "sha256": "107720453699f6ab96f0d29cc81d3bb4de33ecec3633ef137c6ba8a7de242fcb",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "jeune garçon, timbre clair et curieux",
+    "age_range": "enfant",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité sincère",
+     "tendresse protectrice naissante"
+    ],
+    "direction_notes": "Registre plus grave et posé que d'habitude dans les scènes de guidage du baleineau (s5, s8, s9) -- Dodoli fait un effort conscient d'être rassurant plutôt que simplement enthousiaste comme à son habitude ; revient à son énergie naturelle dès s10.",
+    "tts_hint": "voix enfantine claire, débit calme et régulier presque chantonné dans les scènes de guidage, énergie normale et rapide ailleurs"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "jeune fille, timbre vif et assuré",
+    "age_range": "préadolescente",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "autorité naturelle",
+     "leadership bienveillant"
+    ],
+    "direction_notes": "Voix qui porte et claque net dans les scènes aériennes (s6, s9) -- elle donne des repères clairs, jamais paniqués, même dans l'urgence de s8-s9 ; garder une légère distance dans le mixage pour signifier l'altitude.",
+    "tts_hint": "timbre clair et projeté, légère réverbération suggérée sur les répliques criées depuis les airs"
+   },
+   {
+    "character": "Baleines (Mère et Baleineau)",
+    "voice_type": "vocalisations non verbales -- chant de baleine à bosse synthétisé, aucun dialogue parlé",
+    "age_range": "n/a (mère adulte / baleineau nouveau-né)",
+    "accent": "aucun -- communication non verbale",
+    "tone_references": [
+     "chant grave et longuement tenu, basé sur de vraies phrases de chant de baleine à bosse ralenties, pour la mère",
+     "appels plus aigus, saccadés et paniqués pour le baleineau, s'apaisant progressivement à mesure qu'il fait confiance à Dodoli"
+    ],
+    "direction_notes": "Ne jamais écrire de réplique française pour les baleines -- leur voix est entièrement portée par SOUND_DESIGN (chant grave de la mère audible dès s3, cri plus aigu du baleineau dès s4, chant transformé en berceuse lors des retrouvailles en s11). Le phénomène réel du chant des baleines à bosse, qui porte sur des dizaines de kilomètres sous l'eau, doit rester le vrai 'personnage sonore' de l'épisode.",
+    "tts_hint": "non applicable au TTS vocal -- traiter comme piste sonore/musicale dédiée, voir SOUND_DESIGN.leitmotivs"
+   }
+  ],
+  "recording_notes": "Enregistrer Dodoli et Zaza en autonomie l'un de l'autre pour les scènes s6 à s10 (Zaza 'depuis les airs' vs Dodoli 'dans l'eau') afin de pouvoir ajuster indépendamment la réverbération et la distance au mixage. Aucune session de doublage requise pour Baleines : leur 'voix' est un chant synthétisé/design sonore construit à partir d'enregistrements réels de chants de baleines à bosse, jamais une performance parlée. L'accent créole réunionnais de Dodoli et Zaza reste suggéré (rythme, quelques intonations) et jamais appuyé ni stéréotypé, conformément à dialogue_rules.creole_accent de la bible."
+ }
+}

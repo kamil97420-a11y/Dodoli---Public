@@ -1,0 +1,235 @@
+{
+ "episode_num": 11,
+ "episode_id": "ep_6657a9e43869",
+ "titre": "Le vol du Papangue",
+ "plans": 0,
+ "sha256": "dcc5a49cde8ae1b75bc044c9206b631bee36512a80f5dd20122eb8dcb7224267",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "contemplatif, éveil",
+     "timing_note": "monte doucement avec la lumière de l'aube, s'efface presque au moment où Dodoli fixe Mano"
+    },
+    "sfx": [
+     "chant lointain de mainate",
+     "cri bref de papangue au loin",
+     "vent léger dans les fougères"
+    ],
+    "ambiance": "brume matinale, silence des Hauts avant le plein jour",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "kayamb"
+     ],
+     "tone": "enjoué, comique",
+     "timing_note": "rythme qui s'accélère à chaque tentative de saut"
+    },
+    "sfx": [
+     "froissement de duvet battant l'air",
+     "bruit sourd d'atterrissage dans les fleurs",
+     "petit cri de surprise de Dodoli"
+    ],
+    "ambiance": "grand air, vent franc de la corniche",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales"
+     ],
+     "tone": "suspendu, presque solennel avant la chute comique",
+     "timing_note": "note tenue pendant le saut, coupée net à l'impact pour l'effet comique"
+    },
+    "sfx": [
+     "souffle du vent sur le surplomb",
+     "cri bref de Dodoli en tombant",
+     "impact sourd et nuage de spores dans les fougères"
+    ],
+    "ambiance": "vide au-dessus des fougères, vent qui forcit",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "kayamb léger"
+     ],
+     "tone": "tendre, résilient",
+     "timing_note": "reprend doucement juste après le silence total de l'impact"
+    },
+    "sfx": [
+     "fronde de fougère qui retombe",
+     "secouement de plumes et de brindilles",
+     "pas déterminés qui repartent"
+    ],
+    "ambiance": "poussière de spores encore en suspension, calme après la chute",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales aériennes"
+     ],
+     "tone": "libre, léger",
+     "timing_note": "motif de Zaza introduit ici pour la première fois, porté par le vent"
+    },
+    "sfx": [
+     "sifflement du vent dans les longues plumes de queue",
+     "bruit sourd lointain qui attire son attention"
+    ],
+    "ambiance": "ciel dégagé, altitude, grand vent",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "kayamb"
+     ],
+     "tone": "chaleureux, complice",
+     "timing_note": "les motifs de Zaza et de Dodoli se croisent pour la première fois, en harmonie légère"
+    },
+    "sfx": [
+     "atterrissage net de Zaza",
+     "rire doux partagé",
+     "froissement de fougères"
+    ],
+    "ambiance": "lumière tamisée du sous-bois de fougères",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales"
+     ],
+     "tone": "gracieux puis comique",
+     "timing_note": "mélodie ample et fluide pendant le vol de Zaza, fausse note volontaire au moment où elle trébuche"
+    },
+    "sfx": [
+     "bruissement soyeux des ailes déployées",
+     "raclement de pattes sur la roche polie",
+     "petit bruit d'équilibre manqué"
+    ],
+    "ambiance": "vent stable sur la corniche, plein jour",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler"
+     ],
+     "tone": "joueur, montée d'énergie",
+     "timing_note": "rythme qui s'installe en préparation de la course"
+    },
+    "sfx": [
+     "cri d'un tec-tec au loin",
+     "vent dans les fanjans argentés"
+    ],
+    "ambiance": "sentier ensoleillé, ravin en contrebas",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler",
+      "cordes occidentales entrecoupées"
+     ],
+     "tone": "énergique, comique, haletant",
+     "timing_note": "double motif entrelacé — cordes aériennes de Zaza contrariées par des dissonances de vent, kayamb au sol de plus en plus assuré et dominant"
+    },
+    "sfx": [
+     "froissement d'ailes contrariées par le vent",
+     "pas rapides et sûrs dans les fougères",
+     "feuillage qui s'écarte",
+     "cri contrarié de Zaza au loin"
+    ],
+    "ambiance": "ravin encaissé, canopée dense, vent tourbillonnant",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "kayamb triomphant",
+      "cordes occidentales qui rejoignent en riant"
+     ],
+     "tone": "triomphant, tendre",
+     "timing_note": "les deux motifs se rejoignent enfin en harmonie complète à l'arrivée"
+    },
+    "sfx": [
+     "souffle court de Dodoli",
+     "atterrissage un peu brouillon de Zaza",
+     "rire partagé"
+    ],
+    "ambiance": "ombre fraîche sous le vieux tamarin",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "bobre (note unique tenue)"
+     ],
+     "tone": "grave, énigmatique, quasi silencieux",
+     "timing_note": "toute musique s'efface presque totalement à l'arrivée de Mano, une seule note tenue sous sa réplique"
+    },
+    "sfx": [
+     "bruissement d'ailes puissant se posant sur une branche",
+     "silence tendu"
+    ],
+    "ambiance": "ombre haute des branches du tamarin, calme absolu",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "bobre",
+      "kayamb"
+     ],
+     "tone": "lumineux, apaisé, ample",
+     "timing_note": "les trois motifs se fondent en un thème final unique, en crescendo doux jusqu'au FADE OUT"
+    },
+    "sfx": [
+     "vent du soir",
+     "envol silencieux de Zaza",
+     "pas décidés de Dodoli sur le sentier"
+    ],
+    "ambiance": "crépuscule doré sur les Hauts, brume violette montante",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Dodoli - ses pattes",
+    "description": "Motif rythmique de kayamb et rouler, hésitant lors des chutes puis ferme et entraînant pendant la course dans le ravin — la confiance qui grandit se lit dans le rythme."
+   },
+   {
+    "character_or_theme": "Zaza - le vol",
+    "description": "Cordes occidentales aériennes et légères, lignes mélodiques ascendantes qui suivent ses courbes de vol ; s'interrompent en fausse note comique quand elle trébuche au sol."
+   },
+   {
+    "character_or_theme": "Mano le Papangue",
+    "description": "Note grave et longue de bobre, quasi-silence tout autour, un seul accord tenu à chacune de ses apparitions — jamais de mélodie complète."
+   }
+  ]
+ }
+}

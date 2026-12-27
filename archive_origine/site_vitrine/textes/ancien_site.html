@@ -1,0 +1,227 @@
+<!doctype html>
+<!--
+  frontend-site/index.html — Site vitrine public de « Dodoli — Le Petit Dodo
+  de l'Île Bourbon ». Expérience immersive grand public (enfants 3-10 ans +
+  parents), distincte de l'orchestrateur interne (servi sous /studio).
+  7 sections : Navigation, Hero (scène WebGL Three.js), Studio (storytelling),
+  Épisodes (portfolio des vrais rendus via /api), Services (cartes Lottie),
+  Personnages (les 8 héros canon), Contact. Fonds animés en permanence
+  (particules Canvas + WebGL + dégradés), révélations GSAP ScrollTrigger,
+  parallax curseur, loader « clap de cinéma ». 100 % offline : Three.js, GSAP,
+  Lottie et polices sont vendorisés localement (aucune ressource externe).
+  Mobile-first, HTML sémantique (SEO), animations coupées par
+  prefers-reduced-motion.
+-->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dodoli — Le Petit Dodo de l'Île Bourbon | Studio d'animation</title>
+<meta name="description" content="Dodoli, le petit dodo de l'Île Bourbon : une série d'animation 3D colorée et tendre pour les enfants de 3 à 10 ans. 72 épisodes au cœur de La Réunion — amitié, nature et aventures créoles.">
+<meta name="theme-color" content="#12d1c4">
+<meta property="og:title" content="Dodoli — Le Petit Dodo de l'Île Bourbon">
+<meta property="og:description" content="Une série d'animation 3D joyeuse et colorée, née à La Réunion. 72 épisodes d'amitié et d'aventures.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="/site/fonts/fonts.css">
+<link rel="stylesheet" href="/site/css/site.css?v=1">
+</head>
+<body>
+
+  <!-- ============ LOADER : clap de cinéma qui claque puis s'efface ============ -->
+  <div id="loader" class="loader" role="status" aria-label="Chargement">
+    <div class="clap" aria-hidden="true">
+      <div class="clap-top">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="clap-body">
+        <strong>DODOLI</strong>
+        <em>Île Bourbon · Prod.</em>
+      </div>
+    </div>
+    <p class="loader-text">Le studio s'éveille…</p>
+  </div>
+
+  <!-- Fond de particules (bulles, étoiles, plumes) — Canvas plein écran, animé
+       en permanence, aria-hidden, coupé par prefers-reduced-motion. -->
+  <canvas id="bg-particles" class="bg-particles" aria-hidden="true"></canvas>
+  <div class="bg-sky" aria-hidden="true"></div>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header id="nav" class="nav">
+    <a href="#hero" class="nav-brand" aria-label="Dodoli, accueil">
+      <span class="nav-logo" aria-hidden="true">🦤</span>
+      <span class="nav-brand-text">Dodoli</span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="Navigation principale">
+      <a href="#studio">Le studio</a>
+      <a href="#episodes">Épisodes</a>
+      <a href="#services">Univers</a>
+      <a href="#equipe">Personnages</a>
+      <a href="#contact">Contact</a>
+      <a href="/studio" class="nav-cta nav-cta--ghost" title="Espace de production interne">🎬 Studio pro</a>
+    </nav>
+    <button id="nav-toggle" class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="hero" class="hero">
+      <canvas id="hero-webgl" class="hero-webgl" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow" data-reveal>✨ Une série née à La Réunion</p>
+        <h1 class="hero-title" data-reveal>
+          <span class="hero-title-line">Dodoli</span>
+          <span class="hero-title-sub">Le Petit Dodo de l'Île Bourbon</span>
+        </h1>
+        <p class="hero-tagline" data-reveal>
+          72 épisodes tout en couleurs, d'amitié et d'aventures, au cœur des
+          tamarins des hauts, des lagons et de la Roche Écrite.
+        </p>
+        <div class="hero-actions" data-reveal>
+          <a href="#episodes" class="btn btn--primary" data-magnet>▶ Découvrir la série</a>
+          <a href="#studio" class="btn btn--ghost">Comment c'est fait ?</a>
+        </div>
+        <ul class="hero-chips" data-reveal aria-label="Chiffres clés">
+          <li><b data-count="72">0</b><span>épisodes</span></li>
+          <li><b data-count="8">0</b><span>héros</span></li>
+          <li><b data-count="3">0</b><span>saisons</span></li>
+          <li><b>3-10</b><span>ans</span></li>
+        </ul>
+      </div>
+      <a href="#studio" class="hero-scroll" aria-label="Faire défiler vers le bas">
+        <span class="hero-scroll-dot"></span>
+      </a>
+    </section>
+
+    <!-- ===================== STUDIO / À PROPOS ===================== -->
+    <section id="studio" class="section section--studio">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Le studio</p>
+        <h2>De l'idée à l'écran, <span class="grad-text">tout un voyage</span></h2>
+        <p class="section-lead">
+          Dodoli Studio est un atelier d'animation nouvelle génération : chaque
+          épisode traverse une chaîne d'artisans numériques, du premier mot du
+          scénario jusqu'à la vidéo finale, sans jamais perdre la magie.
+        </p>
+      </div>
+      <ol class="studio-steps" aria-label="Étapes de fabrication d'un épisode">
+        <li class="studio-step" data-reveal><span class="studio-step-ico" aria-hidden="true">✍️</span><h3>Scénario</h3><p>Une histoire tendre et rythmée, ancrée dans le canon réunionnais.</p></li>
+        <li class="studio-step" data-reveal><span class="studio-step-ico" aria-hidden="true">🎨</span><h3>Storyboard</h3><p>Chaque plan dessiné, chaque décor imaginé aux couleurs de l'île.</p></li>
+        <li class="studio-step" data-reveal><span class="studio-step-ico" aria-hidden="true">🖼️</span><h3>Images</h3><p>Rendus 3D vifs et saturés, personnages fidèles à leur nature.</p></li>
+        <li class="studio-step" data-reveal><span class="studio-step-ico" aria-hidden="true">🎬</span><h3>Vidéos</h3><p>Les scènes prennent vie, plan par plan, en mouvement.</p></li>
+        <li class="studio-step" data-reveal><span class="studio-step-ico" aria-hidden="true">🎵</span><h3>Voix & sons</h3><p>Casting vocal chaleureux et ambiances sonores de l'océan Indien.</p></li>
+        <li class="studio-step" data-reveal><span class="studio-step-ico" aria-hidden="true">🌈</span><h3>Diffusion</h3><p>L'épisode assemblé, prêt à être partagé avec le monde entier.</p></li>
+      </ol>
+    </section>
+
+    <!-- ===================== PORTFOLIO / ÉPISODES ===================== -->
+    <section id="episodes" class="section section--episodes">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">La série</p>
+        <h2>Des <span class="grad-text">épisodes</span> qui pétillent</h2>
+        <p class="section-lead">Un aperçu des aventures de Dodoli et de ses amis — chaque vignette est un vrai rendu du studio.</p>
+      </div>
+      <div id="episodes-grid" class="episodes-grid" aria-live="polite">
+        <!-- Peuplé par site.js depuis /api/episodes ; repli intégré si l'API dort. -->
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES / UNIVERS ===================== -->
+    <section id="services" class="section section--services">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">L'univers Dodoli</p>
+        <h2>Bien plus qu'une <span class="grad-text">série</span></h2>
+      </div>
+      <div class="services-grid">
+        <article class="service-card" data-reveal data-tilt>
+          <div class="service-lottie" data-lottie="reel" aria-hidden="true"><span class="service-emoji">🎬</span></div>
+          <h3>Épisodes animés</h3>
+          <p>72 épisodes en 3D colorée, pensés pour émerveiller les petits et rassurer les grands.</p>
+        </article>
+        <article class="service-card" data-reveal data-tilt>
+          <div class="service-lottie" data-lottie="book" aria-hidden="true"><span class="service-emoji">📚</span></div>
+          <h3>Livres jeunesse</h3>
+          <p>Des albums illustrés avec les vraies images des épisodes, à lire et relire.</p>
+        </article>
+        <article class="service-card" data-reveal data-tilt>
+          <div class="service-lottie" data-lottie="note" aria-hidden="true"><span class="service-emoji">🎵</span></div>
+          <h3>Voix & chansons</h3>
+          <p>Un casting vocal chaleureux et des mélodies créoles qui restent en tête.</p>
+        </article>
+        <article class="service-card" data-reveal data-tilt>
+          <div class="service-lottie" data-lottie="star" aria-hidden="true"><span class="service-emoji">🌍</span></div>
+          <h3>Éveil & nature</h3>
+          <p>La faune et les paysages de La Réunion, pour découvrir l'île en s'amusant.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== ÉQUIPE / PERSONNAGES ===================== -->
+    <section id="equipe" class="section section--team">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">La bande</p>
+        <h2>Les <span class="grad-text">héros</span> de l'île</h2>
+        <p class="section-lead">Huit personnages hauts en couleur — passe la souris (ou le doigt) pour les réveiller.</p>
+      </div>
+      <div id="team-grid" class="team-grid" aria-live="polite">
+        <!-- Peuplé par site.js (portraits réels générés) ; repli canon intégré. -->
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="section section--contact">
+      <div class="contact-card" data-reveal>
+        <div class="section-head">
+          <p class="eyebrow">On papote ?</p>
+          <h2>Écris-nous un petit <span class="grad-text">coucou</span></h2>
+          <p class="section-lead">Une question, une envie de collaboration, un mot doux ? La boîte aux lettres du studio est grande ouverte.</p>
+        </div>
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="field">
+            <input type="text" id="c-name" name="name" required placeholder=" " autocomplete="name">
+            <label for="c-name">Ton prénom</label>
+            <span class="field-line"></span>
+          </div>
+          <div class="field">
+            <input type="email" id="c-email" name="email" required placeholder=" " autocomplete="email">
+            <label for="c-email">Ton e-mail</label>
+            <span class="field-line"></span>
+          </div>
+          <div class="field">
+            <textarea id="c-msg" name="message" rows="4" required placeholder=" "></textarea>
+            <label for="c-msg">Ton message</label>
+            <span class="field-line"></span>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block" data-magnet>Envoyer un câlin 💌</button>
+          <p id="contact-status" class="contact-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-brand"><span aria-hidden="true">🦤</span> Dodoli Studio</span>
+      <p>Le Petit Dodo de l'Île Bourbon — une série jeunesse née à La Réunion.</p>
+      <a href="/studio" class="footer-studio">Accès studio de production →</a>
+    </div>
+    <p class="footer-legal">Fait avec 💚 pour les enfants de l'océan Indien.</p>
+  </footer>
+
+  <!-- Bibliothèques vendorisées (aucune requête réseau externe) -->
+  <script src="/site/vendor/three.min.js" defer></script>
+  <script src="/site/vendor/gsap.min.js" defer></script>
+  <script src="/site/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="/site/vendor/lottie.min.js" defer></script>
+  <!-- Modules du site (defer : exécutés dans l'ordre après le parsing) -->
+  <script src="/site/js/particles.js?v=1" defer></script>
+  <script src="/site/js/hero-webgl.js?v=1" defer></script>
+  <script src="/site/js/site.js?v=1" defer></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+{
+ "episode_num": 15,
+ "episode_id": "ep_aeb7004aeaf8",
+ "titre": "La course des Tangues",
+ "plans": 0,
+ "sha256": "91ca47a8662f7579d1074aa5fc3ecbf74a630eabe7b61c63470176c77c3bb235",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant claire et directe, légèrement flûtée",
+    "age_range": "5-7 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "enthousiasme d'organisateur",
+     "sérieux appliqué d'arbitre",
+     "douceur factuelle au moment de la révélation"
+    ],
+    "direction_notes": "Dodoli endosse ici un rôle d'arbitre — sa voix doit rester joyeuse et impliquée (s3-s4), puis se faire plus posée et sérieuse sans jamais devenir accusatrice au moment de révéler la triche (s11, « Tu n'as pas touché le rocher. ») : un simple constat, pas un jugement, conforme au Golden Rule « montrer, ne pas dire ».",
+    "tts_hint": "pitch médium-aigu, débit vif et ravi en s3-s4, ralenti et adouci sur la révélation de s11"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave et lente, jamais pressée, chaleur bourrue",
+    "age_range": "adulte jeune (voix, personnage introduit à 10 ans dans le canon)",
+    "accent": "créole réunionnais léger, plus prononcé et posé que Dodoli",
+    "tone_references": [
+     "dignité tranquille inchangée depuis Ép.2",
+     "vexation mesurée, jamais colérique (s2)",
+     "calme absolu même essoufflé (s9, s11)",
+     "modestie totale face à la victoire morale (s12)"
+    ],
+    "direction_notes": "RÈGLE ABSOLUE (identique à Ép.2/Ép.9) : ne JAMAIS jouer Gros-Louis en colère ou précipité, même vexé par les moqueries (s2) — sa réaction est un silence pesé, pas un éclat. Point le plus délicat de l'épisode : s9 et s11, où il est objectivement essoufflé (souffle court, respiration sifflante en légère surimpression sonore) mais où la voix elle-même ne doit JAMAIS s'accélérer ni paniquer — l'essoufflement est un effet physique posé sur un débit qui reste, lui, aussi lent et régulier qu'à l'accoutumée. s12 (« Ça arrive. », « Toujours. ») doit sonner exactement aussi placide que son tout premier « Bonjour, vous tombez bien » de l'Ép.2.",
+    "tts_hint": "pitch grave, débit lent et constant en toutes circonstances, souffle audible en surimpression sur s9/s11 sans jamais accélérer le débit vocal lui-même"
+   },
+   {
+    "character": "Oiseau moqueur",
+    "voice_type": "moqueries légères, jamais cruelles",
+    "age_range": "jeune adulte (voix)",
+    "accent": "créole réunionnais léger, un peu frimeur",
+    "tone_references": [
+     "taquinerie affectueuse en ouverture (s2-s3)",
+     "triomphe sincère et non malveillant à l'arrivée (s10)",
+     "aveu immédiat et sincère une fois pris en faute (s12)",
+     "taquinerie transformée par le respect en clôture (s13)"
+    ],
+    "direction_notes": "Personnage central de l'arc de triche-et-rédemption. Ses provocations initiales (s2-s3) doivent rester dans le registre déjà établi en Ép.9 : un sourire dans la voix, jamais de mépris réel. Le moment du raccourci (s6) est purement visuel, SANS dialogue — ne pas jouer de réplique intérieure, la tentation doit se lire uniquement dans l'animation. Au moment de l'aveu (s12), RÈGLE ABSOLUE : aucune défensive, aucun déni prolongé — l'aveu et la reconnaissance de la victoire de Gros-Louis doivent arriver presque immédiatement, fidèle à son trait canon « beau joueur au fond » posé dès Ép.9. La taquinerie finale (s13) doit sonner chaleureuse, jamais revancharde.",
+    "tts_hint": "pitch médium, débit assuré et frimeur en s2-s3-s10, net ralentissement et baisse de volume sur l'aveu de s12, retour chaleureux et souriant en s13"
+   },
+   {
+    "character": "Tangues",
+    "voice_type": "chœur de petits cris joyeux, se coupent la parole",
+    "age_range": "petits (voix enfantine, très aiguë)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "frayeur contenue et polie (s8)",
+     "gratitude inquiète pour autrui plutôt que pour soi (s9)",
+     "émotion sincère et reconnaissante (s12)"
+    ],
+    "direction_notes": "C'est à nouveau le plus jeune des trois Tangues (celui du cornet vide, Ép.9) qui porte la voix du groupe — cohérence directe avec son rôle déjà établi de « petite voix » dans l'épisode précédent où il apparaît. Sa frayeur en s8 doit rester une frayeur d'enfant, jamais dramatisée ; sa réplique de s9 (« Mais... la course ? ») doit sonner comme une inquiétude pour Gros-Louis plus que pour lui-même — c'est cette empathie précoce, déjà esquissée en Ép.9, qui rend son « Merci de t'être arrêté. » (s12) pleinement gagné.",
+    "tts_hint": "pitch très aigu et tremblant en s8-s9, pitch aigu mais chaud et sincère en s12"
+   }
+  ],
+  "recording_notes": "Épisode structuré autour d'un contraste vocal constant : la voix de Gros-Louis ne doit JAMAIS varier en rythme, qu'il dorme, qu'il coure ou qu'il soit essoufflé — c'est ce qui rend son héroïsme silencieux crédible. À l'inverse, la voix de l'Oiseau moqueur doit suivre une vraie courbe dramatique (frimeur -> triomphant -> penaud -> chaleureux) en quatre actes clairs. Prévoir une passe de mixage dédiée au souffle de Gros-Louis (s9, s11) : bruitage de respiration lourde en couche séparée de la voix, jamais fondu dans le débit vocal lui-même. Continuité à vérifier avec Ép.9 : le plus jeune Tangue garde la même tessiture fragile qu'à son « Il n'en reste vraiment plus ? »."
+ }
+}

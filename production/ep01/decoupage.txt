@@ -1,0 +1,157 @@
+# Découpage EP01. Une ligne = un bloc = une génération.
+# Bloc : durée|cadre et mouvement de caméra|action (anglais, au positif, sans comparaison, personnages en @Element)|LOCUTEUR: réplique ~ ...|bruitages|(décor, si différent de la scène)
+# La caméra ne porte ni lumière ni second cadrage. L'action se lit seule et montre ce qu'on voit : un son s'écrit par son effet visible.
+# Réplique calée après avoir vu le plan : LOCUTEUR@5: réplique (elle commence 5 s après le début du bloc)
+# « + » en tête d'une ligne de bloc : même cadrage qui continue, il part de la dernière image du bloc précédent
+# Scène : == titre | code décor | moment et lumière | code musique | vertical (facultatif)
+# Musique : ** code | titre | commande au compositeur
+titre: L'œuf mystérieux de la Roche Écrite
+cible: 1200
+
+** M01 | Accroche | bobre seul, note tenue, un roulement de rouler qui monte
+** M02 | Générique « Un pas, deux pas, mon île » | chanson complète : kayamb, rouler, bobre, cordes légères, chœur d'enfants adultes-comédiens ou voix chantées sous contrat
+** M03 | Gardien malgré lui | kayamb doux, pizzicati hésitants
+** M04 | Veillée de l'œuf | berceuse de cordes, mélodie de deux notes de l'œuf
+** M05 | Éclosion | montée orchestrale, carillons, puis rouler joyeux
+** M06 | Premiers pas | séga léger sautillant
+** M07 | Alerte des couleurs | bobre grave, cordes tendues mais douces
+** M08 | Chanson du voyage | reprise du thème en marche, voix fredonnées
+** M09 | Recherche des éclats | kayamb espiègle, un motif qui s'ajoute à chaque éclat (1, 2, 3)
+** M10 | Le vent | nappes de cordes, silence juste avant le bond
+** M11 | La spirale | thème de la plume : 5 notes claires (rendez-vous de chaque épisode)
+** M12 | Rituel du soir | berceuse, voix fredonnée, grillons
+** M13 | Gag et générique | rouler joyeux puis reprise douce du thème
+
+== 0. Accroche | L01 | aube, lumière dorée rasante | M01
+8|extreme close-up, slow push-in|A golden egg speckled with soft light wobbles on the dark basalt ledge, its glow pulsing twice.|TI-JACQUES: Hum hum... c'est quoi, ça ?|hum de deux notes, petit craquement de pierre
+8|wide shot, static|@TiJacques walks calmly along a low lichen-draped branch above the dark basalt ledge, then freezes, his skin flashing bright red as both eyes swivel down to a golden egg resting on the ledge.|TI-JACQUES: Oh non. Non, non, non !|souffle coupé, branche qui grince
+10|medium shot, fast tracking left|The egg starts rolling down the slope of the ledge; @TiJacques, bright red, scrambles after it, little pebbles hopping beside them.|TI-JACQUES: Reviens ! Les œufs, ça reste !|cailloux qui rebondissent, galop de petites pattes
+10|low angle close-up|@TiJacques, bright red, grips a sturdy root with both hands and stretches his curled tail to catch the rolling egg at the rim of the flat basalt ledge.|TI-JACQUES: Je l'ai ! Pourquoi je l'ai ?|claquement de queue, vent, silence
+14|huge aerial pull-back|Tiny @TiJacques, skin red, hugs the golden egg on the ledge of the immense sheer cliff of the Roche Ecrite as the sun rises over the sea of clouds.|TI-JACQUES: Bon... on recule.|vent ample, cri lointain d'un papangue
+
+== Générique | L04 | matin éclatant | M02 | vertical
+14|slow crane up|Ribbons of rainbow light unfurl across the volcanic island, from the mountain peaks down to the turquoise lagoon.|CHANSON: Un pas, deux pas, je descends la ravine|chanson|L11
+14|side tracking shot|@Dodoli, @TiJacques, @GrosLouis, @ChokaAgave hop one by one across mossy stones, each doing the little two-step dance.|CHANSON: Un pas, deux pas, mon île, mon île|chanson, petits pas sur la pierre
+12|slow push-in|A rainbow feather spirals down through the air and lands softly on the golden egg.|CHANSON: Chaque couleur retrouvée, merci !|chanson, carillon|L02
+
+== 1. Le gardien malgré lui | L02 | matin, brume douce | M03
+10|medium shot|@TiJacques sets the egg down in the fern nest, breathes out, and his skin slowly turns calm blue-green.|TI-JACQUES: Voilà. En sécurité. Au revoir.|soupir, fougère qui froisse
+10|wide shot, static|@TiJacques walks three careful steps away; behind him the egg glows in two soft pulses; he stops mid-step, one eye looking back.|TI-JACQUES: Ne chante pas. Je ne reste pas.|hum de l'œuf, pas feutrés
+12|medium shot|@ChokaAgave drop onto a branch, beaks opening fast, each pointing a wing down at the fern nest below.|CHOKA: Un œuf ! ~ AGAVE: Un caillou ! ~ CHOKA: Un œuf-caillou !|froissement d'ailes, jacassement
+12|wide shot, tilt up|@ChokaAgave fly off over the tall tree ferns, beaks wide open; far away, the fern fronds shake one clump after another in a line across the forest.|AGAVE: Ti-Jacques a pondu !|ailes, échos en chaîne
+8|close-up|@TiJacques hides his face behind both little hands, skin glowing pink with embarrassment.|TI-JACQUES: Mais non...|petit gémissement
+
+== 1. La brume et la pluie | L02 | après-midi gris, brume fraîche | M03
+12|medium shot|Cold mist rises from the valley below and the egg's glow grows dim; @TiJacques turns back and looks at it, worried.|TI-JACQUES: Oh... tu as froid ?|vent frais, hum plus faible
+14|top-down shot|@TiJacques gathers soft moss and tucks it around the egg one clump at a time, counting with his claws.|TI-JACQUES: Une. Deux. Trois. Compte avec moi !|mousse, trois petits pops
+12|close-up|Tucked in a ring of soft moss, the egg glows brighter and warmer, painting rainbow patterns on the mossy rocks.|TI-JACQUES: Ça marche ! Regarde, ça marche !|carillon montant
+12|medium shot|Light rain starts; @TiJacques holds a big flat leaf above the egg to shelter it, getting wet himself and shivering bravely.|TI-JACQUES: Moi, ça va. Toi d'abord.|pluie sur feuille
+
+== 1. Toc toc | L02 | coucher de soleil orangé | M03
+13|close-up, slow pan|Raindrops cling to the golden egg; they catch the sunset and throw tiny rainbows that @TiJacques tries to catch.|TI-JACQUES: Une couleur... deux couleurs... tu joues ?|gouttes, notes cristallines
+12|close-up|The egg shakes twice, knocked from inside; @TiJacques taps the shell three times with one finger and the egg shakes three times in answer.|TI-JACQUES: Tu m'entends ? Toc, toc, toc !|toc-toc depuis la coquille
+
+== 2. La veillée | L02 | nuit étoilée | M04
+12|slow overhead shot|@TiJacques sleeps curled around the softly glowing egg under a sky full of stars.|TI-JACQUES: Juste cette nuit. Après, je rentre.|grillons, respiration douce
+10|wide shot, looking up|High above, the silhouette of @Mano glides silently across the big round moon.|MANO: Cette nuit, l'île retient son souffle.|ailes lointaines, note grave|L12
+
+== 2. L'éclosion | L02 | aube, lumière dorée rasante | M05 | vertical
+13|close-up, handheld feel|The egg shakes and cracks zigzag across the shell, golden light shining through; @TiJacques wakes up, skin flashing bright yellow.|TI-JACQUES: Ça craque ! C'est normal ?|craquements, hum qui s'accélère
+14|extreme wide shot|A golden eggshell opens into an aurora of colours washing over the cliff walls, and three glowing shell shards spin up into the sky.|TI-JACQUES: Oh... c'est beau... c'est trop beau !|montée orchestrale, carillons|L01
+10|wide shot, slow pan|The three glowing shards drift down in three different directions across the mountainside, each leaving a thin trail of light.|TI-JACQUES: Une, deux, trois lumières !|trois notes différentes|L01
+15|medium shot, eye level|In the bottom half of a golden speckled eggshell sits newborn @Dodoli with a small curved piece of eggshell resting on top of his head; he blinks and sneezes a puff of glitter.|DODOLI: Atchi ! ... Bonjour.|petit éternuement, paillettes
+10|two-shot, faces close|@Dodoli and @TiJacques sit nose to nose and both tilt their heads the same way.|DODOLI: Tu es ma maman ?|silence, petit clignement
+10|medium shot|@TiJacques shakes his head fast, his skin flashing bright yellow; @Dodoli giggles and shakes his head too.|TI-JACQUES: Ah non ! Ami. Juste ami.|rire de Dodoli, froufrou
+12|close-up|A tiny pink feather in the chest spiral of @Dodoli glows faintly for a moment, then dims.|DODOLI: Ami. J'aime bien ami.|trois notes du thème de la plume
+12|medium shot|@Dodoli finds his own reflection in a rain puddle and bows politely to it; the reflection bows back.|DODOLI: Bonjour, toi !|goutte d'eau
+13|top-down shot|@Dodoli taps a rain puddle with his foot; his own reflection breaks into rings of colour and he peeks behind the puddle, searching.|DODOLI: Il est parti où ? ~ TI-JACQUES: C'est toi !|ploc, rire
+
+== 3. Les premiers pas | L03 | matin ensoleillé | M06
+10|medium shot|@Dodoli stands up in the open bottom half of a golden eggshell, wobbles, and lands back on his bottom.|DODOLI: Des pattes !|pop creux
+14|side tracking shot|@Dodoli makes three comic tries: tumbling head over tail, bouncing on both feet, sliding on moss, each ending in a new funny pose.|DODOLI: Encore ! Encore !|boing, roulade, glissade
+12|medium shot|@TiJacques shows his slow swaying chameleon walk; @Dodoli copies it and topples gently onto a moss cushion.|TI-JACQUES: Doucement. Comme moi.|pas lents, plouf de mousse
+13|close-up, slow pull back to a medium shot|A bright blue butterfly lands on @Dodoli's beak; he goes cross-eyed, then follows it, walking happily ahead with his eyes on the butterfly.|DODOLI@7: Attends-moi !|papillon, petits pas réguliers
+10|close-up|@TiJacques smiles wide as his skin turns sunny green.|TI-JACQUES: Tu marches ! Regarde, tu marches !|petit cri de joie
+13|wide tracking shot|@Dodoli and @TiJacques run together through the tree ferns, dew sparkling around them.|DODOLI: Plus vite ! ~ TI-JACQUES: Pas trop vite !|course, fougères
+12|medium shot|@Dodoli hiccups twice, his whole round body bouncing, then opens his beak wide, wings spread.|DODOLI@6: Do... do... li !|hoquets, trois notes
+13|wide shot|@TiJacques looks up with a wide delighted smile; on a branch above him, @ChokaAgave flap their wings and bob their heads at each other, beaks opening in turn.|TI-JACQUES: Dodoli ? ~ CHOKA: Dodu-lit ! ~ AGAVE: Mais non, Dodoli !|jacassement
+10|low angle|@Dodoli puffs out his rainbow chest proudly and spins until he is dizzy.|DODOLI: Je m'appelle Dodoli !|tourbillon, rire
+15|medium shot|@Dodoli pats his round belly, then spots a ripe yellow-green guava with a small bite already taken on the moss; he waits while @TiJacques checks it.|DODOLI: Je peux goûter ? ~ TI-JACQUES: Celui-là, je connais. Oui.|gargouillis
+8|close-up|@TiJacques looks at the little bite mark on the guava, puzzled, and scratches his head.|TI-JACQUES: Quelqu'un l'a commencée...|note mystérieuse courte
+
+== 4. Les trois éclats | L04 | fin de matinée | M07
+12|medium shot|@ChokaAgave crash-land, out of breath, flapping over each other.|AGAVE: Les lumières s'éteignent ! ~ CHOKA: Les lumières mangent l'île !|atterrissage, plumes
+10|wide shot|Far off, a golden shard flickers weakly in the rocks and the flowers around it turn pale grey.|TI-JACQUES: Elles perdent leurs couleurs...|hum faible, vent
+10|close-up|@Dodoli touches his rainbow spiral and looks at pale grey flowers beside the path with big determined eyes.|DODOLI: C'est à moi ? On va les chercher.|note du thème
+12|medium shot|@TiJacques grips his branch with all his claws, skin red, shaking his head.|TI-JACQUES: Moi, je ne quitte jamais mes trois arbres.|griffes sur écorce
+13|wide shot|@Dodoli sets off along the path, trips, pops back up and looks back with hopeful eyes.|DODOLI@9: Tu viens, ami ?|petit trébuchement
+12|medium close-up|@TiJacques looks at his three trees, then at @Dodoli; his skin fades from red to orange and he climbs down.|TI-JACQUES: Juste un éclat. Un seul.|soupir, descente
+13|close-up, gentle|@TiJacques picks one leaf from his favourite tree and tucks it under his arm, looking back once.|TI-JACQUES: Une feuille de chez moi. Au cas où.|feuille qui se détache
+10|top-down close-up|@TiJacques folds a broad leaf into a little pouch with three empty pockets and shows it to @Dodoli.|TI-JACQUES: Trois poches, trois lumières.|tressage de feuille
+
+== 5. Chanson du voyage | L04 | après-midi clair | M08
+14|wide aerial tracking|@Dodoli and @TiJacques walk side by side along the wide ridge path above a sea of clouds, stepping in rhythm, while @Mano glides high above keeping watch.|CHANSON: Un pas, deux pas, mon île|chanson fredonnée
+13|side tracking shot|Little highland birds and bright butterflies hop and flutter in rhythm along a fallen branch beside the path.|DODOLI: Danse avec nous !|pas, chants d'oiseaux, tuit-tuit lointain
+12|static wide shot|@Dodoli and @TiJacques sit still on a flat rock while soft banks of cloud drift slowly across the valley below.|DODOLI: Regarde, les nuages nagent. ~ TI-JACQUES: Chut... écoute le tuit-tuit.|vent, silence, tuit-tuit
+12|extreme close-up|A single dew drop slides down a fern frond; the tiny upside-down reflections of @Dodoli and @TiJacques shimmer on its surface.|DODOLI: C'est grand, ici.|goutte
+13|medium shot|Two paths split ahead, one lined with pale grey flowers, one with bright ones; @Dodoli and @TiJacques turn to the camera.|DODOLI: Par où ? Tu vois les fleurs pâles ?|silence pour laisser répondre
+10|medium shot|@TiJacques points with his curled tail down a path lined with pale grey flowers and @Dodoli follows him.|TI-JACQUES: Bien vu ! Par là.|petit ta-da
+12|wide shot|In a forest of giant tree ferns, @Dodoli and @TiJacques cross a broad fallen trunk, tiny against huge fronds and shafts of light.|DODOLI: Je suis tout petit ! ~ TI-JACQUES: Petit, mais pas seul.|gouttes, pas sur le tronc|L05
+
+== 6. Premier éclat | L06 | sous-bois, lumière verte | M09
+12|medium shot|The first shard glows inside the crevice; @Dodoli squeezes in head first and gets stuck with his bottom sticking out.|DODOLI: Je suis coincé du derrière.|pouet, frottement
+13|side view|@TiJacques pulls on the feet of @Dodoli, who is stuck head first in the rock crevice; the little legs stretch comically long, then @Dodoli pops out and both roll onto a cushion of moss.|TI-JACQUES: Tire ! Allez, tire avec moi !|élastique, pop, roulade
+10|close-up|@TiJacques shoots his long pink tongue into the crevice and fishes out the glowing shard.|TI-JACQUES: Ma langue sert à ça aussi.|schlouf
+10|wide shot|The shard touches a pale flower and colour floods back in a circle across the whole mossy wall.|DODOLI: Les couleurs reviennent ! Bonjour, rouge !|vague de carillons
+12|close-up|@TiJacques slips the shard into the first pocket of the leaf pouch, where it pulses in a soft heartbeat rhythm; @Dodoli listens with his head tilted.|DODOLI: Boum... boum... Il est content.|battement doux
+13|two-shot|@TiJacques's skin turns yellow, then blue, while @Dodoli guesses each feeling and looks at the camera.|DODOLI: Jaune ? Inquiet ! ~ TI-JACQUES: Et bleu ? ~ DODOLI: Tranquille !|deux notes
+
+== 7. Deuxième éclat | L07 | après-midi clair | M09
+12|medium shot|The second shard shines at the bottom of the ankle-deep rock pool; @Dodoli bounces on the edge, ready to jump.|DODOLI: Je saute !|eau calme
+10|close-up|@TiJacques, skin a serious deep blue, stretches his curled tail out straight above the flat stone edge of the pool.|TI-JACQUES: Stop. On regarde d'abord.|zip de queue
+13|top-down shot|@Dodoli and @TiJacques watch a floating leaf drift slowly over the shard; @Dodoli lifts his head, wings up.|DODOLI: La feuille... elle vient vers moi !|clapotis
+14|medium side shot|Sitting safely on the flat edge beside @TiJacques, @Dodoli holds a long stem and gently pushes a broad floating leaf under the glowing shard in the ankle-deep water, then draws leaf and shard to the edge.|DODOLI: Doucement. Comme toi.|clapotis, ting
+10|wide shot|The pool bursts into turquoise light and a ring of dragonflies whirls above it, sparkling.|DODOLI: Coucou, les libellules !|bourdonnement d'ailes, tintements
+12|close-up|The second shard settles into the second pocket of the leaf pouch and the two shards pulse with light together.|TI-JACQUES: Deux ! Encore une !|deux notes en accord
+10|static wide shot|@Dodoli and @TiJacques rest beside the pool while dragonflies skim the water and clouds pass in the reflection.|DODOLI: On se repose ? ~ TI-JACQUES: Oui. Les héros se reposent.|libellules, eau
+12|medium shot|@TiJacques looks up at the windy cliff top far above the ferns, where the third shard blinks; his skin turns pale.|TI-JACQUES: Là-haut ? Vraiment... ? ~ DODOLI: On reste ensemble.|vent au loin
+
+== 8. Troisième éclat | L08 | fin d'après-midi, brume | M10
+10|wide shot|The third shard rests in a clump of fern near the cliff edge; the wind flattens the tall grass and grey mist swirls around.|TI-JACQUES: Il est là... tout au bord.|vent fort
+10|medium tracking|@Dodoli hurries forward, a gust pushes him back and loose pebbles skitter toward the edge.|TI-JACQUES: DODOLI ! Recule !|rafale, cailloux
+12|low angle close-up|@TiJacques, bright red, holds @Dodoli's tail feathers with both hands and braces against a strong root on the safe flat rock.|TI-JACQUES: J'ai peur. Mais je te tiens.|souffle, racine qui tient
+13|wide shot, looking up|@Mano swoops down and hovers above the cliff top, wings spread wide against the wind, looking down with calm eyes.|MANO: Le vent se lit, petit dodo.|grands battements lents
+14|close-up, slow pan|On the safe flat rock, @Dodoli watches the tall grass bend flat in the wind, nodding three times as he counts, until the grass slowly stands back up.|DODOLI@8: Un... deux... trois... l'herbe se relève !|vent qui retombe
+12|medium shot|While the tall grass stands still, @Dodoli stays well back on the flat rock and hooks the clump of fern with a long stem, bending it toward him while @TiJacques holds him; the glowing shard rolls out to them.|DODOLI: Doucement... doucement... viens ici !|fougère, ting
+10|close-up|The third shard drops into the last pocket of the leaf pouch and all three glow together.|TI-JACQUES: Trois sur trois !|accord complet
+10|extreme wide shot|The mist opens into a giant rainbow across the whole cliff.|TI-JACQUES: Tu l'as fait. Toi !|arc-en-ciel musical
+10|two-shot|@Dodoli shakes his head and rests his little wing on @TiJacques.|DODOLI: Pas moi. Nous.|silence doux
+12|wide tracking|@Dodoli and @TiJacques walk back from the cliff top while the flowers along the path reopen one after another behind them.|DODOLI: Rouge ! Jaune ! Violet ! À toi !|fleurs qui s'ouvrent
+12|close-up, slow tilt up|@TiJacques looks at his own trembling hands, then lifts his head, surprised and proud as his skin turns gold.|TI-JACQUES: J'étais tout là-haut. Moi !|note claire
+12|medium shot|@Dodoli and @TiJacques sit against a warm rock and breathe slowly together, shoulders rising in time.|TI-JACQUES: On respire. Avec moi. Doucement.|respiration, vent calme
+
+== 9. La spirale s'allume | L04 | coucher de soleil orangé | M11 | vertical
+15|orbit shot|The three shards circle around @Dodoli and one pink feather of his chest spiral lights up and glows.|DODOLI: Oh... ça chatouille !|thème de la plume, 5 notes
+10|close-up|@Dodoli looks down at the glowing pink feather in his chest spiral, amazed.|DODOLI: Ma plume brille !|petit hoquet joyeux
+13|low angle|@Mano lands on a rock and folds his wings, calm and dignified.|MANO: Une lumière pour un ami gagné.|ailes qui se replient
+12|medium shot|The shards dim to a soft heartbeat and tuck into the leaf pouch @TiJacques holds.|MANO: Gardez-les. Ils attendent les autres.|battement doux
+8|close-up|@Dodoli tilts his head at @Mano.|DODOLI: Les autres quoi ?|silence
+10|wide shot|@Mano takes off with a knowing smile into the orange sky.|MANO: Le moment venu.|envol
+15|extreme wide shot, slow pan|The sunset spreads over the whole island, the distant lagoon glinting.|DODOLI: Il y a quoi, là-bas ?|vent, ressac très lointain|L11
+12|two-shot, side|@TiJacques, his skin calm blue, sits beside @Dodoli, both looking at the far lagoon.|TI-JACQUES: Je ne sais pas. On ira voir.|cordes douces
+13|side tracking|Walking home, @Dodoli copies the chameleon sway and @TiJacques tries the chick bounce and tumbles into moss.|DODOLI: Doucement ! Comme moi ! ~ TI-JACQUES: Très drôle.|boing, plouf
+13|wide shot|@Dodoli and @TiJacques do the two-step dance along the ridge path, with @ChokaAgave joining and bumping into each other.|CHANSON: Un pas, deux pas, mon île|chanson reprise
+
+== 10. Rituel du soir | L09 | nuit bleue | M12
+12|overhead shot|@Dodoli and @TiJacques lie back in the fern nest while fireflies drift and one pink feather of the chest spiral of @Dodoli glows softly.|DODOLI: Combien de lucioles ? ~ TI-JACQUES: Beaucoup. Dors.|grillons, lucioles
+15|close-up two-shot|@Dodoli, eyes half closed, rocks gently with his beak barely open while @TiJacques sways slowly beside him.|DODOLI: C'était quoi, avant mon œuf ?|fredonnement
+10|wide shot|Alone on a high rock, @Mano looks toward the far sea horizon, thoughtful.|MANO: Dors, petit dodo. Demain, l'île appelle.|note grave, vent|L04
+12|medium shot|@TiJacques hesitates, then slowly pulls a big soft leaf over @Dodoli to keep him warm.|TI-JACQUES: Dors. Je veille. ~ DODOLI: Toi d'abord.|feuille qui glisse
+
+== 11. Gag final et appel | L09 | nuit bleue | M13
+12|medium shot|@ChokaAgave perch on a branch above the sleeping @Dodoli and @TiJacques, leaning down with their beaks wide open.|CHOKA: Il dort ! ~ AGAVE: DIS-LE MOINS FORT !|chuchotement puis cri
+10|close-up|@TiJacques wakes with a jolt, skin flashing bright yellow.|TI-JACQUES: Plus jamais d'œuf.|zoup
+12|far wide shot|On the dark lava field, a half-eaten guava rolls past two black rocks and tiny @GrosLouis wiggles between them.|GROS-LOUIS: Ma goyave... et moi... au secours !|petits couinements, goyave qui roule|L10
+10|extreme close-up|@Dodoli's eyes pop open and one pink feather of his chest spiral lights up his face.|DODOLI: Quelqu'un a besoin de nous !|thème de la plume
+15|medium shot|One pink feather of the chest spiral of @Dodoli and the three shards glow one after another while @Dodoli and @TiJacques look straight ahead and wave goodbye.|DODOLI: Ma plume brille ! À bientôt !|thème, coucou
+15|slow aerial drift|Over the sleeping island at night, a single small pink light travels slowly along the dark ridge.|CHANSON: Un pas, deux pas, mon île|reprise douce|L11

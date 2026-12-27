@@ -1,0 +1,65 @@
+{
+ "episode_num": 65,
+ "episode_id": "ep_e883c3e54349",
+ "titre": "Le secret de Roche Plate",
+ "plans": 0,
+ "sha256": "dd0f7a5ee06579f0952bcd43aceeecad57a0677c54616d8480f7ccffebaf569f",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "petit dodo rond, corps en forme de goutte, grosses pattes palmées, ailes vestigiales courtes et duveteuses jamais fonctionnelles, gros yeux ronds très expressifs",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "duvet bleu ciel dominant sur le dos et la tête",
+     "poitrine et ventre blanc crème",
+     "bec crochu et peau nue orange autour des yeux et du bec",
+     "ailes vestigiales trop courtes pour voler"
+    ],
+    "proportions": "silhouette « bébé » stylisée : tête large représentant environ un tiers du corps, membres courts et potelés, centre de gravité bas",
+    "expression_range": "de l'émerveillement grand ouvert à un recueillement calme et grave inhabituel pour lui dans cet épisode, jamais de peur paralysante",
+    "consistency_prompt": "Reprendre exactement le character design canon de Dodoli établi depuis l'Épisode 1 : petit dodo 3D façon Pixar/DreamWorks, duvet bleu ciel (#4FC3E8) dominant, poitrine blanche (#FAFAF5), bec crochu et peau nue orange (#F2924A) autour des yeux, ailes vestigiales courtes et duveteuses jamais fonctionnelles, grands yeux ronds noirs très expressifs. Dans cet épisode : posture plus recueillie, tête souvent légèrement inclinée vers le haut face au mur de pierre, jamais de changement d'anatomie ni de couleur."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "petit caméléon rond aux yeux globuleux indépendants, queue enroulée, silhouette compacte",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau qui change de couleur selon l'émotion (canon : rouge = panique, bleu = sérénité, jaune = inquiétude/curiosité)",
+     "yeux qui roulent chacun de son côté, indépendants",
+     "crête dorsale discrète jaune"
+    ],
+    "proportions": "corps trapu, courtes pattes griffues, longue queue préhensile enroulée au repos",
+    "expression_range": "de la prudence jaune-vert habituelle à un rouge de panique franche en s8, puis un bleu apaisé et fidèle en fin d'épisode",
+    "consistency_prompt": "Reprendre exactement le character design canon de Ti-Jacques : petit caméléon 3D façon Pixar/DreamWorks, base verte (#7CB342 / #558B2F) avec accent jaune (#FFD54F), yeux globuleux indépendants qui bougent chacun de leur côté, queue enroulée. La couleur de peau change avec l'émotion dans cet épisode (jaune pâle = prudence, rouge vif = panique en s8, bleu calme = sérénité en fin d'épisode) — variations d'humeur légitimes par-dessus la base verte canon, jamais un changement de design."
+   },
+   {
+    "name": "Ancêtres",
+    "silhouette": "chœur de visages-esprits sans corps, émergeant et se refondant dans la paroi de basalte, disposés en arc",
+    "palette": [
+     "#2B2B2B",
+     "#D4A017",
+     "#FFF3C4"
+    ],
+    "signature_traits": [
+     "contours de visages tracés en lumière ambrée comme des pétroglyphes vivants",
+     "yeux profonds et bienveillants, bouche fermée qui ne bouge jamais en parlant (la voix vient de partout à la fois)",
+     "légères volutes de lumière dorée s'échappant de chaque visage comme une respiration lente",
+     "un visage central plus grand et plus ancien que les autres"
+    ],
+    "proportions": "aucun corps — visages seuls, échelle variable de la taille d'une main à plusieurs mètres pour le visage central, intégrés au grain de la roche",
+    "expression_range": "du sommeil minéral immobile à un éveil doux et grave, jusqu'à un regard de reconnaissance appuyé sur Dodoli en s10",
+    "consistency_prompt": "Reprendre exactement le character design canon des Ancêtres établi dans series_bible.json : chœur de visages-esprits ancestraux tracés en lumière ambrée (#D4A017) et lueur crème (#FFF3C4) émergeant du basalte sombre (#2B2B2B) de Roche Plate, disposés en arc comme pour un chant, sourires fermés et sereins, jamais de corps ni de membres — uniquement des visages qui se fondent dans la pierre."
+   }
+  ],
+  "turnaround_notes": "Dodoli et Ti-Jacques : aucune variation de design, seulement des changements de posture (plus recueillie) et, pour Ti-Jacques, de couleur d'humeur. Les Ancêtres n'ont pas de turnaround classique (pas de corps) — prévoir plutôt une référence d'intensité progressive de la lueur (visage à peine visible -> pleinement révélé -> effacé) pour garder la cohérence entre les plans s4 à s12."
+ }
+}

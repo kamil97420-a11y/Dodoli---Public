@@ -1,0 +1,51 @@
+{
+ "episode_num": 17,
+ "episode_id": "ep_dbd5497cde9c",
+ "titre": "La légende de la Source Magique",
+ "plans": 0,
+ "sha256": "93fb1aeff55e38170a327d954e7dfa5c37bf5c52eb918f6a605b86ab6dc7d121",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Jeune dodo (Raphus cucullatus) au corps rond et potelé, bec massif recourbé en crochet, peau nue et plissée autour de chaque œil, cou modérément long et courbé, ailes vestigiales minuscules plaquées contre les flancs, pattes courtes et robustes, petite touffe de plumes frisées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "duvet bleu ciel éclatant",
+     "poitrine blanche en écailles de plumes superposées",
+     "bec et peau nue orange-pêche",
+     "grands yeux bruns avec reflets blancs",
+     "maladresse physique attendrissante même dans le courage"
+    ],
+    "proportions": "Version bébé/chibi : tête et yeux surdimensionnés, corps plus rond qu'un dodo adulte, mais silhouette anatomique du dodo strictement conservée (bec crochu, peau nue péri-oculaire, ailes non fonctionnelles, touffe caudale).",
+    "expression_range": "De l'enthousiasme pur (s1) à une peur inédite et nouvelle chez lui — duvet visuellement assourdi sous la lune, ailes plaquées et tendues (s4-s6) — jusqu'à une détermination concentrée (s7-s8), un émerveillement silencieux (s9), et un soulagement épuisé et fier (s11-s12).",
+    "consistency_prompt": "Reference design, hyper-detailed 3D character render (Pixar/DreamWorks movie quality), photoreal feather texture, realistic soft studio lighting, vivid non-naturalistic saturated colors. Bright sky-blue (#4FC3E8) downy plumage on head, neck, back and tiny vestigial wings, transitioning to a bright white (#FAFAF5) scalloped-feather chest and belly. Large hooked beak and bare wrinkled eye-patch skin in warm orange-peach (#F2924A), legs and feet the same orange-peach with small claws. Big round dark brown eyes with bright catchlights. In the night scenes of this episode (s4-s10), keep the exact same palette but render it under cool blue moonlight wash that visibly dulls the saturation of the sky-blue duvet — a purely lighting-based dulling that signals fear, never a palette change. Never invent a different plumage color (no grey-brown, no chestnut)."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Jeune caméléon au corps rond et compact, grands yeux expressifs pivotant indépendamment, queue préhensile enroulée, petites mains griffues agrippant toujours une branche ou une racine, peau lisse et luisante qui change de couleur avec l'émotion.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F",
+     "#B8BE95"
+    ],
+    "signature_traits": [
+     "peau émeraude vive au calme (#7CB342), plus foncée en ombre (#558B2F)",
+     "teinte dorée chaleureuse (#FFD54F) pour la tendresse et la joie",
+     "yeux globuleux indépendants toujours en mouvement",
+     "queue enroulée nerveuse",
+     "teinte de fièvre gris-jaune terne et marbrée, exclusive à cet épisode"
+    ],
+    "proportions": "Corps rond et compact, tête large, yeux surdimensionnés, queue et membres fins proportionnés à un jeune caméléon — silhouette canon inchangée par la maladie.",
+    "expression_range": "Peau vert paisible discrètement voilée de gris dès s1 (premier symptôme caché), tremblements et marbrures gris-jaune malades en s2-s3, rouge pâle et affolé quand il tente de retenir Dodoli (s3), gris toujours présent mais qui s'éclaire par teintes progressives de vert timide en s11, puis vert plein et pointe dorée chaleureuse en s12.",
+    "consistency_prompt": "Reference design, 3D Pixar/DreamWorks-style CGI render. Round compact plump body, oversized independently-swiveling eyes, curled prehensile tail, tiny clawed hands gripping a branch. Base skin a vivid emerald green (#7CB342) shifting to a deeper green (#558B2F) in shadow/calm states, flushing to a warm golden-yellow (#FFD54F) for affection and relief. For this episode ONLY, add a fourth emotional skin tone: a dull, mottled, sickly grey-yellow-green (#B8BE95) that spreads in uneven blotchy patches across the skin during the fever (s1-s3, fading gradually across s11), never a uniform flat color — it should look like patches of green struggling to reassert themselves, consistent with his existing color-equals-emotion language (red=panic, blue=serenity) rather than a redesign of the character. Never replace the base green with brown or any non-canon hue."
+   }
+  ],
+  "turnaround_notes": "Aucun nouveau personnage introduit dans cet épisode : seuls Dodoli et Ti-Jacques apparaissent, avec leurs turnarounds canon existants. Seule nouveauté de design : la teinte de fièvre (#B8BE95) de Ti-Jacques, à documenter dans son turnaround comme variante d'humeur supplémentaire au même titre que le rouge de panique et le bleu de sérénité déjà établis, afin qu'elle soit réutilisable dans de futurs épisodes où l'un des personnages tomberait malade ou faible."
+ }
+}

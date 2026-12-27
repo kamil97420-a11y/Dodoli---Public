@@ -1,0 +1,222 @@
+{
+ "episode_num": 44,
+ "episode_id": "ep_f549c1d0a2ef",
+ "titre": "Les mystères de la nuit marine",
+ "plans": 0,
+ "sha256": "7015ff786e95577300aaf9517283676550d7e19b15b04f5cacafb183ddfcbacd",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre"
+     ],
+     "tone": "douce, transition jour-nuit, légère réticence",
+     "timing_note": "s'installe progressivement avec le coucher du soleil"
+    },
+    "sfx": [
+     "ressac lointain sur la barrière de corail",
+     "bruissement de filaos",
+     "pas dans le sable"
+    ],
+    "ambiance": "brise tropicale du soir, clapotis lointain",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [],
+     "tone": "silence quasi total, laisser le mystère s'installer seul",
+     "timing_note": "aucune musique jusqu'à la troisième étincelle repérée"
+    },
+    "sfx": [
+     "clapotis infime de l'eau immobile",
+     "silence nocturne"
+    ],
+    "ambiance": "nuit calme, lagon plat comme un miroir",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "bobre, note unique tenue"
+     ],
+     "tone": "émerveillement pur qui éclot",
+     "timing_note": "apparaît exactement au premier halo de lumière sous les pattes de Dodoli"
+    },
+    "sfx": [
+     "clapotis léger des pas de Dodoli dans l'eau",
+     "petit souffle émerveillé"
+    ],
+    "ambiance": "eau calme, nuit profonde",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [],
+     "tone": "silence intérieur, tension douce sans danger",
+     "timing_note": "aucune musique, seulement le silence de l'hésitation de Ti-Jacques"
+    },
+    "sfx": [
+     "souffle nerveux de Ti-Jacques",
+     "raclement léger de sa queue sur le sable"
+    ],
+    "ambiance": "calme nocturne, immobilité",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "kayamb, rythme léger et aérien",
+      "cordes occidentales"
+     ],
+     "tone": "joie, envol ludique",
+     "timing_note": "rythme calé sur les loopings de Zaza"
+    },
+    "sfx": [
+     "froissement d'ailes de Zaza qui rase l'eau",
+     "clapotis à chaque frôlement"
+    ],
+    "ambiance": "nuit scintillante, brise légère",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "bobre, montée douce"
+     ],
+     "tone": "bascule émotionnelle, tendresse",
+     "timing_note": "monte lentement avec le changement de couleur de Ti-Jacques"
+    },
+    "sfx": [
+     "petit clapotis du premier pas dans l'eau",
+     "souffle retenu de Ti-Jacques"
+    ],
+    "ambiance": "silence tendre rompu par l'eau",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "kayamb rythmique, joyeux",
+      "rouler léger"
+     ],
+     "tone": "jeu partagé, énergie douce",
+     "timing_note": "rythme continu tant que les trois jouent dans l'eau"
+    },
+    "sfx": [
+     "éclaboussures rythmées",
+     "froissement de queue et d'ailes dans l'eau"
+    ],
+    "ambiance": "clapotis joyeux, nuit vivante",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [],
+     "tone": "silence contemplatif total, laisser respirer",
+     "timing_note": "aucune musique, seulement la respiration et l'eau"
+    },
+    "sfx": [
+     "respiration lente et calme des trois amis",
+     "clapotis minuscule à chaque mouvement"
+    ],
+    "ambiance": "nuit étoilée silencieuse, flottaison",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "bobre, notes espacées et curieuses"
+     ],
+     "tone": "curiosité douce, mystère non résolu",
+     "timing_note": "notes isolées, jamais de mélodie complète — le mystère reste ouvert"
+    },
+    "sfx": [
+     "clapotis très fin près du corail",
+     "murmures de Dodoli et Ti-Jacques"
+    ],
+    "ambiance": "calme studieux, eau immobile",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales, montée ample",
+      "kayamb"
+     ],
+     "tone": "sidération, apogée sensorielle",
+     "timing_note": "monte avec le passage du banc de poissons lumineux, redescend en douceur ensuite"
+    },
+    "sfx": [
+     "frémissement de l'eau du banc de poissons",
+     "exclamation étouffée de Zaza"
+    ],
+    "ambiance": "lagon vivant, respiration collective",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "bobre et cordes occidentales, thème apaisé"
+     ],
+     "tone": "tendresse, apaisement",
+     "timing_note": "entre doucement après la réplique de Ti-Jacques"
+    },
+    "sfx": [
+     "marée qui se retire doucement",
+     "dernier clapotis lumineux qui s'éteint"
+    ],
+    "ambiance": "calme retrouvé, marée descendante",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "kayamb très doux",
+      "bobre"
+     ],
+     "tone": "sérénité, clôture chaleureuse",
+     "timing_note": "s'estompe lentement jusqu'au silence final"
+    },
+    "sfx": [
+     "respiration paisible des trois amis endormis",
+     "ressac très lointain",
+     "premier chant d'oiseau annonciateur de l'aube"
+    ],
+    "ambiance": "aube naissante, silence paisible",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Dodoli",
+    "description": "Motif simple au bobre associé à l'émerveillement — une note qui s'éclaire doucement à chaque découverte, jamais brusque."
+   },
+   {
+    "character_or_theme": "Ti-Jacques",
+    "description": "Ligne de cordes hésitante qui se dénoue peu à peu en un accord chaud et doré — arc complet de la prudence vers l'émerveillement joué en musique pure, sans un mot."
+   },
+   {
+    "character_or_theme": "Zaza",
+    "description": "Ligne mélodique légère au kayamb qui semble voler au-dessus des autres motifs, jamais posée, toujours en mouvement joueur."
+   },
+   {
+    "character_or_theme": "Le plancton bioluminescent",
+    "description": "Motif thématique central de l'épisode : de simples notes isolées au bobre, une à chaque scintillement, qui ne se résolvent jamais en mélodie complète — le mystère reste un mystère, jamais expliqué, jamais totalement musicalement « résolu »."
+   }
+  ]
+ }
+}

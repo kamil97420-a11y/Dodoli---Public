@@ -1,0 +1,72 @@
+{
+ "episode_num": 49,
+ "episode_id": "ep_a71a926f90f2",
+ "titre": "L'appel des montagnes",
+ "plans": 0,
+ "sha256": "832f473345f3de320a835ee6e1fba32cf8af2d17eb058e00cbf095ce5935ebb8",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix enfantine claire et directe, timbre haut mais assuré",
+    "age_range": "enfant (équivalence narrative 5 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité pure sans naïveté niaise",
+     "détermination tranquille d'un héros qui a grandi depuis l'Épisode 1"
+    ],
+    "direction_notes": "Jouer l'élan et la détermination sans jamais perdre la candeur. Le murmure sur « La Roche Écrite » doit sonner comme une reconnaissance intime, pas une explication pour le public.",
+    "tts_hint": "pitch légèrement enfantin, débit vif, presque essoufflé d'enthousiasme"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fine, hésitante mais chaleureuse",
+    "age_range": "enfant/pré-ado (équivalence narrative 6 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence attendrissante",
+     "calme nouveau qui perce sous l'inquiétude habituelle"
+    ],
+    "direction_notes": "Ses répliques de la scène de départ (« D'accord. On y va. », « Toujours pareil, toi. ») doivent sonner calmes et stables — signal auditif de sa progression, en contraste avec sa nervosité coutumière du début d'épisode.",
+    "tts_hint": "voix fine, légèrement aiguë, débit hésitant qui ralentit sur les moments de calme"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix claire, rapide, assurée",
+    "age_range": "jeune adulte (équivalence narrative 9 ans)",
+    "accent": "créole réunionnais léger, plus affirmé",
+    "tone_references": [
+     "énergie de meneuse",
+     "impatience joyeuse jamais autoritaire"
+    ],
+    "direction_notes": "Toujours en mouvement dans le ton, même à l'arrêt — elle parle comme si elle allait déjà repartir.",
+    "tts_hint": "débit rapide, intonation montante en fin de phrase, dynamique"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave, lente, chaleureuse",
+    "age_range": "adulte débonnaire (équivalence narrative 10 ans)",
+    "accent": "créole réunionnais léger, traînant",
+    "tone_references": [
+     "douceur somnolente",
+     "détermination discrète sous l'essoufflement comique"
+    ],
+    "direction_notes": "Le halètement du début doit rester comique et tendre, jamais pathétique ; sa ligne sur les goyaviers doit sonner fièrement pratique, pas juste gourmande.",
+    "tts_hint": "pitch grave, débit lent, légers souffles audibles entre les mots"
+   },
+   {
+    "character": "Mano le Papangue",
+    "voice_type": "voix grave, posée, résonnante",
+    "age_range": "ancien/sage (équivalence intemporelle)",
+    "accent": "créole réunionnais léger, ton solennel",
+    "tone_references": [
+     "gravité minérale",
+     "chaque mot pesé comme un vent de montagne qui ne se presse jamais"
+    ],
+    "direction_notes": "Débit très lent, silences volontaires entre les phrases ; ne jamais hausser le ton — la gravité vient du silence autour des mots, pas du volume.",
+    "tts_hint": "pitch grave, débit très lent, longues pauses entre les phrases"
+   }
+  ],
+  "recording_notes": "Prise de son extérieure simulée avec réverbération légère et vent d'altitude en fond pour les scènes du sommet à ciel ouvert (s1, s2, s3, s6, s9, s10, s11, s12) ; réverbération plus sèche et confinée pour les scènes dans l'anfractuosité (s4, s5, s7, s8) afin de marquer physiquement le passage à l'abri. Les répliques de Mano doivent toujours être enregistrées avec au moins une seconde de silence avant et après, jamais raccourcies au montage."
+ }
+}

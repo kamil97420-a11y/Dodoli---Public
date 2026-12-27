@@ -1,0 +1,84 @@
+{
+ "episode_num": 67,
+ "episode_id": "ep_39bfb8ce518c",
+ "titre": "La troisième pierre d'harmonie",
+ "plans": 0,
+ "sha256": "aa6cee7366425d2b31079c3dc783f5730337973724a94b7194431660d46d01bb",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix enfantine claire et directe, timbre haut, plus grave et mal assuré qu'à l'accoutumée",
+    "age_range": "enfant (équivalence narrative 5 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "vulnérabilité affleurant enfin après six épisodes de retenue discrète",
+     "passage de la fuite à l'acceptation en une poignée de répliques"
+    ],
+    "direction_notes": "« Je ne sais pas » (s2) doit sonner incertain, presque enfantin dans son inquiétude — à l'opposé du calme affiché à l'Épisode 60. « Si. J'y vais. » (s3) doit rester bas mais absolument sans trembler : c'est un choix, pas une bravade. « Arrête » (s7) est un cri étouffé, pas hurlé — la panique d'un enfant, jamais mélodramatique. « Tu cours comme personne, Dodoli » (s9) est la ligne la plus importante de tout le batch : elle doit être dite extrêmement doucement, presque en murmure, comme si Dodoli parlait à un ami blessé plutôt qu'à lui-même — aucune emphase, aucune grandiloquence, juste une tendresse totale.",
+    "tts_hint": "pitch enfantin clair, débit hésitant et fragile en s2, ferme et grave en s3, brisé en s7, extrêmement doux et lent sur s9, plein de joie contenue en s11-s12"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fine, protectrice, de plus en plus inquiète puis soulagée",
+    "age_range": "enfant/pré-ado (équivalence narrative 6 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "inquiétude sincère pour son meilleur ami",
+     "confiance retrouvée à la sortie de l'épreuve"
+    ],
+    "direction_notes": "« Tu n'es pas obligé, Dodoli » (s3) doit sonner comme une vraie porte de sortie offerte par amour, pas comme un doute sur les capacités de Dodoli — Ti-Jacques a peur pour lui, pas de lui. « On ne partait pas sans toi » (s11) doit être chaleureux et simple, sans grande déclaration.",
+    "tts_hint": "voix fine et tendue en s1 et s3, calme et pleine en s11-s12"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix claire, assurée, exceptionnellement grave et posée dans les scènes de gravité",
+    "age_range": "jeune adulte (équivalence narrative 9 ans)",
+    "accent": "créole réunionnais léger, plus affirmé",
+    "tone_references": [
+     "seule volatile du groupe, consciente sans le dire du poids particulier de cette épreuve pour Dodoli",
+     "générosité affective sans jamais s'imposer"
+    ],
+    "direction_notes": "« C'est pour toi, Dodoli. Je le sens. » (s3) doit être dit avec une gravité rare chez elle — pas de légèreté ici, contrairement à son ton habituel. « Toi, tu cours comme personne, Dodoli » (s11) doit reprendre exactement l'intonation chaleureuse et sincère qu'elle avait à l'Épisode 63 — c'est un cadeau répété, pas une nouveauté.",
+    "tts_hint": "grave et posé en s1 et s3 (rupture avec son débit habituel rapide), lumineux et chaleureux en s11-s12"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave, lente, chaleureuse, exceptionnellement silencieuse cette fois",
+    "age_range": "adulte débonnaire (équivalence narrative 10 ans)",
+    "accent": "créole réunionnais léger, traînant",
+    "tone_references": [
+     "simplicité désarmante même face à un silence qui le déstabilise",
+     "tendresse muette plutôt que comique cette fois"
+    ],
+    "direction_notes": "« Pourquoi c'est si calme ? » (s2) doit être chuchoté, presque malgré lui — le silence de la combe déstabilise même le plus placide du groupe. Sa seule autre présence notable (s11) est entièrement muette : offrir sa goyave à Dodoli sans un mot doit se lire comme un geste de tendresse pure, pas comme le running gag habituel.",
+    "tts_hint": "chuchoté et mal à l'aise en s2, silencieux le reste de l'épisode"
+   },
+   {
+    "character": "Esprit protecteur",
+    "voice_type": "écho minéral grave, réverbéré, comme une voix qui vient de la pierre elle-même",
+    "age_range": "intemporel (gardien ancestral)",
+    "accent": "aucun accent régional — diction lente et neutre, hors du temps",
+    "tone_references": [
+     "impartialité bienveillante",
+     "questions plus que réponses (trait canon)"
+    ],
+    "direction_notes": "Sa seule prise de parole de l'épisode (s10) doit être dite très lentement, chaque mot séparé par un silence perceptible. La question finale ne doit jamais sonner comme un piège ni comme un compliment appuyé — une vraie question, ouverte, laissée sans commentaire par le personnage lui-même après la réponse de Dodoli.",
+    "tts_hint": "voix grave fortement réverbérée façon pierre creuse, débit extrêmement lent, longue pause avant et après chaque phrase"
+   },
+   {
+    "character": "Vision de Dodoli (le Miroir)",
+    "voice_type": "aucune — entièrement muette, expression uniquement physique",
+    "age_range": "n/a (émanation, pas un personnage vivant)",
+    "accent": "n/a",
+    "tone_references": [
+     "tristesse touchante, jamais menaçante",
+     "épuisement d'avoir couru après un ciel qui ne l'attendait pas"
+    ],
+    "direction_notes": "Ne prononce jamais un mot de tout l'épisode. Sa présence doit rester triste et vulnérable de bout en bout — aucun grognement, aucun sifflement, aucun bruit qui pourrait la faire lire comme une menace pour un jeune public. Son seul son propre est un souffle essoufflé, jamais amplifié.",
+    "tts_hint": "n/a — aucune ligne, uniquement une respiration courte et fatiguée en sound design"
+   }
+  ],
+  "recording_notes": "Le silence est le vrai partenaire vocal de cet épisode : à partir de s4 et jusqu'à s10, chaque réplique doit être enregistrée avec un espace de silence anormalement long avant et après elle, pour que le contraste avec le bruit ordinaire du monde (s1-s2, s11-s12) soit physiquement ressenti par le jeune public. La voix de Dodoli en s9 est la prise la plus délicate de tout le batch : à réenregistrer autant de fois que nécessaire jusqu'à ce qu'elle sonne comme une confidence chuchotée à un ami, jamais comme une déclaration de victoire. Aucune réverbération de forêt ou d'eau courante ne doit contaminer la combe : c'est un espace sonore sec, minéral, fermé sur lui-même, totalement distinct de la Vasque Dorée de l'Épisode 60."
+ }
+}

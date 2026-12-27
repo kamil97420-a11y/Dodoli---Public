@@ -1,0 +1,67 @@
+{
+ "episode_num": 3,
+ "episode_id": "ep_4714b8df74bf",
+ "titre": "Le secret de la forêt de Bélouve",
+ "plans": 0,
+ "sha256": "ab456664d243b839480185ac20d15bf2f0e92768898c865ad6d77d3b4451e4a1",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Jeune dodo rondouillard, silhouette en forme de poire douce, tête proportionnellement large, bec crochu court, petites ailes vestigiales toujours agitées, pattes courtes et un peu palmées, encore maladroit dans ses mouvements.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "bec crochu et peau nue orange-pêche autour des yeux",
+     "ailes vestigiales trop courtes pour voler, toujours en mouvement",
+     "duvet bleu ciel éclatant sur tête/dos/ailes, poitrine blanche en écailles duveteuses",
+     "démarche titubante, chutes fréquentes sans se décourager"
+    ],
+    "proportions": "Tête environ 40% de la hauteur totale, corps en goutte d'eau inversée, pattes courtes, ailes minuscules ; proportions bébé exagérées pour l'appel (kawaii) tout en respectant l'anatomie réelle du dodo (bec crochu, peau nue péri-oculaire).",
+    "expression_range": "Émerveillement grand ouvert (défaut), inquiétude empathique sourcils froncés vers le haut, fierté menton levé après un petit exploit, sommeil profond paupières lourdes ; jamais de colère, jamais de cynisme.",
+    "consistency_prompt": "Dodoli, jeune dodo 3D Pixar/DreamWorks CGI, duvet bleu ciel éclatant sur tête/cou/dos/ailes, poitrine et ventre blancs en écailles duveteuses superposées, bec crochu court et peau nue orange-pêche autour d'yeux ronds marron foncé, ailes vestigiales courtes toujours en mouvement, pattes courtes et rondes, silhouette en poire douce et câline, rendu hyper-détaillé des plumes, couleurs extrêmement vives et saturées jamais ternes, éclairage cinématographique doux, character sheet cohérent, orienté enfants 4-9 ans."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Petit caméléon longiligne, queue enroulée en spirale au repos, yeux globuleux indépendants qui pivotent chacun de leur côté, crête dorsale discrète, pattes fines à doigts en pince.",
+    "palette": [
+     "#4CAF6D",
+     "#E23B3B",
+     "#3B6FE2",
+     "#E8C93B"
+    ],
+    "signature_traits": [
+     "peau qui change de couleur avec l'émotion (rouge=panique, bleu=sérénité, jaune=inquiétude curieuse, doré=chaleur)",
+     "yeux capables de pivoter indépendamment, en veille permanente",
+     "queue toujours en mouvement, baromètre de sa nervosité",
+     "gestes prudents, un pas testé avant d'être posé"
+    ],
+    "proportions": "Corps fin et allongé, tête triangulaire discrète, queue préhensile enroulée représentant près d'un tiers de la longueur totale ; silhouette plus petite que Dodoli, souvent légèrement en retrait dans le cadre.",
+    "expression_range": "Palette chromatique comme expression première (voir signature_traits), doublée de micro-expressions faciales : sourcils plissés d'inquiétude, large sourire retenu vite étouffé, yeux écarquillés de panique, paupières mi-closes de calme bleu.",
+    "consistency_prompt": "Ti-Jacques, jeune caméléon 3D Pixar/DreamWorks CGI, corps fin longiligne à la peau qui change de couleur selon l'émotion (vert calme en base, virant au rouge vif de panique, au bleu serein, au jaune inquiet, au doré chaleureux), yeux globuleux ronds capables de pivoter indépendamment, queue enroulée en spirale, petites griffes fines, texture de peau granuleuse détaillée, couleurs extrêmement vives et saturées, éclairage cinématographique doux, character sheet cohérent, orienté enfants 4-9 ans."
+   },
+   {
+    "name": "Mano le Papangue",
+    "silhouette": "Grand rapace élancé, envergure imposante, silhouette en croix nette en vol, plumage sombre dense, pattes jaunes puissantes griffues, port de tête altier au repos.",
+    "palette": [
+     "#2B2420",
+     "#D8CBB0",
+     "#E8B93D"
+    ],
+    "signature_traits": [
+     "œil jaune perçant qui semble tout observer sans ciller",
+     "vol plané immobile, cercles lents dans le vent ascendant",
+     "silence habituel, chaque parole rare et pesée",
+     "gestes d'une précision chirurgicale (guider du bec, intercepter d'un battement)"
+    ],
+    "proportions": "Envergure environ quatre fois la hauteur de Dodoli au sol ; silhouette élancée et anguleuse contrastant avec les proportions rondes des deux jeunes, souvent filmé en légère contre-plongée pour préserver son autorité.",
+    "expression_range": "Registre très retenu : immobilité pesée par défaut, léger adoucissement de l'œil dans les rares moments de tendresse, tension des serres en alerte, jamais de sourire explicite — tout passe par le regard et le port des ailes.",
+    "consistency_prompt": "Mano le Papangue, rapace endémique de la Réunion (busard de Maillard) 3D Pixar/DreamWorks CGI, plumage dense brun très sombre presque noir, poitrine et sous-caudales plus pâles crème tacheté, œil rond jaune vif perçant, pattes et cire jaunes puissantes, envergure large et silhouette élancée, texture de plumes hyper-détaillée photoréaliste, posture majestueuse et énigmatique, couleurs extrêmement vives et saturées, éclairage cinématographique doux, character sheet cohérent, orienté enfants 4-9 ans."
+   }
+  ],
+  "turnaround_notes": "Les trois personnages doivent rester lisibles en silhouette pure (test ombre chinoise) : poire ronde et ailes courtes pour Dodoli, ligne fine en S avec queue enroulée pour Ti-Jacques, croix ailée nette pour Mano. Fiche de couleur de Ti-Jacques à valider en quatre teintes (vert/rouge/bleu/jaune) sur le même modèle 3D avant tout plan d'émotion forte. Aucune réinvention de silhouette par rapport aux épisodes précédents."
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "episode_num": 38,
+ "episode_id": "ep_eac5add49f6c",
+ "titre": "La tempête tropicale",
+ "plans": 0,
+ "sha256": "8d3de815070da09fcb30821e1a388232c4d031db50db5d9a9f73a9717fb9171f",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "petit dodo rond, gros ventre, bec crochu épais, ailes vestigiales, touffe de plumes bouclées en queue",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "duvet bleu ciel dominant",
+     "poitrine blanche écaillée",
+     "bec et peau nue orange-pêche",
+     "yeux marron ronds"
+    ],
+    "proportions": "chibi/bébé : grosse tête, gros ventre, pattes courtes -- silhouette canon inchangée depuis l'Épisode 1",
+    "expression_range": "émerveillement, détermination naissante, concentration appliquée pendant l'effort collectif",
+    "consistency_prompt": "A baby dodo bird character, anatomy clearly reading as a real dodo (Raphus cucullatus): large downward-hooked beak, bare wrinkled orange-peach eye-patch skin, tiny vestigial wings, big round potbelly, short sturdy legs, curly tail tuft. Bright sky-blue downy plumage (#4FC3E8), bright white scalloped chest (#FAFAF5), warm orange-peach beak/eye-patch/legs (#F2924A). 3D Pixar/DreamWorks CGI, hyper-detailed photoreal feather texture, vivid rainbow-saturated colors, never muted."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "petit caméléon rond, yeux indépendants globuleux, queue préhensile enroulée, doigts griffus fins",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau qui change avec l'émotion (vert calme, gris alerte/froid, rouge panique, bleu sérénité)",
+     "yeux qui pivotent indépendamment"
+    ],
+    "proportions": "chibi/bébé : corps compact, grosse tête, longue queue enroulée -- silhouette canon inchangée depuis l'Épisode 1",
+    "expression_range": "inquiétude muette (peau grise scène 1), alarme (rouge scène 8), sérénité retrouvée (bleu scène 12) -- l'essentiel de son jeu passe par la couleur de peau, jamais par de longues répliques",
+    "consistency_prompt": "A baby chameleon character, round compact body, oversized independently-swiveling eyes, curled prehensile tail, tiny clawed hands. Base skin vivid emerald green (#7CB342) shifting to darker green (#558B2F) in shadow, flushing to alarm colors under emotion, warm yellow accent (#FFD54F) on throat/dewlap. In this episode: an unexplained storm-grey tint intermittently in scene 1 (barometric unease), settling to calm blue by the episode's end. 3D Pixar/DreamWorks CGI, glossy emotion-reactive skin texture, vivid rainbow-saturated colors."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "paille-en-queue compact, tête arrondie, longues plumes de queue en éventail dégradé",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "capuchon bleu ciel duveteux",
+     "face blanche sans masque sombre",
+     "plumes de queue en dégradé bleu-violet-magenta",
+     "bec orange incurvé"
+    ],
+    "proportions": "chibi/bébé, oiseau marin compact -- silhouette canon inchangée depuis l'Épisode 13",
+    "expression_range": "alarme essoufflée après le repérage du mur de nuages, commandement aérien concentré, fierté joyeuse au lendemain",
+    "consistency_prompt": "A bold baby paille-en-queue (red-tailed tropicbird) character, round compact body, sky-blue downy hood (#57C8EC) framing a snow-white face with rosy cheek blush, NO dark eye-mask, stout warm orange beak (#F5923E) curved down, white chest, wings folded in a gradient from sky-blue through violet to vivid magenta-pink (#FF6FA5) at the longest tail feathers. 3D Pixar/DreamWorks CGI, vivid rainbow-saturated colors, confident leader-like stance."
+   },
+   {
+    "name": "Gros-Louis",
+    "silhouette": "tangue très rond, corps couvert de piquants doux, museau pointu, capable de se rouler en boule parfaite",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#8BC34A"
+    ],
+    "signature_traits": [
+     "piquants doux jamais menaçants",
+     "petits yeux mi-clos",
+     "capacité à se rouler en boule protectrice"
+    ],
+    "proportions": "chibi/bébé, très rond, pattes courtes -- silhouette canon inchangée depuis l'Épisode 2",
+    "expression_range": "somnolence tranquille au début, effort concentré et grognement héroïque en scène 8, fierté lente au dénouement",
+    "consistency_prompt": "A round, plush-spined baby tenrec (tangue) character, warm brown (#A1887F) and darker brown (#6D4C41) coloring, small pointed snout, tiny half-closed content eyes, capable of curling into a perfectly round protective ball, green accent (#8BC34A) on nearby foliage/guava leaves. 3D Pixar/DreamWorks CGI, vivid rainbow-saturated colors, in this episode shown mid-effort bracing against a toppling stack of tôle sheets."
+   },
+   {
+    "name": "Bernard-l'hermite",
+    "silhouette": "petit bernard-l'hermite, coquille en spirale trop grande, deux pinces asymétriques, yeux à pédoncule",
+    "palette": [
+     "#FF7A59",
+     "#F4E9D8",
+     "#2B6CB0"
+    ],
+    "signature_traits": [
+     "coquille striée crème et corail portée comme un sac à dos",
+     "pinces gesticulantes",
+     "yeux mobiles anxieux"
+    ],
+    "proportions": "petit, rond, silhouette canon issue de series_bible.json::secondary_characters",
+    "expression_range": "panique comique face à sa coquille instable, soulagement sincère et bref (\"...Merci.\") une fois secouru",
+    "consistency_prompt": "An endearingly anxious baby hermit crab character, small round soft orange-red body (#FF7A59) tucked into a too-big spiral seashell striped cream and coral (#F4E9D8), two mismatched pincers, bright bead-like eyes on wobbly stalks, blue accent (#2B6CB0) catchlight. 3D Pixar/DreamWorks CGI, vivid rainbow-saturated colors, in this episode shown mid-panic on open black sand before being anchored with a sandbag."
+   },
+   {
+    "name": "Tritons",
+    "silhouette": "grand coquillage marin (charonia) à coquille en spirale flarée en trompette, pied souple, yeux à pédoncule",
+    "palette": [
+     "#D9B382",
+     "#7A4B2A",
+     "#1CA9C9"
+    ],
+    "signature_traits": [
+     "coquille massive en spirale crème et brun-roux",
+     "lenteur déterminée",
+     "usage de leur poids comme ancre"
+    ],
+    "proportions": "silhouette canon issue de series_bible.json::secondary_characters -- ici montrés en duo",
+    "expression_range": "calme minéral inébranlable, même sous le vent qui forcit",
+    "consistency_prompt": "Two magnificent giant Triton's trumpet sea snail characters, spiral shells patterned in warm mottled cream (#D9B382) and chestnut-brown (#7A4B2A) swirls flaring into a trumpet-like opening, soft round foot with tiny eye-stalks, turquoise accent (#1CA9C9) water reflection. 3D Pixar/DreamWorks CGI, vivid rainbow-saturated colors, shown bracing motionless against sandbags as living anchors while the wind rises around them."
+   },
+   {
+    "name": "Poisson-chirurgien",
+    "silhouette": "poisson disque aplati, corps bleu électrique, bande dorsale jaune, épine caudale orange",
+    "palette": [
+     "#1CA9E0",
+     "#F5D020",
+     "#FF7A1A"
+    ],
+    "signature_traits": [
+     "corps ovale bleu électrique",
+     "bande dorsale et queue jaune vif",
+     "épine caudale rétractable orange"
+    ],
+    "proportions": "silhouette canon issue de series_bible.json::secondary_characters",
+    "expression_range": "patience pédagogue habituelle, urgence contenue en guidant les jeunes poissons vers l'abri",
+    "consistency_prompt": "A patient baby surgeonfish character, oval flattened disc-shaped body in brilliant electric blue (#1CA9E0) with a bold yellow dorsal stripe and tail (#F5D020), tiny bright-orange scalpel-like caudal spine (#FF7A1A). 3D Pixar/DreamWorks CGI, vivid rainbow-saturated colors, shown herding a small school of young fish toward coral shelter with one reassuring fin raised."
+   },
+   {
+    "name": "Poissons-perroquets",
+    "silhouette": "duo de poissons ovales aux écailles dégradées, bouche en bec dur",
+    "palette": [
+     "#1FAA8C",
+     "#8E5FD1",
+     "#F4E9D8"
+    ],
+    "signature_traits": [
+     "écailles en dégradé sarcelle-violet",
+     "bouche en bec pour croquer le corail",
+     "traînée de sable blanc en travaillant"
+    ],
+    "proportions": "silhouette canon issue de series_bible.json::secondary_characters -- toujours montrés en duo",
+    "expression_range": "application besogneuse habituelle, fierté discrète de leur contribution au sable des sacs",
+    "consistency_prompt": "A hardworking duo of baby parrotfish characters, plump oval bodies with scales in a gradient of teal (#1FAA8C) and violet (#8E5FD1), hard beak-like mouth, fine trail of sparkling white sand (#F4E9D8) drifting from their mouths as they crunch coral. 3D Pixar/DreamWorks CGI, vivid rainbow-saturated colors, shown producing sand gathered into woven leaf sacks by Dodoli and Ti-Jacques."
+   }
+  ],
+  "turnaround_notes": "Aucune modification des silhouettes/palettes canon des quatre héros (Dodoli, Ti-Jacques, Zaza, Gros-Louis) ni des personnages secondaires déjà établis (Bernard-l'hermite Ép.28/40, Tritons Ép.34, Poisson-chirurgien Ép.25, Poissons-perroquets Ép.32) -- tous repris tels que définis dans series_bible.json. Seule variation légitime : la teinte de peau de Ti-Jacques (langage muet de l'émotion, gris d'alerte inédit mais cohérent avec la mention \"gris-bleu pâle = froid extrême\" de la palette canon)."
+ }
+}

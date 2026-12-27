@@ -1,0 +1,2121 @@
+{
+ "episode_num": 37,
+ "episode_id": "ep_bc5dfbd66605",
+ "titre": "Le requin perdu",
+ "plans": 139,
+ "sha256": "2d70bd57e4b1f1f06c3763975f4bd5a1fd680fe7141e1dc4de6c02b38a8c480f",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "scene_heading": "EXT. RÉCIF - PLATIER RÉCIFAL - MARÉE BASSE - MATIN",
+    "description": "Marée basse sur le platier récifal : Zaza survole les flaques laissées par la mer pendant que Dodoli saute d'une flaque à l'autre, ravi de chaque découverte, jusqu'à ce qu'un bruit sourd et inhabituel monte du fond du récif.",
+    "characters": [
+     "Dodoli",
+     "Zaza"
+    ],
+    "mood": "curiosité joueuse, calme matinal",
+    "shots": [
+     {
+      "shot_id": "s1_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "La mer s'est retiree, decouvrant un vaste plateau de corail mordore.",
+      "image_prompt": {
+       "scene_description": "La mer s'est retiree, decouvrant un vaste plateau de corail mordore.",
+       "composition": "extreme wide shot",
+       "lighting": "low morning sun setting every tide pool alight in orange",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a huge bronze coral platform left bare by a night tide. Extreme wide shot. a reef flat of porous coral rock bared by the tide, shallow pools and pale sand between; clear early-morning light from the east, stretched shadows across the bare reef; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh2",
+      "shot_type": "Wide shot",
+      "description": "Des flaques rondes criblent la roche a perte de vue.",
+      "image_prompt": {
+       "scene_description": "Des flaques rondes criblent la roche a perte de vue.",
+       "composition": "wide shot",
+       "lighting": "low morning sun setting every tide pool alight in orange",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of round tide pools pitting a coral shelf as far as the eye reaches. Wide shot. clear early-morning light from the east, stretched shadows across the bare reef; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh3",
+      "shot_type": "Insert shot",
+      "description": "Chacune est parfaite comme un miroir.",
+      "image_prompt": {
+       "scene_description": "Chacune est parfaite comme un miroir.",
+       "composition": "insert shot",
+       "lighting": "low morning sun setting every tide pool alight in orange",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a still round pool reflecting the sky without a ripple. Insert shot. a reef flat of porous coral rock bared by the tide, shallow pools and pale sand between; clear early-morning light from the east, stretched shadows across the bare reef; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh4",
+      "shot_type": "Extreme close-up",
+      "description": "Des anemones repliees au fond d'une flaque.",
+      "image_prompt": {
+       "scene_description": "Des anemones repliees au fond d'une flaque.",
+       "composition": "extreme close-up",
+       "lighting": "low morning sun setting every tide pool alight in orange",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of anemones drawn shut into tight knobs underwater. Extreme close-up. a reef flat of porous coral rock bared by the tide, shallow pools and pale sand between; clear early-morning light from the east, stretched shadows across the bare reef; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh5",
+      "shot_type": "Close-up",
+      "description": "Des bernard-l'hermite presses les uns contre les autres.",
+      "image_prompt": {
+       "scene_description": "Des bernard-l'hermite presses les uns contre les autres.",
+       "composition": "close-up",
+       "lighting": "low morning sun setting every tide pool alight in orange",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of hermit crabs crowded shell against shell in a shallow hollow. Close-up. a reef flat of porous coral rock bared by the tide, shallow pools and pale sand between; clear early-morning light from the east, stretched shadows across the bare reef; a hard glossy spiral shell, wet and chalk-worn at the lip."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh6",
+      "shot_type": "High angle shot",
+      "description": "Un banc de gobies minuscules, fige dans l'attente.",
+      "image_prompt": {
+       "scene_description": "Un banc de gobies minuscules, fige dans l'attente.",
+       "composition": "high angle shot",
+       "lighting": "low morning sun setting every tide pool alight in orange",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of tiny gobies hanging motionless in a warm trapped pool. High angle shot. a reef flat of porous coral rock bared by the tide, shallow pools and pale sand between; clear early-morning light from the east, stretched shadows across the bare reef; corrugated tin, matte and rust-flecked."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh7",
+      "shot_type": "Medium wide shot",
+      "description": "Le soleil bas allume chaque flaque d'un eclat orange.",
+      "image_prompt": {
+       "scene_description": "Le soleil bas allume chaque flaque d'un eclat orange.",
+       "composition": "medium wide shot",
+       "lighting": "low morning sun setting every tide pool alight in orange",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of low sun setting a field of pools alight in orange. Around it the bared reef flat of a Reunion lagoon: pale coral sand, dark coral heads, and the white surf line breaking on the barrier reef beyond. Medium wide shot. clear early-morning light from the east, stretched shadows across the bare reef; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh8",
+      "shot_type": "Aerial shot",
+      "description": "Zaza plane au ras du platier en larges cercles patients.",
+      "image_prompt": {
+       "scene_description": "Zaza plane au ras du platier en larges cercles patients.",
+       "composition": "aerial shot",
+       "lighting": "low morning sun setting every tide pool alight in orange",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot of the cream-yellow bird circling low over an exposed reef. Aerial shot. a reef flat of porous coral rock bared by the tide, shallow pools and pale sand between; clear early-morning light from the east, stretched shadows across the bare reef; layered wing feathers, each barb smooth and translucent at the tip."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh9",
+      "shot_type": "Extreme close-up",
+      "description": "Son oeil se fixe sur les flaques l'une apres l'autre.",
+      "image_prompt": {
+       "scene_description": "Son oeil se fixe sur les flaques l'une apres l'autre.",
+       "composition": "extreme close-up",
+       "lighting": "low morning sun setting every tide pool alight in orange",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a round dark eye tracking pool after pool below. Extreme close-up. a reef flat of porous coral rock bared by the tide, shallow pools and pale sand between; clear early-morning light from the east, stretched shadows across the bare reef."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh10",
+      "shot_type": "Tracking shot",
+      "description": "Dodoli saute d'une roche seche a l'autre.",
+      "image_prompt": {
+       "scene_description": "Dodoli saute d'une roche seche a l'autre.",
+       "composition": "tracking shot",
+       "lighting": "low morning sun setting every tide pool alight in orange",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the round rainbow-swirled chick hopping between dry rocks. Tracking shot. a reef flat of porous coral rock bared by the tide, shallow pools and pale sand between; clear early-morning light from the east, stretched shadows across the bare reef; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh11",
+      "shot_type": "Medium close-up",
+      "description": "Plus maladroit que jamais sur ce terrain inegal.",
+      "image_prompt": {
+       "scene_description": "Plus maladroit que jamais sur ce terrain inegal.",
+       "composition": "medium close-up",
+       "lighting": "low morning sun setting every tide pool alight in orange",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick wobbling, both rounded wings thrown out for balance. Medium close-up. a reef flat of porous coral rock bared by the tide, shallow pools and pale sand between; clear early-morning light from the east, stretched shadows across the bare reef; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh12",
+      "shot_type": "Medium shot",
+      "description": "Il se penche au-dessus d'une flaque et y plonge le bec.",
+      "image_prompt": {
+       "scene_description": "Il se penche au-dessus d'une flaque et y plonge le bec.",
+       "composition": "medium shot",
+       "lighting": "low morning sun setting every tide pool alight in orange",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick dipping his short orange beak into a bright pool. Medium shot. a reef flat of porous coral rock bared by the tide, shallow pools and pale sand between; clear early-morning light from the east, stretched shadows across the bare reef; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh13",
+      "shot_type": "Full shot",
+      "description": "Il ressort avec un poisson-clown fretillant entre ses plumes.",
+      "image_prompt": {
+       "scene_description": "Il ressort avec un poisson-clown fretillant entre ses plumes.",
+       "composition": "full shot",
+       "lighting": "low morning sun setting every tide pool alight in orange",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the chick straightening up with an orange fish wriggling in his down. Full shot. a reef flat of porous coral rock bared by the tide, shallow pools and pale sand between; clear early-morning light from the east, stretched shadows across the bare reef; wet scaled flanks, glossy and sharp-edged."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh14",
+      "shot_type": "Low angle shot",
+      "description": "Le poisson s'echappe et replonge en trombe.",
+      "image_prompt": {
+       "scene_description": "Le poisson s'echappe et replonge en trombe.",
+       "composition": "low angle shot",
+       "lighting": "low morning sun setting every tide pool alight in orange",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of a small orange fish dropping back into a pool with a splash. Low angle shot. a reef flat of porous coral rock bared by the tide, shallow pools and pale sand between; clear early-morning light from the east, stretched shadows across the bare reef; wet scaled flanks, glossy and sharp-edged."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s2",
+    "scene_heading": "EXT. RÉCIF - PASSE ÉTROITE - CONTINU",
+    "description": "Zaza fonce vers le bruit sans hésiter, Dodoli la suit en ralentissant à mesure que le fracas grandit ; ils débouchent sur un bassin résiduel coupé du large par un banc de sable frais.",
+    "characters": [
+     "Dodoli",
+     "Zaza"
+    ],
+    "mood": "tension montante, approche prudente",
+    "shots": [
+     {
+      "shot_id": "s2_sh1",
+      "shot_type": "Medium wide shot",
+      "description": "Zaza pique vers une flaque plus large, derriere un bloc de corail mort.",
+      "image_prompt": {
+       "scene_description": "Zaza pique vers une flaque plus large, derriere un bloc de corail mort.",
+       "composition": "medium wide shot",
+       "lighting": "the same low sun cut off inside the narrow pass, coral walls throwing shade",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the bird dropping towards a wide pool behind a dead coral block. Medium wide shot. a narrow pass between porous coral walls, wet rubble and pale sand on its floor; early-morning light from the east reaching into the pass, the walls half in shadow; layered wing feathers, each barb smooth and translucent at the tip."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh2",
+      "shot_type": "Extreme close-up",
+      "description": "Elle se fige en plein vol, ailes toujours deployees.",
+      "image_prompt": {
+       "scene_description": "Elle se fige en plein vol, ailes toujours deployees.",
+       "composition": "extreme close-up",
+       "lighting": "the same low sun cut off inside the narrow pass, coral walls throwing shade",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of chocolate-brown wings held rigid and stopped in the air. Extreme close-up. a narrow pass between porous coral walls, wet rubble and pale sand on its floor; early-morning light from the east reaching into the pass, the walls half in shadow."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh3",
+      "shot_type": "Wide shot",
+      "description": "Au loin, un battement lourd monte du fond du platier.",
+      "image_prompt": {
+       "scene_description": "Au loin, un battement lourd monte du fond du platier.",
+       "composition": "wide shot",
+       "lighting": "the same low sun cut off inside the narrow pass, coral walls throwing shade",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of spray jumping repeatedly above rock at the far end of the flat. Wide shot. a narrow pass between porous coral walls, wet rubble and pale sand on its floor; early-morning light from the east reaching into the pass, the walls half in shadow; rough porous stone, sharp-edged and dry."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh4",
+      "shot_type": "Tracking shot",
+      "description": "Zaza vire d'un coup vers le bruit.",
+      "image_prompt": {
+       "scene_description": "Zaza vire d'un coup vers le bruit.",
+       "composition": "tracking shot",
+       "lighting": "the same low sun cut off inside the narrow pass, coral walls throwing shade",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the bird swinging hard towards the far end of the reef. Tracking shot. a narrow pass between porous coral walls, wet rubble and pale sand on its floor; early-morning light from the east reaching into the pass, the walls half in shadow; layered wing feathers, each barb smooth and translucent at the tip."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh5",
+      "shot_type": "Medium shot",
+      "description": "Dodoli la suit en trottinant, gene par le corail coupant.",
+      "image_prompt": {
+       "scene_description": "Dodoli la suit en trottinant, gene par le corail coupant.",
+       "composition": "medium shot",
+       "lighting": "the same low sun cut off inside the narrow pass, coral walls throwing shade",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick trotting after her, picking his way over sharp coral. Medium shot. a narrow pass between porous coral walls, wet rubble and pale sand on its floor; early-morning light from the east reaching into the pass, the walls half in shadow; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh6",
+      "shot_type": "Close-up",
+      "description": "Ses petites griffes orange sur des aretes tranchantes.",
+      "image_prompt": {
+       "scene_description": "Ses petites griffes orange sur des aretes tranchantes.",
+       "composition": "close-up",
+       "lighting": "the same low sun cut off inside the narrow pass, coral walls throwing shade",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of orange-peach feet stepping between knife-edged coral ridges. Close-up. a narrow pass between porous coral walls, wet rubble and pale sand on its floor; early-morning light from the east reaching into the pass, the walls half in shadow; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh7",
+      "shot_type": "Extreme wide shot",
+      "description": "Ils debouchent au bord d'un etroit chenal cerne de murs de corail.",
+      "image_prompt": {
+       "scene_description": "Ils debouchent au bord d'un etroit chenal cerne de murs de corail.",
+       "composition": "extreme wide shot",
+       "lighting": "the same low sun cut off inside the narrow pass, coral walls throwing shade",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a narrow channel walled in by high coral on both sides. Extreme wide shot. a narrow pass between porous coral walls, wet rubble and pale sand on its floor; early-morning light from the east reaching into the pass, the walls half in shadow; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s3",
+    "scene_heading": "EXT. PASSE ÉTROITE - BASSIN RÉSIDUEL - CONTINU",
+    "description": "Un jeune requin se débat violemment dans le bassin trop petit ; Dodoli, terrifié, se fige puis se réfugie derrière un bloc de corail pendant que Zaza identifie calmement la situation.",
+    "characters": [
+     "Dodoli",
+     "Zaza",
+     "Requin"
+    ],
+    "mood": "peur brute, sidération",
+    "shots": [
+     {
+      "shot_id": "s3_sh1",
+      "shot_type": "High angle shot",
+      "description": "Un dernier bassin residuel, coupe du large par un banc de sable.",
+      "image_prompt": {
+       "scene_description": "Un dernier bassin residuel, coupe du large par un banc de sable.",
+       "composition": "high angle shot",
+       "lighting": "hard morning light on churned water, every burst of spray lit through",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of a shrinking pool sealed off from open sea by a fresh sand bar. High angle shot. a shrinking pool over pale coral sand, porous coral rock walling it on every side; mid-morning light from the east, the pool bright and the coral rim dark; fine dry grains, each one catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh2",
+      "shot_type": "Medium wide shot",
+      "description": "Dans le bassin trop petit, une masse grise immense se debat.",
+      "image_prompt": {
+       "scene_description": "Dans le bassin trop petit, une masse grise immense se debat.",
+       "composition": "medium wide shot",
+       "lighting": "hard morning light on churned water, every burst of spray lit through",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of a huge grey body thrashing in water far too shallow for it. The residual pool sits in the coral platform of the lagoon, walled by knife-edged coral heads, pale coral sand on its floor and the white surf line of the barrier reef behind. Medium wide shot. mid-morning light from the east, the pool bright and the coral rim dark; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh3",
+      "shot_type": "Extreme close-up",
+      "description": "Des gerbes de sable et d'ecume.",
+      "image_prompt": {
+       "scene_description": "Des gerbes de sable et d'ecume.",
+       "composition": "extreme close-up",
+       "lighting": "hard morning light on churned water, every burst of spray lit through",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of sand and white foam thrown up together in a burst. Extreme close-up. a shrinking pool over pale coral sand, porous coral rock walling it on every side; mid-morning light from the east, the pool bright and the coral rim dark; fine dry grains, each one catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh4",
+      "shot_type": "Insert shot",
+      "description": "Un flanc gris cogne contre la roche.",
+      "image_prompt": {
+       "scene_description": "Un flanc gris cogne contre la roche.",
+       "composition": "insert shot",
+       "lighting": "hard morning light on churned water, every burst of spray lit through",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of grey skin slamming against a coral wall. The residual pool sits in the coral platform of the lagoon, walled by knife-edged coral heads, pale coral sand on its floor and the white surf line of the barrier reef behind. Insert shot. mid-morning light from the east, the pool bright and the coral rim dark; porous coral rock, rough and finely grained; the grey hide belongs to the young reef shark, its skin matte and its fin edges pale."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh5",
+      "shot_type": "Wide shot",
+      "description": "Un aileron noir fend la surface.",
+      "image_prompt": {
+       "scene_description": "Un aileron noir fend la surface.",
+       "composition": "wide shot",
+       "lighting": "hard morning light on churned water, every burst of spray lit through",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a black fin cutting a line across a churned pool. Wide shot. a shrinking pool over pale coral sand, porous coral rock walling it on every side; mid-morning light from the east, the pool bright and the coral rim dark; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh6",
+      "shot_type": "Tracking shot",
+      "description": "Il disparait, ressurgit ailleurs, imprevisible.",
+      "image_prompt": {
+       "scene_description": "Il disparait, ressurgit ailleurs, imprevisible.",
+       "composition": "tracking shot",
+       "lighting": "hard morning light on churned water, every burst of spray lit through",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following a fin vanishing and breaking the surface somewhere else. Tracking shot. a shrinking pool over pale coral sand, porous coral rock walling it on every side; mid-morning light from the east, the pool bright and the coral rim dark."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh7",
+      "shot_type": "Medium shot",
+      "description": "Dodoli recule d'un bond.",
+      "image_prompt": {
+       "scene_description": "Dodoli recule d'un bond.",
+       "composition": "medium shot",
+       "lighting": "hard morning light on churned water, every burst of spray lit through",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick springing backwards across wet rock. Medium shot. a shrinking pool over pale coral sand, porous coral rock walling it on every side; mid-morning light from the east, the pool bright and the coral rim dark."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh8",
+      "shot_type": "Close-up",
+      "description": "Il plaque ses ailes rondes contre son corps pour se faire plus petit.",
+      "image_prompt": {
+       "scene_description": "Il plaque ses ailes rondes contre son corps pour se faire plus petit.",
+       "composition": "close-up",
+       "lighting": "hard morning light on churned water, every burst of spray lit through",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of two small rounded wings clamped flat against a plump body. Close-up. a shrinking pool over pale coral sand, porous coral rock walling it on every side; mid-morning light from the east, the pool bright and the coral rim dark."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh9",
+      "shot_type": "Extreme close-up",
+      "description": "Sa spirale arc-en-ciel herissee de la tete aux pattes.",
+      "image_prompt": {
+       "scene_description": "Sa spirale arc-en-ciel herissee de la tete aux pattes.",
+       "composition": "extreme close-up",
+       "lighting": "hard morning light on churned water, every burst of spray lit through",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of rainbow-swirled down standing on end across a chest. Extreme close-up. a shrinking pool over pale coral sand, porous coral rock walling it on every side; mid-morning light from the east, the pool bright and the coral rim dark."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh10",
+      "shot_type": "Medium close-up",
+      "description": "Ses yeux ne quittent pas l'aileron noir.",
+      "image_prompt": {
+       "scene_description": "Ses yeux ne quittent pas l'aileron noir.",
+       "composition": "medium close-up",
+       "lighting": "hard morning light on churned water, every burst of spray lit through",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of huge round eyes locked on a moving black fin. Medium close-up. a shrinking pool over pale coral sand, porous coral rock walling it on every side; mid-morning light from the east, the pool bright and the coral rim dark."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh11",
+      "shot_type": "Full shot",
+      "description": "Zaza atterrit sur un rocher, tendue mais calme.",
+      "image_prompt": {
+       "scene_description": "Zaza atterrit sur un rocher, tendue mais calme.",
+       "composition": "full shot",
+       "lighting": "hard morning light on churned water, every burst of spray lit through",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the cream-yellow bird landing square on a rock, head level. Full shot. a shrinking pool over pale coral sand, porous coral rock walling it on every side; mid-morning light from the east, the pool bright and the coral rim dark; layered wing feathers, each barb smooth and translucent at the tip."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh12",
+      "shot_type": "Two shot",
+      "description": "Un requin. Coince. — Il va nous voir.",
+      "image_prompt": {
+       "scene_description": "Un requin. Coince. — Il va nous voir.",
+       "composition": "two shot",
+       "lighting": "hard morning light on churned water, every burst of spray lit through",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of a bird on rock and a shrinking chick below her, both facing the pool. Two shot. a shrinking pool over pale coral sand, porous coral rock walling it on every side; mid-morning light from the east, the pool bright and the coral rim dark; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh13",
+      "shot_type": "Low angle shot",
+      "description": "Il trebuche sur une pierre et se refugie derriere un bloc de corail.",
+      "image_prompt": {
+       "scene_description": "Il trebuche sur une pierre et se refugie derriere un bloc de corail.",
+       "composition": "low angle shot",
+       "lighting": "hard morning light on churned water, every burst of spray lit through",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of the chick stumbling and scrambling behind a dead coral block. Low angle shot. a shrinking pool over pale coral sand, porous coral rock walling it on every side; mid-morning light from the east, the pool bright and the coral rim dark; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh14",
+      "shot_type": "Point of view shot",
+      "description": "Il n'en ressort plus que la moitie d'un oeil.",
+      "image_prompt": {
+       "scene_description": "Il n'en ressort plus que la moitie d'un oeil.",
+       "composition": "point of view shot",
+       "lighting": "hard morning light on churned water, every burst of spray lit through",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. point of view shot of the pool seen past a coral edge, half an eye in frame. Point of view shot. a shrinking pool over pale coral sand, porous coral rock walling it on every side; mid-morning light from the east, the pool bright and the coral rim dark; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s4",
+    "scene_heading": "EXT. DERRIÈRE LE BLOC DE CORAIL - CONTINU",
+    "description": "Zaza rejoint Dodoli dans sa cachette et expose froidement l'urgence : la marée baisse, le requin est bloqué par le sable, et elle seule ne peut rien déplacer.",
+    "characters": [
+     "Dodoli",
+     "Zaza",
+     "Requin"
+    ],
+    "mood": "enjeu explicite, solitude du choix",
+    "shots": [
+     {
+      "shot_id": "s4_sh1",
+      "shot_type": "Medium wide shot",
+      "description": "Zaza se pose sur le bloc, juste au-dessus de la cachette.",
+      "image_prompt": {
+       "scene_description": "Zaza se pose sur le bloc, juste au-dessus de la cachette.",
+       "composition": "medium wide shot",
+       "lighting": "flat light behind the coral block, the pool glaring white beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the bird alighting on top of a coral block above a hiding chick. Medium wide shot. a block of hard porous coral, wet sand and rubble packed at its base; mid-morning light from the east, one hard shadow thrown behind the block; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh2",
+      "shot_type": "Close-up",
+      "description": "Sans un mot de reproche pour sa fuite.",
+      "image_prompt": {
+       "scene_description": "Sans un mot de reproche pour sa fuite.",
+       "composition": "close-up",
+       "lighting": "flat light behind the coral block, the pool glaring white beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of golden-yellow feet settling quietly on rough dead coral. Close-up. a block of hard porous coral, wet sand and rubble packed at its base; mid-morning light from the east, one hard shadow thrown behind the block."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh3",
+      "shot_type": "Point of view shot",
+      "description": "Elle regarde le bassin.",
+      "image_prompt": {
+       "scene_description": "Elle regarde le bassin.",
+       "composition": "point of view shot",
+       "lighting": "flat light behind the coral block, the pool glaring white beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. point of view shot down onto a churned pool from above. Point of view shot. a block of hard porous coral, wet sand and rubble packed at its base; mid-morning light from the east, one hard shadow thrown behind the block."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh4",
+      "shot_type": "Insert shot",
+      "description": "Puis le banc de sable qui le ferme.",
+      "image_prompt": {
+       "scene_description": "Puis le banc de sable qui le ferme.",
+       "composition": "insert shot",
+       "lighting": "flat light behind the coral block, the pool glaring white beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a smooth fresh sand bar sealing the pool's only outlet. Insert shot. a block of hard porous coral, wet sand and rubble packed at its base; mid-morning light from the east, one hard shadow thrown behind the block."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh5",
+      "shot_type": "High angle shot",
+      "description": "Puis le ciel.",
+      "image_prompt": {
+       "scene_description": "Puis le ciel.",
+       "composition": "high angle shot",
+       "lighting": "flat light behind the coral block, the pool glaring white beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of an empty bright sky above the exposed reef. High angle shot. a block of hard porous coral, wet sand and rubble packed at its base; mid-morning light from the east, one hard shadow thrown behind the block."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh6",
+      "shot_type": "Medium close-up",
+      "description": "L'eau baisse. Le sable le bloque.",
+      "image_prompt": {
+       "scene_description": "L'eau baisse. Le sable le bloque.",
+       "composition": "medium close-up",
+       "lighting": "flat light behind the coral block, the pool glaring white beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the bird's short pale grey beak moving, eyes on the sand. Medium close-up. a block of hard porous coral, wet sand and rubble packed at its base; mid-morning light from the east, one hard shadow thrown behind the block; layered wing feathers, each barb smooth and translucent at the tip."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh7",
+      "shot_type": "Extreme close-up",
+      "description": "Une seule pupille visible au bord du bloc.",
+      "image_prompt": {
+       "scene_description": "Une seule pupille visible au bord du bloc.",
+       "composition": "extreme close-up",
+       "lighting": "flat light behind the coral block, the pool glaring white beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of one round dark pupil showing past a coral edge. Extreme close-up. a block of hard porous coral, wet sand and rubble packed at its base; mid-morning light from the east, one hard shadow thrown behind the block; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh8",
+      "shot_type": "Two shot",
+      "description": "Tant mieux, qu'il reste loin. — Loin de l'eau, il meurt.",
+      "image_prompt": {
+       "scene_description": "Tant mieux, qu'il reste loin. — Loin de l'eau, il meurt.",
+       "composition": "two shot",
+       "lighting": "flat light behind the coral block, the pool glaring white beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of a bird on a block and a hidden chick's single visible eye. Two shot. a block of hard porous coral, wet sand and rubble packed at its base; mid-morning light from the east, one hard shadow thrown behind the block; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh9",
+      "shot_type": "Tracking shot",
+      "description": "Elle s'envole aussitot vers le banc de sable.",
+      "image_prompt": {
+       "scene_description": "Elle s'envole aussitot vers le banc de sable.",
+       "composition": "tracking shot",
+       "lighting": "flat light behind the coral block, the pool glaring white beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the bird gliding down to a bare sand bar. Tracking shot. a block of hard porous coral, wet sand and rubble packed at its base; mid-morning light from the east, one hard shadow thrown behind the block; layered wing feathers, each barb smooth and translucent at the tip."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh10",
+      "shot_type": "Extreme close-up",
+      "description": "Elle tire un unique brin d'algue du sable compact.",
+      "image_prompt": {
+       "scene_description": "Elle tire un unique brin d'algue du sable compact.",
+       "composition": "extreme close-up",
+       "lighting": "flat light behind the coral block, the pool glaring white beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a beak pulling one strand of weed out of packed sand. Extreme close-up. a block of hard porous coral, wet sand and rubble packed at its base; mid-morning light from the east, one hard shadow thrown behind the block; wet glossy fronds, translucent at their edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh11",
+      "shot_type": "Wide shot",
+      "description": "Geste derisoire sur la masse qui bloque tout le bassin.",
+      "image_prompt": {
+       "scene_description": "Geste derisoire sur la masse qui bloque tout le bassin.",
+       "composition": "wide shot",
+       "lighting": "flat light behind the coral block, the pool glaring white beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of one tiny scratch in a long unbroken sand barrier. The hiding place is a dead coral block on the reef flat, pale coral sand at its foot and sea anemones closed into knobs in the pool beside it. Wide shot. mid-morning light from the east, one hard shadow thrown behind the block; corrugated tin, matte and rust-flecked."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh12",
+      "shot_type": "Full shot",
+      "description": "Trop lourd pour moi seule. Elle n'insiste pas.",
+      "image_prompt": {
+       "scene_description": "Trop lourd pour moi seule. Elle n'insiste pas.",
+       "composition": "full shot",
+       "lighting": "flat light behind the coral block, the pool glaring white beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the bird standing alone on the sand bar, wings folded. Full shot. a block of hard porous coral, wet sand and rubble packed at its base; mid-morning light from the east, one hard shadow thrown behind the block; layered wing feathers, each barb smooth and translucent at the tip."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s5",
+    "scene_heading": "EXT. BASSIN RÉSIDUEL - UN PEU PLUS TARD",
+    "description": "Depuis sa cachette, Dodoli observe plus longuement le requin qui se blesse en tentant de fuir un trou trop étroit et découvre, malgré lui, un animal épuisé plutôt que menaçant.",
+    "characters": [
+     "Dodoli",
+     "Requin"
+    ],
+    "mood": "observation, premiers doutes sur la peur",
+    "shots": [
+     {
+      "shot_id": "s5_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Le soleil a grimpe d'un cran au-dessus du platier.",
+      "image_prompt": {
+       "scene_description": "Le soleil a grimpe d'un cran au-dessus du platier.",
+       "composition": "extreme wide shot",
+       "lighting": "sun a notch higher, shadows shortening across the wet reef",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a higher sun over a wide exposed reef, shadows shortened. Extreme wide shot. shallow pool water over pale coral sand, sharp porous coral edges around the rim; mid-morning light from the east, hard glitter across the disturbed pool."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh2",
+      "shot_type": "Medium shot",
+      "description": "Dodoli n'a pas bouge de sa cachette.",
+      "image_prompt": {
+       "scene_description": "Dodoli n'a pas bouge de sa cachette.",
+       "composition": "medium shot",
+       "lighting": "sun a notch higher, shadows shortening across the wet reef",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick still tucked behind a block of dead coral. Medium shot. shallow pool water over pale coral sand, sharp porous coral edges around the rim; mid-morning light from the east, hard glitter across the disturbed pool; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh3",
+      "shot_type": "Extreme close-up",
+      "description": "Mais ses deux yeux depassent maintenant du bord.",
+      "image_prompt": {
+       "scene_description": "Mais ses deux yeux depassent maintenant du bord.",
+       "composition": "extreme close-up",
+       "lighting": "sun a notch higher, shadows shortening across the wet reef",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of two round eyes now showing above a coral edge. Extreme close-up. shallow pool water over pale coral sand, sharp porous coral edges around the rim; mid-morning light from the east, hard glitter across the disturbed pool; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh4",
+      "shot_type": "Low angle shot",
+      "description": "Sur un rocher voisin, Zaza reste immobile.",
+      "image_prompt": {
+       "scene_description": "Sur un rocher voisin, Zaza reste immobile.",
+       "composition": "low angle shot",
+       "lighting": "sun a notch higher, shadows shortening across the wet reef",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of the bird motionless on a rock against a bright sky. Low angle shot. shallow pool water over pale coral sand, sharp porous coral edges around the rim; mid-morning light from the east, hard glitter across the disturbed pool; layered wing feathers, each barb smooth and translucent at the tip."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh5",
+      "shot_type": "Medium wide shot",
+      "description": "Le requin se debat encore, mais differemment.",
+      "image_prompt": {
+       "scene_description": "Le requin se debat encore, mais differemment.",
+       "composition": "medium wide shot",
+       "lighting": "sun a notch higher, shadows shortening across the wet reef",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of a grey body pushing at rock with slower, heavier movements. The residual pool lies in the coral platform of the lagoon, its floor pale coral sand, dark coral heads standing all around it. Medium wide shot. mid-morning light from the east, hard glitter across the disturbed pool; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh6",
+      "shot_type": "Tracking shot",
+      "description": "Moins de rage, plus de desespoir maladroit.",
+      "image_prompt": {
+       "scene_description": "Moins de rage, plus de desespoir maladroit.",
+       "composition": "tracking shot",
+       "lighting": "sun a notch higher, shadows shortening across the wet reef",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following a big grey flank sliding clumsily along a coral wall. Tracking shot. mid-morning light from the east, hard glitter across the disturbed pool; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh7",
+      "shot_type": "Insert shot",
+      "description": "Son flanc racle une arete de corail vif.",
+      "image_prompt": {
+       "scene_description": "Son flanc racle une arete de corail vif.",
+       "composition": "insert shot",
+       "lighting": "sun a notch higher, shadows shortening across the wet reef",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of grey skin dragging across a sharp living coral ridge. Insert shot. shallow pool water over pale coral sand, sharp porous coral edges around the rim; mid-morning light from the east, hard glitter across the disturbed pool; porous coral rock, rough and finely grained; the grey hide belongs to the young reef shark, its skin matte and its fin edges pale."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh8",
+      "shot_type": "Extreme close-up",
+      "description": "Une fine estafilade rouge s'ouvre dans la peau grise.",
+      "image_prompt": {
+       "scene_description": "Une fine estafilade rouge s'ouvre dans la peau grise.",
+       "composition": "extreme close-up",
+       "lighting": "sun a notch higher, shadows shortening across the wet reef",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a thin red line opening across rough grey skin. The residual pool lies in the coral platform of the lagoon, its floor pale coral sand, dark coral heads standing all around it. Extreme close-up. mid-morning light from the east, hard glitter across the disturbed pool; the grey hide belongs to the young reef shark, its skin matte and its fin edges pale."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh9",
+      "shot_type": "Medium close-up",
+      "description": "Il recule d'un battement de queue trop faible.",
+      "image_prompt": {
+       "scene_description": "Il recule d'un battement de queue trop faible.",
+       "composition": "medium close-up",
+       "lighting": "sun a notch higher, shadows shortening across the wet reef",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a tail sweeping weakly and barely moving the body. Medium close-up. shallow pool water over pale coral sand, sharp porous coral edges around the rim; mid-morning light from the east, hard glitter across the disturbed pool."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh10",
+      "shot_type": "Close-up",
+      "description": "Dodoli cligne des yeux : il s'attendait a des dents.",
+      "image_prompt": {
+       "scene_description": "Dodoli cligne des yeux : il s'attendait a des dents.",
+       "composition": "close-up",
+       "lighting": "sun a notch higher, shadows shortening across the wet reef",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the chick blinking slowly, beak closed, head lifted. Close-up. shallow pool water over pale coral sand, sharp porous coral edges around the rim; mid-morning light from the east, hard glitter across the disturbed pool; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh11",
+      "shot_type": "Extreme close-up",
+      "description": "Le requin s'immobilise, un oeil rond tourne vers le ciel.",
+      "image_prompt": {
+       "scene_description": "Le requin s'immobilise, un oeil rond tourne vers le ciel.",
+       "composition": "extreme close-up",
+       "lighting": "sun a notch higher, shadows shortening across the wet reef",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a round dark shark eye turned upward, quiet and tired. Extreme close-up. shallow pool water over pale coral sand, sharp porous coral edges around the rim; mid-morning light from the east, hard glitter across the disturbed pool; smooth grey hide, matte above and pale below."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh12",
+      "shot_type": "Two shot",
+      "description": "Dodoli ne recule plus, une patte levee oubliee en l'air.",
+      "image_prompt": {
+       "scene_description": "Dodoli ne recule plus, une patte levee oubliee en l'air.",
+       "composition": "two shot",
+       "lighting": "sun a notch higher, shadows shortening across the wet reef",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of a still chick with one orange foot forgotten mid-air beside the pool. Two shot. shallow pool water over pale coral sand, sharp porous coral edges around the rim; mid-morning light from the east, hard glitter across the disturbed pool; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s6",
+    "scene_heading": "EXT. BASSIN RÉSIDUEL - PLUS TARD",
+    "description": "Le requin cesse tout mouvement, à bout de forces, exposé par l'eau qui continue de baisser ; le silence soudain fait sortir Dodoli de sa cachette sans qu'il l'ait décidé.",
+    "characters": [
+     "Dodoli",
+     "Requin"
+    ],
+    "mood": "silence pesant, bascule émotionnelle",
+    "shots": [
+     {
+      "shot_id": "s6_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "L'eau a encore baisse dans le bassin.",
+      "image_prompt": {
+       "scene_description": "L'eau a encore baisse dans le bassin.",
+       "composition": "extreme wide shot",
+       "lighting": "high hard light on exposed grey skin, the shrinking pool bright and still",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a pool visibly smaller than before, rock showing all round. Around the pool the bared coral platform, pale coral sand and dark coral heads drying under the open sky. Extreme wide shot. high mid-morning light from above, the drying coral flaring and the pool shrinking; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh2",
+      "shot_type": "Insert shot",
+      "description": "Un mince filet a peine, mais qui change tout.",
+      "image_prompt": {
+       "scene_description": "Un mince filet a peine, mais qui change tout.",
+       "composition": "insert shot",
+       "lighting": "high hard light on exposed grey skin, the shrinking pool bright and still",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a wet tide line left a finger's width above the water. Insert shot. the pool floor of pale coral sand nearly bare, porous coral rock drying above the waterline; high mid-morning light from above, the drying coral flaring and the pool shrinking."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh3",
+      "shot_type": "Medium wide shot",
+      "description": "Le dos du requin affleure hors de l'eau par endroits.",
+      "image_prompt": {
+       "scene_description": "Le dos du requin affleure hors de l'eau par endroits.",
+       "composition": "medium wide shot",
+       "lighting": "high hard light on exposed grey skin, the shrinking pool bright and still",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of a grey back breaking the surface in two places. Medium wide shot. the pool floor of pale coral sand nearly bare, porous coral rock drying above the waterline; high mid-morning light from above, the drying coral flaring and the pool shrinking."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh4",
+      "shot_type": "Extreme close-up",
+      "description": "La peau grise luisante, exposee a l'air.",
+      "image_prompt": {
+       "scene_description": "La peau grise luisante, exposee a l'air.",
+       "composition": "extreme close-up",
+       "lighting": "high hard light on exposed grey skin, the shrinking pool bright and still",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of wet grey skin drying in direct sunlight. Around the pool the bared coral platform, pale coral sand and dark coral heads drying under the open sky. Extreme close-up. high mid-morning light from above, the drying coral flaring and the pool shrinking; the grey hide belongs to the young reef shark, its skin matte and its fin edges pale."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh5",
+      "shot_type": "Medium shot",
+      "description": "Le requin cesse de se debattre. D'un coup.",
+      "image_prompt": {
+       "scene_description": "Le requin cesse de se debattre. D'un coup.",
+       "composition": "medium shot",
+       "lighting": "high hard light on exposed grey skin, the shrinking pool bright and still",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a big grey body going completely still in shallow water. Medium shot. the pool floor of pale coral sand nearly bare, porous coral rock drying above the waterline; high mid-morning light from above, the drying coral flaring and the pool shrinking; clear water, glossy at the surface and translucent in depth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh6",
+      "shot_type": "High angle shot",
+      "description": "Immobile au centre du bassin retreci.",
+      "image_prompt": {
+       "scene_description": "Immobile au centre du bassin retreci.",
+       "composition": "high angle shot",
+       "lighting": "high hard light on exposed grey skin, the shrinking pool bright and still",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of a motionless shark filling a pool that barely holds it. High angle shot. the pool floor of pale coral sand nearly bare, porous coral rock drying above the waterline; high mid-morning light from above, the drying coral flaring and the pool shrinking; smooth grey hide, matte above and pale below."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh7",
+      "shot_type": "Close-up",
+      "description": "Seuls ses flancs se soulevent, de plus en plus bas.",
+      "image_prompt": {
+       "scene_description": "Seuls ses flancs se soulevent, de plus en plus bas.",
+       "composition": "close-up",
+       "lighting": "high hard light on exposed grey skin, the shrinking pool bright and still",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of grey flanks lifting and sinking with shallow effort. Around the pool the bared coral platform, pale coral sand and dark coral heads drying under the open sky. Close-up. high mid-morning light from above, the drying coral flaring and the pool shrinking; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh8",
+      "shot_type": "Insert shot",
+      "description": "Sa nageoire caudale retombe, inerte, a la surface.",
+      "image_prompt": {
+       "scene_description": "Sa nageoire caudale retombe, inerte, a la surface.",
+       "composition": "insert shot",
+       "lighting": "high hard light on exposed grey skin, the shrinking pool bright and still",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a tail fin lying slack and half out of the water. Insert shot. the pool floor of pale coral sand nearly bare, porous coral rock drying above the waterline; high mid-morning light from above, the drying coral flaring and the pool shrinking; clear water, glossy at the surface and translucent in depth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh9",
+      "shot_type": "Wide shot",
+      "description": "Le silence est pire que tout le fracas d'avant.",
+      "image_prompt": {
+       "scene_description": "Le silence est pire que tout le fracas d'avant.",
+       "composition": "wide shot",
+       "lighting": "high hard light on exposed grey skin, the shrinking pool bright and still",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a still pool with no spray, no movement anywhere. Wide shot. the pool floor of pale coral sand nearly bare, porous coral rock drying above the waterline; high mid-morning light from above, the drying coral flaring and the pool shrinking."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh10",
+      "shot_type": "Low angle shot",
+      "description": "Dodoli sort d'un coup entier de derriere son bloc.",
+      "image_prompt": {
+       "scene_description": "Dodoli sort d'un coup entier de derriere son bloc.",
+       "composition": "low angle shot",
+       "lighting": "high hard light on exposed grey skin, the shrinking pool bright and still",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of the chick stepping right out from behind the coral into the open. Low angle shot. the pool floor of pale coral sand nearly bare, porous coral rock drying above the waterline; high mid-morning light from above, the drying coral flaring and the pool shrinking; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh11",
+      "shot_type": "Medium close-up",
+      "description": "Il ne bouge plus.",
+      "image_prompt": {
+       "scene_description": "Il ne bouge plus.",
+       "composition": "medium close-up",
+       "lighting": "high hard light on exposed grey skin, the shrinking pool bright and still",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick's face slack, beak barely parted. Medium close-up. the pool floor of pale coral sand nearly bare, porous coral rock drying above the waterline; high mid-morning light from above, the drying coral flaring and the pool shrinking; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s7",
+    "scene_heading": "EXT. BORD DU BASSIN RÉSIDUEL - CONTINU",
+    "description": "Dodoli s'avance vers l'eau malgré la peur qui persiste ; Zaza lui confie l'observation aérienne pendant qu'il commence à creuser le banc de sable qui retient le requin prisonnier.",
+    "characters": [
+     "Dodoli",
+     "Zaza",
+     "Requin"
+    ],
+    "mood": "décision tremblante, premier pas",
+    "shots": [
+     {
+      "shot_id": "s7_sh1",
+      "shot_type": "Tracking shot",
+      "description": "Dodoli s'avance vers l'eau, pattes tremblantes.",
+      "image_prompt": {
+       "scene_description": "Dodoli s'avance vers l'eau, pattes tremblantes.",
+       "composition": "tracking shot",
+       "lighting": "midday glare on the sand bar, everything drying pale and colourless",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the chick stepping towards the pool, legs shaking. Tracking shot. the wet rim of pale coral sand at the pool edge, porous coral rock underfoot; high mid-morning light from above, one tight shadow beside each foot; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh2",
+      "shot_type": "Close-up",
+      "description": "Chaque pas hesite, mais avance.",
+      "image_prompt": {
+       "scene_description": "Chaque pas hesite, mais avance.",
+       "composition": "close-up",
+       "lighting": "midday glare on the sand bar, everything drying pale and colourless",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of an orange foot hovering then setting down on wet rock. Close-up. the wet rim of pale coral sand at the pool edge, porous coral rock underfoot; high mid-morning light from above, one tight shadow beside each foot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh3",
+      "shot_type": "Point of view shot",
+      "description": "Le requin immobile, de plus en plus proche.",
+      "image_prompt": {
+       "scene_description": "Le requin immobile, de plus en plus proche.",
+       "composition": "point of view shot",
+       "lighting": "midday glare on the sand bar, everything drying pale and colourless",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. point of view shot of a still grey mass growing larger in the frame. Point of view shot. the wet rim of pale coral sand at the pool edge, porous coral rock underfoot; high mid-morning light from above, one tight shadow beside each foot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh4",
+      "shot_type": "Medium wide shot",
+      "description": "Zaza decolle de son rocher et se pose pres de lui.",
+      "image_prompt": {
+       "scene_description": "Zaza decolle de son rocher et se pose pres de lui.",
+       "composition": "medium wide shot",
+       "lighting": "midday glare on the sand bar, everything drying pale and colourless",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the bird dropping down and landing beside the chick. Medium wide shot. the wet rim of pale coral sand at the pool edge, porous coral rock underfoot; high mid-morning light from above, one tight shadow beside each foot; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh5",
+      "shot_type": "Extreme close-up",
+      "description": "Elle referme une aile brune contre son flanc.",
+      "image_prompt": {
+       "scene_description": "Elle referme une aile brune contre son flanc.",
+       "composition": "extreme close-up",
+       "lighting": "midday glare on the sand bar, everything drying pale and colourless",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a chocolate-brown wing pressed lightly to a rainbow flank. Extreme close-up. the wet rim of pale coral sand at the pool edge, porous coral rock underfoot; high mid-morning light from above, one tight shadow beside each foot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh6",
+      "shot_type": "Two shot",
+      "description": "Je regarde d'en haut. Toi, tu creuses.",
+      "image_prompt": {
+       "scene_description": "Je regarde d'en haut. Toi, tu creuses.",
+       "composition": "two shot",
+       "lighting": "midday glare on the sand bar, everything drying pale and colourless",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of a bird and a chick side by side at the edge of a sand bar. Two shot. the wet rim of pale coral sand at the pool edge, porous coral rock underfoot; high mid-morning light from above, one tight shadow beside each foot; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh7",
+      "shot_type": "Medium close-up",
+      "description": "D'accord, la voix qui tremble.",
+      "image_prompt": {
+       "scene_description": "D'accord, la voix qui tremble.",
+       "composition": "medium close-up",
+       "lighting": "midday glare on the sand bar, everything drying pale and colourless",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick nodding once, eyes still on the water. Medium close-up. the wet rim of pale coral sand at the pool edge, porous coral rock underfoot; high mid-morning light from above, one tight shadow beside each foot; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh8",
+      "shot_type": "High angle shot",
+      "description": "Il pose ses deux pattes orange sur le sable compact.",
+      "image_prompt": {
+       "scene_description": "Il pose ses deux pattes orange sur le sable compact.",
+       "composition": "high angle shot",
+       "lighting": "midday glare on the sand bar, everything drying pale and colourless",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of two sturdy orange-peach feet planted on packed wet sand. High angle shot. the wet rim of pale coral sand at the pool edge, porous coral rock underfoot; high mid-morning light from above, one tight shadow beside each foot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh9",
+      "shot_type": "Insert shot",
+      "description": "Les petites griffes sombres mordent le sable.",
+      "image_prompt": {
+       "scene_description": "Les petites griffes sombres mordent le sable.",
+       "composition": "insert shot",
+       "lighting": "midday glare on the sand bar, everything drying pale and colourless",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of small dark claws biting into a firm sand surface. Insert shot. the wet rim of pale coral sand at the pool edge, porous coral rock underfoot; high mid-morning light from above, one tight shadow beside each foot; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh10",
+      "shot_type": "Medium shot",
+      "description": "Et il commence a creuser.",
+      "image_prompt": {
+       "scene_description": "Et il commence a creuser.",
+       "composition": "medium shot",
+       "lighting": "midday glare on the sand bar, everything drying pale and colourless",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick digging with both feet, sand flying behind him. Medium shot. the wet rim of pale coral sand at the pool edge, porous coral rock underfoot; high mid-morning light from above, one tight shadow beside each foot; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s8",
+    "scene_heading": "EXT. BANC DE SABLE - PREMIÈRE TENTATIVE - CONTINU",
+    "description": "Une première tranchée s'effondre sur elle-même et une vague provoquée par le requin paniqué manque de faire fuir Dodoli, qui se reprend et recommence à creuser ailleurs, guidé par Zaza.",
+    "characters": [
+     "Dodoli",
+     "Zaza",
+     "Requin"
+    ],
+    "mood": "effort, échec, persévérance",
+    "shots": [
+     {
+      "shot_id": "s8_sh1",
+      "shot_type": "Extreme close-up",
+      "description": "Il racle le sable de toutes ses forces.",
+      "image_prompt": {
+       "scene_description": "Il racle le sable de toutes ses forces.",
+       "composition": "extreme close-up",
+       "lighting": "strong overhead light on wet sand, each thrown handful lit in the air",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of claws tearing through wet sand at full speed. Extreme close-up. a bank of wet pale coral sand, rubble and porous coral fragments through it; late-morning light from above, each scoop of sand throwing a small hard shadow."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh2",
+      "shot_type": "Insert shot",
+      "description": "Des poignees entieres rejetees derriere lui.",
+      "image_prompt": {
+       "scene_description": "Des poignees entieres rejetees derriere lui.",
+       "composition": "insert shot",
+       "lighting": "strong overhead light on wet sand, each thrown handful lit in the air",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of thrown sand arcing backwards and landing in a spray. Insert shot. a bank of wet pale coral sand, rubble and porous coral fragments through it; late-morning light from above, each scoop of sand throwing a small hard shadow; fine dry grains, each one catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh3",
+      "shot_type": "Medium wide shot",
+      "description": "Une petite tranchee s'ouvre peu a peu.",
+      "image_prompt": {
+       "scene_description": "Une petite tranchee s'ouvre peu a peu.",
+       "composition": "medium wide shot",
+       "lighting": "strong overhead light on wet sand, each thrown handful lit in the air",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of a shallow trench forming across a sand bar. Medium wide shot. a bank of wet pale coral sand, rubble and porous coral fragments through it; late-morning light from above, each scoop of sand throwing a small hard shadow; fine dry grains, each one catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh4",
+      "shot_type": "High angle shot",
+      "description": "Elle s'effondre aussitot sur elle-meme.",
+      "image_prompt": {
+       "scene_description": "Elle s'effondre aussitot sur elle-meme.",
+       "composition": "high angle shot",
+       "lighting": "strong overhead light on wet sand, each thrown handful lit in the air",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of trench walls slumping inward and filling the cut. High angle shot. a bank of wet pale coral sand, rubble and porous coral fragments through it; late-morning light from above, each scoop of sand throwing a small hard shadow."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh5",
+      "shot_type": "Close-up",
+      "description": "Le sable trop meuble glisse sans cesse a sa place.",
+      "image_prompt": {
+       "scene_description": "Le sable trop meuble glisse sans cesse a sa place.",
+       "composition": "close-up",
+       "lighting": "strong overhead light on wet sand, each thrown handful lit in the air",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of loose wet sand sliding steadily back down a slope. Close-up. a bank of wet pale coral sand, rubble and porous coral fragments through it; late-morning light from above, each scoop of sand throwing a small hard shadow."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh6",
+      "shot_type": "Medium shot",
+      "description": "Le requin sent l'eau bouger et tressaille.",
+      "image_prompt": {
+       "scene_description": "Le requin sent l'eau bouger et tressaille.",
+       "composition": "medium shot",
+       "lighting": "strong overhead light on wet sand, each thrown handful lit in the air",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a grey body jerking as the water shifts around it. Medium shot. a bank of wet pale coral sand, rubble and porous coral fragments through it; late-morning light from above, each scoop of sand throwing a small hard shadow; clear water, glossy at the surface and translucent in depth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh7",
+      "shot_type": "Wide shot",
+      "description": "Un grand coup de queue desordonne.",
+      "image_prompt": {
+       "scene_description": "Un grand coup de queue desordonne.",
+       "composition": "wide shot",
+       "lighting": "strong overhead light on wet sand, each thrown handful lit in the air",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a heavy tail slamming sideways through shallow water. Wide shot. a bank of wet pale coral sand, rubble and porous coral fragments through it; late-morning light from above, each scoop of sand throwing a small hard shadow; clear water, glossy at the surface and translucent in depth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh8",
+      "shot_type": "Extreme wide shot",
+      "description": "Une vague brutale deferle droit sur Dodoli.",
+      "image_prompt": {
+       "scene_description": "Une vague brutale deferle droit sur Dodoli.",
+       "composition": "extreme wide shot",
+       "lighting": "strong overhead light on wet sand, each thrown handful lit in the air",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a wall of displaced water rolling towards a small figure. Extreme wide shot. a bank of wet pale coral sand, rubble and porous coral fragments through it; late-morning light from above, each scoop of sand throwing a small hard shadow; clear water, glossy at the surface and translucent in depth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh9",
+      "shot_type": "Tracking shot",
+      "description": "Il recule d'instinct, a moitie submerge.",
+      "image_prompt": {
+       "scene_description": "Il recule d'instinct, a moitie submerge.",
+       "composition": "tracking shot",
+       "lighting": "strong overhead light on wet sand, each thrown handful lit in the air",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the chick knocked back and half buried in white water. Tracking shot. a bank of wet pale coral sand, rubble and porous coral fragments through it; late-morning light from above, each scoop of sand throwing a small hard shadow; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh10",
+      "shot_type": "Medium close-up",
+      "description": "Il s'arrete net, une patte encore tournee vers la fuite.",
+      "image_prompt": {
+       "scene_description": "Il s'arrete net, une patte encore tournee vers la fuite.",
+       "composition": "medium close-up",
+       "lighting": "strong overhead light on wet sand, each thrown handful lit in the air",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick stopped dead with one foot pointing back the way he came. Medium close-up. a bank of wet pale coral sand, rubble and porous coral fragments through it; late-morning light from above, each scoop of sand throwing a small hard shadow; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh11",
+      "shot_type": "Full shot",
+      "description": "Il revient, s'essuie les yeux d'un battement d'aile.",
+      "image_prompt": {
+       "scene_description": "Il revient, s'essuie les yeux d'un battement d'aile.",
+       "composition": "full shot",
+       "lighting": "strong overhead light on wet sand, each thrown handful lit in the air",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the chick wiping his face with one rounded wing and turning round. Full shot. a bank of wet pale coral sand, rubble and porous coral fragments through it; late-morning light from above, each scoop of sand throwing a small hard shadow; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh12",
+      "shot_type": "Low angle shot",
+      "description": "Le sable cede plus bas, a gauche !",
+      "image_prompt": {
+       "scene_description": "Le sable cede plus bas, a gauche !",
+       "composition": "low angle shot",
+       "lighting": "strong overhead light on wet sand, each thrown handful lit in the air",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of the bird hovering overhead, one brown wing angled downward. Low angle shot. a bank of wet pale coral sand, rubble and porous coral fragments through it; late-morning light from above, each scoop of sand throwing a small hard shadow; layered wing feathers, each barb smooth and translucent at the tip."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s9",
+    "scene_heading": "EXT. BANC DE SABLE - SECONDE TENTATIVE - CONTINU",
+    "description": "Un vrai chenal s'ouvre enfin dans le sable, mais le requin, trop épuisé, ne bouge pas seul : Dodoli doit s'avancer jusqu'à le toucher et pousser de tout son poids pour l'aider à franchir l'ouverture.",
+    "characters": [
+     "Dodoli",
+     "Zaza",
+     "Requin"
+    ],
+    "mood": "climax physique, contact direct",
+    "shots": [
+     {
+      "shot_id": "s9_sh1",
+      "shot_type": "Medium wide shot",
+      "description": "Dodoli se deplace et attaque le sable plus bas.",
+      "image_prompt": {
+       "scene_description": "Dodoli se deplace et attaque le sable plus bas.",
+       "composition": "medium wide shot",
+       "lighting": "the same overhead light with water flashing along the new channel",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the chick moving down the bar and digging at a new spot. Medium wide shot. a channel cut through the wet coral sand bank, porous coral rock on both sides; late-morning light from above, the wet channel bright and its walls in shadow; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh2",
+      "shot_type": "Extreme close-up",
+      "description": "Exactement ou Zaza l'indique.",
+      "image_prompt": {
+       "scene_description": "Exactement ou Zaza l'indique.",
+       "composition": "extreme close-up",
+       "lighting": "the same overhead light with water flashing along the new channel",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of claws working a darker, wetter patch of sand. Extreme close-up. a channel cut through the wet coral sand bank, porous coral rock on both sides; late-morning light from above, the wet channel bright and its walls in shadow."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh3",
+      "shot_type": "Insert shot",
+      "description": "Cette fois, la tranchee tient.",
+      "image_prompt": {
+       "scene_description": "Cette fois, la tranchee tient.",
+       "composition": "insert shot",
+       "lighting": "the same overhead light with water flashing along the new channel",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a narrow cut holding its shape instead of collapsing. The sand bar is pale coral sand between dark coral heads, the white surf line of the barrier reef and the open sea beyond it. Insert shot. late-morning light from above, the wet channel bright and its walls in shadow; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh4",
+      "shot_type": "Close-up",
+      "description": "Un mince filet d'eau s'y engouffre.",
+      "image_prompt": {
+       "scene_description": "Un mince filet d'eau s'y engouffre.",
+       "composition": "close-up",
+       "lighting": "the same overhead light with water flashing along the new channel",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a thin line of water finding its way into a fresh cut. Close-up. a channel cut through the wet coral sand bank, porous coral rock on both sides; late-morning light from above, the wet channel bright and its walls in shadow; clear water, glossy at the surface and translucent in depth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh5",
+      "shot_type": "Tracking shot",
+      "description": "Il l'elargit de lui-meme, seconde apres seconde.",
+      "image_prompt": {
+       "scene_description": "Il l'elargit de lui-meme, seconde apres seconde.",
+       "composition": "tracking shot",
+       "lighting": "the same overhead light with water flashing along the new channel",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following running water widening its own groove in sand. Tracking shot. a channel cut through the wet coral sand bank, porous coral rock on both sides; late-morning light from above, the wet channel bright and its walls in shadow; fine dry grains, each one catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh6",
+      "shot_type": "High angle shot",
+      "description": "Un chenal qui grandit a vue d'oeil.",
+      "image_prompt": {
+       "scene_description": "Un chenal qui grandit a vue d'oeil.",
+       "composition": "high angle shot",
+       "lighting": "the same overhead light with water flashing along the new channel",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of a channel visibly broadening across a sand bar. High angle shot. a channel cut through the wet coral sand bank, porous coral rock on both sides; late-morning light from above, the wet channel bright and its walls in shadow; fine dry grains, each one catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh7",
+      "shot_type": "Wide shot",
+      "description": "L'eau se rue vers le bassin.",
+      "image_prompt": {
+       "scene_description": "L'eau se rue vers le bassin.",
+       "composition": "wide shot",
+       "lighting": "the same overhead light with water flashing along the new channel",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of seawater pouring inland through a new opening. The sand bar is pale coral sand between dark coral heads, the white surf line of the barrier reef and the open sea beyond it. Wide shot. late-morning light from above, the wet channel bright and its walls in shadow; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh8",
+      "shot_type": "Medium shot",
+      "description": "Le niveau remonte d'un coup autour du requin.",
+      "image_prompt": {
+       "scene_description": "Le niveau remonte d'un coup autour du requin.",
+       "composition": "medium shot",
+       "lighting": "the same overhead light with water flashing along the new channel",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of water rising fast around a stranded grey body. Medium shot. a channel cut through the wet coral sand bank, porous coral rock on both sides; late-morning light from above, the wet channel bright and its walls in shadow; clear water, glossy at the surface and translucent in depth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh9",
+      "shot_type": "Medium close-up",
+      "description": "Mais il ne bouge pas, trop epuise.",
+      "image_prompt": {
+       "scene_description": "Mais il ne bouge pas, trop epuise.",
+       "composition": "medium close-up",
+       "lighting": "the same overhead light with water flashing along the new channel",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a shark's head resting on sand as water climbs past it. Medium close-up. a channel cut through the wet coral sand bank, porous coral rock on both sides; late-morning light from above, the wet channel bright and its walls in shadow; smooth grey hide, matte above and pale below."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh10",
+      "shot_type": "Aerial shot",
+      "description": "Zaza plane immobile, n'osant descendre plus bas.",
+      "image_prompt": {
+       "scene_description": "Zaza plane immobile, n'osant descendre plus bas.",
+       "composition": "aerial shot",
+       "lighting": "the same overhead light with water flashing along the new channel",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot of a bird holding position above a flooding channel. Aerial shot. a channel cut through the wet coral sand bank, porous coral rock on both sides; late-morning light from above, the wet channel bright and its walls in shadow; layered wing feathers, each barb smooth and translucent at the tip."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh11",
+      "shot_type": "Extreme wide shot",
+      "description": "Dodoli hesite a un pas du flanc gris immense.",
+      "image_prompt": {
+       "scene_description": "Dodoli hesite a un pas du flanc gris immense.",
+       "composition": "extreme wide shot",
+       "lighting": "the same overhead light with water flashing along the new channel",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a tiny chick beside an enormous grey flank. Extreme wide shot. a channel cut through the wet coral sand bank, porous coral rock on both sides; late-morning light from above, the wet channel bright and its walls in shadow; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh12",
+      "shot_type": "Extreme close-up",
+      "description": "Ses deux pattes se posent contre la peau reche et froide.",
+      "image_prompt": {
+       "scene_description": "Ses deux pattes se posent contre la peau reche et froide.",
+       "composition": "extreme close-up",
+       "lighting": "the same overhead light with water flashing along the new channel",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of orange-peach feet braced against rough grey skin. The sand bar is pale coral sand between dark coral heads, the white surf line of the barrier reef and the open sea beyond it. Extreme close-up. late-morning light from above, the wet channel bright and its walls in shadow; the grey hide belongs to the young reef shark, its skin matte and its fin edges pale."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh13",
+      "shot_type": "Low angle shot",
+      "description": "Il pousse de tout son poids vers le chenal ouvert.",
+      "image_prompt": {
+       "scene_description": "Il pousse de tout son poids vers le chenal ouvert.",
+       "composition": "low angle shot",
+       "lighting": "the same overhead light with water flashing along the new channel",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of the chick leaning his whole body into a grey wall of flank. Low angle shot. a channel cut through the wet coral sand bank, porous coral rock on both sides; late-morning light from above, the wet channel bright and its walls in shadow; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh14",
+      "shot_type": "Two shot",
+      "description": "Allez. Allez !",
+      "image_prompt": {
+       "scene_description": "Allez. Allez !",
+       "composition": "two shot",
+       "lighting": "the same overhead light with water flashing along the new channel",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of a straining chick against a shark's side, water surging past both. Two shot. a channel cut through the wet coral sand bank, porous coral rock on both sides; late-morning light from above, the wet channel bright and its walls in shadow; smooth grey hide, matte above and pale below."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s10",
+    "scene_heading": "EXT. CHENAL OUVERT - INSTANT D'APRÈS",
+    "description": "Libéré, le requin glisse vers l'eau profonde puis s'arrête, se retourne et fixe Dodoli un long moment avant de s'éloigner, cette fois sans fuir précipitamment.",
+    "characters": [
+     "Dodoli",
+     "Zaza",
+     "Requin"
+    ],
+    "mood": "soulagement muet, reconnaissance",
+    "shots": [
+     {
+      "shot_id": "s10_sh1",
+      "shot_type": "Tracking shot",
+      "description": "Le requin glisse enfin, porte par le courant.",
+      "image_prompt": {
+       "scene_description": "Le requin glisse enfin, porte par le courant.",
+       "composition": "tracking shot",
+       "lighting": "light going faintly warm, the deep water beyond the channel a rich blue",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following a grey body sliding forward on rushing water. Tracking shot. the open channel over pale coral sand, deeper blue water beyond its mouth; late-morning light from above, glitter running the length of the channel; clear water, glossy at the surface and translucent in depth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh2",
+      "shot_type": "Wide shot",
+      "description": "Il franchit le chenal dans une gerbe d'eau et d'ecume.",
+      "image_prompt": {
+       "scene_description": "Il franchit le chenal dans une gerbe d'eau et d'ecume.",
+       "composition": "wide shot",
+       "lighting": "light going faintly warm, the deep water beyond the channel a rich blue",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a shark forcing through a sand channel in a burst of spray. Wide shot. the open channel over pale coral sand, deeper blue water beyond its mouth; late-morning light from above, glitter running the length of the channel; smooth grey hide, matte above and pale below."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh3",
+      "shot_type": "Insert shot",
+      "description": "L'ecume retombe sur le sable.",
+      "image_prompt": {
+       "scene_description": "L'ecume retombe sur le sable.",
+       "composition": "insert shot",
+       "lighting": "light going faintly warm, the deep water beyond the channel a rich blue",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of foam settling and soaking into disturbed sand. Insert shot. the open channel over pale coral sand, deeper blue water beyond its mouth; late-morning light from above, glitter running the length of the channel; fine dry grains, each one catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh4",
+      "shot_type": "Medium wide shot",
+      "description": "Puis il ralentit, a peine sorti.",
+      "image_prompt": {
+       "scene_description": "Puis il ralentit, a peine sorti.",
+       "composition": "medium wide shot",
+       "lighting": "light going faintly warm, the deep water beyond the channel a rich blue",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of a shark slowing just beyond the channel mouth. Medium wide shot. the open channel over pale coral sand, deeper blue water beyond its mouth; late-morning light from above, glitter running the length of the channel; smooth grey hide, matte above and pale below."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh5",
+      "shot_type": "Medium shot",
+      "description": "Il se retourne.",
+      "image_prompt": {
+       "scene_description": "Il se retourne.",
+       "composition": "medium shot",
+       "lighting": "light going faintly warm, the deep water beyond the channel a rich blue",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a grey body turning slowly in deeper blue water. Medium shot. the open channel over pale coral sand, deeper blue water beyond its mouth; late-morning light from above, glitter running the length of the channel; clear water, glossy at the surface and translucent in depth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh6",
+      "shot_type": "Extreme close-up",
+      "description": "Son oeil rond fixe sur Dodoli.",
+      "image_prompt": {
+       "scene_description": "Son oeil rond fixe sur Dodoli.",
+       "composition": "extreme close-up",
+       "lighting": "light going faintly warm, the deep water beyond the channel a rich blue",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a round shark eye steady and open, water sliding over it. Extreme close-up. the open channel over pale coral sand, deeper blue water beyond its mouth; late-morning light from above, glitter running the length of the channel; smooth grey hide, matte above and pale below."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh7",
+      "shot_type": "Medium close-up",
+      "description": "Dodoli, trempe et essouffle au bord du chenal.",
+      "image_prompt": {
+       "scene_description": "Dodoli, trempe et essouffle au bord du chenal.",
+       "composition": "medium close-up",
+       "lighting": "light going faintly warm, the deep water beyond the channel a rich blue",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the soaked chick breathing hard at the water's edge. Medium close-up. the open channel over pale coral sand, deeper blue water beyond its mouth; late-morning light from above, glitter running the length of the channel; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh8",
+      "shot_type": "Full shot",
+      "description": "Zaza se pose sur le banc de sable, a distance respectueuse.",
+      "image_prompt": {
+       "scene_description": "Zaza se pose sur le banc de sable, a distance respectueuse.",
+       "composition": "full shot",
+       "lighting": "light going faintly warm, the deep water beyond the channel a rich blue",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the bird landing well back on the sand bar, wings folding. Full shot. the open channel over pale coral sand, deeper blue water beyond its mouth; late-morning light from above, glitter running the length of the channel; layered wing feathers, each barb smooth and translucent at the tip."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh9",
+      "shot_type": "High angle shot",
+      "description": "Aucun des trois ne bouge.",
+      "image_prompt": {
+       "scene_description": "Aucun des trois ne bouge.",
+       "composition": "high angle shot",
+       "lighting": "light going faintly warm, the deep water beyond the channel a rich blue",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of three still shapes around a channel of moving water. High angle shot. the open channel over pale coral sand, deeper blue water beyond its mouth; late-morning light from above, glitter running the length of the channel; clear water, glossy at the surface and translucent in depth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh10",
+      "shot_type": "Close-up",
+      "description": "Le requin incline legerement une nageoire pectorale.",
+      "image_prompt": {
+       "scene_description": "Le requin incline legerement une nageoire pectorale.",
+       "composition": "close-up",
+       "lighting": "light going faintly warm, the deep water beyond the channel a rich blue",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a pectoral fin tipping a fraction and holding there. Close-up. the open channel over pale coral sand, deeper blue water beyond its mouth; late-morning light from above, glitter running the length of the channel; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh11",
+      "shot_type": "Extreme wide shot",
+      "description": "Il vire et disparait dans le bleu profond, sans hate.",
+      "image_prompt": {
+       "scene_description": "Il vire et disparait dans le bleu profond, sans hate.",
+       "composition": "extreme wide shot",
+       "lighting": "light going faintly warm, the deep water beyond the channel a rich blue",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a grey shape turning away into deep open blue. Past the channel the lagoon deepens beyond the coral heads towards the white surf line of the barrier reef. Extreme wide shot. late-morning light from above, glitter running the length of the channel; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s11",
+    "scene_heading": "EXT. RÉCIF - PLATIER RÉCIFAL - MARÉE MONTANTE - APRÈS-MIDI",
+    "description": "La marée remonte sur le platier ; Dodoli et Zaza, trempés et épuisés, échangent quelques mots simples sur la peur qu'ils viennent de traverser ensemble.",
+    "characters": [
+     "Dodoli",
+     "Zaza"
+    ],
+    "mood": "apaisement, bilan tendre",
+    "shots": [
+     {
+      "shot_id": "s11_sh1",
+      "shot_type": "Aerial shot",
+      "description": "L'eau regagne peu a peu le platier.",
+      "image_prompt": {
+       "scene_description": "L'eau regagne peu a peu le platier.",
+       "composition": "aerial shot",
+       "lighting": "afternoon light on the returning tide, pools merging into open water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot of a returning tide spreading back over a coral shelf. Aerial shot. warm afternoon light from the right, shadows drawn far across the flooded flat; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh2",
+      "shot_type": "Wide shot",
+      "description": "Elle efface une a une les flaques du matin.",
+      "image_prompt": {
+       "scene_description": "Elle efface une a une les flaques du matin.",
+       "composition": "wide shot",
+       "lighting": "afternoon light on the returning tide, pools merging into open water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of separate pools disappearing under a rising sheet of water. Wide shot. porous coral rock going under the rising water, pale sand filling every hollow; warm afternoon light from the right, shadows drawn far across the flooded flat; clear water, glossy at the surface and translucent in depth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh3",
+      "shot_type": "Insert shot",
+      "description": "Deux flaques se rejoignent et n'en font plus qu'une.",
+      "image_prompt": {
+       "scene_description": "Deux flaques se rejoignent et n'en font plus qu'une.",
+       "composition": "insert shot",
+       "lighting": "afternoon light on the returning tide, pools merging into open water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of two pools merging as the rim between them floods. Insert shot. porous coral rock going under the rising water, pale sand filling every hollow; warm afternoon light from the right, shadows drawn far across the flooded flat."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh4",
+      "shot_type": "Medium wide shot",
+      "description": "Dodoli s'assoit a meme le sable mouille.",
+      "image_prompt": {
+       "scene_description": "Dodoli s'assoit a meme le sable mouille.",
+       "composition": "medium wide shot",
+       "lighting": "afternoon light on the returning tide, pools merging into open water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the chick sitting down flat on soaked sand. Medium wide shot. porous coral rock going under the rising water, pale sand filling every hollow; warm afternoon light from the right, shadows drawn far across the flooded flat; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh5",
+      "shot_type": "Close-up",
+      "description": "Trempe jusqu'au duvet, les pattes couvertes de sable.",
+      "image_prompt": {
+       "scene_description": "Trempe jusqu'au duvet, les pattes couvertes de sable.",
+       "composition": "close-up",
+       "lighting": "afternoon light on the returning tide, pools merging into open water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of sodden rainbow down and sand-caked orange feet. Close-up. porous coral rock going under the rising water, pale sand filling every hollow; warm afternoon light from the right, shadows drawn far across the flooded flat; fine dry grains, each one catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh6",
+      "shot_type": "Medium shot",
+      "description": "Zaza se pose a cote de lui et secoue ses plumes.",
+      "image_prompt": {
+       "scene_description": "Zaza se pose a cote de lui et secoue ses plumes.",
+       "composition": "medium shot",
+       "lighting": "afternoon light on the returning tide, pools merging into open water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the bird landing beside him and shaking hard. Medium shot. porous coral rock going under the rising water, pale sand filling every hollow; warm afternoon light from the right, shadows drawn far across the flooded flat; layered wing feathers, each barb smooth and translucent at the tip."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh7",
+      "shot_type": "Extreme close-up",
+      "description": "Des gouttes partent en eventail de ses ailes brunes.",
+      "image_prompt": {
+       "scene_description": "Des gouttes partent en eventail de ses ailes brunes.",
+       "composition": "extreme close-up",
+       "lighting": "afternoon light on the returning tide, pools merging into open water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of water flung outward in a fan from chocolate-brown wings. Extreme close-up. porous coral rock going under the rising water, pale sand filling every hollow; warm afternoon light from the right, shadows drawn far across the flooded flat; clear water, glossy at the surface and translucent in depth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh8",
+      "shot_type": "Medium close-up",
+      "description": "J'avais tellement peur.",
+      "image_prompt": {
+       "scene_description": "J'avais tellement peur.",
+       "composition": "medium close-up",
+       "lighting": "afternoon light on the returning tide, pools merging into open water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick looking out to sea, beak barely moving. Medium close-up. porous coral rock going under the rising water, pale sand filling every hollow; warm afternoon light from the right, shadows drawn far across the flooded flat; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh9",
+      "shot_type": "Two shot",
+      "description": "Je sais. Tu es venu quand meme.",
+      "image_prompt": {
+       "scene_description": "Je sais. Tu es venu quand meme.",
+       "composition": "two shot",
+       "lighting": "afternoon light on the returning tide, pools merging into open water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of a bird and a chick sitting shoulder to wing on wet sand. Two shot. porous coral rock going under the rising water, pale sand filling every hollow; warm afternoon light from the right, shadows drawn far across the flooded flat."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh10",
+      "shot_type": "Point of view shot",
+      "description": "Le large, calme, sans aileron.",
+      "image_prompt": {
+       "scene_description": "Le large, calme, sans aileron.",
+       "composition": "point of view shot",
+       "lighting": "afternoon light on the returning tide, pools merging into open water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. point of view shot of an empty blue horizon with nothing breaking it. Point of view shot. porous coral rock going under the rising water, pale sand filling every hollow; warm afternoon light from the right, shadows drawn far across the flooded flat."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh11",
+      "shot_type": "Close-up",
+      "description": "Il avait plus peur que moi.",
+      "image_prompt": {
+       "scene_description": "Il avait plus peur que moi.",
+       "composition": "close-up",
+       "lighting": "afternoon light on the returning tide, pools merging into open water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a small tired smile on a rainbow-crested face. Close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh12",
+      "shot_type": "High angle shot",
+      "description": "Epaule contre aile, sur le sable qui disparait.",
+      "image_prompt": {
+       "scene_description": "Epaule contre aile, sur le sable qui disparait.",
+       "composition": "high angle shot",
+       "lighting": "afternoon light on the returning tide, pools merging into open water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of two small shapes on a sand patch shrinking under the tide. The rising tide floods the coral platform, pale coral sand and dark coral heads, filaos and vacoas on the shore behind. High angle shot. warm afternoon light from the right, shadows drawn far across the flooded flat; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh13",
+      "shot_type": "Low angle shot",
+      "description": "La mer remonte lentement autour d'eux.",
+      "image_prompt": {
+       "scene_description": "La mer remonte lentement autour d'eux.",
+       "composition": "low angle shot",
+       "lighting": "afternoon light on the returning tide, pools merging into open water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot from water level of the tide creeping up around two friends. Low angle shot. porous coral rock going under the rising water, pale sand filling every hollow; warm afternoon light from the right, shadows drawn far across the flooded flat; clear water, glossy at the surface and translucent in depth."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s12",
+    "scene_heading": "EXT. RÉCIF - BORD DU LAGON - FIN D'APRÈS-MIDI",
+    "description": "Au loin, l'aileron du requin longe désormais le récif sans hâte ; Dodoli l'observe sans reculer et lève une patte en un salut hésitant avant que la silhouette ne disparaisse dans le bleu.",
+    "characters": [
+     "Dodoli",
+     "Requin"
+    ],
+    "mood": "clôture contemplative, peur dépassée",
+    "shots": [
+     {
+      "shot_id": "s12_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "L'eau est redevenue profonde au bord du recif.",
+      "image_prompt": {
+       "scene_description": "L'eau est redevenue profonde au bord du recif.",
+       "composition": "extreme wide shot",
+       "lighting": "low late afternoon sun laying long gold across a deep swell",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of deep blue water restored along the reef edge. Extreme wide shot. the reef edge of porous coral rock, the lagoon over pale sand behind it; golden late-afternoon light raking low from the west, stretched shadows over the reef; clear water, glossy at the surface and translucent in depth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh2",
+      "shot_type": "Medium wide shot",
+      "description": "Un aileron noir glisse tranquillement le long du recif.",
+      "image_prompt": {
+       "scene_description": "Un aileron noir glisse tranquillement le long du recif.",
+       "composition": "medium wide shot",
+       "lighting": "low late afternoon sun laying long gold across a deep swell",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of a black fin travelling steadily beside a coral wall. Medium wide shot. golden late-afternoon light raking low from the west, stretched shadows over the reef; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh3",
+      "shot_type": "Tracking shot",
+      "description": "Sans hate, sans detour.",
+      "image_prompt": {
+       "scene_description": "Sans hate, sans detour.",
+       "composition": "tracking shot",
+       "lighting": "low late afternoon sun laying long gold across a deep swell",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following a fin holding a straight unhurried line. Tracking shot. the reef edge of porous coral rock, the lagoon over pale sand behind it; golden late-afternoon light raking low from the west, stretched shadows over the reef."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh4",
+      "shot_type": "Insert shot",
+      "description": "Le sillage a peine marque derriere lui.",
+      "image_prompt": {
+       "scene_description": "Le sillage a peine marque derriere lui.",
+       "composition": "insert shot",
+       "lighting": "low late afternoon sun laying long gold across a deep swell",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a faint V of ripples trailing a moving fin. Insert shot. the reef edge of porous coral rock, the lagoon over pale sand behind it; golden late-afternoon light raking low from the west, stretched shadows over the reef."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh5",
+      "shot_type": "Medium shot",
+      "description": "Dodoli le regarde passer, debout cette fois.",
+      "image_prompt": {
+       "scene_description": "Dodoli le regarde passer, debout cette fois.",
+       "composition": "medium shot",
+       "lighting": "low late afternoon sun laying long gold across a deep swell",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick standing upright at the water's edge, wings loose. Medium shot. the reef edge of porous coral rock, the lagoon over pale sand behind it; golden late-afternoon light raking low from the west, stretched shadows over the reef; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh6",
+      "shot_type": "Medium close-up",
+      "description": "Sans reculer d'un centimetre.",
+      "image_prompt": {
+       "scene_description": "Sans reculer d'un centimetre.",
+       "composition": "medium close-up",
+       "lighting": "low late afternoon sun laying long gold across a deep swell",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of two orange feet planted still on wet rock. Medium close-up. the reef edge of porous coral rock, the lagoon over pale sand behind it; golden late-afternoon light raking low from the west, stretched shadows over the reef."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh7",
+      "shot_type": "Close-up",
+      "description": "Il leve une patte, un instant, comme un salut.",
+      "image_prompt": {
+       "scene_description": "Il leve une patte, un instant, comme un salut.",
+       "composition": "close-up",
+       "lighting": "low late afternoon sun laying long gold across a deep swell",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a small clawed foot raised and held in the air. Close-up. the reef edge of porous coral rock, the lagoon over pale sand behind it; golden late-afternoon light raking low from the west, stretched shadows over the reef."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh8",
+      "shot_type": "Wide shot",
+      "description": "L'aileron s'eloigne et se fond dans le bleu.",
+      "image_prompt": {
+       "scene_description": "L'aileron s'eloigne et se fond dans le bleu.",
+       "composition": "wide shot",
+       "lighting": "low late afternoon sun laying long gold across a deep swell",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a black fin shrinking into open blue water. Wide shot. the reef edge of porous coral rock, the lagoon over pale sand behind it; golden late-afternoon light raking low from the west, stretched shadows over the reef; clear water, glossy at the surface and translucent in depth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh9",
+      "shot_type": "Extreme wide shot",
+      "description": "Le large, vide et dore.",
+      "image_prompt": {
+       "scene_description": "Le large, vide et dore.",
+       "composition": "extreme wide shot",
+       "lighting": "low late afternoon sun laying long gold across a deep swell",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of empty gold-lit sea under a low afternoon sun. In front of them the reef edge: the white surf line of the barrier reef, dark coral heads, filaos leaning along the shore behind. Extreme wide shot. porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "FIN D'APRÈS-MIDI"
+   }
+  ],
+  "revision_requested": false,
+  "revision_target": null
+ }
+}

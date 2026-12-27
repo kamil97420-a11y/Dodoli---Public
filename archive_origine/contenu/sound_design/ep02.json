@@ -1,0 +1,211 @@
+{
+ "episode_num": 2,
+ "episode_id": "ep_cf3c8d09666d",
+ "titre": "La traversée du Volcan",
+ "plans": 0,
+ "sha256": "eb4e93002e325d4a2f862c9c48ab1b18fd3f8be7c0e7d5b33533db43c498ed68",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "kayamb"
+     ],
+     "tone": "curieux et léger, avec une pointe d'étrangeté",
+     "timing_note": "montée douce sur le plan large, coupure comique nette sur l'éternuement"
+    },
+    "sfx": [
+     "vent sec sur la cendre",
+     "crissement de pas sur le sable volcanique",
+     "éternuement sonore de Dodoli avec écho roulant sur la plaine"
+    ],
+    "ambiance": "silence minéral quasi total, ponctué du vent",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "rouler",
+      "bobre"
+     ],
+     "tone": "tension sourde et contenue",
+     "timing_note": "le rouler entre en sourdine sur le premier souffle de vapeur, comme un battement de cœur lointain"
+    },
+    "sfx": [
+     "souffle de vapeur discret sortant d'une fissure",
+     "cliquetis de gravillons sous les pas",
+     "gargouillis sourd suivi d'un couinement étouffé"
+    ],
+    "ambiance": "silence lourd de chaleur, aucun chant d'oiseau (altitude/aridité)",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "kayamb léger"
+     ],
+     "tone": "comique tendre malgré la tension de fond",
+     "timing_note": "la musique s'allège au premier couinement de Gros-Louis, contraste volontaire avec le décor menaçant"
+    },
+    "sfx": [
+     "couinement plaintif de Gros-Louis",
+     "sifflement de vapeur entre les blocs de basalte",
+     "crissement de la fourrure spinée contre la roche"
+    ],
+    "ambiance": "chaleur palpable, sifflement de vapeur continu en fond",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "rouler",
+      "cordes occidentales"
+     ],
+     "tone": "effort physique, urgence naissante",
+     "timing_note": "accélération progressive du rouler à mesure que le jet de vapeur s'intensifie"
+    },
+    "sfx": [
+     "grognements d'effort de Dodoli et Ti-Jacques",
+     "sifflement de vapeur qui s'élargit",
+     "raclement de griffes sur la roche"
+    ],
+    "ambiance": "chaleur de plus en plus étouffante, vapeur continue",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler discret"
+     ],
+     "tone": "entrain d'équipe, tension en fond",
+     "timing_note": "rythme de kayamb calé sur le geste de creusement, montage musical"
+    },
+    "sfx": [
+     "grattement répété dans la cendre",
+     "chute de cendre en gerbes",
+     "voix placide de Gros-Louis qui encourage"
+    ],
+    "ambiance": "sifflement de vapeur qui grossit en arrière-plan",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "rouler grave",
+      "cordes occidentales dissonantes"
+     ],
+     "tone": "danger, montée d'urgence brutale",
+     "timing_note": "coup de rouler unique et sec au moment exact où la fissure craque"
+    },
+    "sfx": [
+     "craquement sourd de la roche",
+     "grondement souterrain profond",
+     "pluie de gravillons dévalant la pente"
+    ],
+    "ambiance": "tremblement continu, air qui vibre",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "kayamb"
+     ],
+     "tone": "relâchement soudain, soulagement",
+     "timing_note": "résolution musicale nette sur le POP de la libération de Gros-Louis"
+    },
+    "sfx": [
+     "bruit mou de la libération soudaine",
+     "roulement de la boule de piquants sur la roche",
+     "soupir de soulagement collectif"
+    ],
+    "ambiance": "grondement lointain qui continue de gronder",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "rouler",
+      "cordes occidentales",
+      "bobre grave"
+     ],
+     "tone": "climax héroïque, calme au centre de la tempête",
+     "timing_note": "la musique se retire presque entièrement sur la réplique « Sous moi. », ne laissant que le rouler en pulsation lente"
+    },
+    "sfx": [
+     "grondement profond et prolongé du panache",
+     "crépitement des cendres sur les piquants de Gros-Louis",
+     "souffle de vent chaud"
+    ],
+    "ambiance": "pluie de cendres continue, étouffée sous l'abri",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "cordes occidentales chaleureuses"
+     ],
+     "tone": "gratitude, apaisement",
+     "timing_note": "montée douce et chaleureuse sur l'acceptation de Gros-Louis de rejoindre le groupe"
+    },
+    "sfx": [
+     "secouement de fourrure poussiéreuse",
+     "époussetage délicat de la goyave",
+     "vent qui faiblit"
+    ],
+    "ambiance": "calme retrouvé, quelques gouttes de cendre qui finissent de tomber",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "cordes occidentales",
+      "bobre"
+     ],
+     "tone": "complicité, ouverture vers l'aventure suivante",
+     "timing_note": "thème principal de la série qui revient en version chaleureuse et pleine, montée jusqu'au générique de fin"
+    },
+    "sfx": [
+     "pas de trois créatures sur la cendre",
+     "rire partagé",
+     "vent du soir dans le lointain"
+    ],
+    "ambiance": "brise de crépuscule, silence apaisé du volcan qui se rendort",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Dodoli",
+    "description": "Motif ascendant et curieux aux cordes occidentales, toujours prêt à bondir en avant même dans l'urgence — jamais de variation mineure/anxieuse, contrairement au thème de Ti-Jacques."
+   },
+   {
+    "character_or_theme": "Ti-Jacques",
+    "description": "Motif nerveux et fragmenté au bobre, dont le tempo et la tonalité suivent directement les couleurs de sa peau (vert=paisible, jaune=hésitant, rouge=affolé, bleu=résolu, doré=chaleureux — première apparition de cette teinte musicale dans cet épisode)."
+   },
+   {
+    "character_or_theme": "Gros-Louis",
+    "description": "Motif grave et immuable au rouler, d'une lenteur volontaire qui ne s'accélère JAMAIS — y compris au sommet du danger (s8) — signature sonore de son calme héroïque."
+   },
+   {
+    "character_or_theme": "Piton de la Fournaise",
+    "description": "Pulsation grave et continue du rouler, quasi-inaudible en ouverture, qui grossit scène après scène jusqu'au climax (s8) avant de s'éteindre presque totalement en clôture — le volcan comme personnage sonore à part entière."
+   }
+  ]
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "episode_num": 44,
+ "episode_id": "ep_f549c1d0a2ef",
+ "titre": "Les mystères de la nuit marine",
+ "plans": 0,
+ "sha256": "8c8016b5bacdf566addc9e3413e8ab9c4a31f70b3c315a24a5af1678b3dce713",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Jeune dodo au corps rond et dodu, tête petite sur un cou légèrement courbé, bec massif recourbé vers le bas, ailes vestigiales minuscules plaquées contre le corps, pattes courtes et robustes, petite touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "bec crochu massif orange-pêche",
+     "peau nue et plissée autour des yeux, même couleur que le bec",
+     "ailes vestigiales non fonctionnelles, utilisées ici pour balayer l'eau lumineuse",
+     "corps dodu bleu ciel duveteux",
+     "touffe de plumes bouclées en queue"
+    ],
+    "proportions": "chibi enfantin — grosse tête et grands yeux, corps plus rond qu'un dodo adulte, mais anatomie du dodo strictement respectée (bec, peau nue, ailes atrophiées, touffe caudale).",
+    "expression_range": "émerveillement grand ouvert et silencieux (s3, s8), joie ludique et paisible (s7), curiosité pensive (s9), contentement somnolent en clôture (s12) — jamais de peur ni d'urgence dans cet épisode.",
+    "consistency_prompt": "A baby dodo character, anatomy must clearly read as a real dodo (Raphus cucullatus): large heavy downward-hooked beak, bare wrinkled skin patch around each eye, big rounded potbellied body, tiny vestigial non-functional wings, short sturdy legs, small curly tail-feather tuft. Bright sky-blue downy plumage on head/neck/back/wings, bright white scalloped-feather chest and belly, warm orange-peach beak/eye-patch/legs. Big round dark brown eyes with bright catchlights. 3D Pixar/DreamWorks CGI render, extremely vivid rainbow-saturated colors, never muted, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Petit caméléon au corps rond et compact, grands yeux expressifs pivotant indépendamment, queue préhensile enroulée, petites mains griffues.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau qui change de couleur avec l'émotion — base verte calme, ici dégradée jusqu'à un doré chaleureux inédit sous l'effet de l'émerveillement",
+     "yeux indépendants qui scrutent chacun une direction différente",
+     "queue préhensile utilisée pour dessiner des serpentins de lumière dans l'eau (s7)",
+     "petites mains griffues, prudentes dans chaque mouvement"
+    ],
+    "proportions": "corps rond et compact, tête légèrement surdimensionnée, silhouette identique au canon établi dès l'Épisode 1.",
+    "expression_range": "arc émotionnel complet propre à cet épisode : peau vert terne et posture recroquevillée en ouverture (s1, s4, réticence sans peur paniquée), bascule progressive vers un jaune hésitant puis un doré chaleureux et rare (s6) au contact de la lumière, teinte dorée stable et pensive jusqu'à la clôture apaisée (s9, s11, s12) — la seule teinte de mood inédite de cet épisode est ce doré, jamais le rouge de panique ni le gris-bleu de froid extrême, cohérent avec un épisode sans danger.",
+    "consistency_prompt": "A cautious baby chameleon character for a children's animated series, 3D Pixar/DreamWorks-style CGI render. Round, compact plump body, oversized expressive independently-swiveling eyes, a curled prehensile tail, tiny clawed hands. Smooth glossy skin that visibly shifts color with emotion — base vivid emerald green, in this episode softening through pale hesitant yellow into a rare, warm golden hue of unguarded wonder rather than the usual alarm-red or serene-blue. Nervous-then-awed wide-eyed expression. Standing at the edge of a glowing bioluminescent Réunion Island lagoon at night. Extremely vivid, bright, rainbow-saturated colors — stylised animation render, richly saturated, perfectly suited for very young children (ages 4-9) — cinematic soft magical lighting, shallow depth of field, adorable and appealing (kawaii) character design, clean single-character studio-quality render, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Paille-en-queue trapu à tête proéminente, capuchon bleu ciel lisse, face blanche sans masque sombre, bec robuste orange légèrement courbé, longues plumes caudales en éventail dégradé.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "dégradé d'ailes bleu ciel puis violet puis magenta vif, ici traçant des lignes de lumière turquoise au ras de l'eau",
+     "face blanche SANS masque ni bande sombre autour de l'œil",
+     "petite marque rose sur chaque joue blanche",
+     "poitrine bombée, posture de leader décontractée plutôt qu'en alerte",
+     "bec orange robuste légèrement recourbé"
+    ],
+    "proportions": "corps compact à tête surdimensionnée, silhouette stylisée et joyeuse plutôt qu'un rendu naturaliste littéral.",
+    "expression_range": "malice complice en ouverture (s1), showmanship joyeux et détendu en vol (s5), émerveillement partagé et retenu (s10), somnolence tendre en clôture (s12) — aucune tension ni posture de commandement dans cet épisode sans danger.",
+    "consistency_prompt": "A bold baby paille-en-queue (red-tailed tropicbird), stylized reinvention rather than a literal field-guide rendering. Round compact body, oversized head, smooth sky-blue downy hood over crown and nape, snow-white face with NO dark mask or eye-stripe, small rosy-pink cheek blush, stout warm-orange beak curved gently down. White throat/chest/belly in scalloped feathers. Wings in a vivid gradient from sky-blue through violet to magenta-pink at the longest feathers, wingtips skimming glowing bioluminescent lagoon water at night and trailing ribbons of turquoise light. Sturdy orange legs. 3D Pixar/DreamWorks CGI render, extremely vivid rainbow-saturated colors, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Dodoli, Ti-Jacques et Zaza : reprendre strictement les fiches de modèle canon déjà établies (mêmes que l'Épisode 1 et l'Épisode 39), aucune variation de palette de base autorisée. Seule addition propre à cet épisode : la teinte dorée de Ti-Jacques (émerveillement), une nuance d'humeur légitime par la bible (peau qui change avec l'émotion) mais jamais vue jusqu'ici dans le canon — à noter comme référence si un futur épisode veut la réutiliser pour un moment d'émerveillement similaire."
+ }
+}

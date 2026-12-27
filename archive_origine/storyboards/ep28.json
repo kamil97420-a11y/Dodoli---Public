@@ -1,0 +1,2129 @@
+{
+ "episode_num": 28,
+ "episode_id": "ep_35ef9e218f2d",
+ "titre": "L'alerte au plastique",
+ "plans": 139,
+ "sha256": "2a749d8854b0cc47443e03b5c3ca37294bfde15628ddb9d99c863aefdd3260dc",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "scene_heading": "EXT. LAGON - MATIN",
+    "description": "Matinée paisible : le lagon scintille, la faune du récif vaque tranquillement pendant que Dodoli, Ti-Jacques, Zaza et Gros-Louis profitent chacun à leur façon du calme habituel.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "joie tranquille, normalité",
+    "shots": [
+     {
+      "shot_id": "s1_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Le lagon s'etend, plat et lumineux, sous un ciel d'aube.",
+      "image_prompt": {
+       "scene_description": "Le lagon s'etend, plat et lumineux, sous un ciel d'aube.",
+       "composition": "extreme wide shot",
+       "lighting": "early morning light on the lagoon, pink dawn scarves still trailing overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a calm bright lagoon under a sky still trailing pink dawn. Extreme wide shot. pale coral sand under bright shallow lagoon water, darker coral patches further out; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh2",
+      "shot_type": "Wide shot",
+      "description": "L'eau passe du turquoise pale pres du sable blanc corallien.",
+      "image_prompt": {
+       "scene_description": "L'eau passe du turquoise pale pres du sable blanc corallien.",
+       "composition": "wide shot",
+       "lighting": "early morning light on the lagoon, pink dawn scarves still trailing overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of pale turquoise shallows meeting white coral sand. Wide shot. early-morning light from the east, stretched soft shadows across the sand; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh3",
+      "shot_type": "Medium wide shot",
+      "description": "A un bleu-jade profond vers la barriere de corail.",
+      "image_prompt": {
+       "scene_description": "A un bleu-jade profond vers la barriere de corail.",
+       "composition": "medium wide shot",
+       "lighting": "early morning light on the lagoon, pink dawn scarves still trailing overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of deep jade-blue water towards a distant reef line. Medium wide shot. pale coral sand under bright shallow lagoon water, darker coral patches further out; early-morning light from the east, stretched soft shadows across the sand; clear water, glossy at the surface and translucent in depth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh4",
+      "shot_type": "Extreme wide shot",
+      "description": "A peine ridee par la houle qui meurt en dentelle sur le recif.",
+      "image_prompt": {
+       "scene_description": "A peine ridee par la houle qui meurt en dentelle sur le recif.",
+       "composition": "extreme wide shot",
+       "lighting": "early morning light on the lagoon, pink dawn scarves still trailing overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of swell breaking into lace-like foam along the barrier reef. Extreme wide shot. pale coral sand under bright shallow lagoon water, darker coral patches further out; early-morning light from the east, stretched soft shadows across the sand; wet white foam, translucent where it thins."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh5",
+      "shot_type": "Close-up",
+      "description": "Des filaos bordent la plage, aiguilles chuchotant dans la brise.",
+      "image_prompt": {
+       "scene_description": "Des filaos bordent la plage, aiguilles chuchotant dans la brise.",
+       "composition": "close-up",
+       "lighting": "early morning light on the lagoon, pink dawn scarves still trailing overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of fine casuarina needles stirring in a cool sea breeze. Close-up. pale coral sand under bright shallow lagoon water, darker coral patches further out; early-morning light from the east, stretched soft shadows across the sand; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh6",
+      "shot_type": "High angle shot",
+      "description": "Sous la surface, un poisson-perroquet broute le corail.",
+      "image_prompt": {
+       "scene_description": "Sous la surface, un poisson-perroquet broute le corail.",
+       "composition": "high angle shot",
+       "lighting": "early morning light on the lagoon, pink dawn scarves still trailing overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of a turquoise and pink parrotfish grazing a coral head. High angle shot. early-morning light from the east, stretched soft shadows across the sand; wet scaled flanks, each scale glossy and sharp-edged."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh7",
+      "shot_type": "Insert shot",
+      "description": "Laissant derriere lui un filet de sable blanc.",
+      "image_prompt": {
+       "scene_description": "Laissant derriere lui un filet de sable blanc.",
+       "composition": "insert shot",
+       "lighting": "early morning light on the lagoon, pink dawn scarves still trailing overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a thin trail of white sand settling behind a feeding fish. Insert shot. pale coral sand under bright shallow lagoon water, darker coral patches further out; early-morning light from the east, stretched soft shadows across the sand; wet scaled flanks, glossy and sharp-edged."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh8",
+      "shot_type": "Medium shot",
+      "description": "Plus loin, une tortue verte glisse au-dessus d'un corail cervelle.",
+      "image_prompt": {
+       "scene_description": "Plus loin, une tortue verte glisse au-dessus d'un corail cervelle.",
+       "composition": "medium shot",
+       "lighting": "early morning light on the lagoon, pink dawn scarves still trailing overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a green sea turtle gliding effortlessly over brain coral. Medium shot. pale coral sand under bright shallow lagoon water, darker coral patches further out; early-morning light from the east, stretched soft shadows across the sand; worn shell scutes, wet-edged and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh9",
+      "shot_type": "Extreme close-up",
+      "description": "La lumiere danse en ecailles sur son dos.",
+      "image_prompt": {
+       "scene_description": "La lumiere danse en ecailles sur son dos.",
+       "composition": "extreme close-up",
+       "lighting": "early morning light on the lagoon, pink dawn scarves still trailing overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of rippling light patterns playing across a turtle shell. Extreme close-up. pale coral sand under bright shallow lagoon water, darker coral patches further out; early-morning light from the east, stretched soft shadows across the sand; worn shell scutes, wet-edged and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh10",
+      "shot_type": "Medium close-up",
+      "description": "Dodoli plonge la tete la premiere dans un bassin peu profond.",
+      "image_prompt": {
+       "scene_description": "Dodoli plonge la tete la premiere dans un bassin peu profond.",
+       "composition": "medium close-up",
+       "lighting": "early morning light on the lagoon, pink dawn scarves still trailing overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the round rainbow-swirled chick ducking into a tide pool. Medium close-up. pale coral sand under bright shallow lagoon water, darker coral patches further out; early-morning light from the east, stretched soft shadows across the sand; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh11",
+      "shot_type": "Full shot",
+      "description": "Il ressort en secouant son petit bec orange-peche, ravi.",
+      "image_prompt": {
+       "scene_description": "Il ressort en secouant son petit bec orange-peche, ravi.",
+       "composition": "full shot",
+       "lighting": "early morning light on the lagoon, pink dawn scarves still trailing overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the chick surfacing and shaking his small rounded orange-peach beak. Full shot. pale coral sand under bright shallow lagoon water, darker coral patches further out; early-morning light from the east, stretched soft shadows across the sand; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh12",
+      "shot_type": "Medium shot",
+      "description": "Ti-Jacques observe d'un rocher plat, peau d'un vert paisible.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques observe d'un rocher plat, peau d'un vert paisible.",
+       "composition": "medium shot",
+       "lighting": "early morning light on the lagoon, pink dawn scarves still trailing overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the baby chameleon on a flat rock in a settled peaceful green. Medium shot. pale coral sand under bright shallow lagoon water, darker coral patches further out; early-morning light from the east, stretched soft shadows across the sand; granular scaled skin, matte and finely pebbled."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh13",
+      "shot_type": "Aerial shot",
+      "description": "Zaza trace une boucle serree et fond en pique au ras de l'eau.",
+      "image_prompt": {
+       "scene_description": "Zaza trace une boucle serree et fond en pique au ras de l'eau.",
+       "composition": "aerial shot",
+       "lighting": "early morning light on the lagoon, pink dawn scarves still trailing overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot of the cream-yellow tropicbird with chocolate-brown wings diving low over water. Aerial shot. pale coral sand under bright shallow lagoon water, darker coral patches further out; early-morning light from the east, stretched soft shadows across the sand; downy cream plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh14",
+      "shot_type": "Wide shot",
+      "description": "Gros-Louis grignote un goyavier a l'ombre d'un jeune filao.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis grignote un goyavier a l'ombre d'un jeune filao.",
+       "composition": "wide shot",
+       "lighting": "early morning light on the lagoon, pink dawn scarves still trailing overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the round tenrec curled in tree shade nibbling a ripe guava. Wide shot. pale coral sand under bright shallow lagoon water, darker coral patches further out; early-morning light from the east, stretched soft shadows across the sand; coarse brown spines over a soft downy underside."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s2",
+    "scene_heading": "EXT. PLAGE DU LAGON - CONTINU",
+    "description": "Une vague dépose un premier débris insolite sur le sable ; Ti-Jacques flaire l'anomalie pendant que Dodoli, ravi, prend une bouteille échouée pour un jouet.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques"
+    ],
+    "mood": "curiosité teintée d'un doute naissant",
+    "shots": [
+     {
+      "shot_id": "s2_sh1",
+      "shot_type": "Wide shot",
+      "description": "Une vague un peu plus longue vient mourir sur le sable.",
+      "image_prompt": {
+       "scene_description": "Une vague un peu plus longue vient mourir sur le sable.",
+       "composition": "wide shot",
+       "lighting": "low morning sun raking wet sand, the red cap unnaturally bright in it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of one wave reaching further up the beach than the others. Wide shot. wet white coral sand at the tide line, dried weed and black volcanic grit in the wash; morning light from the east, each stranded thing throwing a stretched shadow."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh2",
+      "shot_type": "Extreme close-up",
+      "description": "Et laisse derriere elle, coince entre deux algues.",
+      "image_prompt": {
+       "scene_description": "Et laisse derriere elle, coince entre deux algues.",
+       "composition": "extreme close-up",
+       "lighting": "low morning sun raking wet sand, the red cap unnaturally bright in it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of something wedged between two strands of stranded weed, on wet white coral sand at the tide line, a black basalt pebble beside it. Extreme close-up. morning light from the east, each stranded thing throwing a stretched shadow."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh3",
+      "shot_type": "Insert shot",
+      "description": "Un bouchon de bouteille rouge vif, etranger a la plage.",
+      "image_prompt": {
+       "scene_description": "Un bouchon de bouteille rouge vif, etranger a la plage.",
+       "composition": "insert shot",
+       "lighting": "low morning sun raking wet sand, the red cap unnaturally bright in it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a bright red plastic bottle cap on white coral sand. Insert shot. morning light from the east, each stranded thing throwing a stretched shadow; brittle sun-bleached plastic, matte and cracked."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh4",
+      "shot_type": "Medium shot",
+      "description": "Ti-Jacques s'approche, prudent, renifle l'air.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques s'approche, prudent, renifle l'air.",
+       "composition": "medium shot",
+       "lighting": "low morning sun raking wet sand, the red cap unnaturally bright in it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chameleon edging towards the object, sampling the air. Medium shot. wet white coral sand at the tide line, dried weed and black volcanic grit in the wash; morning light from the east, each stranded thing throwing a stretched shadow; granular scaled skin, matte and finely pebbled."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh5",
+      "shot_type": "Extreme close-up",
+      "description": "Sa peau vire lentement du vert au jaune pale.",
+      "image_prompt": {
+       "scene_description": "Sa peau vire lentement du vert au jaune pale.",
+       "composition": "extreme close-up",
+       "lighting": "low morning sun raking wet sand, the red cap unnaturally bright in it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of chameleon skin shifting from green to a doubtful pale yellow. Extreme close-up. wet white coral sand at the tide line, dried weed and black volcanic grit in the wash; morning light from the east, each stranded thing throwing a stretched shadow; granular scaled skin, matte and finely pebbled."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh6",
+      "shot_type": "Medium close-up",
+      "description": "La couleur de la curiosite teintee d'un doute : Ca ne sent pas la mer.",
+      "image_prompt": {
+       "scene_description": "La couleur de la curiosite teintee d'un doute : Ca ne sent pas la mer.",
+       "composition": "medium close-up",
+       "lighting": "low morning sun raking wet sand, the red cap unnaturally bright in it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chameleon's face, curious and unconvinced at once. Medium close-up. wet white coral sand at the tide line, dried weed and black volcanic grit in the wash; morning light from the east, each stranded thing throwing a stretched shadow; granular scaled skin, matte and finely pebbled."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh7",
+      "shot_type": "Tracking shot",
+      "description": "Dodoli arrive en trottinant, degoulinant encore.",
+      "image_prompt": {
+       "scene_description": "Dodoli arrive en trottinant, degoulinant encore.",
+       "composition": "tracking shot",
+       "lighting": "low morning sun raking wet sand, the red cap unnaturally bright in it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the dripping chick trotting up the sand. Tracking shot. wet white coral sand at the tide line, dried weed and black volcanic grit in the wash; morning light from the east, each stranded thing throwing a stretched shadow; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh8",
+      "shot_type": "High angle shot",
+      "description": "Il repere un objet qui roule dans le ressac.",
+      "image_prompt": {
+       "scene_description": "Il repere un objet qui roule dans le ressac.",
+       "composition": "high angle shot",
+       "lighting": "low morning sun raking wet sand, the red cap unnaturally bright in it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of an object turning over in the shallow surf. High angle shot. wet white coral sand at the tide line, dried weed and black volcanic grit in the wash; morning light from the east, each stranded thing throwing a stretched shadow."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh9",
+      "shot_type": "Close-up",
+      "description": "Une bouteille en plastique vide, etiquette delavee par le sel.",
+      "image_prompt": {
+       "scene_description": "Une bouteille en plastique vide, etiquette delavee par le sel.",
+       "composition": "close-up",
+       "lighting": "low morning sun raking wet sand, the red cap unnaturally bright in it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of an empty plastic bottle with a salt-bleached label. Close-up. wet white coral sand at the tide line, dried weed and black volcanic grit in the wash; morning light from the east, each stranded thing throwing a stretched shadow; brittle sun-bleached plastic, matte and cracked."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh10",
+      "shot_type": "Medium wide shot",
+      "description": "Il s'apprete a foncer dessus en riant ; Ti-Jacques ne rit pas.",
+      "image_prompt": {
+       "scene_description": "Il s'apprete a foncer dessus en riant ; Ti-Jacques ne rit pas.",
+       "composition": "medium wide shot",
+       "lighting": "low morning sun raking wet sand, the red cap unnaturally bright in it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the delighted chick and the unamused chameleon side by side. Medium wide shot. wet white coral sand at the tide line, dried weed and black volcanic grit in the wash; morning light from the east, each stranded thing throwing a stretched shadow; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh11",
+      "shot_type": "Extreme wide shot",
+      "description": "Ses yeux s'arretent, un a un, sur d'autres taches echouees.",
+      "image_prompt": {
+       "scene_description": "Ses yeux s'arretent, un a un, sur d'autres taches echouees.",
+       "composition": "extreme wide shot",
+       "lighting": "low morning sun raking wet sand, the red cap unnaturally bright in it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a beach dotted with unnatural coloured fragments. Extreme wide shot. wet white coral sand at the tide line, dried weed and black volcanic grit in the wash; morning light from the east, each stranded thing throwing a stretched shadow."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s3",
+    "scene_heading": "EXT. RÉCIF PEU PROFOND - CONTINU",
+    "description": "Un ruban de déchets plastiques dérive au-dessus du récif ; une tortue verte confond un sac flottant avec une méduse pendant que Zaza repère le danger depuis les airs.",
+    "characters": [
+     "Dodoli",
+     "Zaza"
+    ],
+    "mood": "tension qui monte, danger imminent",
+    "shots": [
+     {
+      "shot_id": "s3_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Au large, la ou l'eau passe du turquoise au bleu profond.",
+      "image_prompt": {
+       "scene_description": "Au large, la ou l'eau passe du turquoise au bleu profond.",
+       "composition": "extreme wide shot",
+       "lighting": "morning light reaching into the shallows, drifting bags lit pale like jellyfish",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the lagoon deepening from turquoise to blue offshore. Extreme wide shot. a coral bank of porous rock under clear water, pale sand channels between the heads; morning light slanting down from above through the water, bright bars moving over the coral."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh2",
+      "shot_type": "Wide shot",
+      "description": "La maree a charrie un ruban de debris au-dessus du corail.",
+      "image_prompt": {
+       "scene_description": "La maree a charrie un ruban de debris au-dessus du corail.",
+       "composition": "wide shot",
+       "lighting": "morning light reaching into the shallows, drifting bags lit pale like jellyfish",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a drifting line of debris suspended above a coral bank. Wide shot. a coral bank of porous rock under clear water, pale sand channels between the heads; morning light slanting down from above through the water, bright bars moving over the coral; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh3",
+      "shot_type": "Medium shot",
+      "description": "Des sacs plastiques gonfles d'air comme des meduses pales.",
+      "image_prompt": {
+       "scene_description": "Des sacs plastiques gonfles d'air comme des meduses pales.",
+       "composition": "medium shot",
+       "lighting": "morning light reaching into the shallows, drifting bags lit pale like jellyfish",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of air-filled plastic bags drifting like pale jellyfish. Medium shot. a coral bank of porous rock under clear water, pale sand channels between the heads; morning light slanting down from above through the water, bright bars moving over the coral; brittle sun-bleached plastic, matte and cracked."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh4",
+      "shot_type": "Close-up",
+      "description": "Des bouts de corde.",
+      "image_prompt": {
+       "scene_description": "Des bouts de corde.",
+       "composition": "close-up",
+       "lighting": "morning light reaching into the shallows, drifting bags lit pale like jellyfish",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of frayed rope ends turning slowly in the current. Close-up. a coral bank of porous rock under clear water, pale sand channels between the heads; morning light slanting down from above through the water, bright bars moving over the coral."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh5",
+      "shot_type": "Insert shot",
+      "description": "Un morceau de filet emmele qui racle un corail branchu.",
+      "image_prompt": {
+       "scene_description": "Un morceau de filet emmele qui racle un corail branchu.",
+       "composition": "insert shot",
+       "lighting": "morning light reaching into the shallows, drifting bags lit pale like jellyfish",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of tangled fishing net scraping the tips of branching coral. Insert shot. a coral bank of porous rock under clear water, pale sand channels between the heads; morning light slanting down from above through the water, bright bars moving over the coral; stiff frayed cord, matte and crusted with dried salt."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh6",
+      "shot_type": "Medium wide shot",
+      "description": "Dodoli patauge plus loin, distrait par la bouteille vide.",
+      "image_prompt": {
+       "scene_description": "Dodoli patauge plus loin, distrait par la bouteille vide.",
+       "composition": "medium wide shot",
+       "lighting": "morning light reaching into the shallows, drifting bags lit pale like jellyfish",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the chick wading in the shallows, oblivious. Medium wide shot. a coral bank of porous rock under clear water, pale sand channels between the heads; morning light slanting down from above through the water, bright bars moving over the coral; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh7",
+      "shot_type": "Medium close-up",
+      "description": "Il la pousse du bec comme un jouet.",
+      "image_prompt": {
+       "scene_description": "Il la pousse du bec comme un jouet.",
+       "composition": "medium close-up",
+       "lighting": "morning light reaching into the shallows, drifting bags lit pale like jellyfish",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick nudging a plastic bottle along with his beak. Medium close-up. a coral bank of porous rock under clear water, pale sand channels between the heads; morning light slanting down from above through the water, bright bars moving over the coral; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh8",
+      "shot_type": "High angle shot",
+      "description": "La tortue verte remonte respirer, curieuse.",
+      "image_prompt": {
+       "scene_description": "La tortue verte remonte respirer, curieuse.",
+       "composition": "high angle shot",
+       "lighting": "morning light reaching into the shallows, drifting bags lit pale like jellyfish",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of the green turtle rising towards the surface to breathe. High angle shot. a coral bank of porous rock under clear water, pale sand channels between the heads; morning light slanting down from above through the water, bright bars moving over the coral; worn shell scutes, wet-edged and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh9",
+      "shot_type": "Tracking shot",
+      "description": "Elle s'approche d'un sac qui ondule comme une meduse.",
+      "image_prompt": {
+       "scene_description": "Elle s'approche d'un sac qui ondule comme une meduse.",
+       "composition": "tracking shot",
+       "lighting": "morning light reaching into the shallows, drifting bags lit pale like jellyfish",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the turtle towards a rippling plastic bag. Tracking shot. a coral bank of porous rock under clear water, pale sand channels between the heads; morning light slanting down from above through the water, bright bars moving over the coral; worn shell scutes, wet-edged and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh10",
+      "shot_type": "Extreme close-up",
+      "description": "Le sac s'ouvre et se referme dans le courant.",
+      "image_prompt": {
+       "scene_description": "Le sac s'ouvre et se referme dans le courant.",
+       "composition": "extreme close-up",
+       "lighting": "morning light reaching into the shallows, drifting bags lit pale like jellyfish",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a plastic bag pulsing exactly like a jellyfish bell. Extreme close-up. a coral bank of porous rock under clear water, pale sand channels between the heads; morning light slanting down from above through the water, bright bars moving over the coral; brittle sun-bleached plastic, matte and cracked."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh11",
+      "shot_type": "Aerial shot",
+      "description": "Dans le ciel, Zaza vire sec.",
+      "image_prompt": {
+       "scene_description": "Dans le ciel, Zaza vire sec.",
+       "composition": "aerial shot",
+       "lighting": "morning light reaching into the shallows, drifting bags lit pale like jellyfish",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot of the tropicbird banking sharply above the lagoon. Aerial shot. a coral bank of porous rock under clear water, pale sand channels between the heads; morning light slanting down from above through the water, bright bars moving over the coral; downy cream plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh12",
+      "shot_type": "Medium close-up",
+      "description": "Son oeil percant d'oiseau marin repere le danger : La tortue !",
+      "image_prompt": {
+       "scene_description": "Son oeil percant d'oiseau marin repere le danger : La tortue !",
+       "composition": "medium close-up",
+       "lighting": "morning light reaching into the shallows, drifting bags lit pale like jellyfish",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the seabird's sharp eye locked on the water below. Medium close-up. a coral bank of porous rock under clear water, pale sand channels between the heads; morning light slanting down from above through the water, bright bars moving over the coral; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s4",
+    "scene_heading": "EXT. LAGON PEU PROFOND - INSTANT D'APRÈS",
+    "description": "Dodoli plonge et arrache le sac de la trajectoire de la tortue au dernier moment ; le soulagement est de courte durée, d'autres débris continuent d'arriver avec la marée.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques"
+    ],
+    "mood": "soulagement bref, inquiétude qui persiste",
+    "shots": [
+     {
+      "shot_id": "s4_sh1",
+      "shot_type": "Extreme close-up",
+      "description": "Une gerbe d'eclaboussures explose a la surface.",
+      "image_prompt": {
+       "scene_description": "Une gerbe d'eclaboussures explose a la surface.",
+       "composition": "extreme close-up",
+       "lighting": "bright disturbed water, thrown spray catching the low sun in sheets",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of water bursting upward in a violent splash. Extreme close-up. shallow lagoon water over rippled white coral sand, low coral heads close by; morning light from above, hard glitter thrown off the broken surface; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh2",
+      "shot_type": "Wide shot",
+      "description": "Dodoli vient de plonger tete la premiere.",
+      "image_prompt": {
+       "scene_description": "Dodoli vient de plonger tete la premiere.",
+       "composition": "wide shot",
+       "lighting": "bright disturbed water, thrown spray catching the low sun in sheets",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the chick diving head first into the shallow lagoon. Wide shot. shallow lagoon water over rippled white coral sand, low coral heads close by; morning light from above, hard glitter thrown off the broken surface; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh3",
+      "shot_type": "Medium shot",
+      "description": "Ses petites ailes rondes battent beaucoup trop vite sous l'eau.",
+      "image_prompt": {
+       "scene_description": "Ses petites ailes rondes battent beaucoup trop vite sous l'eau.",
+       "composition": "medium shot",
+       "lighting": "bright disturbed water, thrown spray catching the low sun in sheets",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of small rounded wings beating far too fast underwater. Medium shot. shallow lagoon water over rippled white coral sand, low coral heads close by; morning light from above, hard glitter thrown off the broken surface; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh4",
+      "shot_type": "Close-up",
+      "description": "Il referme son bec sur un coin du sac.",
+      "image_prompt": {
+       "scene_description": "Il referme son bec sur un coin du sac.",
+       "composition": "close-up",
+       "lighting": "bright disturbed water, thrown spray catching the low sun in sheets",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a small orange-peach beak closing on the corner of a plastic bag. Close-up. shallow lagoon water over rippled white coral sand, low coral heads close by; morning light from above, hard glitter thrown off the broken surface; brittle sun-bleached plastic, matte and cracked."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh5",
+      "shot_type": "Insert shot",
+      "description": "Juste au moment ou la tortue allait y gouter.",
+      "image_prompt": {
+       "scene_description": "Juste au moment ou la tortue allait y gouter.",
+       "composition": "insert shot",
+       "lighting": "bright disturbed water, thrown spray catching the low sun in sheets",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a turtle's open mouth a hand's breadth from the bag. Insert shot. shallow lagoon water over rippled white coral sand, low coral heads close by; morning light from above, hard glitter thrown off the broken surface; worn shell scutes, wet-edged and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh6",
+      "shot_type": "Tracking shot",
+      "description": "Il tire, remonte a la surface en toussant.",
+      "image_prompt": {
+       "scene_description": "Il tire, remonte a la surface en toussant.",
+       "composition": "tracking shot",
+       "lighting": "bright disturbed water, thrown spray catching the low sun in sheets",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the chick hauling the bag up and breaking surface. Tracking shot. shallow lagoon water over rippled white coral sand, low coral heads close by; morning light from above, hard glitter thrown off the broken surface; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh7",
+      "shot_type": "Medium close-up",
+      "description": "Le sac flasque coince dans son bec comme un trophee.",
+      "image_prompt": {
+       "scene_description": "Le sac flasque coince dans son bec comme un trophee.",
+       "composition": "medium close-up",
+       "lighting": "bright disturbed water, thrown spray catching the low sun in sheets",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a limp plastic bag hanging from a small beak. Medium close-up. shallow lagoon water over rippled white coral sand, low coral heads close by; morning light from above, hard glitter thrown off the broken surface; brittle sun-bleached plastic, matte and cracked."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh8",
+      "shot_type": "Medium wide shot",
+      "description": "La tortue s'eloigne d'un battement tranquille de nageoires.",
+      "image_prompt": {
+       "scene_description": "La tortue s'eloigne d'un battement tranquille de nageoires.",
+       "composition": "medium wide shot",
+       "lighting": "bright disturbed water, thrown spray catching the low sun in sheets",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the turtle swimming calmly away over the coral. Medium wide shot. shallow lagoon water over rippled white coral sand, low coral heads close by; morning light from above, hard glitter thrown off the broken surface; worn shell scutes, wet-edged and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh9",
+      "shot_type": "High angle shot",
+      "description": "Indifferente au danger qu'elle vient d'eviter.",
+      "image_prompt": {
+       "scene_description": "Indifferente au danger qu'elle vient d'eviter.",
+       "composition": "high angle shot",
+       "lighting": "bright disturbed water, thrown spray catching the low sun in sheets",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of the turtle receding, entirely unaware. High angle shot. shallow lagoon water over rippled white coral sand, low coral heads close by; morning light from above, hard glitter thrown off the broken surface; worn shell scutes, wet-edged and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh10",
+      "shot_type": "Extreme wide shot",
+      "description": "A l'horizon, d'autres formes pales continuent d'arriver.",
+      "image_prompt": {
+       "scene_description": "A l'horizon, d'autres formes pales continuent d'arriver.",
+       "composition": "extreme wide shot",
+       "lighting": "bright disturbed water, thrown spray catching the low sun in sheets",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of more pale debris drifting in with every wave. Extreme wide shot. shallow lagoon water over rippled white coral sand, low coral heads close by; morning light from above, hard glitter thrown off the broken surface; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s5",
+    "scene_heading": "EXT. BANC DE SABLE - CONTINU",
+    "description": "Le groupe découvre un petit bernard-l'hermite en détresse, contraint d'utiliser un bouchon de bouteille bien trop étroit en guise de coquille.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Bernard-l'hermite"
+    ],
+    "mood": "empathie, inquiétude tendre",
+    "shots": [
+     {
+      "shot_id": "s5_sh1",
+      "shot_type": "Wide shot",
+      "description": "Sur un banc de sable expose par la maree basse.",
+      "image_prompt": {
+       "scene_description": "Sur un banc de sable expose par la maree basse.",
+       "composition": "wide shot",
+       "lighting": "hard low light across the exposed sandbank, a long shadow from a tiny shell",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a small sandbank uncovered by the falling tide. Wide shot. a low bar of wet white coral sand left bare by the tide, black volcanic grit in its ripples; mid-morning light from the left, small hard shadows beside every ripple; fine dry grains, each one catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh2",
+      "shot_type": "Medium shot",
+      "description": "Quelque chose avance de travers, cahin-caha.",
+      "image_prompt": {
+       "scene_description": "Quelque chose avance de travers, cahin-caha.",
+       "composition": "medium shot",
+       "lighting": "hard low light across the exposed sandbank, a long shadow from a tiny shell",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a very small creature moving lopsidedly across wet sand. Medium shot. a low bar of wet white coral sand left bare by the tide, black volcanic grit in its ripples; mid-morning light from the left, small hard shadows beside every ripple."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh3",
+      "shot_type": "Tracking shot",
+      "description": "Trop lentement, trop douloureusement pour etre normal.",
+      "image_prompt": {
+       "scene_description": "Trop lentement, trop douloureusement pour etre normal.",
+       "composition": "tracking shot",
+       "lighting": "hard low light across the exposed sandbank, a long shadow from a tiny shell",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following its laboured uneven progress. Tracking shot. a low bar of wet white coral sand left bare by the tide, black volcanic grit in its ripples; mid-morning light from the left, small hard shadows beside every ripple."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh4",
+      "shot_type": "Close-up",
+      "description": "Un bernard-l'hermite traine un bouchon rouge en guise de coquille.",
+      "image_prompt": {
+       "scene_description": "Un bernard-l'hermite traine un bouchon rouge en guise de coquille.",
+       "composition": "close-up",
+       "lighting": "hard low light across the exposed sandbank, a long shadow from a tiny shell",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a tiny hermit crab wearing a bright red bottle cap as a shell. Close-up. a low bar of wet white coral sand left bare by the tide, black volcanic grit in its ripples; mid-morning light from the left, small hard shadows beside every ripple; a hard glossy spiral shell, wet and chalk-worn at the lip."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh5",
+      "shot_type": "Extreme close-up",
+      "description": "Le meme bouchon repere plus tot sur la plage.",
+      "image_prompt": {
+       "scene_description": "Le meme bouchon repere plus tot sur la plage.",
+       "composition": "extreme close-up",
+       "lighting": "hard low light across the exposed sandbank, a long shadow from a tiny shell",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of the red plastic cap, unmistakably the same one. Extreme close-up. a low bar of wet white coral sand left bare by the tide, black volcanic grit in its ripples; mid-morning light from the left, small hard shadows beside every ripple; brittle sun-bleached plastic, matte and cracked."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh6",
+      "shot_type": "Insert shot",
+      "description": "Trop etroit, il lui comprime le corps a chaque pas.",
+      "image_prompt": {
+       "scene_description": "Trop etroit, il lui comprime le corps a chaque pas.",
+       "composition": "insert shot",
+       "lighting": "hard low light across the exposed sandbank, a long shadow from a tiny shell",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a soft crab body squeezed hard by rigid plastic. Insert shot. a low bar of wet white coral sand left bare by the tide, black volcanic grit in its ripples; mid-morning light from the left, small hard shadows beside every ripple; hard glossy shell plates, wet and finely ridged."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh7",
+      "shot_type": "Medium close-up",
+      "description": "Deux pattes depassent, tordues : Trop petit, trop petit !",
+      "image_prompt": {
+       "scene_description": "Deux pattes depassent, tordues : Trop petit, trop petit !",
+       "composition": "medium close-up",
+       "lighting": "hard low light across the exposed sandbank, a long shadow from a tiny shell",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of two legs stuck out at wrong angles, unable to fold in, jammed against the hard rim of a red plastic bottle cap on wet sand, shallow water just beyond. Medium close-up. a low bar of wet white coral sand left bare by the tide, black volcanic grit in its ripples; mid-morning light from the left, small hard shadows beside every ripple."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh8",
+      "shot_type": "Medium shot",
+      "description": "Dodoli s'accroupit devant lui, tete penchee.",
+      "image_prompt": {
+       "scene_description": "Dodoli s'accroupit devant lui, tete penchee.",
+       "composition": "medium shot",
+       "lighting": "hard low light across the exposed sandbank, a long shadow from a tiny shell",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick crouching low, head tilted, entirely attentive. Medium shot. a low bar of wet white coral sand left bare by the tide, black volcanic grit in its ripples; mid-morning light from the left, small hard shadows beside every ripple; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh9",
+      "shot_type": "Two shot",
+      "description": "Ti-Jacques s'arrete net, peau entre jaune et un gris terne.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques s'arrete net, peau entre jaune et un gris terne.",
+       "composition": "two shot",
+       "lighting": "hard low light across the exposed sandbank, a long shadow from a tiny shell",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of the chameleon halted behind him, skin dulling towards grey. Two shot. a low bar of wet white coral sand left bare by the tide, black volcanic grit in its ripples; mid-morning light from the left, small hard shadows beside every ripple; granular scaled skin, matte and finely pebbled."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s6",
+    "scene_heading": "EXT. COLONIE DE BERNARD-L'HERMITE - PLAGE - CONTINU",
+    "description": "Le groupe découvre l'ampleur du problème : des dizaines de bernard-l'hermite se disputent trop peu de coquilles, en partie ensevelies sous des débris plastiques ; Ti-Jacques, d'abord dépassé, décide d'organiser une solution.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Bernard-l'hermite"
+    ],
+    "mood": "surcharge émotionnelle puis résolution",
+    "shots": [
+     {
+      "shot_id": "s6_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Au bout de la plage, le sable cede a un amas de coquillages.",
+      "image_prompt": {
+       "scene_description": "Au bout de la plage, le sable cede a un amas de coquillages.",
+       "composition": "extreme wide shot",
+       "lighting": "morning sun on the shell midden, deep shadow pooling between piled shells",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a large midden of empty shells at the end of the beach. Extreme wide shot. dry coral sand heaped with empty spiral shells, black basalt cobbles behind the midden; mid-morning light from the left, each shell casting its own small hard shadow; a hard glossy shell, weathered chalk-pale in places."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh2",
+      "shot_type": "Wide shot",
+      "description": "Des coquilles vides amoncelees depuis des generations.",
+      "image_prompt": {
+       "scene_description": "Des coquilles vides amoncelees depuis des generations.",
+       "composition": "wide shot",
+       "lighting": "morning sun on the shell midden, deep shadow pooling between piled shells",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of generations of empty spiral shells piled together. Wide shot. dry coral sand heaped with empty spiral shells, black basalt cobbles behind the midden; mid-morning light from the left, each shell casting its own small hard shadow; a hard glossy shell, weathered chalk-pale in places."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh3",
+      "shot_type": "Medium wide shot",
+      "description": "Une scene de panique discrete s'y joue.",
+      "image_prompt": {
+       "scene_description": "Une scene de panique discrete s'y joue.",
+       "composition": "medium wide shot",
+       "lighting": "morning sun on the shell midden, deep shadow pooling between piled shells",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of many small hermit crabs milling anxiously among shells. Medium wide shot. dry coral sand heaped with empty spiral shells, black basalt cobbles behind the midden; mid-morning light from the left, each shell casting its own small hard shadow; a hard glossy spiral shell, wet and chalk-worn at the lip."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh4",
+      "shot_type": "Medium shot",
+      "description": "Des dizaines de bernard-l'hermite s'agitent entre les coquilles.",
+      "image_prompt": {
+       "scene_description": "Des dizaines de bernard-l'hermite s'agitent entre les coquilles.",
+       "composition": "medium shot",
+       "lighting": "morning sun on the shell midden, deep shadow pooling between piled shells",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of hermit crabs scrambling over one another in the midden. Medium shot. dry coral sand heaped with empty spiral shells, black basalt cobbles behind the midden; mid-morning light from the left, each shell casting its own small hard shadow; a hard glossy spiral shell, wet and chalk-worn at the lip."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh5",
+      "shot_type": "Close-up",
+      "description": "Cherchant, essayant, rejetant.",
+      "image_prompt": {
+       "scene_description": "Cherchant, essayant, rejetant.",
+       "composition": "close-up",
+       "lighting": "morning sun on the shell midden, deep shadow pooling between piled shells",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a crab testing one shell then abandoning it for another. Close-up. dry coral sand heaped with empty spiral shells, black basalt cobbles behind the midden; mid-morning light from the left, each shell casting its own small hard shadow; hard glossy shell plates, wet and finely ridged."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh6",
+      "shot_type": "High angle shot",
+      "description": "Trop de petits corps pour trop peu de coquilles.",
+      "image_prompt": {
+       "scene_description": "Trop de petits corps pour trop peu de coquilles.",
+       "composition": "high angle shot",
+       "lighting": "morning sun on the shell midden, deep shadow pooling between piled shells",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of far more crabs than usable shells on the sand. High angle shot. dry coral sand heaped with empty spiral shells, black basalt cobbles behind the midden; mid-morning light from the left, each shell casting its own small hard shadow; hard glossy shell plates, wet and finely ridged."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh7",
+      "shot_type": "Insert shot",
+      "description": "Certaines a moitie enfouies sous des fragments de plastique.",
+      "image_prompt": {
+       "scene_description": "Certaines a moitie enfouies sous des fragments de plastique.",
+       "composition": "insert shot",
+       "lighting": "morning sun on the shell midden, deep shadow pooling between piled shells",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of good shells half buried under stranded plastic fragments. Insert shot. dry coral sand heaped with empty spiral shells, black basalt cobbles behind the midden; mid-morning light from the left, each shell casting its own small hard shadow; brittle sun-bleached plastic, matte and cracked."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh8",
+      "shot_type": "Medium wide shot",
+      "description": "Ti-Jacques s'arrete net devant l'ampleur de la scene.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques s'arrete net devant l'ampleur de la scene.",
+       "composition": "medium wide shot",
+       "lighting": "morning sun on the shell midden, deep shadow pooling between piled shells",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the chameleon frozen at the edge of the colony. Medium wide shot. dry coral sand heaped with empty spiral shells, black basalt cobbles behind the midden; mid-morning light from the left, each shell casting its own small hard shadow; granular scaled skin, matte and finely pebbled."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh9",
+      "shot_type": "Extreme close-up",
+      "description": "Sa peau vire au gris-bleu, une teinte jamais vue.",
+      "image_prompt": {
+       "scene_description": "Sa peau vire au gris-bleu, une teinte jamais vue.",
+       "composition": "extreme close-up",
+       "lighting": "morning sun on the shell midden, deep shadow pooling between piled shells",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of chameleon skin in an unfamiliar grey-blue. Extreme close-up. dry coral sand heaped with empty spiral shells, black basalt cobbles behind the midden; mid-morning light from the left, each shell casting its own small hard shadow; granular scaled skin, matte and finely pebbled."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh10",
+      "shot_type": "Medium close-up",
+      "description": "Un melange de peur et de calcul : Ils sont des dizaines.",
+      "image_prompt": {
+       "scene_description": "Un melange de peur et de calcul : Ils sont des dizaines.",
+       "composition": "medium close-up",
+       "lighting": "morning sun on the shell midden, deep shadow pooling between piled shells",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chameleon counting the crabs with visible dread. Medium close-up. dry coral sand heaped with empty spiral shells, black basalt cobbles behind the midden; mid-morning light from the left, each shell casting its own small hard shadow; granular scaled skin, matte and finely pebbled."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh11",
+      "shot_type": "Close-up",
+      "description": "Il ferme les yeux un instant.",
+      "image_prompt": {
+       "scene_description": "Il ferme les yeux un instant.",
+       "composition": "close-up",
+       "lighting": "morning sun on the shell midden, deep shadow pooling between piled shells",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of both chameleon eyes closing at the same time, deliberately. Close-up. dry coral sand heaped with empty spiral shells, black basalt cobbles behind the midden; mid-morning light from the left, each shell casting its own small hard shadow; granular scaled skin, matte and finely pebbled."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh12",
+      "shot_type": "Extreme close-up",
+      "description": "Sa peau a vire au bleu franc, decide.",
+      "image_prompt": {
+       "scene_description": "Sa peau a vire au bleu franc, decide.",
+       "composition": "extreme close-up",
+       "lighting": "morning sun on the shell midden, deep shadow pooling between piled shells",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of skin settling into a clear determined blue, granular scaled chameleon skin, the pile of empty spiral shells and pale coral sand blurred behind. Extreme close-up. mid-morning light from the left, each shell casting its own small hard shadow."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh13",
+      "shot_type": "Full shot",
+      "description": "La couleur de qui a choisi d'agir : On va trouver un systeme.",
+      "image_prompt": {
+       "scene_description": "La couleur de qui a choisi d'agir : On va trouver un systeme.",
+       "composition": "full shot",
+       "lighting": "morning sun on the shell midden, deep shadow pooling between piled shells",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the small chameleon standing up straight in front of the colony. Full shot. dry coral sand heaped with empty spiral shells, black basalt cobbles behind the midden; mid-morning light from the left, each shell casting its own small hard shadow; granular scaled skin, matte and finely pebbled."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s7",
+    "scene_heading": "EXT. LAGON - MIDI",
+    "description": "Le groupe au complet s'organise : Ti-Jacques trace un plan dans le sable, Zaza revient de reconnaissance aérienne, Gros-Louis est tiré de sa sieste et se prépare.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "mobilisation, énergie collective",
+    "shots": [
+     {
+      "shot_id": "s7_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Le soleil est haut au-dessus du lagon.",
+      "image_prompt": {
+       "scene_description": "Le soleil est haut au-dessus du lagon.",
+       "composition": "extreme wide shot",
+       "lighting": "high midday sun, shadows directly underfoot, the sand almost white",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a lagoon under a vertical midday sun. Extreme wide shot. bright shallow lagoon water over white coral sand, the reef line beyond it; vertical noon sun from overhead, shadows pinched tight under everything; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh2",
+      "shot_type": "Wide shot",
+      "description": "Le petit groupe se reunit en cercle serre sur la plage.",
+      "image_prompt": {
+       "scene_description": "Le petit groupe se reunit en cercle serre sur la plage.",
+       "composition": "wide shot",
+       "lighting": "high midday sun, shadows directly underfoot, the sand almost white",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of four small characters gathered in a tight circle on the sand. Wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh3",
+      "shot_type": "Medium wide shot",
+      "description": "Zaza posee, les ailes encore ouvertes.",
+      "image_prompt": {
+       "scene_description": "Zaza posee, les ailes encore ouvertes.",
+       "composition": "medium wide shot",
+       "lighting": "high midday sun, shadows directly underfoot, the sand almost white",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the tropicbird landed with her wings not yet folded. Medium wide shot. bright shallow lagoon water over white coral sand, the reef line beyond it; vertical noon sun from overhead, shadows pinched tight under everything; downy cream plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh4",
+      "shot_type": "Medium shot",
+      "description": "Gros-Louis, tire de sa sieste, un oeil encore ferme.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis, tire de sa sieste, un oeil encore ferme.",
+       "composition": "medium shot",
+       "lighting": "high midday sun, shadows directly underfoot, the sand almost white",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the round tenrec sitting up reluctantly, one eye shut. Medium shot. bright shallow lagoon water over white coral sand, the reef line beyond it; vertical noon sun from overhead, shadows pinched tight under everything; coarse brown spines over a soft downy underside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh5",
+      "shot_type": "Close-up",
+      "description": "Ti-Jacques trace dans le sable du bout de sa queue.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques trace dans le sable du bout de sa queue.",
+       "composition": "close-up",
+       "lighting": "high midday sun, shadows directly underfoot, the sand almost white",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a prehensile tail drawing lines in smooth wet sand. Close-up. bright shallow lagoon water over white coral sand, the reef line beyond it; vertical noon sun from overhead, shadows pinched tight under everything."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh6",
+      "shot_type": "High angle shot",
+      "description": "Une carte grossiere du lagon.",
+      "image_prompt": {
+       "scene_description": "Une carte grossiere du lagon.",
+       "composition": "high angle shot",
+       "lighting": "high midday sun, shadows directly underfoot, the sand almost white",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of a rough map scratched into the beach. High angle shot. bright shallow lagoon water over white coral sand, the reef line beyond it; vertical noon sun from overhead, shadows pinched tight under everything."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh7",
+      "shot_type": "Insert shot",
+      "description": "Les zones ou le courant pousse les dechets, celles ou il les laisse.",
+      "image_prompt": {
+       "scene_description": "Les zones ou le courant pousse les dechets, celles ou il les laisse.",
+       "composition": "insert shot",
+       "lighting": "high midday sun, shadows directly underfoot, the sand almost white",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of arrows and circles marked in the sand map. Insert shot. bright shallow lagoon water over white coral sand, the reef line beyond it; vertical noon sun from overhead, shadows pinched tight under everything; fine dry grains, each one catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh8",
+      "shot_type": "Aerial shot",
+      "description": "Zaza s'envole et decrit un grand cercle au-dessus du recif.",
+      "image_prompt": {
+       "scene_description": "Zaza s'envole et decrit un grand cercle au-dessus du recif.",
+       "composition": "aerial shot",
+       "lighting": "high midday sun, shadows directly underfoot, the sand almost white",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot of the bird sweeping in a wide reconnaissance circle. Aerial shot. bright shallow lagoon water over white coral sand, the reef line beyond it; vertical noon sun from overhead, shadows pinched tight under everything; layered wing feathers, each barb smooth and translucent at the tip."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh9",
+      "shot_type": "Medium close-up",
+      "description": "Elle revient, essoufflee : Toute la pointe du recif, envahie.",
+      "image_prompt": {
+       "scene_description": "Elle revient, essoufflee : Toute la pointe du recif, envahie.",
+       "composition": "medium close-up",
+       "lighting": "high midday sun, shadows directly underfoot, the sand almost white",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the bird landing hard, breathing fast, urgent. Medium close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh10",
+      "shot_type": "Medium shot",
+      "description": "Gros-Louis s'etire, un dernier regard vers son ombre de filao.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis s'etire, un dernier regard vers son ombre de filao.",
+       "composition": "medium shot",
+       "lighting": "high midday sun, shadows directly underfoot, the sand almost white",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the tenrec stretching, glancing regretfully at his shady spot. Medium shot. bright shallow lagoon water over white coral sand, the reef line beyond it; vertical noon sun from overhead, shadows pinched tight under everything; coarse brown spines over a soft downy underside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh11",
+      "shot_type": "Tracking shot",
+      "description": "Il roule deux metres pour tester sa technique, et se deroule, pret.",
+      "image_prompt": {
+       "scene_description": "Il roule deux metres pour tester sa technique, et se deroule, pret.",
+       "composition": "tracking shot",
+       "lighting": "high midday sun, shadows directly underfoot, the sand almost white",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the tenrec test-rolling along the sand and stopping. Tracking shot. bright shallow lagoon water over white coral sand, the reef line beyond it; vertical noon sun from overhead, shadows pinched tight under everything; coarse brown spines over a soft downy underside."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MIDI"
+   },
+   {
+    "scene_id": "s8",
+    "scene_heading": "EXT. RÉCIF EXTÉRIEUR - APRÈS-MIDI",
+    "description": "La brigade de nettoyage se déploie : Zaza repère les débris depuis les airs, Gros-Louis roule en boule pour les rassembler, Dodoli se retrouve empêtré dans un filet avant que Ti-Jacques ne le libère.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "action déterminée, comique physique",
+    "shots": [
+     {
+      "shot_id": "s8_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "La brigade se met en mouvement sur le recif exterieur.",
+      "image_prompt": {
+       "scene_description": "La brigade se met en mouvement sur le recif exterieur.",
+       "composition": "extreme wide shot",
+       "lighting": "strong afternoon light on the outer reef, foam and plastic equally glaring",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the outer reef with small figures spreading across it. Extreme wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh2",
+      "shot_type": "Aerial shot",
+      "description": "Zaza survole le recif en larges cercles.",
+      "image_prompt": {
+       "scene_description": "Zaza survole le recif en larges cercles.",
+       "composition": "aerial shot",
+       "lighting": "strong afternoon light on the outer reef, foam and plastic equally glaring",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot of the tropicbird patrolling above the reef. Aerial shot. the outer reef of porous coral rock, deep blue water beyond its edge; warm afternoon light from the right, shadows drawn far across the reef; downy cream plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh3",
+      "shot_type": "Tracking shot",
+      "description": "Elle plonge chaque fois qu'elle repere une tache suspecte.",
+      "image_prompt": {
+       "scene_description": "Elle plonge chaque fois qu'elle repere une tache suspecte.",
+       "composition": "tracking shot",
+       "lighting": "strong afternoon light on the outer reef, foam and plastic equally glaring",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the bird stooping towards a floating fragment. Tracking shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh4",
+      "shot_type": "Medium close-up",
+      "description": "Et la marque d'un cri bref.",
+      "image_prompt": {
+       "scene_description": "Et la marque d'un cri bref.",
+       "composition": "medium close-up",
+       "lighting": "strong afternoon light on the outer reef, foam and plastic equally glaring",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the bird calling sharply above a marked spot. Medium close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh5",
+      "shot_type": "Wide shot",
+      "description": "Gros-Louis, en boule parfaite, devale la pente sablonneuse.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis, en boule parfaite, devale la pente sablonneuse.",
+       "composition": "wide shot",
+       "lighting": "strong afternoon light on the outer reef, foam and plastic equally glaring",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a compact spiny ball rolling down a sandy slope. Wide shot. the outer reef of porous coral rock, deep blue water beyond its edge; warm afternoon light from the right, shadows drawn far across the reef; fine dry grains, each one catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh6",
+      "shot_type": "High angle shot",
+      "description": "Il rassemble tout ce qui traine sur son passage.",
+      "image_prompt": {
+       "scene_description": "Il rassemble tout ce qui traine sur son passage.",
+       "composition": "high angle shot",
+       "lighting": "strong afternoon light on the outer reef, foam and plastic equally glaring",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of debris gathering against a rolling round shape. High angle shot. the outer reef of porous coral rock, deep blue water beyond its edge; warm afternoon light from the right, shadows drawn far across the reef."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh7",
+      "shot_type": "Insert shot",
+      "description": "Sacs, bouchons, fragments.",
+      "image_prompt": {
+       "scene_description": "Sacs, bouchons, fragments.",
+       "composition": "insert shot",
+       "lighting": "strong afternoon light on the outer reef, foam and plastic equally glaring",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of bags caps and fragments pressed together in a heap. Insert shot. the outer reef of porous coral rock, deep blue water beyond its edge; warm afternoon light from the right, shadows drawn far across the reef."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh8",
+      "shot_type": "Medium wide shot",
+      "description": "Un tas grandissant qu'il pousse comme un rocher vivant.",
+      "image_prompt": {
+       "scene_description": "Un tas grandissant qu'il pousse comme un rocher vivant.",
+       "composition": "medium wide shot",
+       "lighting": "strong afternoon light on the outer reef, foam and plastic equally glaring",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the tenrec shoving a growing pile ahead of himself. Medium wide shot. the outer reef of porous coral rock, deep blue water beyond its edge; warm afternoon light from the right, shadows drawn far across the reef; coarse brown spines over a soft downy underside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh9",
+      "shot_type": "Medium shot",
+      "description": "Dodoli patauge d'un debris a l'autre.",
+      "image_prompt": {
+       "scene_description": "Dodoli patauge d'un debris a l'autre.",
+       "composition": "medium shot",
+       "lighting": "strong afternoon light on the outer reef, foam and plastic equally glaring",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick splashing between pieces of floating rubbish. Medium shot. the outer reef of porous coral rock, deep blue water beyond its edge; warm afternoon light from the right, shadows drawn far across the reef; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh10",
+      "shot_type": "Close-up",
+      "description": "Ramassant tout avec plus d'enthousiasme que de coordination.",
+      "image_prompt": {
+       "scene_description": "Ramassant tout avec plus d'enthousiasme que de coordination.",
+       "composition": "close-up",
+       "lighting": "strong afternoon light on the outer reef, foam and plastic equally glaring",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a beak grabbing at three things at once and dropping two. Close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh11",
+      "shot_type": "Extreme close-up",
+      "description": "Jusqu'a ce qu'il plonge une patte dans un vieux filet.",
+      "image_prompt": {
+       "scene_description": "Jusqu'a ce qu'il plonge une patte dans un vieux filet.",
+       "composition": "extreme close-up",
+       "lighting": "strong afternoon light on the outer reef, foam and plastic equally glaring",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of an orange-peach foot pushing into tangled net mesh. Extreme close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh12",
+      "shot_type": "Full shot",
+      "description": "Pris, une aile coincee, il souleve plus d'ecume que de progres.",
+      "image_prompt": {
+       "scene_description": "Pris, une aile coincee, il souleve plus d'ecume que de progres.",
+       "composition": "full shot",
+       "lighting": "strong afternoon light on the outer reef, foam and plastic equally glaring",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the chick thrashing in netting, one wing caught fast. Full shot. the outer reef of porous coral rock, deep blue water beyond its edge; warm afternoon light from the right, shadows drawn far across the reef; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh13",
+      "shot_type": "Tracking shot",
+      "description": "Ti-Jacques accourt et analyse d'un coup d'oeil.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques accourt et analyse d'un coup d'oeil.",
+       "composition": "tracking shot",
+       "lighting": "strong afternoon light on the outer reef, foam and plastic equally glaring",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the chameleon splashing over at speed. Tracking shot. the outer reef of porous coral rock, deep blue water beyond its edge; warm afternoon light from the right, shadows drawn far across the reef; granular scaled skin, matte and finely pebbled."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh14",
+      "shot_type": "Extreme close-up",
+      "description": "Il repere le noeud qui compte et tire d'un coup sec.",
+      "image_prompt": {
+       "scene_description": "Il repere le noeud qui compte et tire d'un coup sec.",
+       "composition": "extreme close-up",
+       "lighting": "strong afternoon light on the outer reef, foam and plastic equally glaring",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a small hand yanking one specific knot in the net. Extreme close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh15",
+      "shot_type": "Medium shot",
+      "description": "Le filet cede ; Dodoli tombe assis dans l'eau, libre et fier.",
+      "image_prompt": {
+       "scene_description": "Le filet cede ; Dodoli tombe assis dans l'eau, libre et fier.",
+       "composition": "medium shot",
+       "lighting": "strong afternoon light on the outer reef, foam and plastic equally glaring",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick sitting down hard in the shallows, free. Medium shot. the outer reef of porous coral rock, deep blue water beyond its edge; warm afternoon light from the right, shadows drawn far across the reef; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s9",
+    "scene_heading": "EXT. PRÈS DES ROCHERS - CONTINU",
+    "description": "La colonie de bernard-l'hermite forme une chaîne vivante pour hisser hors de l'eau le morceau de filet trop lourd pour le groupe seul -- une vraie brigade collective et ludique.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Gros-Louis",
+     "Bernard-l'hermite"
+    ],
+    "mood": "effort collectif joyeux, triomphe",
+    "shots": [
+     {
+      "shot_id": "s9_sh1",
+      "shot_type": "Wide shot",
+      "description": "Le morceau de filet reste bien trop lourd pour une seule paire de pattes.",
+      "image_prompt": {
+       "scene_description": "Le morceau de filet reste bien trop lourd pour une seule paire de pattes.",
+       "composition": "wide shot",
+       "lighting": "afternoon light low across the rocks, wet netting gleaming as it comes clear",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a large tangled net mass jammed against wet rocks. Wide shot. wet black basalt boulders at the waterline, coral sand and rubble packed between them; afternoon light from the right, the wet rock flaring bright where it catches."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh2",
+      "shot_type": "Medium shot",
+      "description": "Coince contre les rochers, il resiste a Dodoli.",
+      "image_prompt": {
+       "scene_description": "Coince contre les rochers, il resiste a Dodoli.",
+       "composition": "medium shot",
+       "lighting": "afternoon light low across the rocks, wet netting gleaming as it comes clear",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick pulling at the net without moving it at all. Medium shot. wet black basalt boulders at the waterline, coral sand and rubble packed between them; afternoon light from the right, the wet rock flaring bright where it catches; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh3",
+      "shot_type": "Close-up",
+      "description": "Il resiste a Ti-Jacques.",
+      "image_prompt": {
+       "scene_description": "Il resiste a Ti-Jacques.",
+       "composition": "close-up",
+       "lighting": "afternoon light low across the rocks, wet netting gleaming as it comes clear",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of small clawed hands straining uselessly on a wet mesh. Close-up. wet black basalt boulders at the waterline, coral sand and rubble packed between them; afternoon light from the right, the wet rock flaring bright where it catches."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh4",
+      "shot_type": "Full shot",
+      "description": "Il resiste meme a Gros-Louis qui pousse de tout son poids.",
+      "image_prompt": {
+       "scene_description": "Il resiste meme a Gros-Louis qui pousse de tout son poids.",
+       "composition": "full shot",
+       "lighting": "afternoon light low across the rocks, wet netting gleaming as it comes clear",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the round tenrec shoving hard against the net, feet slipping. Full shot. wet black basalt boulders at the waterline, coral sand and rubble packed between them; afternoon light from the right, the wet rock flaring bright where it catches; coarse brown spines over a soft downy underside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh5",
+      "shot_type": "Extreme wide shot",
+      "description": "C'est alors que la colonie entre en scene.",
+      "image_prompt": {
+       "scene_description": "C'est alors que la colonie entre en scene.",
+       "composition": "extreme wide shot",
+       "lighting": "afternoon light low across the rocks, wet netting gleaming as it comes clear",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of dozens of small crabs appearing along the rocks. Extreme wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh6",
+      "shot_type": "Tracking shot",
+      "description": "Des dizaines de silhouettes devalent les rochers en cascade.",
+      "image_prompt": {
+       "scene_description": "Des dizaines de silhouettes devalent les rochers en cascade.",
+       "composition": "tracking shot",
+       "lighting": "afternoon light low across the rocks, wet netting gleaming as it comes clear",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following hermit crabs pouring down the rocks in a stream. Tracking shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh7",
+      "shot_type": "Medium wide shot",
+      "description": "Et s'alignent le long du filet.",
+      "image_prompt": {
+       "scene_description": "Et s'alignent le long du filet.",
+       "composition": "medium wide shot",
+       "lighting": "afternoon light low across the rocks, wet netting gleaming as it comes clear",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of crabs forming a line along the whole edge of the net. Medium wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh8",
+      "shot_type": "Extreme close-up",
+      "description": "Chacune agrippant une maille de sa pince.",
+      "image_prompt": {
+       "scene_description": "Chacune agrippant une maille de sa pince.",
+       "composition": "extreme close-up",
+       "lighting": "afternoon light low across the rocks, wet netting gleaming as it comes clear",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of one small claw closing firmly on a single mesh. Extreme close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh9",
+      "shot_type": "High angle shot",
+      "description": "Formant une chaine vivante jusqu'au sable sec.",
+      "image_prompt": {
+       "scene_description": "Formant une chaine vivante jusqu'au sable sec.",
+       "composition": "high angle shot",
+       "lighting": "afternoon light low across the rocks, wet netting gleaming as it comes clear",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of a living chain of crabs stretching up the beach. High angle shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh10",
+      "shot_type": "Medium shot",
+      "description": "La chaine tire, se resserre.",
+      "image_prompt": {
+       "scene_description": "La chaine tire, se resserre.",
+       "composition": "medium shot",
+       "lighting": "afternoon light low across the rocks, wet netting gleaming as it comes clear",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the crab line pulling together in rhythm. Medium shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh11",
+      "shot_type": "Insert shot",
+      "description": "Quelques-uns trebuchent en un petit tas et se redressent aussitot.",
+      "image_prompt": {
+       "scene_description": "Quelques-uns trebuchent en un petit tas et se redressent aussitot.",
+       "composition": "insert shot",
+       "lighting": "afternoon light low across the rocks, wet netting gleaming as it comes clear",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of several crabs tumbling over each other and righting themselves. Insert shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh12",
+      "shot_type": "Medium close-up",
+      "description": "Le filet glisse hors de l'eau, centimetre par centimetre.",
+      "image_prompt": {
+       "scene_description": "Le filet glisse hors de l'eau, centimetre par centimetre.",
+       "composition": "medium close-up",
+       "lighting": "afternoon light low across the rocks, wet netting gleaming as it comes clear",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of wet netting inching up over wet sand. Medium close-up. wet black basalt boulders at the waterline, coral sand and rubble packed between them; afternoon light from the right, the wet rock flaring bright where it catches."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh13",
+      "shot_type": "Low angle shot",
+      "description": "Un dernier grand tir d'ensemble.",
+      "image_prompt": {
+       "scene_description": "Un dernier grand tir d'ensemble.",
+       "composition": "low angle shot",
+       "lighting": "afternoon light low across the rocks, wet netting gleaming as it comes clear",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot along the strained line of crabs at the final pull. Low angle shot. wet black basalt boulders at the waterline, coral sand and rubble packed between them; afternoon light from the right, the wet rock flaring bright where it catches; hard glossy shell plates, wet and finely ridged."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh14",
+      "shot_type": "Wide shot",
+      "description": "Le filet s'echoue enfin, entoure de pinces levees en triomphe.",
+      "image_prompt": {
+       "scene_description": "Le filet s'echoue enfin, entoure de pinces levees en triomphe.",
+       "composition": "wide shot",
+       "lighting": "afternoon light low across the rocks, wet netting gleaming as it comes clear",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the whole net on dry sand ringed by raised crab claws. Wide shot. wet black basalt boulders at the waterline, coral sand and rubble packed between them; afternoon light from the right, the wet rock flaring bright where it catches; hard glossy shell plates, wet and finely ridged."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s10",
+    "scene_heading": "EXT. PLAGE - FIN D'APRÈS-MIDI",
+    "description": "La marée basse révèle un amoncellement de vraies coquilles vides libérées des débris ; le petit bernard-l'hermite du bouchon rouge en essaie une à sa taille et retrouve enfin le confort d'un vrai logement.",
+    "characters": [
+     "Dodoli",
+     "Bernard-l'hermite"
+    ],
+    "mood": "tendresse, joie résolutoire",
+    "shots": [
+     {
+      "shot_id": "s10_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Plus loin, la ou le filet vient d'etre depose.",
+      "image_prompt": {
+       "scene_description": "Plus loin, la ou le filet vient d'etre depose.",
+       "composition": "extreme wide shot",
+       "lighting": "warm late-afternoon light, the uncovered shells glowing cream and coral",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the beach where the cleared net now lies. Extreme wide shot. dry white coral sand with empty spiral shells uncovered, black basalt cobbles above them; golden late-afternoon light raking low from the right, every shell shadow reaching inland; stiff frayed cord, matte and crusted with dried salt."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh2",
+      "shot_type": "Medium wide shot",
+      "description": "La maree qui se retire a decouvert un amoncellement de coquillages.",
+      "image_prompt": {
+       "scene_description": "La maree qui se retire a decouvert un amoncellement de coquillages.",
+       "composition": "medium wide shot",
+       "lighting": "warm late-afternoon light, the uncovered shells glowing cream and coral",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of empty spiral shells uncovered by the retreating tide. Medium wide shot. dry white coral sand with empty spiral shells uncovered, black basalt cobbles above them; golden late-afternoon light raking low from the right, every shell shadow reaching inland; a hard glossy shell, weathered chalk-pale in places."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh3",
+      "shot_type": "Close-up",
+      "description": "Intacts, en spirale.",
+      "image_prompt": {
+       "scene_description": "Intacts, en spirale.",
+       "composition": "close-up",
+       "lighting": "warm late-afternoon light, the uncovered shells glowing cream and coral",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of perfect undamaged spiral shells in the wet sand. Close-up. dry white coral sand with empty spiral shells uncovered, black basalt cobbles above them; golden late-afternoon light raking low from the right, every shell shadow reaching inland."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh4",
+      "shot_type": "Insert shot",
+      "description": "Caches depuis des mois sous les debris qu'on vient de degager.",
+      "image_prompt": {
+       "scene_description": "Caches depuis des mois sous les debris qu'on vient de degager.",
+       "composition": "insert shot",
+       "lighting": "warm late-afternoon light, the uncovered shells glowing cream and coral",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of clean shells where plastic fragments used to lie. Insert shot. dry white coral sand with empty spiral shells uncovered, black basalt cobbles above them; golden late-afternoon light raking low from the right, every shell shadow reaching inland; brittle sun-bleached plastic, matte and cracked."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh5",
+      "shot_type": "Tracking shot",
+      "description": "Le petit bernard-l'hermite au bouchon rouge approche en boitillant.",
+      "image_prompt": {
+       "scene_description": "Le petit bernard-l'hermite au bouchon rouge approche en boitillant.",
+       "composition": "tracking shot",
+       "lighting": "warm late-afternoon light, the uncovered shells glowing cream and coral",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the small crab in the red cap limping towards the shells. Tracking shot. dry white coral sand with empty spiral shells uncovered, black basalt cobbles above them; golden late-afternoon light raking low from the right, every shell shadow reaching inland; hard glossy shell plates, wet and finely ridged."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh6",
+      "shot_type": "Extreme close-up",
+      "description": "Il se glisse hors du bouchon avec un frisson de soulagement.",
+      "image_prompt": {
+       "scene_description": "Il se glisse hors du bouchon avec un frisson de soulagement.",
+       "composition": "extreme close-up",
+       "lighting": "warm late-afternoon light, the uncovered shells glowing cream and coral",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a soft crab body easing out of rigid red plastic. Extreme close-up. dry white coral sand with empty spiral shells uncovered, black basalt cobbles above them; golden late-afternoon light raking low from the right, every shell shadow reaching inland; hard glossy shell plates, wet and finely ridged."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh7",
+      "shot_type": "Medium close-up",
+      "description": "Et s'installe dans une coquille creme rayee de corail.",
+      "image_prompt": {
+       "scene_description": "Et s'installe dans une coquille creme rayee de corail.",
+       "composition": "medium close-up",
+       "lighting": "warm late-afternoon light, the uncovered shells glowing cream and coral",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the crab settling into a cream shell striped with coral pink. Medium close-up. golden late-afternoon light raking low from the right, every shell shadow reaching inland; hard glossy shell plates, wet and finely ridged."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh8",
+      "shot_type": "Medium shot",
+      "description": "Exactement a sa taille.",
+      "image_prompt": {
+       "scene_description": "Exactement a sa taille.",
+       "composition": "medium shot",
+       "lighting": "warm late-afternoon light, the uncovered shells glowing cream and coral",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the crab standing comfortably, legs folding in properly at last. Medium shot. dry white coral sand with empty spiral shells uncovered, black basalt cobbles above them; golden late-afternoon light raking low from the right, every shell shadow reaching inland; hard glossy shell plates, wet and finely ridged."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh9",
+      "shot_type": "High angle shot",
+      "description": "Il fait un tour, puis un deuxieme, presque une danse.",
+      "image_prompt": {
+       "scene_description": "Il fait un tour, puis un deuxieme, presque une danse.",
+       "composition": "high angle shot",
+       "lighting": "warm late-afternoon light, the uncovered shells glowing cream and coral",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of the small crab turning twice on the spot, delighted. High angle shot. dry white coral sand with empty spiral shells uncovered, black basalt cobbles above them; golden late-afternoon light raking low from the right, every shell shadow reaching inland; hard glossy shell plates, wet and finely ridged."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh10",
+      "shot_type": "Two shot",
+      "description": "Dodoli sourit de toutes ses plumes : Elle te va bien mieux.",
+      "image_prompt": {
+       "scene_description": "Dodoli sourit de toutes ses plumes : Elle te va bien mieux.",
+       "composition": "two shot",
+       "lighting": "warm late-afternoon light, the uncovered shells glowing cream and coral",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of the crouched chick beaming at the newly housed crab. Two shot. dry white coral sand with empty spiral shells uncovered, black basalt cobbles above them; golden late-afternoon light raking low from the right, every shell shadow reaching inland; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "FIN D'APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s11",
+    "scene_heading": "EXT. LAGON - COUCHER DE SOLEIL",
+    "description": "Le lagon retrouve son calme et sa beauté naturelle ; les quatre amis se reposent, épuisés mais satisfaits, le tas de déchets rassemblés prêt à être emporté loin du lagon.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "satisfaction paisible, vigilance douce",
+    "shots": [
+     {
+      "shot_id": "s11_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Le soleil descend, incendie le ciel d'orange et de rose.",
+      "image_prompt": {
+       "scene_description": "Le soleil descend, incendie le ciel d'orange et de rose.",
+       "composition": "extreme wide shot",
+       "lighting": "orange and pink sunset over a lagoon gone smooth again",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of an orange and pink sunset over a smooth lagoon. Extreme wide shot. smooth shallow lagoon water over pale coral sand, the reef line dark against the sky."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh2",
+      "shot_type": "Wide shot",
+      "description": "Au-dessus d'une eau redevenue lisse.",
+      "image_prompt": {
+       "scene_description": "Au-dessus d'une eau redevenue lisse.",
+       "composition": "wide shot",
+       "lighting": "orange and pink sunset over a lagoon gone smooth again",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of unbroken water with nothing floating on it. Wide shot. smooth shallow lagoon water over pale coral sand, the reef line dark against the sky; low orange sunset light from the west, the whole water surface rimlit; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh3",
+      "shot_type": "Medium wide shot",
+      "description": "Debarrassee de tout ce qui n'aurait jamais du y flotter.",
+      "image_prompt": {
+       "scene_description": "Debarrassee de tout ce qui n'aurait jamais du y flotter.",
+       "composition": "medium wide shot",
+       "lighting": "orange and pink sunset over a lagoon gone smooth again",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of clean shallows over undisturbed coral. Medium wide shot. smooth shallow lagoon water over pale coral sand, the reef line dark against the sky; low orange sunset light from the west, the whole water surface rimlit; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh4",
+      "shot_type": "Medium shot",
+      "description": "Le tas de dechets attend sur la plage.",
+      "image_prompt": {
+       "scene_description": "Le tas de dechets attend sur la plage.",
+       "composition": "medium shot",
+       "lighting": "orange and pink sunset over a lagoon gone smooth again",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a large gathered pile of rubbish waiting on the sand. Medium shot. smooth shallow lagoon water over pale coral sand, the reef line dark against the sky; low orange sunset light from the west, the whole water surface rimlit; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh5",
+      "shot_type": "Insert shot",
+      "description": "Ficele dans un vieux filet reconverti en sac.",
+      "image_prompt": {
+       "scene_description": "Ficele dans un vieux filet reconverti en sac.",
+       "composition": "insert shot",
+       "lighting": "orange and pink sunset over a lagoon gone smooth again",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of debris bundled inside an old net turned into a sack. Insert shot. smooth shallow lagoon water over pale coral sand, the reef line dark against the sky; low orange sunset light from the west, the whole water surface rimlit; stiff frayed cord, matte and crusted with dried salt."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh6",
+      "shot_type": "High angle shot",
+      "description": "La tortue verte revient glisser au-dessus du corail.",
+      "image_prompt": {
+       "scene_description": "La tortue verte revient glisser au-dessus du corail.",
+       "composition": "high angle shot",
+       "lighting": "orange and pink sunset over a lagoon gone smooth again",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of the green turtle gliding over coral in calm water. High angle shot. smooth shallow lagoon water over pale coral sand, the reef line dark against the sky; low orange sunset light from the west, the whole water surface rimlit; worn shell scutes, wet-edged and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh7",
+      "shot_type": "Close-up",
+      "description": "Le poisson-perroquet a repris son grignotage tranquille.",
+      "image_prompt": {
+       "scene_description": "Le poisson-perroquet a repris son grignotage tranquille.",
+       "composition": "close-up",
+       "lighting": "orange and pink sunset over a lagoon gone smooth again",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the parrotfish grazing peacefully as if nothing had happened. Close-up. smooth shallow lagoon water over pale coral sand, the reef line dark against the sky; low orange sunset light from the west, the whole water surface rimlit; wet scaled flanks, each scale glossy and sharp-edged."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh8",
+      "shot_type": "Medium close-up",
+      "description": "Dodoli s'ebroue au soleil couchant, encore trempe.",
+      "image_prompt": {
+       "scene_description": "Dodoli s'ebroue au soleil couchant, encore trempe.",
+       "composition": "medium close-up",
+       "lighting": "orange and pink sunset over a lagoon gone smooth again",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the soaked chick shaking himself in orange light. Medium close-up. smooth shallow lagoon water over pale coral sand, the reef line dark against the sky; low orange sunset light from the west, the whole water surface rimlit; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh9",
+      "shot_type": "Full shot",
+      "description": "Gros-Louis ronfle deja, roule contre un rocher tiede.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis ronfle deja, roule contre un rocher tiede.",
+       "composition": "full shot",
+       "lighting": "orange and pink sunset over a lagoon gone smooth again",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the round tenrec asleep against a sun-warmed rock. Full shot. smooth shallow lagoon water over pale coral sand, the reef line dark against the sky; low orange sunset light from the west, the whole water surface rimlit; coarse brown spines over a soft downy underside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh10",
+      "shot_type": "Medium close-up",
+      "description": "Ti-Jacques, peau d'un bleu profond : Tout est calme, maintenant.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques, peau d'un bleu profond : Tout est calme, maintenant.",
+       "composition": "medium close-up",
+       "lighting": "orange and pink sunset over a lagoon gone smooth again",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the exhausted chameleon in a deep peaceful blue. Medium close-up. smooth shallow lagoon water over pale coral sand, the reef line dark against the sky; low orange sunset light from the west, the whole water surface rimlit; granular scaled skin, matte and finely pebbled."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh11",
+      "shot_type": "Two shot",
+      "description": "Zaza plisse les yeux vers l'horizon : On surveille demain.",
+      "image_prompt": {
+       "scene_description": "Zaza plisse les yeux vers l'horizon : On surveille demain.",
+       "composition": "two shot",
+       "lighting": "orange and pink sunset over a lagoon gone smooth again",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of the bird beside him, already looking out to sea. Two shot. smooth shallow lagoon water over pale coral sand, the reef line dark against the sky; low orange sunset light from the west, the whole water surface rimlit; layered wing feathers, each barb smooth and translucent at the tip."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "COUCHER DE SOLEIL"
+   },
+   {
+    "scene_id": "s12",
+    "scene_heading": "EXT. PROMONTOIRE DU LAGON - CRÉPUSCULE",
+    "description": "Depuis un promontoire dominant le lagon, le groupe regarde un dernier débris dériver au loin ; loin de décourager Dodoli, la vue renforce sa détermination joyeuse à continuer.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "espoir tourné vers demain",
+    "shots": [
+     {
+      "shot_id": "s12_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Un promontoire rocheux domine le lagon entier.",
+      "image_prompt": {
+       "scene_description": "Un promontoire rocheux domine le lagon entier.",
+       "composition": "extreme wide shot",
+       "lighting": "dying twilight from the promontory, horizon still gold, sky darkening above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a rocky promontory above the whole lagoon at dusk. Extreme wide shot. a rough black basalt promontory above the lagoon, dry coral sand far below; rough porous stone, sharp-edged and dry."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh2",
+      "shot_type": "Wide shot",
+      "description": "Le groupe s'est installe, silhouettes serrees.",
+      "image_prompt": {
+       "scene_description": "Le groupe s'est installe, silhouettes serrees.",
+       "composition": "wide shot",
+       "lighting": "dying twilight from the promontory, horizon still gold, sky darkening above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of four small silhouettes pressed together on the rock. Wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh3",
+      "shot_type": "Aerial shot",
+      "description": "Tres haut, un oiseau marin trace un dernier cercle silencieux.",
+      "image_prompt": {
+       "scene_description": "Tres haut, un oiseau marin trace un dernier cercle silencieux.",
+       "composition": "aerial shot",
+       "lighting": "dying twilight from the promontory, horizon still gold, sky darkening above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot of a lone seabird circling high in a darkening sky. Aerial shot. a rough black basalt promontory above the lagoon, dry coral sand far below; amber dusk light from the west, violet shadows pooling in the basalt hollows; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh4",
+      "shot_type": "Medium wide shot",
+      "description": "Avant de s'eloigner vers les Hauts.",
+      "image_prompt": {
+       "scene_description": "Avant de s'eloigner vers les Hauts.",
+       "composition": "medium wide shot",
+       "lighting": "dying twilight from the promontory, horizon still gold, sky darkening above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the bird heading inland towards distant highlands. Medium wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh5",
+      "shot_type": "Extreme wide shot",
+      "description": "Au loin, minuscule sur l'horizon dore.",
+      "image_prompt": {
+       "scene_description": "Au loin, minuscule sur l'horizon dore.",
+       "composition": "extreme wide shot",
+       "lighting": "dying twilight from the promontory, horizon still gold, sky darkening above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a golden horizon with one tiny pale speck on it. Extreme wide shot. a rough black basalt promontory above the lagoon, dry coral sand far below; amber dusk light from the west, violet shadows pooling in the basalt hollows; corrugated tin, matte and rust-flecked."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh6",
+      "shot_type": "Insert shot",
+      "description": "Un dernier point blanc derive encore vers le recif.",
+      "image_prompt": {
+       "scene_description": "Un dernier point blanc derive encore vers le recif.",
+       "composition": "insert shot",
+       "lighting": "dying twilight from the promontory, horizon still gold, sky darkening above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a single white object drifting slowly towards the reef. Insert shot. a rough black basalt promontory above the lagoon, dry coral sand far below; amber dusk light from the west, violet shadows pooling in the basalt hollows; porous coral rock, rough and finely grained."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh7",
+      "shot_type": "Medium close-up",
+      "description": "Dodoli le repere, le regarde un instant.",
+      "image_prompt": {
+       "scene_description": "Dodoli le repere, le regarde un instant.",
+       "composition": "medium close-up",
+       "lighting": "dying twilight from the promontory, horizon still gold, sky darkening above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick watching the distant speck without alarm. Medium close-up. a rough black basalt promontory above the lagoon, dry coral sand far below; amber dusk light from the west, violet shadows pooling in the basalt hollows; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh8",
+      "shot_type": "Close-up",
+      "description": "Puis se tourne vers ses amis : Alors on recommence demain.",
+      "image_prompt": {
+       "scene_description": "Puis se tourne vers ses amis : Alors on recommence demain.",
+       "composition": "close-up",
+       "lighting": "dying twilight from the promontory, horizon still gold, sky darkening above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the chick's face, entirely undaunted. Close-up. a rough black basalt promontory above the lagoon, dry coral sand far below; amber dusk light from the west, violet shadows pooling in the basalt hollows; downy rainbow-swirled plumage, each fine barb catching the light."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh9",
+      "shot_type": "Two shot",
+      "description": "Gros-Louis leve une patte molle en signe d'accord.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis leve une patte molle en signe d'accord.",
+       "composition": "two shot",
+       "lighting": "dying twilight from the promontory, horizon still gold, sky darkening above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of the half-asleep tenrec raising one limp paw in agreement. Two shot. a rough black basalt promontory above the lagoon, dry coral sand far below; amber dusk light from the west, violet shadows pooling in the basalt hollows; coarse brown spines over a soft downy underside."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "CRÉPUSCULE"
+   }
+  ],
+  "revision_requested": false,
+  "revision_target": null
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "episode_num": 60,
+ "episode_id": "ep_e09edab6c9b6",
+ "titre": "La deuxième pierre d'harmonie",
+ "plans": 0,
+ "sha256": "4a5f87ccc71b216baf0369b84ab90ca8aa1d2f3f5c2cfdd349a749490ae07574",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Petit dodo trapu au ventre rond, bec massif recourbé vers le bas, peau nue et plissée autour des yeux, ailes vestigiales minuscules plaquées contre le corps, pattes courtes et robustes, petite touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "bec crochu orange massif",
+     "peau nue orange autour des yeux",
+     "ailes vestigiales non fonctionnelles",
+     "duvet bleu ciel tête/dos/ailes, poitrine blanche à plumes écaillées"
+    ],
+    "proportions": "Proportions bébé chibi : tête et yeux surdimensionnés, corps rond et potelé, silhouette anatomique du dodo strictement conservée (bec, peau nue, ailes, touffe de queue).",
+    "expression_range": "Calme et posé inhabituel dès l'attente (fruit de l'Épisode 59), concentration intense et recueillie pendant l'épreuve silencieuse, tendresse absolue en portant l'eau à ses amis sans un regard pour lui-même, émerveillement discret et sincère devant la pierre modeste, fierté douce et sans arrogance en clôture face au coucher de soleil.",
+    "consistency_prompt": "Baby dodo (Raphus cucullatus) character, thick downward-hooked orange beak, bare wrinkled orange skin patch around each eye, tiny vestigial wings tucked at sides, sky-blue downy plumage on head/neck/back/wings, bright white scalloped-feather chest and belly, orange legs and feet, curly tail-tuft, big round dark brown eyes with bright catchlights. Exact palette #4FC3E8 / #FAFAF5 / #F2924A only — never a different plumage color. 3D Pixar/DreamWorks CGI, hyper-detailed feather texture, extremely vivid rainbow-saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Petit caméléon rond et compact, yeux globuleux indépendants, queue préhensile enroulée, petites mains griffues agrippant une branche ou un rocher.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau qui change de couleur avec l'émotion (base verte)",
+     "yeux qui pivotent indépendamment l'un de l'autre",
+     "queue enroulée en spirale",
+     "posture toujours prête à se figer"
+    ],
+    "proportions": "Corps rond et trapu, tête légèrement plus petite que Dodoli mais yeux tout aussi surdimensionnés ; silhouette compacte, jamais élancée.",
+    "expression_range": "Vert concentré en comparant la toile des Brodeuses au paysage, jaune vif à l'instant où l'ombre commence à reculer, bleu tranquille malgré la gorge serrée en laissant Dodoli descendre seul, bleu profond et apaisé en accueillant son ami au sortir de l'épreuve.",
+    "consistency_prompt": "Baby chameleon character, round compact plump body, oversized independently-swiveling eyes, curled prehensile tail, smooth glossy skin visibly shifting color with emotion. Base color vivid green #7CB342, deeper green #558B2F in shadow/calm/concentration states, yellow accent #FFD54F on curiosity/excitement — plus legitimate mood shifts (blue serenity) but the resting base must always read as this green. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Paille-en-queue trapu à tête surdimensionnée, capuchon bleu ciel sur la nuque, face blanche, long bec orange incurvé, longues plumes caudales en dégradé qui flottent derrière elle en vol.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "capuchon bleu ciel duveteux",
+     "face blanche sans masque sombre",
+     "plumes de queue en dégradé bleu-violet-magenta",
+     "posture fière, poitrine bombée — même impatiente ou silencieuse"
+    ],
+    "proportions": "Corps compact et rond, tête surdimensionnée comme le reste du casting, longues plumes caudales qui rallongent visuellement la silhouette en vol sans jamais l'affiner.",
+    "expression_range": "Énergie de repérage joyeuse en ouverture, impatience mal contenue mais jamais amère pendant l'attente, immobilité respectueuse et silencieuse durant toute l'épreuve de Dodoli, rire franc et sans réserve à l'issue heureuse.",
+    "consistency_prompt": "Baby red-tailed tropicbird (paille-en-queue) character, round compact body with oversized head, sky-blue downy hood over crown and nape, snow-white face with no dark eye-mask, stout orange beak gently curved down, white scalloped chest, wings folded in a gradient from sky-blue through violet to vibrant magenta-pink at the long outer tail feathers, orange legs, confident chest-forward stance. Exact palette #57C8EC / #FF6FA5 / #F5923E only. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Gros-Louis",
+    "silhouette": "Tangue très rond, corps couvert de piquants doux et duveteux, museau pointu, pattes courtes et trapues, capable de se rouler en boule parfaite.",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#8BC34A"
+    ],
+    "signature_traits": [
+     "corps rond couvert de piquants jamais piquants au toucher visuel",
+     "petit museau pointu",
+     "aptitude à se rouler en boule protectrice",
+     "toujours une goyave à portée de patte"
+    ],
+    "proportions": "Le plus rond et le plus massif du groupe, tête proportionnellement plus petite par rapport au corps que les autres personnages, pattes très courtes presque invisibles sous le corps.",
+    "expression_range": "Simplicité désarmante et essoufflement bon enfant à l'arrivée, somnolence paisible pendant l'attente, éveil silencieux et instinctif au moment où la lumière change, fierté débordante et un peu enfantine en brandissant sa réserve de goyave à la fin.",
+    "consistency_prompt": "Baby tenrec (tangue) character, very round plump body covered in soft plush-looking spines (soft-tipped and rounded), small pointed snout, tiny half-closed content eyes, short stubby legs, capable of curling into a perfect protective ball, holding a ripe guava fondly against its chest. Palette #A1887F / #6D4C41 with #8BC34A accent (fresh guava-leaf green) only. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Esprit protecteur",
+    "silhouette": "Silhouette humanoïde arrondie et douce formée de basalte noir poli, traversée de veines de lumière dorée qui suivent les fissures naturelles de la pierre comme un réseau vivant, visage sans traits éclairé de deux yeux calmes et lumineux, une main tendue en offrande.",
+    "palette": [
+     "#2E2E33",
+     "#D4A017",
+     "#FFF3C4"
+    ],
+    "signature_traits": [
+     "veines dorées lumineuses propres à sa seule silhouette (jamais transférées à un objet)",
+     "visage sans traits, seulement deux yeux calmes",
+     "immobilité totale hors des instants où il choisit de bouger",
+     "n'apparaît qu'à l'instant précis où le soleil frappe droit le centre du cercle de pierres"
+    ],
+    "proportions": "Silhouette plus haute que les quatre amis réunis, proportions humanoïdes douces et arrondies, jamais anguleuses ni menaçantes — un gardien, pas une menace.",
+    "expression_range": "Immobilité minérale totale avant l'instant précis, éveil lent et solennel quand la lumière l'atteint, attention patiente et impartiale pendant toute l'épreuve silencieuse de Dodoli, inclinaison de tête discrète en signe de reconnaissance au moment de remettre la pierre, retour paisible à l'immobilité de pierre dès que le rayon quitte le centre.",
+    "consistency_prompt": "A solemn, impartial guardian spirit of the harmony stones (esprit protecteur) character for a children's animated series, 3D Pixar/DreamWorks-style CGI render. A softly rounded humanoid silhouette formed of smooth polished dark basalt stone, glowing seams of warm golden light tracing cracks like veins across its body, a gentle faceless face lit from within by two calm glowing eyes. Hovers or stands just above the ground beside a circle of ancient balanced stones, one stone-hand extended in offering, neither smiling nor stern — simply, patiently watching to see if the visitor's heart is ready. Exact palette #2E2E33 / #D4A017 / #FFF3C4 only — the golden glow belongs strictly to this character, never to any stone or object it hands over. Soft volcanic mist and warm golden light around. Extremely vivid, bright, rainbow-saturated colors, cinematic soft glowing lighting, shallow depth of field, adorable yet solemn character design, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Les quatre héros gardent strictement leurs apparences canon déjà établies — aucune variation nouvelle introduite dans cet épisode, seule leur gamme d'expressions s'élargit pour l'attente et le recueillement. L'Esprit protecteur, personnage déjà entièrement défini dans series_bible.json (secondary_characters), est repris tel quel : sa silhouette et ses veines dorées ne doivent jamais déteindre sur la pierre remise à Dodoli, qui doit rester à l'opposé visuel exact de son gardien — sombre, opaque, sans le moindre reflet doré, en toutes circonstances (règle non négociable de la quête, déjà respectée pour la Pierre de la Terre à l'Épisode 54)."
+ }
+}

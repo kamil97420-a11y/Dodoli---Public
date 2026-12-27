@@ -1,0 +1,51 @@
+{
+ "episode_num": 37,
+ "episode_id": "ep_bc5dfbd66605",
+ "titre": "Le requin perdu",
+ "plans": 0,
+ "sha256": "ec2a27d03895b5562f1c44ff756c4ebd568f8b292a554f2f9aea58f8c27fe9b0",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "jeune garçon, timbre clair et enjoué",
+    "age_range": "enfant (équivalent développemental 5-7 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement naïf viré à la peur sincère, prise au sérieux",
+     "voix qui tremble sans jamais se briser complètement",
+     "détermination tranquille qui perce à travers la peur, jamais un revirement de façade"
+    ],
+    "direction_notes": "La peur de Dodoli doit sonner réelle, pas comique : voix haute et hachée dès la première vue de l'aileron (s3), qui se contracte encore en cachette (s4) puis commence à se stabiliser dès qu'il agit (s7-s9), sans effacer le tremblement résiduel avant l'apaisement complet de s11. L'effort physique (creuser, pousser) doit se sentir dans le souffle, jamais dans un ton héroïque forcé.",
+    "tts_hint": "voix haute et tremblante de s3 à s6, souffle court et serré pendant l'effort en s8-s9, timbre qui redescend et s'apaise progressivement dès s11"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix féminine assurée, timbre clair et projeté",
+    "age_range": "équivalent développemental adolescent/jeune adulte",
+    "accent": "créole réunionnais léger, plus posé et aérien",
+    "tone_references": [
+     "calme inébranlable, même face à un requin en pleine panique",
+     "franchise sans dureté quand elle annonce l'enjeu réel (s4)",
+     "encouragement discret plutôt que discours, jamais de leçon appuyée"
+    ],
+    "direction_notes": "Ne hausse quasiment jamais le ton — l'unique exception est l'appel bref et net de s8 ('à gauche !'), urgent mais toujours maîtrisé, jamais paniqué. Sa réplique de s4 ('Loin de l'eau, il meurt.') doit tomber à plat, factuelle, sans dramatisation ni pause pour effet — c'est ce naturel qui lui donne son poids.",
+    "tts_hint": "débit fluide et stable du début à la fin, seul pic d'urgence bref et net en s8, chaleur discrète et non appuyée dans la scène finale (s11)"
+   },
+   {
+    "character": "Requin",
+    "voice_type": "voix grave et timide, quasi murmurée",
+    "age_range": "équivalent développemental jeune adulte",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "gêne muette qui vire à l'épuisement physique",
+     "douceur inattendue derrière une silhouette impressionnante",
+     "reconnaissance silencieuse, jamais démonstrative"
+    ],
+    "direction_notes": "Ne parle pas dans cet épisode, comme dans sa précédente apparition — toute son émotion passe par le mouvement (débat désordonné puis immobilité totale en s6), le regard (s5, s10) et un unique geste de nageoire pectorale en s10, écho direct au geste de nageoire timide déjà noté dans sa fiche canon. Conserver cette réserve si un épisode futur lui donne enfin une voix.",
+    "tts_hint": "réservé pour un usage futur : timbre grave, débit très lent, presque chuchoté"
+   }
+  ],
+  "recording_notes": "Les répliques de Dodoli en s8 et s9 doivent porter un effort physique audible (souffle court, dents serrées) plutôt qu'un ton de bravoure — la peur ne disparaît jamais complètement avant s11. La réplique unique de Zaza en s8 ('Le sable cède plus bas, à gauche !') doit rester intelligible malgré le sfx d'éclaboussures qui l'entoure : équilibrage prioritaire sur la clarté de la direction donnée. Aucune réplique du requin dans cet épisode — sa présence sonore passe entièrement par les sfx de lutte (s3, s5, s8) puis par le silence de sa respiration laborieuse (s6)."
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "episode_num": 13,
+ "episode_id": "ep_f341b6523086",
+ "titre": "Le paille-en-queue égaré",
+ "plans": 0,
+ "sha256": "30cd07744f558227456e22384c83ae215a1f94d4af094f44b0f6861a806adfd0",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "Voix d'enfant claire et ronde, timbre aigu mais chaleureux",
+    "age_range": "5-7 ans (voix d'enfant)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "détermination immédiate face au danger, jamais d'hésitation théâtrale",
+     "empathie qui parle avant la peur — le ton reste calme même en pleine action"
+    ],
+    "direction_notes": "Sur 'Elle ne peut pas voler. On doit y aller.', jouer la décision comme une évidence enfantine, pas comme du courage forcé — Dodoli n'a pas besoin de se convaincre. Sur 'Pas aujourd'hui.', ton très doux et posé, presque murmuré : c'est un point d'ancrage affectif, pas une déclaration.",
+    "tts_hint": "pitch légèrement haut, débit qui ralentit nettement dans les scènes de sauvetage (s6 à s10) par rapport à son débit habituel vif"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "Voix nerveuse, un peu aiguë, qui se stabilise avec la détermination",
+    "age_range": "6-8 ans (voix d'enfant, plus posée que Dodoli)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "peur réelle et non dissimulée au début (s6), jamais moquée",
+     "concentration methodique pendant la descente, comme un guide de montagne miniature",
+     "chaleur discrète en fin d'épisode, contraste avec sa prudence habituelle"
+    ],
+    "direction_notes": "'D'accord. D'accord. Je regarde où poser les pattes.' est le moment-pivot de son arc dans cet épisode : jouer un vrai tremblement dans la voix qui se raffermit progressivement au fil de la phrase, pas une fausse assurance immédiate. 'On ne te demande pas de choisir.' doit sonner comme une acceptation neuve et sincère, venant d'un personnage qui redoute d'ordinaire l'imprévisible.",
+    "tts_hint": "pitch qui descend progressivement des scènes s6-s7 (aigu, tendu) vers s9-s11 (plus grave, stable) pour suivre son courage grandissant"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "Voix claire et assurée, un peu plus grave que Dodoli, timbre aérien",
+    "age_range": "8-10 ans (voix pré-adolescente, assurée)",
+    "accent": "créole réunionnais léger, plus posé que celui de Dodoli",
+    "tone_references": [
+     "indépendance farouche et légèrement cassante juste après l'accident (s8)",
+     "fêlure progressive de cette façade, sans jamais devenir plaintive",
+     "gratitude et engagement sincères en fin d'épisode, sans mièvrerie"
+    ],
+    "direction_notes": "Zaza ne doit jamais sombrer dans le pathos — même affaiblie (s4, s8), garder un fond de dignité et d'humour sec. La réplique-pivot 'Cette fois, je reste avec vous. Mais le ciel restera toujours à moi.' doit être dite avec une chaleur sincère sur la première phrase et une pointe de malice retrouvée sur la seconde — sa guérison morale se lit dans le retour de cette malice.",
+    "tts_hint": "voix nettement plus faible et essoufflée en s4/s8, qui regagne progressivement son assurance habituelle d'ici s11-s12"
+   }
+  ],
+  "recording_notes": "Enregistrer les scènes de sauvetage (s6 à s10) dans l'ordre chronologique pour que les trois voix construisent ensemble la montée de tension puis le relâchement — éviter de les isoler en post-production. Prioriser une prise de son binaurale sur les bruitages de vent et d'éboulement (s2, s3, s7) : l'essentiel de la tension de cet épisode passe par le son autant que par l'image. Garder Zaza fatiguée mais jamais larmoyante sur toutes les prises de s4 et s8."
+ }
+}

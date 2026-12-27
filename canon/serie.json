@@ -1,0 +1,167 @@
+{
+ "titre": "Dodoli — Le Petit Dodo de l'Île Bourbon",
+ "format": "72 épisodes, 3 saisons de 24, 20 min, public 4-9 ans + écoute familiale",
+ "mission": "Mission écologique déguisée en conte merveilleux : enchanter par l'aventure, éduquer subtilement sur la géographie réunionnaise et l'écologie insulaire, inspirer le respect du vivant, célébrer la culture créole.",
+ "regles_d_or": [
+  "MONTRER, NE PAS DIRE - les leçons écologiques surgissent de l'action, jamais de dialogues moralisateurs",
+  "FAIRE RIRE - humour visuel et physique (slapstick gentil), jamais verbal/sarcastique",
+  "LAISSER RESPIRER - alterner action intense et moments contemplatifs",
+  "RESPECTER LES ENFANTS - pas de condescendance",
+  "AUTHENTICITÉ RÉUNIONNAISE - décors, sons, personnages réels de l'île"
+ ],
+ "dialogues": "10 mots maximum par réplique, montrer plutôt qu'expliquer, accent créole subtil et jamais caricatural.",
+ "rythme": "accroche 30 s, acte 1 de 0 à 5 min, acte 2 de 5 à 15 min, acte 3 de 15 à 20 min, générique 60 s.",
+ "saisons": [
+  "S1 — Les Origines (Hauts & Forêts) (ép. 1-24) : Éclosion de Dodoli, découverte des Hauts, faune terrestre endémique, formation du groupe. Palette {'dominant': '#1B4D3E', 'secondary': '#5C8A5C', 'accent': '#8B6F47'} — Verts profonds, mousses émeraude, brumes violettes, ocres volcaniques",
+  "S2 — Gardiens de l'Océan (Littoral & Récif) (ép. 25-48) : Écosystèmes marins, pollution anthropique, protection du lagon, monde sous-marin. Palette {'dominant': '#1CA9C9', 'secondary': '#F4E9D8', 'accent': '#FF7A5C'} — Bleus turquoise, sables blancs et noirs, coraux colorés, couchers de soleil rouges",
+  "S3 — Le Secret des Trois Cirques (La Quête Légendaire) (ép. 49-72) : Patrimoine culturel réunionnais, géographie des cirques, quête initiatique, harmonie cosmique. Palette {'dominant': '#2E6B3E', 'secondary': '#FFFFFF', 'accent': '#D4A017'} — Verts luxuriants, cascades blanches, falaises grises, lumière dorée"
+ ],
+ "titres_saisons": {
+  "1": "Les Origines (Hauts & Forêts)",
+  "2": "Gardiens de l'Océan (Littoral & Récif)",
+  "3": "Le Secret des Trois Cirques (La Quête Légendaire)"
+ },
+ "style_prompt": "Stylised 3D CGI animated film render, bright fully saturated colour, hard clean shading, crisp readable silhouettes.",
+ "style_d_origine": {
+  "charte": "3D Pixar/DreamWorks CGI",
+  "formule_F7": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes.",
+  "ce_que_la_campagne_a_mesure": "Campagne du 21/08/2026 (8 formules, même plan, même graine) : F7 garde le lieu et le style, zéro intrus ; les formules qui disent le public (« for very young children »), la rondeur ou « storybook » donnent une confiserie ou font entrer des enfants humains dans l'image.",
+  "pourquoi_les_noms_sont_retires": "Higgsfield rejette les prompts qui citent une marque (statut « ip_detected », guide de prompts de sa ligne de commande) et un diffuseur relit le registre des prompts. Pour revenir à F7 : copier formule_F7 dans style_prompt et retirer les deux noms de noms_proscrits."
+ },
+ "noms_proscrits": [
+  "pixar",
+  "dreamworks",
+  "disney",
+  "ghibli",
+  "cocomelon",
+  "bluey"
+ ],
+ "ecritures_proscrites": {
+  "motifs": [
+   "credits?",
+   "subtitles?",
+   "captions?",
+   "title cards?",
+   "lettering",
+   "logos?",
+   "watermarks?"
+  ],
+  "raison": "Nommer un texte le fait écrire dans l'image. Titre, générique et sous-titres se posent au montage."
+ },
+ "lexique_du_moteur": [
+  {
+   "motif": "tamarins?",
+   "ecrire": "highland cloud-forest tree",
+   "raison": "lu comme le singe : prouvé à l'image sur 8 rendus (docs/101 de l'ancien dépôt)"
+  },
+  {
+   "motif": "gnarled",
+   "ecrire": "wind-shaped",
+   "raison": "appelle la jungle générique et ses singes (docs/158)"
+  },
+  {
+   "motif": "ramparts?|remparts?",
+   "ecrire": "sheer cliff wall, cliff top",
+   "raison": "muraille de forteresse en anglais ; « un mur de blocs appareillés » vu sur un rendu ; non prouvé (docs/101)"
+  },
+  {
+   "motif": "cirques?",
+   "ecrire": "deep valley ringed by cliffs",
+   "raison": "c'est aussi le chapiteau ; non prouvé (docs/101)"
+  },
+  {
+   "motif": "pitons?(?! de la Fournaise| des Neiges)",
+   "ecrire": "volcanic peak",
+   "raison": "un coin d'escalade en anglais ; les deux noms propres restent (docs/101)"
+  },
+  {
+   "motif": "[iî]lets?|islets?",
+   "ecrire": "small highland hamlet",
+   "raison": "lu comme une petite île : lagon et plage vus sur une plaque des Hauts (docs/101)"
+  },
+  {
+   "motif": "creole cases?|cases? cr[eé]oles?",
+   "ecrire": "small Creole wooden house",
+   "raison": "« case » est une boîte en anglais ; non prouvé (docs/101)"
+  },
+  {
+   "motif": "fanjans?",
+   "ecrire": "tree fern",
+   "raison": "mot inconnu d'un encodeur : il ne rend rien (docs/101)"
+  }
+ ],
+ "consigne_reference": "Identity locked to each reference, ignore the reference backdrop.",
+ "langue_des_bouches": "French",
+ "prompt_max_caracteres": 1400,
+ "etalonnage": {
+  "filtre": "",
+  "mode_d_emploi": "Filtre ffmpeg appliqué à tous les plans au montage, pour l'uniformité. Vide = aucun. Il se mesure : « python outils/rendu.py controler » donne saturation et clarté de chaque clip ; comparer aux planches adoptées.",
+  "ancien_filtre_minimax": "curves=all='0/0 0.25/0.44 0.5/0.68 0.75/0.88 1/1',eq=saturation=1.35",
+  "ce_qu_il_corrigeait": "Clips MiniMax 39 % plus sombres que les fiches (docs/155 de l'ancien dépôt). Calé sur ce moteur-là : à ne pas reprendre sans mesure sur les clips Higgsfield."
+ },
+ "charte": "Charte du 2026-09-03 : saturation cible 0.576, luminosité cible 0.755 ; la teinte reste celle de l'épisode.",
+ "son": [
+  "Instruments : kayamb, rouler, bobre, cordes occidentales",
+  "Ambiances : vent dans les tamarins/bambous, ressac du lagon, cris authentiques (Tec-Tec, Papangue)",
+  "Règle : Pas de bande sonore muette. Chaque silence doit être intentionnel."
+ ],
+ "consigne_fin": "Clean unmarked frame.",
+ "intentions_couleur": [
+  [
+   "flashing bright red",
+   "panique"
+  ],
+  [
+   "glowing pink",
+   "gêne"
+  ],
+  [
+   "sunny green",
+   "joie"
+  ],
+  [
+   "calm blue-green",
+   "apaisement"
+  ],
+  [
+   "calm blue",
+   "calme"
+  ],
+  [
+   "serious deep blue",
+   "fermeté"
+  ],
+  [
+   "turns pale",
+   "peur retenue"
+  ],
+  [
+   "turns gold",
+   "fierté"
+  ],
+  [
+   "red to orange",
+   "hésitation puis courage"
+  ],
+  [
+   "flashing every colour",
+   "sursaut"
+  ],
+  [
+   "flashing bright yellow",
+   "alerte"
+  ],
+  [
+   "turns yellow",
+   "inquiétude puis apaisement"
+  ],
+  [
+   "bright red",
+   "peur et courage"
+  ],
+  [
+   "skin red",
+   "peur"
+  ]
+ ]
+}

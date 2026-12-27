@@ -1,0 +1,60 @@
+{
+ "episode_num": 58,
+ "episode_id": "ep_a3dd60117a54",
+ "titre": "Le mystère des sources thermales",
+ "plans": 0,
+ "sha256": "bdd8017c26bdb9f542c163066f2b2420aad89599d43be7e4aa17571225e33ee4",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant, timbre clair et rond, direct",
+    "age_range": "5-6 ans (voix d'enfant)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement sincère",
+     "détermination douce"
+    ],
+    "direction_notes": "Dire ses courtes répliques avec une évidence tranquille, jamais de peur -- même dans le passage sombre, c'est la curiosité qui gagne, pas l'inquiétude. Le 'Oh.' de la scène s6 doit rester un souffle, pas une exclamation appuyée.",
+    "tts_hint": "pitch enfant, débit posé, légère respiration d'émerveillement sur 'Oh.'"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nasillarde, un peu aiguë, tendue puis apaisée",
+    "age_range": "6-7 ans (voix d'enfant)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence",
+     "soulagement progressif"
+    ],
+    "direction_notes": "La tension vocale doit redescendre au fil de l'épisode, en miroir du retour du bleu sur sa peau : fébrile en s1/s3/s5, franchement détendu dès s7 et s9. Aucune réplique ne doit sonner comme un cri de panique complet -- toujours une inquiétude contenue, adaptée au jeune public.",
+    "tts_hint": "pitch enfant légèrement plus aigu que Dodoli, léger tremblement sur les répliques d'inquiétude (s1, s3, s5), voix posée et basse sur s7 et s9."
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix claire, assurée, un peu essoufflée d'action",
+    "age_range": "9-10 ans (voix d'enfant/préado)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "assurance de meneuse",
+     "énergie physique"
+    ],
+    "direction_notes": "Toujours en mouvement dans la voix, même à l'arrêt -- elle garde un fond d'énergie. Le 'Houhou !' de s8 est un cri de jeu pur, pas une réplique articulée ; le constat de s10 doit sonner factuel, jamais triste.",
+    "tts_hint": "débit plus rapide que les deux autres, fin de phrase légèrement montante, énergique."
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave et lente, somnolente",
+    "age_range": "voix adulte jeune, très posée",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "nonchalance",
+     "absorption totale"
+    ],
+    "direction_notes": "N'a aucune ligne parlée dans cet épisode -- présence purement visuelle et comique en périphérie du campement (scènes s1 et s12), jamais un enjeu de l'histoire. Ne pas lui inventer de réplique.",
+    "tts_hint": "non applicable dans cet épisode (personnage muet)."
+   }
+  ],
+  "recording_notes": "Aucun cri de frayeur à enregistrer : même le passage sombre (scène s5) reste une tension contenue et brève, jamais un hurlement. Privilégier les respirations et les silences aux effets vocaux appuyés. Prévoir un léger effet de réverbération naturelle sur toutes les répliques prononcées sous terre (s4 à s10) pour renforcer le jeu d'écho des cavités, sans jamais aller jusqu'à un effet caverneux inintelligible."
+ }
+}

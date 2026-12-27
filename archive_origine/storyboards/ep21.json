@@ -1,0 +1,2322 @@
+{
+ "episode_num": 21,
+ "episode_id": "ep_ac878e217033",
+ "titre": "Le gardien des Lataniers",
+ "plans": 154,
+ "sha256": "5ef5a75c48cd027d14265a2835b1abb86352aa6524701bd8818de283e0aa6479",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "scene_heading": "EXT. SENTIER CÔTIER DES LATANIERS - PLEIN APRÈS-MIDI",
+    "description": "Un sentier côtier écrasé de chaleur au sommet de falaises de basalte noir ; Dodoli avance, essoufflé, en s'éventant d'une aile, avant d'apercevoir au loin la tache d'ombre d'un bosquet.",
+    "characters": [
+     "Dodoli"
+    ],
+    "mood": "chaleur accablante, quête de fraîcheur",
+    "shots": [
+     {
+      "shot_id": "s1_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Le sentier serpente au sommet de basses falaises de basalte noir.",
+      "image_prompt": {
+       "scene_description": "Le sentier serpente au sommet de basses falaises de basalte noir.",
+       "composition": "extreme wide shot",
+       "lighting": "harsh vertical midday sun on black basalt, heat shimmer, every surface evenly lit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a coastal path winding along low black basalt cliffs at midday. Extreme wide shot. the light comes low from the right, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh2",
+      "shot_type": "Wide shot",
+      "description": "Entre touffes de vetiver jauni et fourres epineux seches par le soleil.",
+      "image_prompt": {
+       "scene_description": "Entre touffes de vetiver jauni et fourres epineux seches par le soleil.",
+       "composition": "wide shot",
+       "lighting": "harsh vertical midday sun on black basalt, heat shimmer, every surface evenly lit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of yellowed vetiver tussocks and sun-dried thorny scrub on volcanic rock. Wide shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh3",
+      "shot_type": "Close-up",
+      "description": "L'air tremble de chaleur au-dessus des roches.",
+      "image_prompt": {
+       "scene_description": "L'air tremble de chaleur au-dessus des roches.",
+       "composition": "close-up",
+       "lighting": "harsh vertical midday sun on black basalt, heat shimmer, every surface evenly lit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of visible heat shimmer rising off dark sunbaked stone. Close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh4",
+      "shot_type": "Extreme wide shot",
+      "description": "Pas un souffle de vent, pas un nuage.",
+      "image_prompt": {
+       "scene_description": "Pas un souffle de vent, pas un nuage.",
+       "composition": "extreme wide shot",
+       "lighting": "harsh vertical midday sun on black basalt, heat shimmer, every surface evenly lit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a totally cloudless sky over a windless coastline, above black basalt and the stiff fan of a latania crown at the frame edge. Extreme wide shot. warm afternoon light comes low from the right, shadows stretching away across the ground; dust hanging motionless in the light, every frond held perfectly still."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh5",
+      "shot_type": "Medium shot",
+      "description": "Dodoli apparait sur le sentier, haletant.",
+      "image_prompt": {
+       "scene_description": "Dodoli apparait sur le sentier, haletant.",
+       "composition": "medium shot",
+       "lighting": "harsh vertical midday sun on black basalt, heat shimmer, every surface evenly lit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the round rainbow-swirled chick on the hot path, beak wide open. Medium shot. a narrow red laterite path, its earth dry and fine-grained, porous black basalt cobbles set into it, roots ridging across it, green closing in on both sides; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh6",
+      "shot_type": "Medium close-up",
+      "description": "Agitant une petite aile devant son bec grand ouvert.",
+      "image_prompt": {
+       "scene_description": "Agitant une petite aile devant son bec grand ouvert.",
+       "composition": "medium close-up",
+       "lighting": "harsh vertical midday sun on black basalt, heat shimmer, every surface evenly lit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick fanning himself with one small rounded wing. Medium close-up. red laterite earth and black basalt cobbles of the path, the earth dry and fine-grained; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh7",
+      "shot_type": "Wide shot",
+      "description": "Plus loin, une tache de vert sombre et de rouge sur le gris de la roche.",
+      "image_prompt": {
+       "scene_description": "Plus loin, une tache de vert sombre et de rouge sur le gris de la roche.",
+       "composition": "wide shot",
+       "lighting": "harsh vertical midday sun on black basalt, heat shimmer, every surface evenly lit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a patch of dark green and red standing out against grey coastal rock. Wide shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh8",
+      "shot_type": "Close-up",
+      "description": "Il plisse les yeux vers cette ombre et repart d'un pas plus vif.",
+      "image_prompt": {
+       "scene_description": "Il plisse les yeux vers cette ombre et repart d'un pas plus vif.",
+       "composition": "close-up",
+       "lighting": "harsh vertical midday sun on black basalt, heat shimmer, every surface evenly lit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the chick squinting hard towards the distant shade, newly determined. Close-up. red laterite earth and black basalt cobbles of the path, the earth dry and fine-grained; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh9",
+      "shot_type": "Insert shot",
+      "description": "Le basalte noir renvoie la chaleur en tremblements visibles.",
+      "image_prompt": {
+       "scene_description": "Le basalte noir renvoie la chaleur en tremblements visibles.",
+       "composition": "insert shot",
+       "lighting": "harsh vertical midday sun on black basalt, heat shimmer, every surface evenly lit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of black basalt throwing back heat in visible shimmering waves. Insert shot. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s2",
+    "scene_heading": "EXT. BOSQUET DE LATANIERS - CONTINU",
+    "description": "Un latanier rouge géant, seul de son espèce sur toute la côte, domine un petit bosquet ; Dodoli s'engouffre dans son ombre fraîche et repère une immense palme à portée d'aile.",
+    "characters": [
+     "Dodoli"
+    ],
+    "mood": "soulagement, curiosité tentée",
+    "shots": [
+     {
+      "shot_id": "s2_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Au coeur du bosquet trone un latanier rouge immense.",
+      "image_prompt": {
+       "scene_description": "Au coeur du bosquet trone un latanier rouge immense.",
+       "composition": "extreme wide shot",
+       "lighting": "the same blinding sun outside, one deep cool disc of shade beneath the palm crown",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of one enormous red latania palm towering at the centre of a grove. Extreme wide shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh2",
+      "shot_type": "Low angle shot",
+      "description": "Le dernier de sa sorte sur toute cette cote.",
+      "image_prompt": {
+       "scene_description": "Le dernier de sa sorte sur toute cette cote.",
+       "composition": "low angle shot",
+       "lighting": "the same blinding sun outside, one deep cool disc of shade beneath the palm crown",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot up the full height of the solitary palm against a white-hot sky. Low angle shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh3",
+      "shot_type": "Wide shot",
+      "description": "Couronne d'un eventail de larges palmes en forme de main ouverte.",
+      "image_prompt": {
+       "scene_description": "Couronne d'un eventail de larges palmes en forme de main ouverte.",
+       "composition": "wide shot",
+       "lighting": "the same blinding sun outside, one deep cool disc of shade beneath the palm crown",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a crown of broad fan-shaped palm leaves like open hands. Wide shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh4",
+      "shot_type": "Close-up",
+      "description": "Chacune bordee et nervuree d'un rouge orange profond.",
+      "image_prompt": {
+       "scene_description": "Chacune bordee et nervuree d'un rouge orange profond.",
+       "composition": "close-up",
+       "lighting": "the same blinding sun outside, one deep cool disc of shade beneath the palm crown",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a palm frond edged and veined in deep ember orange-red. Close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh5",
+      "shot_type": "Extreme close-up",
+      "description": "Comme une braise.",
+      "image_prompt": {
+       "scene_description": "Comme une braise.",
+       "composition": "extreme close-up",
+       "lighting": "the same blinding sun outside, one deep cool disc of shade beneath the palm crown",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a red leaf vein glowing translucent with sun behind it. Extreme close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh6",
+      "shot_type": "Extreme wide shot",
+      "description": "Aucun autre geant de son espece a des kilometres.",
+      "image_prompt": {
+       "scene_description": "Aucun autre geant de son espece a des kilometres.",
+       "composition": "extreme wide shot",
+       "lighting": "the same blinding sun outside, one deep cool disc of shade beneath the palm crown",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of an empty coastline with no second palm of that size anywhere. Extreme wide shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh7",
+      "shot_type": "High angle shot",
+      "description": "L'ombre projetee dessine une roue sur le sable noir.",
+      "image_prompt": {
+       "scene_description": "L'ombre projetee dessine une roue sur le sable noir.",
+       "composition": "high angle shot",
+       "lighting": "the same blinding sun outside, one deep cool disc of shade beneath the palm crown",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of a wheel of shade printed on black sand by the palm crown. High angle shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh8",
+      "shot_type": "Medium shot",
+      "description": "Fraiche et sombre, un ilot au milieu de la fournaise.",
+      "image_prompt": {
+       "scene_description": "Fraiche et sombre, un ilot au milieu de la fournaise.",
+       "composition": "medium shot",
+       "lighting": "the same blinding sun outside, one deep cool disc of shade beneath the palm crown",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the cool dark shade disc surrounded by blinding hot ground, the shade cast on black sand by the latania crown overhead. Medium shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh9",
+      "shot_type": "Medium close-up",
+      "description": "Il referme les yeux un instant sous l'ombre bienvenue.",
+      "image_prompt": {
+       "scene_description": "Il referme les yeux un instant sous l'ombre bienvenue.",
+       "composition": "medium close-up",
+       "lighting": "the same blinding sun outside, one deep cool disc of shade beneath the palm crown",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick with eyes shut, visibly relieved in the cool. Medium close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh10",
+      "shot_type": "Close-up",
+      "description": "Une idee s'allume dans son regard.",
+      "image_prompt": {
+       "scene_description": "Une idee s'allume dans son regard.",
+       "composition": "close-up",
+       "lighting": "the same blinding sun outside, one deep cool disc of shade beneath the palm crown",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the chick's round dark eyes brightening with a bad idea. Close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh11",
+      "shot_type": "Extreme close-up",
+      "description": "Une nervure rouge translucide prise a contre-jour.",
+      "image_prompt": {
+       "scene_description": "Une nervure rouge translucide prise a contre-jour.",
+       "composition": "extreme close-up",
+       "lighting": "the same blinding sun outside, one deep cool disc of shade beneath the palm crown",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a translucent red leaf vein backlit by hard sun. Extreme close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s3",
+    "scene_heading": "EXT. BOSQUET DE LATANIERS - INSTANT D'APRÈS",
+    "description": "Dodoli grimpe sur un bloc de basalte et referme son bec autour de la nervure d'une grande palme rouge, prêt à l'arracher.",
+    "characters": [
+     "Dodoli"
+    ],
+    "mood": "décision, tentation innocente",
+    "shots": [
+     {
+      "shot_id": "s3_sh1",
+      "shot_type": "Wide shot",
+      "description": "Dodoli grimpe sur un bloc de basalte plat au pied de l'arbre.",
+      "image_prompt": {
+       "scene_description": "Dodoli grimpe sur un bloc de basalte plat au pied de l'arbre.",
+       "composition": "wide shot",
+       "lighting": "hard sun cutting through the fan leaves in sharp blades of light on the sand",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the chick clambering onto a flat basalt block at the palm's foot. Wide shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh2",
+      "shot_type": "Medium shot",
+      "description": "Il se hisse sur la pointe des pattes.",
+      "image_prompt": {
+       "scene_description": "Il se hisse sur la pointe des pattes.",
+       "composition": "medium shot",
+       "lighting": "hard sun cutting through the fan leaves in sharp blades of light on the sand",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick stretching up on the tips of his orange-peach feet. Medium shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh3",
+      "shot_type": "Low angle shot",
+      "description": "Cou tendu de toutes ses forces vers la base de la grande palme.",
+      "image_prompt": {
+       "scene_description": "Cou tendu de toutes ses forces vers la base de la grande palme.",
+       "composition": "low angle shot",
+       "lighting": "hard sun cutting through the fan leaves in sharp blades of light on the sand",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of the chick straining his neck towards the base of the big red frond. Low angle shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh4",
+      "shot_type": "Medium close-up",
+      "description": "Ses petites ailes battent l'air pour garder l'equilibre.",
+      "image_prompt": {
+       "scene_description": "Ses petites ailes battent l'air pour garder l'equilibre.",
+       "composition": "medium close-up",
+       "lighting": "hard sun cutting through the fan leaves in sharp blades of light on the sand",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of small rounded chick wings beating fast for balance. Medium close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh5",
+      "shot_type": "Close-up",
+      "description": "Chaque plume tendue par l'effort.",
+      "image_prompt": {
+       "scene_description": "Chaque plume tendue par l'effort.",
+       "composition": "close-up",
+       "lighting": "hard sun cutting through the fan leaves in sharp blades of light on the sand",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of strained chick feathers and a beak open with effort. Close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh6",
+      "shot_type": "Extreme close-up",
+      "description": "Il referme son bec autour de la nervure epaisse.",
+      "image_prompt": {
+       "scene_description": "Il referme son bec autour de la nervure epaisse.",
+       "composition": "extreme close-up",
+       "lighting": "hard sun cutting through the fan leaves in sharp blades of light on the sand",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a small orange-peach chick beak closing on a thick red leaf stem. Extreme close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh7",
+      "shot_type": "Insert shot",
+      "description": "Les fibres de la nervure se compriment sous la prise.",
+      "image_prompt": {
+       "scene_description": "Les fibres de la nervure se compriment sous la prise.",
+       "composition": "insert shot",
+       "lighting": "hard sun cutting through the fan leaves in sharp blades of light on the sand",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of fibrous petiole tissue compressing under a grip. Insert shot. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh8",
+      "shot_type": "Medium shot",
+      "description": "Il tire un premier coup, doucement.",
+      "image_prompt": {
+       "scene_description": "Il tire un premier coup, doucement.",
+       "composition": "medium shot",
+       "lighting": "hard sun cutting through the fan leaves in sharp blades of light on the sand",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick pulling gently on the frond, testing. Medium shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh9",
+      "shot_type": "Close-up",
+      "description": "Juste pour tester.",
+      "image_prompt": {
+       "scene_description": "Juste pour tester.",
+       "composition": "close-up",
+       "lighting": "hard sun cutting through the fan leaves in sharp blades of light on the sand",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the chick's cautious expression mid-pull. Close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh10",
+      "shot_type": "High angle shot",
+      "description": "La palme entiere fremit sur toute sa longueur.",
+      "image_prompt": {
+       "scene_description": "La palme entiere fremit sur toute sa longueur.",
+       "composition": "high angle shot",
+       "lighting": "hard sun cutting through the fan leaves in sharp blades of light on the sand",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of a whole fan leaf quivering along its length. High angle shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh11",
+      "shot_type": "Extreme wide shot",
+      "description": "Le mouvement remonte jusque dans la couronne.",
+      "image_prompt": {
+       "scene_description": "Le mouvement remonte jusque dans la couronne.",
+       "composition": "extreme wide shot",
+       "lighting": "hard sun cutting through the fan leaves in sharp blades of light on the sand",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the movement travelling up into the crown of the palm. Extreme wide shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s4",
+    "scene_heading": "EXT. BOSQUET DE LATANIERS - INSTANT D'APRÈS",
+    "description": "Une masse verte explose hors des frondes : Kréo jaillit en trombe, dégringole le long du tronc en acrobatie et atterrit pile devant Dodoli en criant d'arrêter.",
+    "characters": [
+     "Dodoli",
+     "Kréo"
+    ],
+    "mood": "surprise, irruption comique",
+    "shots": [
+     {
+      "shot_id": "s4_sh1",
+      "shot_type": "Extreme close-up",
+      "description": "Un froissement brutal explose dans les frondes au-dessus.",
+      "image_prompt": {
+       "scene_description": "Un froissement brutal explose dans les frondes au-dessus.",
+       "composition": "extreme close-up",
+       "lighting": "dappled light shaking as the fronds are disturbed, bright flecks skidding over the ground",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of fronds bursting apart in a sudden violent rustle. Extreme close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side; every frond and blade tilted the same way, one leaf carried up off the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh2",
+      "shot_type": "Wide shot",
+      "description": "Une masse verte jaillit en trombe.",
+      "image_prompt": {
+       "scene_description": "Une masse verte jaillit en trombe.",
+       "composition": "wide shot",
+       "lighting": "dappled light shaking as the fronds are disturbed, bright flecks skidding over the ground",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a bright green shape shooting out of the palm crown. Wide shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh3",
+      "shot_type": "Tracking shot",
+      "description": "Elle degringole en trois vrilles parfaites le long du tronc.",
+      "image_prompt": {
+       "scene_description": "Elle degringole en trois vrilles parfaites le long du tronc.",
+       "composition": "tracking shot",
+       "lighting": "dappled light shaking as the fronds are disturbed, bright flecks skidding over the ground",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following a small green gecko spiralling down the trunk in three turns. Tracking shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh4",
+      "shot_type": "Medium shot",
+      "description": "Rebondit sur une racine.",
+      "image_prompt": {
+       "scene_description": "Rebondit sur une racine.",
+       "composition": "medium shot",
+       "lighting": "dappled light shaking as the fronds are disturbed, bright flecks skidding over the ground",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the gecko bouncing off an exposed root. Medium shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh5",
+      "shot_type": "Medium close-up",
+      "description": "Et atterrit pile devant le bec de Dodoli.",
+      "image_prompt": {
+       "scene_description": "Et atterrit pile devant le bec de Dodoli.",
+       "composition": "medium close-up",
+       "lighting": "dappled light shaking as the fronds are disturbed, bright flecks skidding over the ground",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the gecko landing exactly in front of the chick's beak. Medium close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh6",
+      "shot_type": "Extreme close-up",
+      "description": "Ses pastilles orange plaquees dans le sable.",
+      "image_prompt": {
+       "scene_description": "Ses pastilles orange plaquees dans le sable.",
+       "composition": "extreme close-up",
+       "lighting": "dappled light shaking as the fronds are disturbed, bright flecks skidding over the ground",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of round orange-tipped toe pads pressed flat into black sand. Extreme close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh7",
+      "shot_type": "Close-up",
+      "description": "STOP ! Pas cette feuille-la !",
+      "image_prompt": {
+       "scene_description": "STOP ! Pas cette feuille-la !",
+       "composition": "close-up",
+       "lighting": "dappled light shaking as the fronds are disturbed, bright flecks skidding over the ground",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the gecko shouting, wide grin showing two small pointed teeth. Close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh8",
+      "shot_type": "Medium shot",
+      "description": "Dodoli recule d'un bond et lache la palme.",
+      "image_prompt": {
+       "scene_description": "Dodoli recule d'un bond et lache la palme.",
+       "composition": "medium shot",
+       "lighting": "dappled light shaking as the fronds are disturbed, bright flecks skidding over the ground",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick jumping backwards and releasing the frond. Medium shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh9",
+      "shot_type": "Low angle shot",
+      "description": "Le gecko tient sa pose ridicule sans ciller.",
+      "image_prompt": {
+       "scene_description": "Le gecko tient sa pose ridicule sans ciller.",
+       "composition": "low angle shot",
+       "lighting": "dappled light shaking as the fronds are disturbed, bright flecks skidding over the ground",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of the gecko holding his absurd pose with total confidence. Low angle shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh10",
+      "shot_type": "Wide shot",
+      "description": "La palme se remet lentement en place au-dessus d'eux.",
+      "image_prompt": {
+       "scene_description": "La palme se remet lentement en place au-dessus d'eux.",
+       "composition": "wide shot",
+       "lighting": "dappled light shaking as the fronds are disturbed, bright flecks skidding over the ground",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the released frond swinging slowly back into position overhead. Wide shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s5",
+    "scene_heading": "EXT. BOSQUET DE LATANIERS - CONTINU",
+    "description": "Kréo se présente en fanfare avec un salto arrière superflu, se proclamant gardien des lataniers ; Dodoli, perplexe, demande gardien de quoi.",
+    "characters": [
+     "Dodoli",
+     "Kréo"
+    ],
+    "mood": "flamboyant, comique, présentation",
+    "shots": [
+     {
+      "shot_id": "s5_sh1",
+      "shot_type": "Medium close-up",
+      "description": "Encore sous le choc : Tu... tu es qui, toi ?",
+      "image_prompt": {
+       "scene_description": "Encore sous le choc : Tu... tu es qui, toi ?",
+       "composition": "medium close-up",
+       "lighting": "high filtered afternoon light, red leaf veins glowing translucent from behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the startled chick, feathers still ruffled. Medium close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh2",
+      "shot_type": "Full shot",
+      "description": "Le petit gecko se redresse de toute sa hauteur.",
+      "image_prompt": {
+       "scene_description": "Le petit gecko se redresse de toute sa hauteur.",
+       "composition": "full shot",
+       "lighting": "high filtered afternoon light, red leaf veins glowing translucent from behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the small gecko drawing himself up as tall as he can manage. Full shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh3",
+      "shot_type": "Insert shot",
+      "description": "Qui n'est pas grande.",
+      "image_prompt": {
+       "scene_description": "Qui n'est pas grande.",
+       "composition": "insert shot",
+       "lighting": "high filtered afternoon light, red leaf veins glowing translucent from behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot comparing the tiny gecko to the massive trunk behind him. Insert shot. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh4",
+      "shot_type": "Tracking shot",
+      "description": "Et execute un salto arriere parfaitement inutile.",
+      "image_prompt": {
+       "scene_description": "Et execute un salto arriere parfaitement inutile.",
+       "composition": "tracking shot",
+       "lighting": "high filtered afternoon light, red leaf veins glowing translucent from behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the gecko through a completely unnecessary backflip. Tracking shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh5",
+      "shot_type": "Extreme wide shot",
+      "description": "Rien que pour l'effet.",
+      "image_prompt": {
+       "scene_description": "Rien que pour l'effet.",
+       "composition": "extreme wide shot",
+       "lighting": "high filtered afternoon light, red leaf veins glowing translucent from behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the acrobatic flip performed for an audience of exactly one, under the fan-shaped latania fronds, black basalt blocks scattered across the grove floor. Extreme wide shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh6",
+      "shot_type": "Medium close-up",
+      "description": "Il retombe avec un grand sourire fier.",
+      "image_prompt": {
+       "scene_description": "Il retombe avec un grand sourire fier.",
+       "composition": "medium close-up",
+       "lighting": "high filtered afternoon light, red leaf veins glowing translucent from behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the gecko landing with an enormous self-satisfied grin. Medium close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh7",
+      "shot_type": "Close-up",
+      "description": "Kreo ! Le gardien des lataniers.",
+      "image_prompt": {
+       "scene_description": "Kreo ! Le gardien des lataniers.",
+       "composition": "close-up",
+       "lighting": "high filtered afternoon light, red leaf veins glowing translucent from behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the gecko announcing himself, chest out, eyes shining. Close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh8",
+      "shot_type": "Wide shot",
+      "description": "Dodoli, perplexe, regarde l'arbre.",
+      "image_prompt": {
+       "scene_description": "Dodoli, perplexe, regarde l'arbre.",
+       "composition": "wide shot",
+       "lighting": "high filtered afternoon light, red leaf veins glowing translucent from behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the puzzled chick looking from the gecko up to the huge palm. Wide shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh9",
+      "shot_type": "Medium shot",
+      "description": "Gardien de quoi, exactement ?",
+      "image_prompt": {
+       "scene_description": "Gardien de quoi, exactement ?",
+       "composition": "medium shot",
+       "lighting": "high filtered afternoon light, red leaf veins glowing translucent from behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick asking his question with polite bewilderment. Medium shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh10",
+      "shot_type": "High angle shot",
+      "description": "Comme s'il presentait un tresor.",
+      "image_prompt": {
+       "scene_description": "Comme s'il presentait un tresor.",
+       "composition": "high angle shot",
+       "lighting": "high filtered afternoon light, red leaf veins glowing translucent from behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of the tiny gecko presenting the palm like a priceless treasure. High angle shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s6",
+    "scene_heading": "EXT. TRONC DU LATANIER - CONTINU",
+    "description": "Le tronc fibreux révèle une vie discrète cachée dans ses cicatrices ; Kréo, suspendu tête en bas, montre à Dodoli chaque petit locataire du bois.",
+    "characters": [
+     "Dodoli",
+     "Kréo"
+    ],
+    "mood": "émerveillement, découverte",
+    "shots": [
+     {
+      "shot_id": "s6_sh1",
+      "shot_type": "Wide shot",
+      "description": "La lumiere filtree dessine des losanges d'ombre sur l'ecorce.",
+      "image_prompt": {
+       "scene_description": "La lumiere filtree dessine des losanges d'ombre sur l'ecorce.",
+       "composition": "wide shot",
+       "lighting": "diamond-shaped light lozenges printed on the fibrous trunk by the crown above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of diamond-shaped shade patterns printed on fibrous palm bark. Wide shot. a broad trunk rising out of deep leaf litter, its bark furrowed and draped in grey lichen, moss over the black basalt at its foot, the rock porous and rough; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh2",
+      "shot_type": "Extreme close-up",
+      "description": "Chaque anneau cicatriciel forme une petite grotte.",
+      "image_prompt": {
+       "scene_description": "Chaque anneau cicatriciel forme une petite grotte.",
+       "composition": "extreme close-up",
+       "lighting": "diamond-shaped light lozenges printed on the fibrous trunk by the crown above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of one scar ring on the trunk forming a small dry cave. Extreme close-up. furrowed bark draped in grey lichen, its ridges deep, moss in the fissures, the litter dry and rough underfoot; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh3",
+      "shot_type": "Close-up",
+      "description": "Tapissee de fibres seches.",
+      "image_prompt": {
+       "scene_description": "Tapissee de fibres seches.",
+       "composition": "close-up",
+       "lighting": "diamond-shaped light lozenges printed on the fibrous trunk by the crown above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of dry brown fibres lining the inside of a trunk hollow. Close-up. furrowed bark draped in grey lichen, its ridges deep, moss in the fissures, the litter dry and rough underfoot; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh4",
+      "shot_type": "Insert shot",
+      "description": "Une minuscule antenne depasse d'une fissure.",
+      "image_prompt": {
+       "scene_description": "Une minuscule antenne depasse d'une fissure.",
+       "composition": "insert shot",
+       "lighting": "diamond-shaped light lozenges printed on the fibrous trunk by the crown above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a single tiny antenna protruding from a crack in the bark. Insert shot. furrowed bark draped in grey lichen, its ridges deep, moss in the fissures, the litter dry and rough underfoot; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh5",
+      "shot_type": "Medium close-up",
+      "description": "Un margouillat immobile se confond avec les nervures rouges.",
+      "image_prompt": {
+       "scene_description": "Un margouillat immobile se confond avec les nervures rouges.",
+       "composition": "medium close-up",
+       "lighting": "diamond-shaped light lozenges printed on the fibrous trunk by the crown above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a motionless house gecko perfectly matched to red leaf veins. Medium close-up. furrowed bark draped in grey lichen, its ridges deep, moss in the fissures, the litter dry and rough underfoot; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh6",
+      "shot_type": "Extreme close-up",
+      "description": "Une fourmi disparait dans une fissure de la fibre.",
+      "image_prompt": {
+       "scene_description": "Une fourmi disparait dans une fissure de la fibre.",
+       "composition": "extreme close-up",
+       "lighting": "diamond-shaped light lozenges printed on the fibrous trunk by the crown above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a single ant vanishing into a crack in fibrous palm bark. Extreme close-up. furrowed bark draped in grey lichen, its ridges deep, moss in the fissures, the litter dry and rough underfoot; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh7",
+      "shot_type": "Extreme close-up",
+      "description": "Seul son oeil bouge.",
+      "image_prompt": {
+       "scene_description": "Seul son oeil bouge.",
+       "composition": "extreme close-up",
+       "lighting": "diamond-shaped light lozenges printed on the fibrous trunk by the crown above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a lizard eye swivelling while nothing else moves. Extreme close-up. furrowed bark draped in grey lichen, its ridges deep, moss in the fissures, the litter dry and rough underfoot; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh8",
+      "shot_type": "Medium shot",
+      "description": "Dodoli se penche, surpris.",
+      "image_prompt": {
+       "scene_description": "Dodoli se penche, surpris.",
+       "composition": "medium shot",
+       "lighting": "diamond-shaped light lozenges printed on the fibrous trunk by the crown above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick leaning in close to the trunk, astonished. Medium shot. a broad trunk rising out of deep leaf litter, its bark furrowed and draped in grey lichen, moss over the black basalt at its foot, the rock porous and rough; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh9",
+      "shot_type": "Point of view shot",
+      "description": "Ce qu'il prenait pour du bois mort grouille de vie.",
+      "image_prompt": {
+       "scene_description": "Ce qu'il prenait pour du bois mort grouille de vie.",
+       "composition": "point of view shot",
+       "lighting": "diamond-shaped light lozenges printed on the fibrous trunk by the crown above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. point of view shot of dead-looking bark revealing itself as full of small creatures. Point of view shot. a broad trunk rising out of deep leaf litter, its bark furrowed and draped in grey lichen, moss over the black basalt at its foot, the rock porous and rough; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh10",
+      "shot_type": "Medium close-up",
+      "description": "Il y a quelqu'un la-dedans ?",
+      "image_prompt": {
+       "scene_description": "Il y a quelqu'un la-dedans ?",
+       "composition": "medium close-up",
+       "lighting": "diamond-shaped light lozenges printed on the fibrous trunk by the crown above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick asking, beak almost touching the bark. Medium close-up. furrowed bark draped in grey lichen, its ridges deep, moss in the fissures, the litter dry and rough underfoot; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh11",
+      "shot_type": "Insert shot",
+      "description": "Une plume minuscule coincee dans une vieille cicatrice.",
+      "image_prompt": {
+       "scene_description": "Une plume minuscule coincee dans une vieille cicatrice.",
+       "composition": "insert shot",
+       "lighting": "diamond-shaped light lozenges printed on the fibrous trunk by the crown above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a tiny feather lodged in an old scar ring on the trunk. Insert shot. furrowed bark draped in grey lichen, its ridges deep, moss in the fissures, the litter dry and rough underfoot; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh12",
+      "shot_type": "Low angle shot",
+      "description": "Kreo est deja suspendu tete en bas a une fibre du tronc.",
+      "image_prompt": {
+       "scene_description": "Kreo est deja suspendu tete en bas a une fibre du tronc.",
+       "composition": "low angle shot",
+       "lighting": "diamond-shaped light lozenges printed on the fibrous trunk by the crown above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of the gecko hanging upside down by his toe pads from a trunk fibre. Low angle shot. a broad trunk rising out of deep leaf litter, its bark furrowed and draped in grey lichen, moss over the black basalt at its foot, the rock porous and rough; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh13",
+      "shot_type": "Full shot",
+      "description": "Il designe chaque cachette d'un geste theatral.",
+      "image_prompt": {
+       "scene_description": "Il designe chaque cachette d'un geste theatral.",
+       "composition": "full shot",
+       "lighting": "diamond-shaped light lozenges printed on the fibrous trunk by the crown above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the gecko gesturing grandly at hiding place after hiding place. Full shot. a broad trunk rising out of deep leaf litter, its bark furrowed and draped in grey lichen, moss over the black basalt at its foot, the rock porous and rough; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh14",
+      "shot_type": "Insert shot",
+      "description": "Une toile fine tendue entre deux fibres seches.",
+      "image_prompt": {
+       "scene_description": "Une toile fine tendue entre deux fibres seches.",
+       "composition": "insert shot",
+       "lighting": "diamond-shaped light lozenges printed on the fibrous trunk by the crown above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a fine web strung between two dry trunk fibres. Insert shot. furrowed bark draped in grey lichen, its ridges deep, moss in the fissures, the litter dry and rough underfoot; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh15",
+      "shot_type": "Tracking shot",
+      "description": "De grotte en grotte, tout le long du tronc.",
+      "image_prompt": {
+       "scene_description": "De grotte en grotte, tout le long du tronc.",
+       "composition": "tracking shot",
+       "lighting": "diamond-shaped light lozenges printed on the fibrous trunk by the crown above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot moving up the trunk from one inhabited hollow to the next. Tracking shot. a broad trunk rising out of deep leaf litter, its bark furrowed and draped in grey lichen, moss over the black basalt at its foot, the rock porous and rough; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh16",
+      "shot_type": "Close-up",
+      "description": "Regarde. Chaque fibre a un locataire.",
+      "image_prompt": {
+       "scene_description": "Regarde. Chaque fibre a un locataire.",
+       "composition": "close-up",
+       "lighting": "diamond-shaped light lozenges printed on the fibrous trunk by the crown above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the gecko's orange toe pads spread flat on the trunk as he speaks. Close-up. furrowed bark draped in grey lichen, its ridges deep, moss in the fissures, the litter dry and rough underfoot; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh17",
+      "shot_type": "Extreme close-up",
+      "description": "Une petite araignee se retire au fond d'une fibre.",
+      "image_prompt": {
+       "scene_description": "Une petite araignee se retire au fond d'une fibre.",
+       "composition": "extreme close-up",
+       "lighting": "diamond-shaped light lozenges printed on the fibrous trunk by the crown above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a small pale spider backing into a fibre tunnel. Extreme close-up. furrowed bark draped in grey lichen, its ridges deep, moss in the fissures, the litter dry and rough underfoot; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh18",
+      "shot_type": "Wide shot",
+      "description": "Le tronc entier devient lisible comme un village vertical.",
+      "image_prompt": {
+       "scene_description": "Le tronc entier devient lisible comme un village vertical.",
+       "composition": "wide shot",
+       "lighting": "diamond-shaped light lozenges printed on the fibrous trunk by the crown above",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the whole trunk read at once as a vertical village of small tenants. Wide shot. a broad trunk rising out of deep leaf litter, its bark furrowed and draped in grey lichen, moss over the black basalt at its foot, the rock porous and rough; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s7",
+    "scene_heading": "EXT. PIED DU LATANIER - CONTINU",
+    "description": "De fragiles pousses de latanier percent à peine le sable noir ; Kréo révèle avec gravité combien peu survivent, et combien de temps l'arbre a mis à grandir.",
+    "characters": [
+     "Dodoli",
+     "Kréo"
+    ],
+    "mood": "gravité douce, prise de conscience",
+    "shots": [
+     {
+      "shot_id": "s7_sh1",
+      "shot_type": "High angle shot",
+      "description": "Au ras du sable noir, a l'ombre du tronc.",
+      "image_prompt": {
+       "scene_description": "Au ras du sable noir, a l'ombre du tronc.",
+       "composition": "high angle shot",
+       "lighting": "dim reflected ground-level light under the trunk, the seedlings in trapped heat",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot down at black volcanic sand in the deep shade of the trunk. High angle shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh2",
+      "shot_type": "Close-up",
+      "description": "Une poignee de minuscules pousses vert pale percent la terre.",
+      "image_prompt": {
+       "scene_description": "Une poignee de minuscules pousses vert pale percent la terre.",
+       "composition": "close-up",
+       "lighting": "dim reflected ground-level light under the trunk, the seedlings in trapped heat",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a few tiny pale green palm shoots barely breaking the volcanic soil. Close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh3",
+      "shot_type": "Extreme close-up",
+      "description": "Fragiles, ecrasees de chaleur.",
+      "image_prompt": {
+       "scene_description": "Fragiles, ecrasees de chaleur.",
+       "composition": "extreme close-up",
+       "lighting": "dim reflected ground-level light under the trunk, the seedlings in trapped heat",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of one thread-thin seedling drooping in the heat. Extreme close-up. dry fallen fan-palm fronds matted over pale sand, the fibres coarse and papery, black volcanic sand underneath; warm low light crosses the surface low from the right, the shadow drawn out to one side; the air trembling in a thin wavering band just above the hot stone."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh4",
+      "shot_type": "Medium shot",
+      "description": "La plupart deja fanees avant d'avoir eu la moindre chance.",
+      "image_prompt": {
+       "scene_description": "La plupart deja fanees avant d'avoir eu la moindre chance.",
+       "composition": "medium shot",
+       "lighting": "dim reflected ground-level light under the trunk, the seedlings in trapped heat",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of several withered seedlings among the few still upright. Medium shot. stiff fan-palm fronds crossing overhead, dry fallen fronds matted over pale sand and black pebbles below the crowns, black volcanic sand underneath; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh5",
+      "shot_type": "Extreme close-up",
+      "description": "La pousse la plus haute n atteint pas la moitie d une patte.",
+      "image_prompt": {
+       "scene_description": "La pousse la plus haute n atteint pas la moitie d une patte.",
+       "composition": "extreme close-up",
+       "lighting": "dim reflected ground-level light under the trunk, the seedlings in trapped heat",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of the tallest seedling, shorter than half a small foot. Extreme close-up. dry fallen fan-palm fronds matted over pale sand, the fibres coarse and papery, black volcanic sand underneath; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh6",
+      "shot_type": "Insert shot",
+      "description": "Une pousse recroquevillee sur elle-meme.",
+      "image_prompt": {
+       "scene_description": "Une pousse recroquevillee sur elle-meme.",
+       "composition": "insert shot",
+       "lighting": "dim reflected ground-level light under the trunk, the seedlings in trapped heat",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a single shrivelled shoot curled tight against the ground. Insert shot. dry fallen fan-palm fronds matted over pale sand, the fibres coarse and papery, black volcanic sand underneath; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh7",
+      "shot_type": "Medium wide shot",
+      "description": "Kreo se laisse tomber pres d'elles.",
+      "image_prompt": {
+       "scene_description": "Kreo se laisse tomber pres d'elles.",
+       "composition": "medium wide shot",
+       "lighting": "dim reflected ground-level light under the trunk, the seedlings in trapped heat",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the gecko dropping down beside the seedlings. Medium wide shot. stiff fan-palm fronds crossing overhead, dry fallen fronds matted over pale sand and black pebbles below the crowns, black volcanic sand underneath; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh8",
+      "shot_type": "Medium close-up",
+      "description": "Avec une delicatesse qui contraste avec toute son exuberance.",
+      "image_prompt": {
+       "scene_description": "Avec une delicatesse qui contraste avec toute son exuberance.",
+       "composition": "medium close-up",
+       "lighting": "dim reflected ground-level light under the trunk, the seedlings in trapped heat",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the gecko suddenly careful, all showmanship gone. Medium close-up. dry fallen fan-palm fronds matted over pale sand, the fibres coarse and papery, black volcanic sand underneath; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh9",
+      "shot_type": "Extreme close-up",
+      "description": "Il effleure une pousse sans la toucher vraiment.",
+      "image_prompt": {
+       "scene_description": "Il effleure une pousse sans la toucher vraiment.",
+       "composition": "extreme close-up",
+       "lighting": "dim reflected ground-level light under the trunk, the seedlings in trapped heat",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of an orange toe pad hovering a hair above a green shoot. Extreme close-up. dry fallen fan-palm fronds matted over pale sand, the fibres coarse and papery, black volcanic sand underneath; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh10",
+      "shot_type": "Insert shot",
+      "description": "Autour d elle, six autres deja brunies et couchees.",
+      "image_prompt": {
+       "scene_description": "Autour d elle, six autres deja brunies et couchees.",
+       "composition": "insert shot",
+       "lighting": "dim reflected ground-level light under the trunk, the seedlings in trapped heat",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of six withered brown seedlings collapsed around one green survivor. Insert shot. dry fallen fan-palm fronds matted over pale sand, the fibres coarse and papery, black volcanic sand underneath; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh11",
+      "shot_type": "Close-up",
+      "description": "Un bebe latanier sur cent survit.",
+      "image_prompt": {
+       "scene_description": "Un bebe latanier sur cent survit.",
+       "composition": "close-up",
+       "lighting": "dim reflected ground-level light under the trunk, the seedlings in trapped heat",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the gecko speaking quietly beside the seedlings. Close-up. dry fallen fan-palm fronds matted over pale sand, the fibres coarse and papery, black volcanic sand underneath; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh12",
+      "shot_type": "Medium shot",
+      "description": "Dodoli, secoue : Sur cent ?!",
+      "image_prompt": {
+       "scene_description": "Dodoli, secoue : Sur cent ?!",
+       "composition": "medium shot",
+       "lighting": "dim reflected ground-level light under the trunk, the seedlings in trapped heat",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick recoiling slightly, genuinely shaken. Medium shot. stiff fan-palm fronds crossing overhead, dry fallen fronds matted over pale sand and black pebbles below the crowns, black volcanic sand underneath; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh13",
+      "shot_type": "Low angle shot",
+      "description": "Kreo designe l'arbre geant au-dessus d'eux.",
+      "image_prompt": {
+       "scene_description": "Kreo designe l'arbre geant au-dessus d'eux.",
+       "composition": "low angle shot",
+       "lighting": "dim reflected ground-level light under the trunk, the seedlings in trapped heat",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of the gecko pointing straight up the trunk from ground level. Low angle shot. stiff fan-palm fronds crossing overhead, dry fallen fronds matted over pale sand and black pebbles below the crowns, black volcanic sand underneath; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh14",
+      "shot_type": "Extreme close-up",
+      "description": "Le sable noir est brulant a un doigt de la pousse verte.",
+      "image_prompt": {
+       "scene_description": "Le sable noir est brulant a un doigt de la pousse verte.",
+       "composition": "extreme close-up",
+       "lighting": "dim reflected ground-level light under the trunk, the seedlings in trapped heat",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of scorching black sand a finger away from one green shoot. Extreme close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side; the air trembling in a thin wavering band just above the hot stone."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh15",
+      "shot_type": "Extreme wide shot",
+      "description": "Celui-la a mis trente ans a pousser.",
+      "image_prompt": {
+       "scene_description": "Celui-la a mis trente ans a pousser.",
+       "composition": "extreme wide shot",
+       "lighting": "dim reflected ground-level light under the trunk, the seedlings in trapped heat",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the full palm seen from its own base, impossibly tall. Extreme wide shot. stiff fan-palm fronds crossing overhead, dry fallen fronds matted over pale sand and black pebbles below the crowns, black volcanic sand underneath; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh16",
+      "shot_type": "Medium close-up",
+      "description": "Kreo ne touche pas ; il montre, la patte a un doigt du sol.",
+      "image_prompt": {
+       "scene_description": "Kreo ne touche pas ; il montre, la patte a un doigt du sol.",
+       "composition": "medium close-up",
+       "lighting": "dim reflected ground-level light under the trunk, the seedlings in trapped heat",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the gecko pointing with an orange toe pad held just above the soil. Medium close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh17",
+      "shot_type": "Wide shot",
+      "description": "Les pousses et le geant dans le meme cadre, trente ans d'ecart.",
+      "image_prompt": {
+       "scene_description": "Les pousses et le geant dans le meme cadre, trente ans d'ecart.",
+       "composition": "wide shot",
+       "lighting": "dim reflected ground-level light under the trunk, the seedlings in trapped heat",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot holding both the seedlings and the giant palm in one frame. Wide shot. stiff fan-palm fronds crossing overhead, dry fallen fronds matted over pale sand and black pebbles below the crowns, black volcanic sand underneath; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s8",
+    "scene_heading": "EXT. BOSQUET DE LATANIERS - PLUS TARD",
+    "description": "Dodoli, toujours épuisé de chaleur, s'effondre assis contre le tronc et avoue sa fatigue ; Kréo, en le regardant vraiment, perd d'un coup son sourire de frimeur.",
+    "characters": [
+     "Dodoli",
+     "Kréo"
+    ],
+    "mood": "fatigue, tension douce non résolue",
+    "shots": [
+     {
+      "shot_id": "s8_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Le soleil n'a pas bouge d'un pouce.",
+      "image_prompt": {
+       "scene_description": "Le soleil n'a pas bouge d'un pouce.",
+       "composition": "extreme wide shot",
+       "lighting": "the sun still at the same low angle, the shade disc unchanged, air visibly hot just beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the sun still fixed at the same point in a white sky, above the motionless latania crown. Extreme wide shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh2",
+      "shot_type": "Wide shot",
+      "description": "Dodoli s'est laisse tomber assis dans l'ombre.",
+      "image_prompt": {
+       "scene_description": "Dodoli s'est laisse tomber assis dans l'ombre.",
+       "composition": "wide shot",
+       "lighting": "the sun still at the same low angle, the shade disc unchanged, air visibly hot just beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the chick sitting flat in the shade disc, done in. Wide shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh3",
+      "shot_type": "Medium shot",
+      "description": "Dos contre le tronc.",
+      "image_prompt": {
+       "scene_description": "Dos contre le tronc.",
+       "composition": "medium shot",
+       "lighting": "the sun still at the same low angle, the shade disc unchanged, air visibly hot just beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick leaning his back against the fibrous trunk. Medium shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh4",
+      "shot_type": "Medium close-up",
+      "description": "Aile toujours agitee devant son visage.",
+      "image_prompt": {
+       "scene_description": "Aile toujours agitee devant son visage.",
+       "composition": "medium close-up",
+       "lighting": "the sun still at the same low angle, the shade disc unchanged, air visibly hot just beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of one wing still fanning weakly in front of his face. Medium close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh5",
+      "shot_type": "Extreme close-up",
+      "description": "La chaleur fait trembler l air au ras du sable noir.",
+      "image_prompt": {
+       "scene_description": "La chaleur fait trembler l air au ras du sable noir.",
+       "composition": "extreme close-up",
+       "lighting": "the sun still at the same low angle, the shade disc unchanged, air visibly hot just beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of heat shimmer rippling directly above black volcanic sand. Extreme close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh6",
+      "shot_type": "Insert shot",
+      "description": "Un eventail improvise et bien peu efficace.",
+      "image_prompt": {
+       "scene_description": "Un eventail improvise et bien peu efficace.",
+       "composition": "insert shot",
+       "lighting": "the sun still at the same low angle, the shade disc unchanged, air visibly hot just beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a small wing moving far too little air to matter. Insert shot. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh7",
+      "shot_type": "Extreme close-up",
+      "description": "La peau autour de son bec luit de chaleur.",
+      "image_prompt": {
+       "scene_description": "La peau autour de son bec luit de chaleur.",
+       "composition": "extreme close-up",
+       "lighting": "the sun still at the same low angle, the shade disc unchanged, air visibly hot just beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of the skin around a small beak shining with heat. Extreme close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side; the air trembling in a thin wavering band just above the hot stone."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh8",
+      "shot_type": "Close-up",
+      "description": "J'ai tellement chaud, Kreo.",
+      "image_prompt": {
+       "scene_description": "J'ai tellement chaud, Kreo.",
+       "composition": "close-up",
+       "lighting": "the sun still at the same low angle, the shade disc unchanged, air visibly hot just beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the exhausted chick admitting how hot he is. Close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh9",
+      "shot_type": "Insert shot",
+      "description": "Son aile s agite de plus en plus lentement.",
+      "image_prompt": {
+       "scene_description": "Son aile s agite de plus en plus lentement.",
+       "composition": "insert shot",
+       "lighting": "the sun still at the same low angle, the shade disc unchanged, air visibly hot just beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a small rounded wing fanning slower and slower. Insert shot. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh10",
+      "shot_type": "Medium wide shot",
+      "description": "Kreo s'arrete net.",
+      "image_prompt": {
+       "scene_description": "Kreo s'arrete net.",
+       "composition": "medium wide shot",
+       "lighting": "the sun still at the same low angle, the shade disc unchanged, air visibly hot just beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the gecko stopping mid-gesture. Medium wide shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh11",
+      "shot_type": "Medium close-up",
+      "description": "Son sourire de frimeur s'efface d'un coup.",
+      "image_prompt": {
+       "scene_description": "Son sourire de frimeur s'efface d'un coup.",
+       "composition": "medium close-up",
+       "lighting": "the sun still at the same low angle, the shade disc unchanged, air visibly hot just beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the gecko's showy grin dropping entirely away. Medium close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh12",
+      "shot_type": "Point of view shot",
+      "description": "Il le regarde vraiment, pour la premiere fois.",
+      "image_prompt": {
+       "scene_description": "Il le regarde vraiment, pour la premiere fois.",
+       "composition": "point of view shot",
+       "lighting": "the sun still at the same low angle, the shade disc unchanged, air visibly hot just beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. point of view shot of the wilting chick seen properly for the first time. Point of view shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh13",
+      "shot_type": "Medium close-up",
+      "description": "Kreo cesse net de se pavaner et le regarde vraiment.",
+      "image_prompt": {
+       "scene_description": "Kreo cesse net de se pavaner et le regarde vraiment.",
+       "composition": "medium close-up",
+       "lighting": "the sun still at the same low angle, the shade disc unchanged, air visibly hot just beyond it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the gecko's grin fading, both round eyes settling on the wilting chick. Medium close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s9",
+    "scene_heading": "EXT. BOSQUET DE LATANIERS - CONTINU",
+    "description": "Kréo s'assoit, épaules basses, et confie à voix basse que personne ne remarque jamais le gardien ; Dodoli lui répond avec une sincérité désarmante.",
+    "characters": [
+     "Dodoli",
+     "Kréo"
+    ],
+    "mood": "tendre, vulnérable, complicité naissante",
+    "shots": [
+     {
+      "shot_id": "s9_sh1",
+      "shot_type": "Wide shot",
+      "description": "Kreo s'assoit a son tour, a distance respectueuse.",
+      "image_prompt": {
+       "scene_description": "Kreo s'assoit a son tour, a distance respectueuse.",
+       "composition": "wide shot",
+       "lighting": "the first breeze stirring the crown, the light patches finally moving across them",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the gecko sitting down a polite distance from the chick. Wide shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh2",
+      "shot_type": "Medium shot",
+      "description": "Ses epaules perdent toute leur superbe.",
+      "image_prompt": {
+       "scene_description": "Ses epaules perdent toute leur superbe.",
+       "composition": "medium shot",
+       "lighting": "the first breeze stirring the crown, the light patches finally moving across them",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the gecko's posture deflating, chest no longer puffed. Medium shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh3",
+      "shot_type": "Medium close-up",
+      "description": "Il regarde ses propres pattes plutot que son ami.",
+      "image_prompt": {
+       "scene_description": "Il regarde ses propres pattes plutot que son ami.",
+       "composition": "medium close-up",
+       "lighting": "the first breeze stirring the crown, the light patches finally moving across them",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the gecko looking down at his own feet. Medium close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh4",
+      "shot_type": "Extreme close-up",
+      "description": "Ses pastilles orange serrees l'une contre l'autre.",
+      "image_prompt": {
+       "scene_description": "Ses pastilles orange serrees l'une contre l'autre.",
+       "composition": "extreme close-up",
+       "lighting": "the first breeze stirring the crown, the light patches finally moving across them",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of orange toe pads pressed together in the sand. Extreme close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh5",
+      "shot_type": "Close-up",
+      "description": "Bas, sans numero cette fois : Personne ne remarque jamais le gardien.",
+      "image_prompt": {
+       "scene_description": "Bas, sans numero cette fois : Personne ne remarque jamais le gardien.",
+       "composition": "close-up",
+       "lighting": "the first breeze stirring the crown, the light patches finally moving across them",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the gecko speaking quietly with no performance left in him. Close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh6",
+      "shot_type": "Extreme close-up",
+      "description": "Ses pastilles orange se serrent l une contre l autre.",
+      "image_prompt": {
+       "scene_description": "Ses pastilles orange se serrent l une contre l autre.",
+       "composition": "extreme close-up",
+       "lighting": "the first breeze stirring the crown, the light patches finally moving across them",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of orange toe pads pressed tight together in the black sand. Extreme close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh7",
+      "shot_type": "Wide shot",
+      "description": "Un silence dans le bosquet.",
+      "image_prompt": {
+       "scene_description": "Un silence dans le bosquet.",
+       "composition": "wide shot",
+       "lighting": "the first breeze stirring the crown, the light patches finally moving across them",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the still grove, both characters quiet under the palm. Wide shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh8",
+      "shot_type": "Medium wide shot",
+      "description": "Le vent se leve pour la premiere fois de la journee.",
+      "image_prompt": {
+       "scene_description": "Le vent se leve pour la premiere fois de la journee.",
+       "composition": "medium wide shot",
+       "lighting": "the first breeze stirring the crown, the light patches finally moving across them",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the first breeze of the day reaching the grove, the stiff latania fronds beginning to move above the fibrous trunk. Medium wide shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground; every frond and blade tilted the same way, one leaf carried up off the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh9",
+      "shot_type": "High angle shot",
+      "description": "Leger, il fait onduler les palmes rouges au-dessus d'eux.",
+      "image_prompt": {
+       "scene_description": "Leger, il fait onduler les palmes rouges au-dessus d'eux.",
+       "composition": "high angle shot",
+       "lighting": "the first breeze stirring the crown, the light patches finally moving across them",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of red fan leaves rippling gently for the first time. High angle shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh10",
+      "shot_type": "Insert shot",
+      "description": "Les losanges d'ombre se mettent enfin a bouger sur le sable.",
+      "image_prompt": {
+       "scene_description": "Les losanges d'ombre se mettent enfin a bouger sur le sable.",
+       "composition": "insert shot",
+       "lighting": "the first breeze stirring the crown, the light patches finally moving across them",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of shade patterns finally sliding across the black sand. Insert shot. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh11",
+      "shot_type": "Insert shot",
+      "description": "Le vent fait enfin bouger les losanges d ombre sur le sol.",
+      "image_prompt": {
+       "scene_description": "Le vent fait enfin bouger les losanges d ombre sur le sol.",
+       "composition": "insert shot",
+       "lighting": "the first breeze stirring the crown, the light patches finally moving across them",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of diamond shade patterns finally sliding across black sand. Insert shot. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh12",
+      "shot_type": "Medium shot",
+      "description": "Dodoli se tourne vers lui, sincere.",
+      "image_prompt": {
+       "scene_description": "Dodoli se tourne vers lui, sincere.",
+       "composition": "medium shot",
+       "lighting": "the first breeze stirring the crown, the light patches finally moving across them",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick turning to face the gecko directly. Medium shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh13",
+      "shot_type": "Medium close-up",
+      "description": "Moi, je remarque. Vraiment.",
+      "image_prompt": {
+       "scene_description": "Moi, je remarque. Vraiment.",
+       "composition": "medium close-up",
+       "lighting": "the first breeze stirring the crown, the light patches finally moving across them",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick speaking with complete sincerity. Medium close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh14",
+      "shot_type": "Extreme close-up",
+      "description": "Kreo cligne des yeux, decontenance.",
+      "image_prompt": {
+       "scene_description": "Kreo cligne des yeux, decontenance.",
+       "composition": "extreme close-up",
+       "lighting": "the first breeze stirring the crown, the light patches finally moving across them",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of the gecko blinking, entirely thrown off balance. Extreme close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh15",
+      "shot_type": "Close-up",
+      "description": "Puis un sourire different, plus discret que les precedents.",
+      "image_prompt": {
+       "scene_description": "Puis un sourire different, plus discret que les precedents.",
+       "composition": "close-up",
+       "lighting": "the first breeze stirring the crown, the light patches finally moving across them",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a small honest smile replacing the showman's grin, the fibrous latania trunk close behind. Close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh16",
+      "shot_type": "Medium close-up",
+      "description": "Sa queue annelee cesse de fouetter et se pose a plat.",
+      "image_prompt": {
+       "scene_description": "Sa queue annelee cesse de fouetter et se pose a plat.",
+       "composition": "medium close-up",
+       "lighting": "the first breeze stirring the crown, the light patches finally moving across them",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a green-banded tail going still and settling flat on the ground. Medium close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh17",
+      "shot_type": "Two shot",
+      "description": "Les deux cote a cote sous la lumiere qui bouge.",
+      "image_prompt": {
+       "scene_description": "Les deux cote a cote sous la lumiere qui bouge.",
+       "composition": "two shot",
+       "lighting": "the first breeze stirring the crown, the light patches finally moving across them",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of the chick and the gecko together under shifting dappled light. Two shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh18",
+      "shot_type": "Close-up",
+      "description": "Un sourire different, sans une once de numero.",
+      "image_prompt": {
+       "scene_description": "Un sourire different, sans une once de numero.",
+       "composition": "close-up",
+       "lighting": "the first breeze stirring the crown, the light patches finally moving across them",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a small honest gecko smile with no performance left in it. Close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh19",
+      "shot_type": "Insert shot",
+      "description": "Sa gorge creme-jaune se gonfle puis se calme.",
+      "image_prompt": {
+       "scene_description": "Sa gorge creme-jaune se gonfle puis se calme.",
+       "composition": "insert shot",
+       "lighting": "the first breeze stirring the crown, the light patches finally moving across them",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a cream-yellow gecko throat swelling once then settling. Insert shot. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s10",
+    "scene_heading": "EXT. LISIÈRE DU BOSQUET - CONTINU",
+    "description": "Une palme morte, tombée d'elle-même depuis longtemps, gît à demi enfouie en bordure du bosquet ; Kréo, énergie revenue, la traîne fièrement jusqu'à Dodoli.",
+    "characters": [
+     "Dodoli",
+     "Kréo"
+    ],
+    "mood": "solution, fierté retrouvée",
+    "shots": [
+     {
+      "shot_id": "s10_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "En bordure du bosquet, la ou l'ombre s'arrete net.",
+      "image_prompt": {
+       "scene_description": "En bordure du bosquet, la ou l'ombre s'arrete net.",
+       "composition": "extreme wide shot",
+       "lighting": "flat brilliant light at the grove edge where the shade stops dead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the grove edge where deep shade meets blinding open ground, the last latania fronds overhead, black volcanic sand and basalt beyond. Extreme wide shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh2",
+      "shot_type": "Wide shot",
+      "description": "A demi enfouie sous des herbes seches.",
+      "image_prompt": {
+       "scene_description": "A demi enfouie sous des herbes seches.",
+       "composition": "wide shot",
+       "lighting": "flat brilliant light at the grove edge where the shade stops dead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of dry grass half covering something large and pale on the ground. Wide shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh3",
+      "shot_type": "Close-up",
+      "description": "Une palme entiere detachee d'elle-meme il y a longtemps.",
+      "image_prompt": {
+       "scene_description": "Une palme entiere detachee d'elle-meme il y a longtemps.",
+       "composition": "close-up",
+       "lighting": "flat brilliant light at the grove edge where the shade stops dead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a whole fallen palm frond long separated from its tree. Close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh4",
+      "shot_type": "Medium shot",
+      "description": "Mais encore assez large et raide pour faire un eventail parfait.",
+      "image_prompt": {
+       "scene_description": "Mais encore assez large et raide pour faire un eventail parfait.",
+       "composition": "medium shot",
+       "lighting": "flat brilliant light at the grove edge where the shade stops dead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the dead frond still broad and rigid, fan-shaped. Medium shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh5",
+      "shot_type": "Full shot",
+      "description": "Kreo bondit sur ses pattes, sa fougue revenue d'un coup.",
+      "image_prompt": {
+       "scene_description": "Kreo bondit sur ses pattes, sa fougue revenue d'un coup.",
+       "composition": "full shot",
+       "lighting": "flat brilliant light at the grove edge where the shade stops dead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the gecko springing up with all his energy back at once. Full shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh6",
+      "shot_type": "Tracking shot",
+      "description": "Et fonce droit dessus.",
+      "image_prompt": {
+       "scene_description": "Et fonce droit dessus.",
+       "composition": "tracking shot",
+       "lighting": "flat brilliant light at the grove edge where the shade stops dead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the gecko sprinting towards the fallen frond. Tracking shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh7",
+      "shot_type": "Medium close-up",
+      "description": "Suis-moi. J'ai une meilleure idee.",
+      "image_prompt": {
+       "scene_description": "Suis-moi. J'ai une meilleure idee.",
+       "composition": "medium close-up",
+       "lighting": "flat brilliant light at the grove edge where the shade stops dead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the gecko calling back over his shoulder, grin restored. Medium close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh8",
+      "shot_type": "Low angle shot",
+      "description": "Avec une fierte redoublee.",
+      "image_prompt": {
+       "scene_description": "Avec une fierte redoublee.",
+       "composition": "low angle shot",
+       "lighting": "flat brilliant light at the grove edge where the shade stops dead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of the gecko dragging his prize, chest out and triumphant. Low angle shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh9",
+      "shot_type": "Medium shot",
+      "description": "Comme s'il venait de resoudre l'enigme du siecle.",
+      "image_prompt": {
+       "scene_description": "Comme s'il venait de resoudre l'enigme du siecle.",
+       "composition": "medium shot",
+       "lighting": "flat brilliant light at the grove edge where the shade stops dead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the gecko presenting the dead frond with enormous ceremony. Medium shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh10",
+      "shot_type": "Insert shot",
+      "description": "Celle-ci est tombee toute seule. Prends-la.",
+      "image_prompt": {
+       "scene_description": "Celle-ci est tombee toute seule. Prends-la.",
+       "composition": "insert shot",
+       "lighting": "flat brilliant light at the grove edge where the shade stops dead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of the dry frond laid down at the chick's orange-peach feet. Insert shot. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s11",
+    "scene_heading": "EXT. BOSQUET DE LATANIERS - CONTINU",
+    "description": "Dodoli s'évente avec ravissement de sa nouvelle palme sèche, puis échoue joyeusement à imiter l'escalade de Kréo, provoquant un rire partagé et sans arrière-pensée.",
+    "characters": [
+     "Dodoli",
+     "Kréo"
+    ],
+    "mood": "comique, joyeux, complice",
+    "shots": [
+     {
+      "shot_id": "s11_sh1",
+      "shot_type": "Medium shot",
+      "description": "Dodoli attrape la palme seche entre ses ailes.",
+      "image_prompt": {
+       "scene_description": "Dodoli attrape la palme seche entre ses ailes.",
+       "composition": "medium shot",
+       "lighting": "afternoon light softening, the shade turning from cool blue to tepid gold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick gripping the big dry frond between both wings. Medium shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh2",
+      "shot_type": "Medium close-up",
+      "description": "Et l'agite aussitot devant son visage.",
+      "image_prompt": {
+       "scene_description": "Et l'agite aussitot devant son visage.",
+       "composition": "medium close-up",
+       "lighting": "afternoon light softening, the shade turning from cool blue to tepid gold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick fanning himself vigorously with the frond. Medium close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh3",
+      "shot_type": "Extreme close-up",
+      "description": "Un vrai souffle d'air frais, enfin.",
+      "image_prompt": {
+       "scene_description": "Un vrai souffle d'air frais, enfin.",
+       "composition": "extreme close-up",
+       "lighting": "afternoon light softening, the shade turning from cool blue to tepid gold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of feathers lifting in a real draught of moving air. Extreme close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side; every frond and blade tilted the same way, one leaf carried up off the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh4",
+      "shot_type": "Close-up",
+      "description": "Sa crete se souleve dans son propre courant d'air.",
+      "image_prompt": {
+       "scene_description": "Sa crete se souleve dans son propre courant d'air.",
+       "composition": "close-up",
+       "lighting": "afternoon light softening, the shade turning from cool blue to tepid gold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a golden-pink crest blown back by the chick's own fanning. Close-up. deep leaf litter and moss over black basalt, damp and matted, grey lichen on the bark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh5",
+      "shot_type": "Wide shot",
+      "description": "Ravi, il essaie d'imiter l'escalade de Kreo.",
+      "image_prompt": {
+       "scene_description": "Ravi, il essaie d'imiter l'escalade de Kreo.",
+       "composition": "wide shot",
+       "lighting": "afternoon light softening, the shade turning from cool blue to tepid gold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the delighted chick attempting to climb the palm trunk. Wide shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh6",
+      "shot_type": "Tracking shot",
+      "description": "Glisse.",
+      "image_prompt": {
+       "scene_description": "Glisse.",
+       "composition": "tracking shot",
+       "lighting": "afternoon light softening, the shade turning from cool blue to tepid gold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the chick sliding straight back down the trunk. Tracking shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh7",
+      "shot_type": "High angle shot",
+      "description": "Et retombe pattes en l'air dans le sable.",
+      "image_prompt": {
+       "scene_description": "Et retombe pattes en l'air dans le sable.",
+       "composition": "high angle shot",
+       "lighting": "afternoon light softening, the shade turning from cool blue to tepid gold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of the chick flat on his back in black sand, feet up. High angle shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh8",
+      "shot_type": "Medium close-up",
+      "description": "Depuis le sol : Attends, je... oups !",
+      "image_prompt": {
+       "scene_description": "Depuis le sol : Attends, je... oups !",
+       "composition": "medium close-up",
+       "lighting": "afternoon light softening, the shade turning from cool blue to tepid gold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the upside-down chick speaking from the sand. Medium close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh9",
+      "shot_type": "Full shot",
+      "description": "Kreo, plie de rire : Toi, grimper ? Jamais de la vie.",
+      "image_prompt": {
+       "scene_description": "Kreo, plie de rire : Toi, grimper ? Jamais de la vie.",
+       "composition": "full shot",
+       "lighting": "afternoon light softening, the shade turning from cool blue to tepid gold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the gecko doubled over laughing beside the fallen chick. Full shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh10",
+      "shot_type": "Medium shot",
+      "description": "Dodoli deja releve, s'eventant, un large sourire.",
+      "image_prompt": {
+       "scene_description": "Dodoli deja releve, s'eventant, un large sourire.",
+       "composition": "medium shot",
+       "lighting": "afternoon light softening, the shade turning from cool blue to tepid gold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick back on his feet, fanning himself and grinning. Medium shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh11",
+      "shot_type": "Two shot",
+      "description": "Kreo rit franchement, sans bravade, et s'assoit pres de lui.",
+      "image_prompt": {
+       "scene_description": "Kreo rit franchement, sans bravade, et s'assoit pres de lui.",
+       "composition": "two shot",
+       "lighting": "afternoon light softening, the shade turning from cool blue to tepid gold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of gecko and chick sitting together in warm shade, both laughing. Two shot. deep leaf litter and moss over black basalt, damp and matted, close-grown trunks draped in grey lichen, filtered green light between the trunks; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh12",
+      "shot_type": "Insert shot",
+      "description": "Le sable noir garde l empreinte de sa chute.",
+      "image_prompt": {
+       "scene_description": "Le sable noir garde l empreinte de sa chute.",
+       "composition": "insert shot",
+       "lighting": "afternoon light softening, the shade turning from cool blue to tepid gold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a small body-shaped hollow left in black sand. Insert shot. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s12",
+    "scene_heading": "EXT. PROMONTOIRE AU-DESSUS DU LAGON - COUCHER DE SOLEIL",
+    "description": "Un promontoire de basalte dominant le lagon s'embrase de couleurs au coucher du soleil ; Dodoli et Kréo, assis côte à côte, se promettent de se revoir.",
+    "characters": [
+     "Dodoli",
+     "Kréo"
+    ],
+    "mood": "tendre, apaisé, promesse d'amitié",
+    "shots": [
+     {
+      "shot_id": "s12_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Un promontoire de basalte domine le lagon.",
+      "image_prompt": {
+       "scene_description": "Un promontoire de basalte domine le lagon.",
+       "composition": "extreme wide shot",
+       "lighting": "deep orange sunset over the lagoon, turquoise water below still holding daylight",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a black basalt promontory standing above a turquoise lagoon. Extreme wide shot. the low orange setting sun comes low from the right, every edge rimlit."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh2",
+      "shot_type": "Wide shot",
+      "description": "Le soleil descend lentement vers l'horizon.",
+      "image_prompt": {
+       "scene_description": "Le soleil descend lentement vers l'horizon.",
+       "composition": "wide shot",
+       "lighting": "deep orange sunset over the lagoon, turquoise water below still holding daylight",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the sun sinking slowly towards the sea horizon. Wide shot. turquoise water over pale coral sand, ripple caustics moving on the bottom, black basalt boulders at the waterline, the rock porous and rough; the low orange setting sun comes low from the right, every edge rimlit."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh3",
+      "shot_type": "Medium wide shot",
+      "description": "Embrasant la mer d'un orange profond.",
+      "image_prompt": {
+       "scene_description": "Embrasant la mer d'un orange profond.",
+       "composition": "medium wide shot",
+       "lighting": "deep orange sunset over the lagoon, turquoise water below still holding daylight",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of open sea burning deep orange under a low sun. Medium wide shot. turquoise water over pale coral sand, ripple caustics moving on the bottom, black basalt boulders at the waterline, the rock porous and rough; the low orange setting sun comes low from the right, every edge rimlit."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh4",
+      "shot_type": "High angle shot",
+      "description": "Qui se mele au turquoise du lagon en contrebas.",
+      "image_prompt": {
+       "scene_description": "Qui se mele au turquoise du lagon en contrebas.",
+       "composition": "high angle shot",
+       "lighting": "deep orange sunset over the lagoon, turquoise water below still holding daylight",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of orange sunset light mixing with turquoise lagoon water. High angle shot. turquoise water over pale coral sand, ripple caustics moving on the bottom, black basalt boulders at the waterline, the rock porous and rough; the light comes low from the right, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh5",
+      "shot_type": "Insert shot",
+      "description": "L'herbe seche se couche toute dans le meme sens.",
+      "image_prompt": {
+       "scene_description": "L'herbe seche se couche toute dans le meme sens.",
+       "composition": "insert shot",
+       "lighting": "deep orange sunset over the lagoon, turquoise water below still holding daylight",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of dry coastal grass all bending one way along the rock. Insert shot. low orange light comes low from the right, a bright rim along the upper edge."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh6",
+      "shot_type": "Full shot",
+      "description": "Dodoli et Kreo sont assis cote a cote au bord de la roche.",
+      "image_prompt": {
+       "scene_description": "Dodoli et Kreo sont assis cote a cote au bord de la roche.",
+       "composition": "full shot",
+       "lighting": "deep orange sunset over the lagoon, turquoise water below still holding daylight",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the chick and the gecko seated together on the rock edge. Full shot. the low orange setting sun comes low from the right, every edge rimlit."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh7",
+      "shot_type": "Medium shot",
+      "description": "La palme seche posee entre eux.",
+      "image_prompt": {
+       "scene_description": "La palme seche posee entre eux.",
+       "composition": "medium shot",
+       "lighting": "deep orange sunset over the lagoon, turquoise water below still holding daylight",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the dead fan frond lying on the rock between the two friends. Medium shot. the low orange setting sun comes low from the right, every edge rimlit."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh8",
+      "shot_type": "Medium close-up",
+      "description": "Je reviendrai te voir, gardien.",
+      "image_prompt": {
+       "scene_description": "Je reviendrai te voir, gardien.",
+       "composition": "medium close-up",
+       "lighting": "deep orange sunset over the lagoon, turquoise water below still holding daylight",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick making his promise, calm and certain. Medium close-up. pale coral sand under clear shallow water, ripple light moving across its grain; low orange light comes low from the right, a bright rim along the upper edge."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh9",
+      "shot_type": "Low angle shot",
+      "description": "Kreo se redresse fierement.",
+      "image_prompt": {
+       "scene_description": "Kreo se redresse fierement.",
+       "composition": "low angle shot",
+       "lighting": "deep orange sunset over the lagoon, turquoise water below still holding daylight",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of the small gecko standing tall against the sunset sky. Low angle shot. turquoise water over pale coral sand, ripple caustics moving on the bottom, black basalt boulders at the waterline, the rock porous and rough; the light comes low from the right, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh10",
+      "shot_type": "Extreme close-up",
+      "description": "Plus grand qu'il n'a jamais paru.",
+      "image_prompt": {
+       "scene_description": "Plus grand qu'il n'a jamais paru.",
+       "composition": "extreme close-up",
+       "lighting": "deep orange sunset over the lagoon, turquoise water below still holding daylight",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of the gecko's face, proud without any showing off at all. Extreme close-up. pale coral sand under clear shallow water, ripple light moving across its grain; low orange light comes low from the right, a bright rim along the upper edge."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh11",
+      "shot_type": "Extreme close-up",
+      "description": "Le lagon vire du turquoise au cuivre sous le soleil bas.",
+      "image_prompt": {
+       "scene_description": "Le lagon vire du turquoise au cuivre sous le soleil bas.",
+       "composition": "extreme close-up",
+       "lighting": "deep orange sunset over the lagoon, turquoise water below still holding daylight",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of lagoon water turning from turquoise to copper under a low sun. Extreme close-up. pale coral sand under clear shallow water, ripple light moving across its grain; low orange light comes low from the right, a bright rim along the upper edge."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh12",
+      "shot_type": "Aerial shot",
+      "description": "Le soleil acheve sa course au-dessus du lagon.",
+      "image_prompt": {
+       "scene_description": "Le soleil acheve sa course au-dessus du lagon.",
+       "composition": "aerial shot",
+       "lighting": "deep orange sunset over the lagoon, turquoise water below still holding daylight",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot of the last of the sun over lagoon and reef from high above. Aerial shot. turquoise water over pale coral sand, ripple caustics moving on the bottom, black basalt boulders at the waterline, the rock porous and rough; the low orange setting sun comes low from the right, every edge rimlit."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh13",
+      "shot_type": "Extreme wide shot",
+      "description": "Le bosquet, tache sombre sur la cote, garde son geant rouge.",
+      "image_prompt": {
+       "scene_description": "Le bosquet, tache sombre sur la cote, garde son geant rouge.",
+       "composition": "extreme wide shot",
+       "lighting": "deep orange sunset over the lagoon, turquoise water below still holding daylight",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the tiny dark grove on the coastline holding its one red giant safe, the red latania crown standing above low coastal scrub on black basalt. Extreme wide shot. the low orange setting sun comes low from the right, every edge rimlit."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh14",
+      "shot_type": "Insert shot",
+      "description": "L herbe seche se couche toute dans le meme sens.",
+      "image_prompt": {
+       "scene_description": "L herbe seche se couche toute dans le meme sens.",
+       "composition": "insert shot",
+       "lighting": "deep orange sunset over the lagoon, turquoise water below still holding daylight",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of dry coastal grass all bending one way in the evening wind. Insert shot. the light comes low from the right, shadows drawn consistently to one side; every frond and blade tilted the same way, one leaf carried up off the ground."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "COUCHER DE SOLEIL"
+   }
+  ],
+  "revision_requested": false,
+  "revision_target": null
+ }
+}

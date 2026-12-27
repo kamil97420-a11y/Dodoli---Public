@@ -1,0 +1,76 @@
+{
+ "episode_num": 48,
+ "episode_id": "ep_840db5856ce7",
+ "titre": "Le retour vers les Hauts",
+ "plans": 0,
+ "sha256": "7720df37f69cdddab7486d7e449c4e4d2a3970121b9f7c2401a942d943f7ac27",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix enfantine claire, timbre haut mais assuré",
+    "age_range": "voix d'enfant, 5-7 ans",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité sincère",
+     "détermination naïve mais grandissante"
+    ],
+    "direction_notes": "Épisode charnière pour son arc : sa réplique de décision (« On rentre. Tous ensemble. ») doit sonner comme un premier vrai geste de leader — calme, jamais dramatique.",
+    "tts_hint": "pitch médium-aigu, débit vif mais jamais pressé, légère respiration audible avant les répliques importantes"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fine, qui s'apaise par intermittence",
+    "age_range": "voix d'enfant, 6-8 ans",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "hésitation",
+     "inquiétude contenue",
+     "tendresse discrète en fin d'épisode"
+    ],
+    "direction_notes": "Sa dernière réplique (« Un peu les deux, je crois. ») doit porter nostalgie et excitation à parts égales — premier moment de la série où ses deux émotions coexistent sans qu'il tranche.",
+    "tts_hint": "pitch aigu légèrement tremblant, micro-pauses avant les mots importants, débit qui ralentit sur les répliques calmes"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix ferme, énergique, timbre clair",
+    "age_range": "voix jeune adulte",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "assurance",
+     "leadership naturel",
+     "enthousiasme du vol"
+    ],
+    "direction_notes": "Reste la première à agir, jamais la première à douter — ses répliques sont courtes et sans hésitation.",
+    "tts_hint": "débit rapide et net, légère montée d'énergie en fin de phrase, jamais de pause hésitante"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave et lente, chaleureuse",
+    "age_range": "voix adulte posée",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "douceur",
+     "loyauté",
+     "humour tendre malgré lui"
+    ],
+    "direction_notes": "Sa réplique sur les goyaviers doit rester sincère, jamais moqueuse envers lui-même ; sa décision qui suit doit basculer sans transition dramatique, en une phrase toute simple.",
+    "tts_hint": "débit lent, timbre grave et rond, petite pause avant « et pour elle » pour marquer le glissement du cœur"
+   },
+   {
+    "character": "Dèl",
+    "voice_type": "voix aiguë et rapide par nature, mais cassée par l'épuisement du vol dans cet épisode",
+    "age_range": "jeune, âge indéterminé (oiseau messager)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "urgence",
+     "vulnérabilité",
+     "gratitude finale apaisée"
+    ],
+    "direction_notes": "Ne jamais lui faire dire plus que ce qui est écrit : son ignorance partielle du danger doit se sentir dans le souffle coupé, pas être comblée par le ton. Sa dernière réplique doit sonner posée, presque un souffle — contraste total avec son arrivée en scène s3.",
+    "tts_hint": "léger halètement avant chaque réplique des scènes s4-s5, débit qui se stabilise progressivement jusqu'à la scène finale où il redevient fluide et léger"
+   }
+  ],
+  "recording_notes": "Épisode charnière (finale de Saison 2) : garder l'ensemble du cast sur un registre plus retenu que d'habitude jusqu'à la scène du promontoire (s12), où toutes les voix peuvent enfin respirer plus large — reflète la structure émotionnelle de l'épisode (tension contenue puis élan libéré). Dèl ne doit jamais sur-expliquer : chaque prise doit préserver le flou volontaire de son message."
+ }
+}

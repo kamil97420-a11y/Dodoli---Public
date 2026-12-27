@@ -1,0 +1,48 @@
+{
+ "episode_num": 46,
+ "episode_id": "ep_b924e13fa083",
+ "titre": "L'énigme du Cap Méchant",
+ "plans": 0,
+ "sha256": "9730590e8880c0f258cb8f42038e47de81a248b330bd80cfebfc56c5b16de589",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant garçon, claire et directe, timbre encore un peu fluet",
+    "age_range": "5-7 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "élan physique constant, phrases courtes lancées en mouvement",
+     "montée en intensité nette sur les répliques d'urgence (s8) sans devenir criarde/désagréable"
+    ],
+    "direction_notes": "Dodoli parle en courant ou en tirant sur la liane — jamais posé. Sur « Vite, vite, VITE ! », l'effort physique doit s'entendre dans le souffle, pas seulement le volume. Garder la naïveté et l'enthousiasme intacts même dans la peur : il a confiance, il ne panique jamais vraiment.",
+    "tts_hint": "Débit rapide, respiration audible entre les mots sur les lignes d'effort physique (s8, s11)."
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix d'adolescente/jeune adulte, assurée, projetée comme pour porter au-dessus du vent",
+    "age_range": "9-11 ans (voix, ton plus mature que Dodoli)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "leader de terrain : phrases brèves, verbes à l'impératif, jamais hésitante",
+     "une chaleur discrète perce dans s10 sans jamais devenir sirupeuse"
+    ],
+    "direction_notes": "Zaza garde toujours une longueur d'avance émotionnelle sur Dodoli — même trempée et essoufflée (s5), elle reste analytique. Sa ligne finale (s12) doit sonner malicieuse, pas professorale : elle s'amuse autant qu'elle instruit.",
+    "tts_hint": "Articulation nette et projetée, légère réverbération extérieure/vent sur les lignes en vol (s2, s8)."
+   },
+   {
+    "character": "Jeune Fouquet",
+    "voice_type": "non-verbal — sifflements aigus paniqués puis pépiements apaisés (design sonore, pas de réplique parlée)",
+    "age_range": "oisillon proche de l'envol",
+    "accent": "n/a (cris naturels, aucun dialogue articulé)",
+    "tone_references": [
+     "cri de détresse aigu et bref de puffin/fouquet dérangé, jamais strident au point d'effrayer un jeune enfant",
+     "transition vers de petits pépiements réguliers une fois au sec (s10)"
+    ],
+    "direction_notes": "Aucune ligne TTS à produire pour ce rôle : toute son expressivité passe par le sound design (sifflements/pépiements) et l'animation physique (ailes trempées, tête rejetée en arrière, plumage qui sèche). Garder son cri bref et jamais horrifiant — l'urgence vient du rythme des vagues, pas de la détresse sonore de l'animal.",
+    "tts_hint": "Pas de TTS — prévoir uniquement des cris/sifflements en sound design (voir SOUND_DESIGN)."
+   }
+  ],
+  "recording_notes": "Épisode très physique : prévoir pour Dodoli et Zaza des prises « en effort » (souffle court, voix légèrement tendue) distinctes des prises calmes de la scène s10/s12, plutôt que de forcer artificiellement le ton en post-production. Le fouquet n'a aucune ligne à enregistrer en voix — coordonner avec le sound design pour ses cris plutôt qu'avec la direction de casting standard."
+ }
+}

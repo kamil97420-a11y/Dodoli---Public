@@ -1,0 +1,149 @@
+{
+ "episode_num": 70,
+ "episode_id": "ep_a698e11291c9",
+ "titre": "L'union des animaux",
+ "plans": 0,
+ "sha256": "9ac931cc5ffc6e04a61edcd1b65d5c9362d19b505ec70ee2dbd977d7c9d06e43",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Corps rond et dodu, tête petite sur un cou légèrement incurvé, bec crochu et lourd, ailes vestigiales minuscules et non fonctionnelles, pattes courtes et robustes, petite houppe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "bec crochu orange-pêche",
+     "peau nue autour des yeux non emplumée",
+     "ailes vestigiales tenues près du corps",
+     "démarche moins maladroite qu'à ses débuts, presque assurée"
+    ],
+    "proportions": "grosse tête et grands yeux façon bébé, ventre rond dominant, pattes courtes",
+    "expression_range": "curiosité, détermination tranquille de meneur, joie collective, fierté discrète en reconnaissant Kréo",
+    "consistency_prompt": "Dodoli garde exactement son duvet bleu ciel vif (#4FC3E8) sur la tête, le cou, le dos et les petites ailes, sa poitrine et son ventre d'un blanc éclatant (#FAFAF5) aux plumes en écailles superposées, et son bec crochu massif ainsi que la peau nue autour de ses yeux et ses pattes d'un orange-pêche chaud (#F2924A). Dans cet épisode, une petite sacoche tressée de lianes brunes pend contre son flanc (contient les trois Pierres d'Harmonie, jamais montrées brillantes). Posture de meneur qui désigne du bec ou d'une petite patte, jamais menaçante -- toujours ce même bébé dodo attachant, jamais une couleur inventée."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Caméléon compact et rond, yeux globuleux indépendants, queue préhensile enroulée, petites mains griffues.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau qui change de couleur avec l'émotion",
+     "yeux qui pivotent indépendamment",
+     "queue enroulée en spirale serrée quand il est nerveux"
+    ],
+    "proportions": "corps rond compact, grosse tête, membres fins",
+    "expression_range": "gris-bleu pâle d'inquiétude face à l'éboulis, doré chaud de soulagement à la fin, bleu tranquille au repos",
+    "consistency_prompt": "Base verte vive (#7CB342) avec ombres plus profondes (#558B2F) et accents jaune doré (#FFD54F) sur la gorge et les crêtes dorsales -- teintes d'humeur canon additionnelles légitimes dans cet épisode : un gris-bleu pâle inédit pour l'inquiétude face au mur de roche, puis un doré chaud jamais montré auparavant pour marquer le soulagement collectif. La base doit toujours redevenir ce vert une fois calme."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Paille-en-queue trapu à grosse tête, capuchon bleu ciel, face blanche, longues plumes de queue en dégradé.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "capuchon bleu ciel duveteux",
+     "plumes de queue en dégradé bleu-violet-magenta",
+     "bec orange incurvé"
+    ],
+    "proportions": "corps rond compact, tête surdimensionnée, longues plumes caudales fines",
+    "expression_range": "concentration en vol de reconnaissance, gravité factuelle au retour, énergie fédératrice pendant l'effort",
+    "consistency_prompt": "Capuchon et dos bleu ciel vif (#57C8EC), face et poitrine blanches, dégradé de plumes caudales du bleu au magenta rosé (#FF6FA5), bec robuste orange chaud (#F5923E). Posture cambrée et fière même en plein vol de reconnaissance -- jamais affolée, toujours en contrôle du ciel."
+   },
+   {
+    "name": "Gros-Louis",
+    "silhouette": "Tangue très rond, couvert de piquants doux façon peluche, petit museau pointu, pattes courtes et trapues.",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#8BC34A"
+    ],
+    "signature_traits": [
+     "capacité à se rouler en boule parfaite",
+     "piquants jamais piquants au toucher, rendus pelucheux",
+     "sourire placide même sonné"
+    ],
+    "proportions": "corps très rond et dodu, tête petite, pattes courtes",
+    "expression_range": "flegme somnolent, détermination discrète en position de poussée collective, fierté tranquille entouré des tangues",
+    "consistency_prompt": "Brun-crème chaud (#A1887F) avec ombres plus sombres (#6D4C41) sur le dos piquant et un accent vert tendre (#8BC34A) rappelant sa goyave favorite. Dans cet épisode, position calée au centre du groupe des tangues, comme un grand cousin protecteur -- jamais effrayé même après avoir rebondi sur le mur de basalte."
+   },
+   {
+    "name": "Kréo",
+    "silhouette": "Gecko vert compact à grosse tête, doigts à pastilles adhésives largement écartés, posture acrobatique.",
+    "palette": [
+     "#4CAF50",
+     "#2E7D32",
+     "#FFEE58"
+    ],
+    "signature_traits": [
+     "peau verte lisse et brillante",
+     "grand sourire théâtral",
+     "doigts à ventouses spectaculairement écartés en pleine acrobatie"
+    ],
+    "proportions": "corps rond et compact, grosse tête, membres fins agiles",
+    "expression_range": "arc complet de l'épisode : fanfaron et théâtral au début, puis concentration sincère en escaladant la paroi, puis fierté sobre et émue -- sans grand sourire forcé -- à la fin",
+    "consistency_prompt": "Peau vert vif glossy (#4CAF50), ombres plus profondes (#2E7D32) le long du dos, ventre et gorge jaune vif (#FFEE58). Dans la scène de célébration finale, garder exactement ces mêmes couleurs mais une posture nouvelle pour lui : moins cabotine, épaules détendues, sourire sincère plutôt qu'exhibitionniste -- moment canon où il brille en aidant plutôt qu'en frimant."
+   },
+   {
+    "name": "Choka & Agave",
+    "silhouette": "Deux merles pays toujours montrés ensemble, corps ronds à grosse tête, plumage sombre lustré, anneau oculaire jaune vif.",
+    "palette": [
+     "#3E2723",
+     "#5D4037",
+     "#FDD835"
+    ],
+    "signature_traits": [
+     "toujours perchés côte à côte",
+     "anneau oculaire et bec jaune vif",
+     "postures qui se répondent en miroir, tête contre tête"
+    ],
+    "proportions": "corps ronds compacts, têtes surdimensionnées",
+    "expression_range": "commérage complice, excitation joyeuse au moment de partir relayer l'appel",
+    "consistency_prompt": "Plumage brun-noir lustré (#3E2723) avec reflets plus clairs (#5D4037), anneau oculaire et bec jaune vif (#FDD835) chez les deux oiseaux à l'identique. Toujours cadrés ensemble, jamais l'un sans l'autre, penchés l'un vers l'autre en pleine conversation croisée."
+   },
+   {
+    "name": "Chèvre marronne",
+    "silhouette": "Chèvre trapue au pelage long et hirsute, petites cornes recourbées, barbiche touffue, pattes fendues sûres sur la roche.",
+    "palette": [
+     "#8B5A2B",
+     "#F4E4C1",
+     "#4A2E1A"
+    ],
+    "signature_traits": [
+     "équilibre parfait sur roche instable",
+     "regard ambre farouche",
+     "posture de sentinelle, tête haute"
+    ],
+    "proportions": "corps trapu et robuste, grosse tête, pattes fines mais sûres",
+    "expression_range": "farouche et à l'affût au repérage du cri, fierté tranquille et satisfaite en fin de scène collective",
+    "consistency_prompt": "Pelage long en plaques châtain chaud (#8B5A2B) et crème (#F4E4C1), petites cornes et sabots brun très sombre (#4A2E1A). Toujours plantée avec un aplomb absolu sur les blocs les plus instables de l'éboulis -- c'est précisément sa force propre dans cet épisode, jamais montrée hésitante."
+   },
+   {
+    "name": "Tangues",
+    "silhouette": "Trio de bébés tenrecs joueurs, corps ronds couverts de piquants pelucheux, petits museaux pointus.",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#FFC107"
+    ],
+    "signature_traits": [
+     "chacun un accent de couleur différent sur le bout des oreilles (corail, sarcelle, jaune doré) pour les distinguer",
+     "toujours montrés en groupe mobile",
+     "poussée collective synchronisée"
+    ],
+    "proportions": "corps ronds et petits, têtes surdimensionnées, pattes courtes trapues",
+    "expression_range": "excitation de jeu, détermination collective à l'instant de pousser le bloc, joie débordante après le succès",
+    "consistency_prompt": "Brun-crème chaud (#A1887F) et ombres sombres (#6D4C41) comme leur cousin Gros-Louis, chacun avec un accent jaune-doré (#FFC107) ou une variante corail/sarcelle sur le bout des oreilles pour rester distinguables. Toujours cadrés en petit groupe compact, jamais isolés, synchronisés dans leurs mouvements de poussée collective."
+   }
+  ],
+  "turnaround_notes": "Aucun personnage nouveau à concevoir de zéro dans cet épisode -- tous sont canon (bible + catalogue storyboard.py). Seule nouveauté de design : la sacoche tressée de lianes portée par Dodoli depuis l'Épisode 68, à garder discrète et non lumineuse (les Pierres d'Harmonie restent modestes, jamais montrées brillantes). Vérifier en rendu que les piquants des Tangues et de Gros-Louis restent visuellement pelucheux, jamais menaçants, dans les plans de poussée collective."
+ }
+}

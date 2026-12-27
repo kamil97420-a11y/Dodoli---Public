@@ -1,0 +1,36 @@
+{
+ "episode_num": 6,
+ "episode_id": "ep_7e81906cfe09",
+ "titre": "Le réveil du Piton des Neiges",
+ "plans": 0,
+ "sha256": "30659097e9ecd1916d742f3f153c033e3a24621f051526e0a3f75004b63eee71",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant claire et ronde, légèrement essoufflée par l'effort physique",
+    "age_range": "jeune enfant (équivalent 4-6 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité directe, sans détour, jamais boudeuse",
+     "détermination têtue même à bout de souffle"
+    ],
+    "direction_notes": "Articulation simple et franche même haletante dans les scènes de montée — jouer l'effort physique (souffle court, respirations audibles) sans jamais glisser vers la plainte. Sur « Je n'y arrive plus » (s4), rester sincère et vulnérable, pas capricieux. Sur « Regarde » (s9), souffle littéralement coupé par l'émerveillement — timing plus lent que d'habitude.",
+    "tts_hint": "pitch clair et haut, débit ralenti d'un cran dans les scènes d'altitude pour laisser passer l'effort, respiration audible entre les mots dans s4 et s9."
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fine, qui se resserre encore dans le froid",
+    "age_range": "jeune, légèrement plus âgé d'allure que Dodoli",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "hésitation habituelle qui cède la place à une fermeté inédite",
+     "murmure presque étranglé par le froid de l'altitude"
+    ],
+    "direction_notes": "Trémolo léger et perceptible dans les scènes de froid intense (s2 à s6) — le sang-froid du personnage doit s'entendre, pas seulement se voir dans la couleur de peau. À partir de « Alors on ira ensemble » (s4), la voix se stabilise et s'approfondit légèrement : c'est le basculement de son arc dans cet épisode, à jouer distinctement du reste de sa gamme habituelle.",
+    "tts_hint": "légère instabilité de pitch/tremolo dans s2-s6 (froid), phrasé qui se stabilise et gagne en gravité à partir de s4, redevient chaleureux et posé dès s7."
+   }
+  ],
+  "recording_notes": "Prévoir deux passes distinctes pour Ti-Jacques : « Ti-Jacques froid » (s1-s6, tremblement léger constant dans la voix) et « Ti-Jacques réchauffé » (s7-s11, voix stable et grave) — la transition doit être progressive, jamais un interrupteur brutal. Les scènes de sommet (s7-s9) s'enregistrent à voix basse, presque en retenue, pour respecter le silence du lieu et l'essoufflement de l'altitude."
+ }
+}

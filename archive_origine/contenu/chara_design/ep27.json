@@ -1,0 +1,105 @@
+{
+ "episode_num": 27,
+ "episode_id": "ep_9d5105ca6d5d",
+ "titre": "Le secret de la barrière de corail",
+ "plans": 0,
+ "sha256": "45a896a52b0b5fae98be46dafa4a5c5c0c4ed5fc59b5ad8e54bc32646c91d599",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Jeune dodo dodu : gros ventre rond, bec crochu épais recourbé vers le bas, peau nue et ridée autour de chaque œil, ailes vestigiales minuscules jamais fonctionnelles, pattes courtes et robustes, petite touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "bec crochu épais orange (#F2924A)",
+     "peau nue péri-oculaire orange, jamais emplumée",
+     "duvet bleu ciel dominant (#4FC3E8)",
+     "poitrine blanche (#FAFAF5) en écailles de plumes superposées",
+     "ailes vestigiales minuscules, jamais fonctionnelles pour voler"
+    ],
+    "proportions": "Grosse tête, gros ventre, pattes courtes et trapues — silhouette chibi mais anatomie de dodo clairement reconnaissable, jamais un poussin générique.",
+    "expression_range": "Émerveillement grand ouvert face au récif (s4), concentration maladroite en nageant, petite fierté discrète après avoir compris la règle du corail vivant (s5), reconnaissance sincère envers Ti-Jacques (s10).",
+    "consistency_prompt": "Toujours le même dodo bébé qu'à l'Épisode 1 : bec crochu épais et peau nue péri-oculaire orange (#F2924A), ailes vestigiales, ventre rond, duvet bleu ciel (#4FC3E8) et poitrine blanche à plumes en écailles (#FAFAF5) — jamais de plumage gris/brun, jamais d'anatomie générique de poussin. Sous l'eau : plumage plaqué et brillant, mèches de bulles argentées s'échappant à chaque battement d'aile maladroit, rayons de soleil caustiques dansant sur le duvet."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Petit caméléon compact : corps rond, grands yeux ronds indépendants qui roulent chacun de leur côté, queue préhensile enroulée, petites mains griffues agrippantes, peau lisse et luisante qui change de couleur avec l'émotion.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "vert calme de base (#7CB342), vert foncé en ombre (#558B2F)",
+     "accent jaune (#FFD54F) sur les crêtes et replis de peau",
+     "yeux indépendants, toujours en mouvement, jamais alignés",
+     "queue préhensile qui s'enroule/se déroule selon la nervosité",
+     "peau qui change de couleur en direct (rouge=panique, bleu=sérénité, gris terne=chagrin)"
+    ],
+    "proportions": "Corps rond et compact, tête proportionnellement large pour loger les grands yeux indépendants, membres fins mais mains et queue surdimensionnées pour l'agrippement.",
+    "expression_range": "Vert prudent par défaut, rouge vif de panique face au 'requin' (s7), gris éteint face au corail mort (s9), bleu calme et doré chaleureux en fin d'épisode (s12-s13).",
+    "consistency_prompt": "Même caméléon qu'à l'Épisode 1 : base verte (#7CB342), ombres vert foncé (#558B2F), crêtes jaune accent (#FFD54F), grands yeux indépendants, queue préhensile — la peau change de couleur en temps réel selon l'émotion (jamais de teinte fixe hors de la palette de base + teintes d'humeur légitimes : rouge panique, bleu sérénité, gris éteint chagrin, doré chaleur). Sous l'eau, cramponné au dos de Dodoli des quatre pattes et de la queue plutôt que nageant seul — jamais représenté en train de nager librement, cohérent avec sa nature terrestre prudente."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Paille-en-queue au corps compact et à la tête arrondie, capuchon duveteux bleu ciel, face blanche, long bec robuste orange légèrement courbé, ailes en dégradé de couleur de l'épaule à la pointe.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "capuchon bleu ciel (#57C8EC) sur la calotte et la nuque",
+     "face blanche, petite marque rose sur chaque joue, jamais de masque sombre",
+     "bec orange (#F5923E) robuste, légèrement courbé vers le bas",
+     "dégradé d'ailes bleu ciel vers magenta-rose (#FF6FA5) sur les longues plumes externes",
+     "posture fière, poitrine bombée, toujours en mouvement"
+    ],
+    "proportions": "Corps rond et compact, tête surdimensionnée, ailes proportionnellement longues et amples repliées le long des flancs en éventail.",
+    "expression_range": "Joueuse et taquine dès l'ouverture, meneuse assurée et sans peur face au requin (s7), émerveillée mais toujours en mouvement au cœur du récif (s11).",
+    "consistency_prompt": "Même paille-en-queue qu'à son introduction (Épisode 13) : capuchon bleu ciel (#57C8EC), face blanche sans masque, bec orange (#F5923E), ailes en dégradé bleu vers magenta-rose (#FF6FA5). Ici en piqués courts sous la surface du lagon (comportement réel de plongeon du paille-en-queue) plutôt qu'en nage prolongée — remonte respirer entre chaque incursion, jamais montrée totalement immergée en continu."
+   },
+   {
+    "name": "Poissons-perroquets",
+    "silhouette": "Duo (puis petit banc) de poissons-perroquets dodus : corps ovale et charnu, bec dur arrondi façon bec de perroquet conçu pour racler le corail, nageoires en éventail déployées au repos.",
+    "palette": [
+     "#1FAA8C",
+     "#8E5FD1",
+     "#F4E9D8"
+    ],
+    "signature_traits": [
+     "dégradé d'écailles turquoise-émeraude (#1FAA8C) vers violet (#8E5FD1)",
+     "bec dur arrondi, toujours en mouvement de raclage",
+     "nuage fin de poudre blanche (#F4E9D8) s'échappant du bec en mastiquant",
+     "petit sourire fier et modeste, jamais théâtral"
+    ],
+    "proportions": "Corps ovale dodu, tête proportionnellement large pour loger le bec de raclage, nageoires courtes déployées en éventail.",
+    "expression_range": "Concentration besogneuse et imperturbable pendant tout l'épisode ; fierté tranquille et sans emphase au moment de la révélation (s11), jamais interrompue dans le geste.",
+    "consistency_prompt": "Reprendre exactement le duo canon de la bible de série : dégradé turquoise-émeraude (#1FAA8C) vers violet (#8E5FD1), corps ovale dodu, bec dur arrondi de raclage, fine traînée de sable blanc (#F4E9D8) s'échappant du bec en continu pendant qu'ils mastiquent le corail — jamais de pause dans le geste de raclage, même à l'arrêt devant les visiteurs."
+   },
+   {
+    "name": "Requin",
+    "silhouette": "Jeune requin à pointes noires : corps profilé gris clair s'éclaircissant vers un ventre blanc, museau arrondi, bout de chaque nageoire (dorsale, pectorales, caudale) trempé de noir net.",
+    "palette": [
+     "#8A9BA8",
+     "#F4F7F8",
+     "#1A1A1A"
+    ],
+    "signature_traits": [
+     "corps gris profilé (#8A9BA8) s'éclaircissant vers un ventre presque blanc (#F4F7F8)",
+     "bouts de nageoires noirs (#1A1A1A) — dorsale, pectorales, caudale",
+     "grands yeux ronds et doux, bien plus gentils que sa réputation ne le laisse croire",
+     "museau arrondi, jamais anguleux ou menaçant"
+    ],
+    "proportions": "Corps fin et profilé, museau arrondi, silhouette impressionnante en taille mais rendue non menaçante par de grands yeux doux et des mouvements gênés plutôt que prédateurs.",
+    "expression_range": "Gêne timide et mouvements empruntés tant qu'il est coincé (s7), soulagement muet et fuite pudique une fois libéré — pas de dialogue dans cet épisode, tout passe par le regard et une nageoire levée, hésitante.",
+    "consistency_prompt": "Reprendre exactement le personnage canon de la bible de série : gris clair (#8A9BA8) vers ventre blanc (#F4F7F8), bouts de nageoires noirs nets (#1A1A1A), grands yeux ronds doux, museau arrondi — jamais de dents apparentes menaçantes, jamais de posture agressive ; coincé de travers entre deux blocs de corail, une nageoire levée en signe timide d'appel à l'aide."
+   }
+  ],
+  "turnaround_notes": "Épisode entièrement sous-marin (scènes s3 à s12) : appliquer un éclairage cohérent de rayons caustiques mouvants et une légère désaturation bleutée de l'ambiance générale sur tous les turnarounds, SANS jamais altérer les valeurs hexadécimales de base de chaque personnage — seul un effet de surface (mouillé, brillant, bulles) s'ajoute, la couleur canon reste identique en pleine lumière de surface (s1, s2, s13)."
+ }
+}

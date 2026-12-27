@@ -1,0 +1,230 @@
+{
+ "episode_num": 36,
+ "episode_id": "ep_34b329cb3278",
+ "titre": "Le gardien de la mangrove",
+ "plans": 0,
+ "sha256": "863c4d2c93f48db9554756c478c8c2d3691d50a7f75bac73653ebc9315000582",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre"
+     ],
+     "tone": "curieux, montant doucement",
+     "timing_note": "entrée discrète sous les premiers pas de Dodoli face au mur de racines"
+    },
+    "sfx": [
+     "clapotis de l'embouchure",
+     "cris lointains d'oiseaux de rivage"
+    ],
+    "ambiance": "chaleur humide, odeur de vase suggérée par une texture sonore feutrée",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "mystérieux, feutré",
+     "timing_note": "notes espacées et suspendues, au rythme des pas prudents de Ti-Jacques"
+    },
+    "sfx": [
+     "clapotis sourd entre les racines",
+     "léger craquement d'écorce",
+     "fuite d'un poisson sous l'eau"
+    ],
+    "ambiance": "silence dense et ouaté propre au cœur de la mangrove",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "kayamb léger",
+      "cordes occidentales en nappe"
+     ],
+     "tone": "émerveillé, suspendu",
+     "timing_note": "la musique s'efface presque entièrement à la découverte du banc d'alevins, pour laisser parler l'image"
+    },
+    "sfx": [
+     "frémissement de l'eau agité par des milliers de nageoires minuscules"
+    ],
+    "ambiance": "rayon de lumière quasi silencieux",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "rouler",
+      "percussion sèche"
+     ],
+     "tone": "tendu, surprise",
+     "timing_note": "coup de rouler synchronisé sur chaque claquement de pince de Sizo"
+    },
+    "sfx": [
+     "claquement sec de pince de crabe (x2)",
+     "clapotis d'un recul précipité"
+    ],
+    "ambiance": "tension soudaine rompant le calme de la découverte",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "cordes occidentales basses"
+     ],
+     "tone": "attente, observation patiente",
+     "timing_note": "motif court en boucle, patient, jamais pressé"
+    },
+    "sfx": [
+     "froissement de radicelles",
+     "respiration nerveuse de Ti-Jacques"
+    ],
+    "ambiance": "immobilité tendue derrière le rideau de racines",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales, montée douce"
+     ],
+     "tone": "révélation, tendresse",
+     "timing_note": "la musique s'ouvre exactement au moment où Sizo repousse la carangue et guide l'alevin"
+    },
+    "sfx": [
+     "clapotis rapide du prédateur qui détale",
+     "petit clic de pince guidant l'alevin"
+    ],
+    "ambiance": "compréhension silencieuse de Dodoli",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "rouler, roulement grave montant"
+     ],
+     "tone": "alerte, changement de pression",
+     "timing_note": "crescendo sous la description du ciel qui s'assombrit et de la houle qui approche"
+    },
+    "sfx": [
+     "bourrasque dans les feuilles hautes des palétuviers",
+     "grondement sourd de houle lointaine"
+    ],
+    "ambiance": "rupture nette du calme installé",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "kayamb rapide",
+      "rouler",
+      "cordes occidentales en tension"
+     ],
+     "tone": "urgence, effort collectif",
+     "timing_note": "rythme martelé qui accélère avec le sauvetage et retombe net à la toute fin du plan"
+    },
+    "sfx": [
+     "clapotis violent du courant",
+     "battements d'ailes puissants de Zaza",
+     "claquements de pince répétés de Sizo"
+    ],
+    "ambiance": "chaos maîtrisé, urgence physique",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "cordes occidentales, résolution douce"
+     ],
+     "tone": "soulagement, tendresse",
+     "timing_note": "la musique retombe lentement, un souffle avant la réplique de remerciement de Dodoli"
+    },
+    "sfx": [
+     "eau qui s'apaise progressivement",
+     "petit clic de pince en signe de salut"
+    ],
+    "ambiance": "calme retrouvé après l'effort",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales amples",
+      "kayamb"
+     ],
+     "tone": "émerveillement, ampleur",
+     "timing_note": "la musique s'élargit avec le point de vue aérien de Zaza au-dessus de la canopée"
+    },
+    "sfx": [
+     "vent en altitude",
+     "léger cri de Zaza en vol"
+    ],
+    "ambiance": "vue d'ensemble, sentiment de souffle et d'échelle",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "bobre seul"
+     ],
+     "tone": "tendre, apaisé",
+     "timing_note": "mélodie réduite à un seul instrument pour l'adieu silencieux à Sizo"
+    },
+    "sfx": [
+     "clic bref de pince en retour de salut",
+     "pas légers sur les racines"
+    ],
+    "ambiance": "au revoir discret, sans un mot",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler",
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "satisfaction, ouverture",
+     "timing_note": "thème complet de la série en fondu, ouvert sur l'immensité du lagon au crépuscule"
+    },
+    "sfx": [
+     "ressac doux du lagon au crépuscule",
+     "brise du soir dans les palétuviers"
+    ],
+    "ambiance": "clôture chaleureuse, sentiment d'échelle retrouvé",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Sizo, le gardien silencieux",
+    "description": "Jamais de mélodie propre — son thème est un unique clic de pince sec ponctuant l'espace sonore, jamais un motif musical, pour souligner qu'il ne parle et ne chante jamais."
+   },
+   {
+    "character_or_theme": "La nurserie de la mangrove",
+    "description": "Nappe de cordes occidentales aiguës et scintillantes, quasi immatérielle, associée à chaque apparition du banc d'alevins (s3, s6, s9)."
+   },
+   {
+    "character_or_theme": "Ti-Jacques (couleur-humeur)",
+    "description": "Motif de bobre existant de la série, dont le tempo s'accélère sur le rouge panique et ralentit sur le bleu ou le doré apaisés."
+   }
+  ]
+ }
+}

@@ -1,0 +1,2396 @@
+{
+ "episode_num": 18,
+ "episode_id": "ep_386db6488fbf",
+ "titre": "La colère de la Fournaise",
+ "plans": 156,
+ "sha256": "ae4b7e50def21f93884d5cb897785ff5214a6463e55ead7fcf637336f023ea3f",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "scene_heading": "EXT. PENTES DU PITON DE LA FOURNAISE - APRÈS-MIDI",
+    "description": "Retour paisible de Dodoli, Ti-Jacques et Gros-Louis sur les pentes volcaniques où ce dernier fut introduit ; il reconnaît sa crevasse d'origine pendant qu'un peu plus bas, Tec-Tec, les Tangues et l'Oiseau moqueur profitent d'une après-midi tranquille.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Gros-Louis",
+     "Tec-Tec",
+     "Oiseau moqueur",
+     "Tangues"
+    ],
+    "mood": "nostalgie chaleureuse, calme avant la tempête",
+    "shots": [
+     {
+      "shot_id": "s1_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Les pentes de basalte noir s'etendent sous un soleil d'apres-midi.",
+      "image_prompt": {
+       "scene_description": "Les pentes de basalte noir s'etendent sous un soleil d'apres-midi.",
+       "composition": "extreme wide shot",
+       "lighting": "strong clear afternoon sun on black basalt, hard shadows, colours saturated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of black basalt slopes under strong afternoon sun, cracked with old flows. Extreme wide shot. the light comes low from the right, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh2",
+      "shot_type": "Medium shot",
+      "description": "Craquelees de coulees anciennes.",
+      "image_prompt": {
+       "scene_description": "Craquelees de coulees anciennes.",
+       "composition": "medium shot",
+       "lighting": "strong clear afternoon sun on black basalt, hard shadows, colours saturated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of long-cooled lava flows fissured across the slope, cold and dark. Medium shot. warm afternoon light comes low from the right, shadows stretching away across the ground; breath showing white for a moment, a fine bloom of frost on the shaded stone."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh3",
+      "shot_type": "Extreme wide shot",
+      "description": "Au sommet, un mince panache de vapeur blanche.",
+      "image_prompt": {
+       "scene_description": "Au sommet, un mince panache de vapeur blanche.",
+       "composition": "extreme wide shot",
+       "lighting": "strong clear afternoon sun on black basalt, hard shadows, colours saturated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the summit exhaling one thin white plume, entirely regular. Extreme wide shot. the summit cone above black basalt slopes, one thin white vapour plume above it. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh4",
+      "shot_type": "Medium shot",
+      "description": "Avec la regularite tranquille d'une respiration.",
+      "image_prompt": {
+       "scene_description": "Avec la regularite tranquille d'une respiration.",
+       "composition": "medium shot",
+       "lighting": "strong clear afternoon sun on black basalt, hard shadows, colours saturated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the plume rising steadily, the volcano unmistakably asleep. Medium shot. cold black basalt and old dark cinder underfoot, matt and porous, the flat open caldera floor beyond and one thin white plume; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh5",
+      "shot_type": "Medium shot",
+      "description": "Les trois Tangues se poursuivent autour d'un rocher rond.",
+      "image_prompt": {
+       "scene_description": "Les trois Tangues se poursuivent autour d'un rocher rond.",
+       "composition": "medium shot",
+       "lighting": "strong clear afternoon sun on black basalt, hard shadows, colours saturated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of three small spiny tenrecs chasing each other around a rounded boulder. Medium shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh6",
+      "shot_type": "Close-up",
+      "description": "L'Oiseau moqueur observe d'un oeil goguenard.",
+      "image_prompt": {
+       "scene_description": "L'Oiseau moqueur observe d'un oeil goguenard.",
+       "composition": "close-up",
+       "lighting": "strong clear afternoon sun on black basalt, hard shadows, colours saturated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a chestnut-orange mockingbird watching from above with a knowing eye. Close-up. cold black basalt and dark cinder, matt and porous, the grains dry; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh7",
+      "shot_type": "Medium shot",
+      "description": "Gros-Louis en tete, un sourire nostalgique aux levres.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis en tete, un sourire nostalgique aux levres.",
+       "composition": "medium shot",
+       "lighting": "strong clear afternoon sun on black basalt, hard shadows, colours saturated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the tenrec leading with an unmistakably nostalgic expression. Medium shot. cold black basalt and old dark cinder underfoot, matt and porous, the flat open caldera floor beyond and one thin white plume; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh8",
+      "shot_type": "Wide shot",
+      "description": "Il s'arrete devant une etroite crevasse entre deux blocs penches.",
+      "image_prompt": {
+       "scene_description": "Il s'arrete devant une etroite crevasse entre deux blocs penches.",
+       "composition": "wide shot",
+       "lighting": "strong clear afternoon sun on black basalt, hard shadows, colours saturated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a narrow crevasse between two leaning basalt blocks, instantly recognisable. Wide shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s2",
+    "scene_heading": "EXT. CIEL AU-DESSUS DU PITON DE LA FOURNAISE - CONTINU",
+    "description": "Zaza vole librement au-dessus du massif quand elle remarque que le panache du sommet a viré du blanc fin à un gris sombre et épais, signe d'une éruption de cendres imminente.",
+    "characters": [
+     "Zaza"
+    ],
+    "mood": "liberté joyeuse puis alarme immédiate",
+    "shots": [
+     {
+      "shot_id": "s2_sh1",
+      "shot_type": "Medium close-up",
+      "description": "Peau verte, amuse : Ta fameuse crevasse ?",
+      "image_prompt": {
+       "scene_description": "Peau verte, amuse : Ta fameuse crevasse ?",
+       "composition": "medium close-up",
+       "lighting": "clean blue sky light above the massif, then the first grey swelling at the summit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chameleon in easy green, teasing gently. Medium close-up. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh2",
+      "shot_type": "Close-up",
+      "description": "Fier, tapotant la roche : Ma toute premiere sieste forcee.",
+      "image_prompt": {
+       "scene_description": "Fier, tapotant la roche : Ma toute premiere sieste forcee.",
+       "composition": "close-up",
+       "lighting": "clean blue sky light above the massif, then the first grey swelling at the summit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the tenrec entirely proud of his old misadventure. Close-up. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh3",
+      "shot_type": "Extreme wide shot",
+      "description": "Le ciel s'etend, bleu et net, au-dessus du massif.",
+      "image_prompt": {
+       "scene_description": "Le ciel s'etend, bleu et net, au-dessus du massif.",
+       "composition": "extreme wide shot",
+       "lighting": "clean blue sky light above the massif, then the first grey swelling at the summit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of clear blue sky over the volcanic massif. Extreme wide shot. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh4",
+      "shot_type": "Wide shot",
+      "description": "Zaza trace de longues boucles paresseuses.",
+      "image_prompt": {
+       "scene_description": "Zaza trace de longues boucles paresseuses.",
+       "composition": "wide shot",
+       "lighting": "clean blue sky light above the massif, then the first grey swelling at the summit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the cream-yellow tropicbird with her golden head tuft looping unhurriedly. Wide shot. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh5",
+      "shot_type": "Medium shot",
+      "description": "Elle vire sur l'aile, savourant un courant ascendant.",
+      "image_prompt": {
+       "scene_description": "Elle vire sur l'aile, savourant un courant ascendant.",
+       "composition": "medium shot",
+       "lighting": "clean blue sky light above the massif, then the first grey swelling at the summit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the bird banking into a thermal, entirely content. Medium shot. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh6",
+      "shot_type": "Wide shot",
+      "description": "Le mince filet de vapeur blanche a disparu.",
+      "image_prompt": {
+       "scene_description": "Le mince filet de vapeur blanche a disparu.",
+       "composition": "wide shot",
+       "lighting": "clean blue sky light above the massif, then the first grey swelling at the summit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the summit where the thin white plume is simply gone. Wide shot. the dark summit cone over the black lava plain. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh7",
+      "shot_type": "Wide shot",
+      "description": "A sa place, un panache epais et gris sombre gonfle en silence.",
+      "image_prompt": {
+       "scene_description": "A sa place, un panache epais et gris sombre gonfle en silence.",
+       "composition": "wide shot",
+       "lighting": "clean blue sky light above the massif, then the first grey swelling at the summit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a thick dark grey ash column swelling silently from the crater, rolling on itself. Wide shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s3",
+    "scene_heading": "EXT. PENTES DU PITON DE LA FOURNAISE - CONTINU",
+    "description": "Le ciel s'assombrit d'un coup au-dessus du trio ; Ti-Jacques et Gros-Louis comprennent la nature du danger, Dodoli réalise que toute la petite faune alentour est également menacée.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Gros-Louis"
+    ],
+    "mood": "bascule vers l'alerte, gravité neuve",
+    "shots": [
+     {
+      "shot_id": "s3_sh1",
+      "shot_type": "Medium shot",
+      "description": "Zaza replie ses ailes et pique droit vers les pentes.",
+      "image_prompt": {
+       "scene_description": "Zaza replie ses ailes et pique droit vers les pentes.",
+       "composition": "medium shot",
+       "lighting": "sunlight suddenly veiled by grey haze, shadows softening and losing their edges",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the bird folding her wings and dropping toward the slopes. Medium shot. cold black basalt and old dark cinder underfoot, matt and porous, the flat open caldera floor beyond and one thin white plume; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh2",
+      "shot_type": "Close-up",
+      "description": "Cri percant : Cendres ! Le volcan crache des cendres !",
+      "image_prompt": {
+       "scene_description": "Cri percant : Cendres ! Le volcan crache des cendres !",
+       "composition": "close-up",
+       "lighting": "sunlight suddenly veiled by grey haze, shadows softening and losing their edges",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the bird calling out at full volume mid-dive. Close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh3",
+      "shot_type": "Wide shot",
+      "description": "Sur le replat, la lumiere change d'un coup.",
+      "image_prompt": {
+       "scene_description": "Sur le replat, la lumiere change d'un coup.",
+       "composition": "wide shot",
+       "lighting": "sunlight suddenly veiled by grey haze, shadows softening and losing their edges",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the rocky shelf as the light shifts abruptly, sun veiled by grey haze. Wide shot. cracked black basalt and sparse grey-green lichen on the shelf. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh4",
+      "shot_type": "Close-up",
+      "description": "Ti-Jacques leve la tete vers le ciel qui s'assombrit.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques leve la tete vers le ciel qui s'assombrit.",
+       "composition": "close-up",
+       "lighting": "sunlight suddenly veiled by grey haze, shadows softening and losing their edges",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the chameleon looking up, both eyes forward on the darkening sky. Close-up. cold black basalt and dark cinder, matt and porous, the grains dry; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh5",
+      "shot_type": "Extreme close-up",
+      "description": "Sa peau vire du vert au jaune vif en une seconde.",
+      "image_prompt": {
+       "scene_description": "Sa peau vire du vert au jaune vif en une seconde.",
+       "composition": "extreme close-up",
+       "lighting": "sunlight suddenly veiled by grey haze, shadows softening and losing their edges",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of chameleon skin flashing from green to vivid yellow. Extreme close-up. cold black basalt and dark cinder, matt and porous, the grains dry; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh6",
+      "shot_type": "Medium shot",
+      "description": "Gros-Louis se redresse d'un coup.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis se redresse d'un coup.",
+       "composition": "medium shot",
+       "lighting": "sunlight suddenly veiled by grey haze, shadows softening and losing their edges",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the tenrec rising sharply, all nostalgia gone from him. Medium shot. cold black basalt and old dark cinder underfoot, matt and porous, the flat open caldera floor beyond and one thin white plume; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh7",
+      "shot_type": "Medium close-up",
+      "description": "Son regard va du ciel a la crevasse, puis a ses amis.",
+      "image_prompt": {
+       "scene_description": "Son regard va du ciel a la crevasse, puis a ses amis.",
+       "composition": "medium close-up",
+       "lighting": "sunlight suddenly veiled by grey haze, shadows softening and losing their edges",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the tenrec's gaze moving sky, crevasse, friends, with new gravity. Medium close-up. cold black basalt and dark cinder, matt and porous, the grains dry; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh8",
+      "shot_type": "Medium close-up",
+      "description": "Grave : Une pluie de cendres arrive. Je connais ce ciel-la.",
+      "image_prompt": {
+       "scene_description": "Grave : Une pluie de cendres arrive. Je connais ce ciel-la.",
+       "composition": "medium close-up",
+       "lighting": "sunlight suddenly veiled by grey haze, shadows softening and losing their edges",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the tenrec's paws already moving over the ash-covered rock. Medium close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh9",
+      "shot_type": "Wide shot",
+      "description": "Dodoli regarde les autres, insouciants plus bas sur la pente.",
+      "image_prompt": {
+       "scene_description": "Dodoli regarde les autres, insouciants plus bas sur la pente.",
+       "composition": "wide shot",
+       "lighting": "sunlight suddenly veiled by grey haze, shadows softening and losing their edges",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the small creatures still playing further down, entirely unaware. Wide shot. sparse endemic scrub between black lava blocks lower down. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s4",
+    "scene_heading": "EXT. CLAIRIÈRE BASSE DU PITON DE LA FOURNAISE - CONTINU",
+    "description": "Tec-Tec repère le premier le ciel qui change et lance un trille d'alarme inédit ; l'Oiseau moqueur abandonne aussitôt sa moquerie pour rassembler les Tangues vers le sentier qui remonte.",
+    "characters": [
+     "Tec-Tec",
+     "Oiseau moqueur",
+     "Tangues"
+    ],
+    "mood": "insouciance brisée, mobilisation rapide",
+    "shots": [
+     {
+      "shot_id": "s4_sh1",
+      "shot_type": "Medium close-up",
+      "description": "Il faut prevenir les autres.",
+      "image_prompt": {
+       "scene_description": "Il faut prevenir les autres.",
+       "composition": "medium close-up",
+       "lighting": "flat grey light in the low clearing, puddles reflecting an ash-coloured sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick's head snapping downhill, feet turning with it. Medium close-up. cold black basalt and dark cinder, matt and porous, the grains dry; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh2",
+      "shot_type": "Wide shot",
+      "description": "Plus bas, une clairiere rase entre les blocs de basalte.",
+      "image_prompt": {
+       "scene_description": "Plus bas, une clairiere rase entre les blocs de basalte.",
+       "composition": "wide shot",
+       "lighting": "flat grey light in the low clearing, puddles reflecting an ash-coloured sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a low sparse clearing, the only rough green among black rock. Wide shot. a low patch of rough green scrub among cracked black basalt. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh3",
+      "shot_type": "Medium shot",
+      "description": "Tec-Tec repere le halo gris avant quiconque.",
+      "image_prompt": {
+       "scene_description": "Tec-Tec repere le halo gris avant quiconque.",
+       "composition": "medium shot",
+       "lighting": "flat grey light in the low clearing, puddles reflecting an ash-coloured sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the small bird's head snapping up before anyone else reacts. Medium shot. cold black basalt and old dark cinder underfoot, matt and porous, the flat open caldera floor beyond and one thin white plume; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh4",
+      "shot_type": "Close-up",
+      "description": "Et se met a triller un signal different de tous les autres.",
+      "image_prompt": {
+       "scene_description": "Et se met a triller un signal different de tous les autres.",
+       "composition": "close-up",
+       "lighting": "flat grey light in the low clearing, puddles reflecting an ash-coloured sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the bird calling with an entirely different urgency, no pause in it. Close-up. cold black basalt and dark cinder, matt and porous, the grains dry; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh5",
+      "shot_type": "Medium shot",
+      "description": "Rapide, aigu, sans une seule pause.",
+      "image_prompt": {
+       "scene_description": "Rapide, aigu, sans une seule pause.",
+       "composition": "medium shot",
+       "lighting": "flat grey light in the low clearing, puddles reflecting an ash-coloured sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the three tenrecs freezing mid-play, ears up. Medium shot. cold black basalt and old dark cinder underfoot, matt and porous, the flat open caldera floor beyond and one thin white plume; warm afternoon light comes low from the right, shadows stretching away across the ground; breath showing white for a moment, a fine bloom of frost on the shaded stone."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh6",
+      "shot_type": "Close-up",
+      "description": "Et son sourire goguenard s'efface net.",
+      "image_prompt": {
+       "scene_description": "Et son sourire goguenard s'efface net.",
+       "composition": "close-up",
+       "lighting": "flat grey light in the low clearing, puddles reflecting an ash-coloured sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the mockingbird's habitual smirk vanishing completely. Close-up. cold black basalt and dark cinder, matt and porous, the grains dry; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh7",
+      "shot_type": "Medium close-up",
+      "description": "Serieux, pour une fois : Tec-Tec ne trille jamais comme ca.",
+      "image_prompt": {
+       "scene_description": "Serieux, pour une fois : Tec-Tec ne trille jamais comme ca.",
+       "composition": "medium close-up",
+       "lighting": "flat grey light in the low clearing, puddles reflecting an ash-coloured sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the mockingbird speaking without a trace of mockery. Medium close-up. cold black basalt and dark cinder, matt and porous, the grains dry; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s5",
+    "scene_heading": "EXT. PAROI DE BASALTE - CONTINU",
+    "description": "Gros-Louis prend la tête du groupe désormais réuni, guidant chacun vers les surplombs qu'il connaît depuis son enfance sur ce terrain, pendant que les premiers flocons de cendre commencent à tomber.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Gros-Louis",
+     "Tec-Tec",
+     "Oiseau moqueur",
+     "Tangues"
+    ],
+    "mood": "autorité tranquille, urgence contenue",
+    "shots": [
+     {
+      "shot_id": "s5_sh1",
+      "shot_type": "Wide shot",
+      "description": "La paroi se deploie en gradins irreguliers.",
+      "image_prompt": {
+       "scene_description": "La paroi se deploie en gradins irreguliers.",
+       "composition": "wide shot",
+       "lighting": "light continuing to grey down, first ash flecks visible against dark rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the volcanic wall stepping upward in irregular terraces. Wide shot. a sheer face of banded black basalt, grain-rough and streaked green with moss, fallen blocks and ferns at its foot, sky reduced to a strip far above; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh2",
+      "shot_type": "Medium shot",
+      "description": "Crevasses et surplombs se succedant sur toute la pente.",
+      "image_prompt": {
+       "scene_description": "Crevasses et surplombs se succedant sur toute la pente.",
+       "composition": "medium shot",
+       "lighting": "light continuing to grey down, first ash flecks visible against dark rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of crevasses and overhangs alternating along the slope. Medium shot. a sheer face of banded black basalt, grain-rough and streaked green with moss, fallen blocks and ferns at its foot, sky reduced to a strip far above; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh3",
+      "shot_type": "Medium close-up",
+      "description": "Un terrain que Gros-Louis connait par coeur.",
+      "image_prompt": {
+       "scene_description": "Un terrain que Gros-Louis connait par coeur.",
+       "composition": "medium close-up",
+       "lighting": "light continuing to grey down, first ash flecks visible against dark rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the tenrec reading the rock with complete familiarity. Medium close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh4",
+      "shot_type": "Medium shot",
+      "description": "Designant du museau les surplombs les plus larges.",
+      "image_prompt": {
+       "scene_description": "Designant du museau les surplombs les plus larges.",
+       "composition": "medium shot",
+       "lighting": "light continuing to grey down, first ash flecks visible against dark rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the tenrec indicating a broad overhang with a movement of his muzzle. Medium shot. a sheer face of banded black basalt, grain-rough and streaked green with moss, fallen blocks and ferns at its foot, sky reduced to a strip far above; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh5",
+      "shot_type": "Close-up",
+      "description": "Evitant sans hesiter ceux qu'il sait trop exposes au vent.",
+      "image_prompt": {
+       "scene_description": "Evitant sans hesiter ceux qu'il sait trop exposes au vent.",
+       "composition": "close-up",
+       "lighting": "light continuing to grey down, first ash flecks visible against dark rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the tenrec turning away from a shallower ledge without a second look. Close-up. banded black basalt, grain-rough and streaked green with moss, ferns in the cracks; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh6",
+      "shot_type": "Medium close-up",
+      "description": "Par ici. Ce bloc-la est sur. Je l'ai teste moi-meme.",
+      "image_prompt": {
+       "scene_description": "Par ici. Ce bloc-la est sur. Je l'ai teste moi-meme.",
+       "composition": "medium close-up",
+       "lighting": "light continuing to grey down, first ash flecks visible against dark rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the tenrec giving directions with quiet authority. Medium close-up. banded black basalt, grain-rough and streaked green with moss, ferns in the cracks; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh7",
+      "shot_type": "Medium shot",
+      "description": "Legers comme une poussiere.",
+      "image_prompt": {
+       "scene_description": "Legers comme une poussiere.",
+       "composition": "medium shot",
+       "lighting": "light continuing to grey down, first ash flecks visible against dark rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of ash drifting down like dust across the slope, barely visible yet. Medium shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh8",
+      "shot_type": "Wide shot",
+      "description": "Annoncant la pluie plus dense encore a venir.",
+      "image_prompt": {
+       "scene_description": "Annoncant la pluie plus dense encore a venir.",
+       "composition": "wide shot",
+       "lighting": "light continuing to grey down, first ash flecks visible against dark rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the whole slope beginning to grey as the fall thickens above. Wide shot. cracked black basalt and grey-green lichen greying under the first ash. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh9",
+      "shot_type": "Close-up",
+      "description": "Presque semblable a celle ou Gros-Louis fut un jour coince.",
+      "image_prompt": {
+       "scene_description": "Presque semblable a celle ou Gros-Louis fut un jour coince.",
+       "composition": "close-up",
+       "lighting": "light continuing to grey down, first ash flecks visible against dark rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the fissure, its shape unmistakably like the one from before. Close-up. banded black basalt, grain-rough and streaked green with moss, ferns in the cracks; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s6",
+    "scene_heading": "EXT. PRÈS D'UNE FISSURE FUMANTE - CONTINU",
+    "description": "Ti-Jacques réalise que la plus jeune des Tangues manque à l'appel ; elle est retrouvée piégée dans une fissure fumante, exactement dans la situation qu'a connue Gros-Louis à l'Épisode 2.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Gros-Louis",
+     "Tangues"
+    ],
+    "mood": "alarme, écho visuel direct de l'Épisode 2",
+    "shots": [
+     {
+      "shot_id": "s6_sh1",
+      "shot_type": "Close-up",
+      "description": "La cendre commence a s'y accumuler en fine couche grise.",
+      "image_prompt": {
+       "scene_description": "La cendre commence a s'y accumuler en fine couche grise.",
+       "composition": "close-up",
+       "lighting": "dull shadowless light, contrast dropping steadily as ash thickens",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of ash settling in a thin layer along the fissure lip. Close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh2",
+      "shot_type": "Wide shot",
+      "description": "Le groupe presse le pas vers l'abri.",
+      "image_prompt": {
+       "scene_description": "Le groupe presse le pas vers l'abri.",
+       "composition": "wide shot",
+       "lighting": "dull shadowless light, contrast dropping steadily as ash thickens",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the whole group hurrying up the slope toward the overhang. Wide shot. black lava blocks and loose cinder underfoot on the climb. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh3",
+      "shot_type": "Medium shot",
+      "description": "Puis Ti-Jacques compte les tetes d'un regard rapide.",
+      "image_prompt": {
+       "scene_description": "Puis Ti-Jacques compte les tetes d'un regard rapide.",
+       "composition": "medium shot",
+       "lighting": "dull shadowless light, contrast dropping steadily as ash thickens",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chameleon scanning the group, counting. Medium shot. cracked black basalt with a thin white vapour plume rising from the fissure, sulphur-pale crust around its lips; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh4",
+      "shot_type": "Close-up",
+      "description": "Ses deux yeux roulant chacun de leur cote.",
+      "image_prompt": {
+       "scene_description": "Ses deux yeux roulant chacun de leur cote.",
+       "composition": "close-up",
+       "lighting": "dull shadowless light, contrast dropping steadily as ash thickens",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of two chameleon eyes sweeping the group independently. Close-up. cracked black basalt, sulphur-pale crust on its lips, thin white vapour rising; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh5",
+      "shot_type": "Extreme close-up",
+      "description": "Ti-Jacques recompte les Tangues : il en manque une.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques recompte les Tangues : il en manque une.",
+       "composition": "extreme close-up",
+       "lighting": "dull shadowless light, contrast dropping steadily as ash thickens",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a chameleon eye counting small spiny shapes, one gap in the line. Extreme close-up. cracked black basalt, sulphur-pale crust on its lips, thin white vapour rising; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh6",
+      "shot_type": "Medium close-up",
+      "description": "Et il se fige.",
+      "image_prompt": {
+       "scene_description": "Et il se fige.",
+       "composition": "medium close-up",
+       "lighting": "dull shadowless light, contrast dropping steadily as ash thickens",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chameleon going rigid, the count wrong. Medium close-up. cracked black basalt, sulphur-pale crust on its lips, thin white vapour rising; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh7",
+      "shot_type": "Extreme close-up",
+      "description": "Peau rouge, alarme : Il en manque une ! La petite Tangue !",
+      "image_prompt": {
+       "scene_description": "Peau rouge, alarme : Il en manque une ! La petite Tangue !",
+       "composition": "extreme close-up",
+       "lighting": "dull shadowless light, contrast dropping steadily as ash thickens",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of chameleon skin flooding to alarm red as he shouts. Extreme close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh8",
+      "shot_type": "Wide shot",
+      "description": "Un faible couinement leur repond depuis la fissure fumante.",
+      "image_prompt": {
+       "scene_description": "Un faible couinement leur repond depuis la fissure fumante.",
+       "composition": "wide shot",
+       "lighting": "dull shadowless light, contrast dropping steadily as ash thickens",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot back down the slope toward the steaming fissure, something small sounding from it. Wide shot. the steaming fissure in the black basalt below them. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh9",
+      "shot_type": "Medium shot",
+      "description": "La plus jeune des Tangues, separee du groupe dans la panique.",
+      "image_prompt": {
+       "scene_description": "La plus jeune des Tangues, separee du groupe dans la panique.",
+       "composition": "medium shot",
+       "lighting": "dull shadowless light, contrast dropping steadily as ash thickens",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the smallest tenrec wedged between two blocks, struggling. Medium shot. cracked black basalt with a thin white vapour plume rising from the fissure, sulphur-pale crust around its lips; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh10",
+      "shot_type": "Insert shot",
+      "description": "Une empreinte de patte minuscule part vers la fissure.",
+      "image_prompt": {
+       "scene_description": "Une empreinte de patte minuscule part vers la fissure.",
+       "composition": "insert shot",
+       "lighting": "dull shadowless light, contrast dropping steadily as ash thickens",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of one very small paw print heading away towards a steaming crack. Insert shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh11",
+      "shot_type": "Close-up",
+      "description": "Coincee exactement comme Gros-Louis autrefois.",
+      "image_prompt": {
+       "scene_description": "Coincee exactement comme Gros-Louis autrefois.",
+       "composition": "close-up",
+       "lighting": "dull shadowless light, contrast dropping steadily as ash thickens",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the young tenrec's position, an exact echo of an older predicament. Close-up. cracked black basalt, sulphur-pale crust on its lips, thin white vapour rising; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh12",
+      "shot_type": "Close-up",
+      "description": "La cendre commencant deja a se poser sur son pelage.",
+      "image_prompt": {
+       "scene_description": "La cendre commencant deja a se poser sur son pelage.",
+       "composition": "close-up",
+       "lighting": "dull shadowless light, contrast dropping steadily as ash thickens",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of grey ash settling onto small brown-cream spines. Close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh13",
+      "shot_type": "Medium close-up",
+      "description": "Gros-Louis fait volte-face sans une hesitation.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis fait volte-face sans une hesitation.",
+       "composition": "medium close-up",
+       "lighting": "dull shadowless light, contrast dropping steadily as ash thickens",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the tenrec turning back downhill immediately, no deliberation at all. Medium close-up. cracked black basalt, sulphur-pale crust on its lips, thin white vapour rising; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh14",
+      "shot_type": "Medium close-up",
+      "description": "Sa peau vire du gris cendre au rouge d alarme.",
+      "image_prompt": {
+       "scene_description": "Sa peau vire du gris cendre au rouge d alarme.",
+       "composition": "medium close-up",
+       "lighting": "dull shadowless light, contrast dropping steadily as ash thickens",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of chameleon skin turning from ash-grey to alarm red. Medium close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s7",
+    "scene_heading": "EXT. FISSURE FUMANTE - INSTANT D'APRÈS",
+    "description": "Sans hésiter, Gros-Louis retourne vers la fissure, dégage la cendre avec méthode et libère la petite Tangue, inversant le rôle qu'il tenait lui-même à l'Épisode 2.",
+    "characters": [
+     "Gros-Louis",
+     "Tangues"
+    ],
+    "mood": "héroïsme calme, boucle bouclée",
+    "shots": [
+     {
+      "shot_id": "s7_sh1",
+      "shot_type": "Medium shot",
+      "description": "Pendant que Ti-Jacques pousse les autres vers l'abri.",
+      "image_prompt": {
+       "scene_description": "Pendant que Ti-Jacques pousse les autres vers l'abri.",
+       "composition": "medium shot",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chameleon urging the rest of the group upward. Medium shot. cracked black basalt with a thin white vapour plume rising from the fissure, sulphur-pale crust around its lips; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh2",
+      "shot_type": "Close-up",
+      "description": "Calme absolu : Je connais cette fissure. Je m'en occupe.",
+      "image_prompt": {
+       "scene_description": "Calme absolu : Je connais cette fissure. Je m'en occupe.",
+       "composition": "close-up",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the tenrec speaking calmly while his paws keep moving over the stone. Close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh3",
+      "shot_type": "Wide shot",
+      "description": "Il se glisse contre la roche.",
+      "image_prompt": {
+       "scene_description": "Il se glisse contre la roche.",
+       "composition": "wide shot",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the tenrec pressing himself along the rock face toward the gap. Wide shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh4",
+      "shot_type": "Medium shot",
+      "description": "Gros-Louis fait demi-tour sans un mot vers la fissure.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis fait demi-tour sans un mot vers la fissure.",
+       "composition": "medium shot",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the round tenrec turning back alone towards a smoking fissure. Medium shot. cracked black basalt with a thin white vapour plume rising from the fissure, sulphur-pale crust around its lips; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh5",
+      "shot_type": "Medium shot",
+      "description": "Degage la cendre a petits coups de pattes methodiques.",
+      "image_prompt": {
+       "scene_description": "Degage la cendre a petits coups de pattes methodiques.",
+       "composition": "medium shot",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of methodical tenrec paws sweeping ash out of the fissure mouth. Medium shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh6",
+      "shot_type": "Close-up",
+      "description": "Exactement comme on avait creuse pour lui.",
+      "image_prompt": {
+       "scene_description": "Exactement comme on avait creuse pour lui.",
+       "composition": "close-up",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the digging motion, identical to one performed for him long ago. Close-up. grey ash packed into a fissure in the black basalt. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh7",
+      "shot_type": "Medium close-up",
+      "description": "Il encourage la petite Tangue d'une voix posee.",
+      "image_prompt": {
+       "scene_description": "Il encourage la petite Tangue d'une voix posee.",
+       "composition": "medium close-up",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the tenrec speaking steadily into the gap, entirely calm. Medium close-up. cracked black basalt, sulphur-pale crust on its lips, thin white vapour rising; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh8",
+      "shot_type": "Extreme close-up",
+      "description": "La cendre chaude lui colle aux piquants.",
+      "image_prompt": {
+       "scene_description": "La cendre chaude lui colle aux piquants.",
+       "composition": "extreme close-up",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of warm grey ash clinging thickly to soft brown tenrec spines. Extreme close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh9",
+      "shot_type": "Close-up",
+      "description": "La cendre tombe de plus en plus dru autour d'eux.",
+      "image_prompt": {
+       "scene_description": "La cendre tombe de plus en plus dru autour d'eux.",
+       "composition": "close-up",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of ash falling faster, accumulating visibly on both of them. Close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh10",
+      "shot_type": "Medium shot",
+      "description": "Il la tire enfin contre son ventre rond.",
+      "image_prompt": {
+       "scene_description": "Il la tire enfin contre son ventre rond.",
+       "composition": "medium shot",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the young tenrec pulled free and drawn against his belly. Medium shot. cracked black basalt with a thin white vapour plume rising from the fissure, sulphur-pale crust around its lips; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh11",
+      "shot_type": "Close-up",
+      "description": "La calant contre lui comme il cale d'ordinaire sa goyave.",
+      "image_prompt": {
+       "scene_description": "La calant contre lui comme il cale d'ordinaire sa goyave.",
+       "composition": "close-up",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the small tenrec held in exactly the grip usually reserved for a guava. Close-up. cracked black basalt, sulphur-pale crust on its lips, thin white vapour rising; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh12",
+      "shot_type": "Insert shot",
+      "description": "Il degage la cendre a pleines pattes autour d une pierre.",
+      "image_prompt": {
+       "scene_description": "Il degage la cendre a pleines pattes autour d une pierre.",
+       "composition": "insert shot",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of plump tenrec paws scooping hot ash away from a wedged stone. Insert shot. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh13",
+      "shot_type": "Medium close-up",
+      "description": "A la Tangue tremblante : Tiens-toi bien. On y va.",
+      "image_prompt": {
+       "scene_description": "A la Tangue tremblante : Tiens-toi bien. On y va.",
+       "composition": "medium close-up",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the tenrec reassuring the shaking young one. Medium close-up. cracked black basalt, sulphur-pale crust on its lips, thin white vapour rising; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh14",
+      "shot_type": "Wide shot",
+      "description": "Plus haut, un large surplomb s'annonce comme le seul abri.",
+      "image_prompt": {
+       "scene_description": "Plus haut, un large surplomb s'annonce comme le seul abri.",
+       "composition": "wide shot",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a broad black overhang higher on the slope, the only shelter large enough. Wide shot. black basalt and grey ash around the two of them. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh15",
+      "shot_type": "Medium shot",
+      "description": "Mais le sol autour cache des souffles de vapeur invisibles.",
+      "image_prompt": {
+       "scene_description": "Mais le sol autour cache des souffles de vapeur invisibles.",
+       "composition": "medium shot",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of ground cracked with warm veins, ash hiding what is hot beneath. Medium shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh16",
+      "shot_type": "Extreme close-up",
+      "description": "Un museau minuscule apparait sous la cendre.",
+      "image_prompt": {
+       "scene_description": "Un museau minuscule apparait sous la cendre.",
+       "composition": "extreme close-up",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a tiny tenrec snout emerging from under a layer of grey ash. Extreme close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh17",
+      "shot_type": "Close-up",
+      "description": "Sous une fine couche de cendre.",
+      "image_prompt": {
+       "scene_description": "Sous une fine couche de cendre.",
+       "composition": "close-up",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a thin ash layer with faint heat shimmer rising through it. Close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh18",
+      "shot_type": "Medium shot",
+      "description": "Il la hisse sur son dos et repart en boitant.",
+      "image_prompt": {
+       "scene_description": "Il la hisse sur son dos et repart en boitant.",
+       "composition": "medium shot",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the tenrec setting a small tenrec on his back and limping away. Medium shot. cracked black basalt with a thin white vapour plume rising from the fissure, sulphur-pale crust around its lips; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh19",
+      "shot_type": "Insert shot",
+      "description": "La fissure fume plus fort juste a cote d eux.",
+      "image_prompt": {
+       "scene_description": "La fissure fume plus fort juste a cote d eux.",
+       "composition": "insert shot",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a rock fissure venting thicker white steam very close by. Insert shot. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh20",
+      "shot_type": "Medium close-up",
+      "description": "Il la couvre de son corps pendant qu il creuse.",
+      "image_prompt": {
+       "scene_description": "Il la couvre de son corps pendant qu il creuse.",
+       "composition": "medium close-up",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a round body arched over a smaller one while digging. Medium close-up. the broad black basalt overhang higher on the cinder slope. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh21",
+      "shot_type": "Extreme close-up",
+      "description": "Ses yeux mi-clos ne cherchent que la petite forme.",
+      "image_prompt": {
+       "scene_description": "Ses yeux mi-clos ne cherchent que la petite forme.",
+       "composition": "extreme close-up",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of half-closed tenrec eyes fixed on one small shape in ash. Extreme close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh22",
+      "shot_type": "Insert shot",
+      "description": "Le sol tiede sous ses pattes malgre la cendre.",
+      "image_prompt": {
+       "scene_description": "Le sol tiede sous ses pattes malgre la cendre.",
+       "composition": "insert shot",
+       "lighting": "murky falling-ash light around the fissure, steam and ash mixing",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of plump tenrec paws pressing on rock still warm beneath grey ash. Insert shot. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s8",
+    "scene_heading": "EXT. PENTE ROCHEUSE - CONTINU",
+    "description": "Pendant que Gros-Louis s'occupe de la Tangue piégée, Ti-Jacques guide le reste du groupe vers un large abri en évitant soigneusement les zones de chaleur cachées sous la cendre.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Tec-Tec",
+     "Oiseau moqueur",
+     "Tangues"
+    ],
+    "mood": "concentration méthodique, tension contenue",
+    "shots": [
+     {
+      "shot_id": "s8_sh1",
+      "shot_type": "Medium shot",
+      "description": "Ti-Jacques ouvre la marche.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques ouvre la marche.",
+       "composition": "medium shot",
+       "lighting": "poor grey visibility on the traverse, ground hard to read under ash",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chameleon leading the group across the treacherous ground. Medium shot. a green slope over porous black basalt, loose stones and dry red laterite earth showing through the grass, ridges stacked in haze beyond; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh2",
+      "shot_type": "Close-up",
+      "description": "Tatant chaque dalle du bout d'une griffe.",
+      "image_prompt": {
+       "scene_description": "Tatant chaque dalle du bout d'une griffe.",
+       "composition": "close-up",
+       "lighting": "poor grey visibility on the traverse, ground hard to read under ash",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a single claw testing a slab before any weight goes on it. Close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh3",
+      "shot_type": "Medium close-up",
+      "description": "Avant d'y poser Dodoli et les autres.",
+      "image_prompt": {
+       "scene_description": "Avant d'y poser Dodoli et les autres.",
+       "composition": "medium close-up",
+       "lighting": "poor grey visibility on the traverse, ground hard to read under ash",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chameleon checking behind him that the line is following exactly. Medium close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh4",
+      "shot_type": "Medium close-up",
+      "description": "Suivez mes pas, pas d'autres.",
+      "image_prompt": {
+       "scene_description": "Suivez mes pas, pas d'autres.",
+       "composition": "medium close-up",
+       "lighting": "poor grey visibility on the traverse, ground hard to read under ash",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chameleon issuing the instruction with unusual authority. Medium close-up. red laterite earth and loose black stones through the grass, dry and fine-grained; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh5",
+      "shot_type": "Medium shot",
+      "description": "Dodoli repete chaque instruction aux plus jeunes.",
+      "image_prompt": {
+       "scene_description": "Dodoli repete chaque instruction aux plus jeunes.",
+       "composition": "medium shot",
+       "lighting": "poor grey visibility on the traverse, ground hard to read under ash",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick relaying the instructions back to the young tenrecs. Medium shot. a green slope over porous black basalt, loose stones and dry red laterite earth showing through the grass, ridges stacked in haze beyond; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh6",
+      "shot_type": "Close-up",
+      "description": "D'une voix rassurante.",
+      "image_prompt": {
+       "scene_description": "D'une voix rassurante.",
+       "composition": "close-up",
+       "lighting": "poor grey visibility on the traverse, ground hard to read under ash",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the chick's calm face, entirely steady for their benefit. Close-up. red laterite earth and loose black stones through the grass, dry and fine-grained; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh7",
+      "shot_type": "Close-up",
+      "description": "Une aile posee sur leurs epaules pour les guider.",
+      "image_prompt": {
+       "scene_description": "Une aile posee sur leurs epaules pour les guider.",
+       "composition": "close-up",
+       "lighting": "poor grey visibility on the traverse, ground hard to read under ash",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a wing resting across two small backs, steering them onto the right line. Close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh8",
+      "shot_type": "Wide shot",
+      "description": "Le grand surplomb s'ouvre enfin.",
+      "image_prompt": {
+       "scene_description": "Le grand surplomb s'ouvre enfin.",
+       "composition": "wide shot",
+       "lighting": "poor grey visibility on the traverse, ground hard to read under ash",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the wide overhang opening ahead, dark and deep enough for everyone. Wide shot. the broad black basalt overhang above the cinder slope. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh9",
+      "shot_type": "Medium shot",
+      "description": "Assez large pour abriter tout le petit monde.",
+      "image_prompt": {
+       "scene_description": "Assez large pour abriter tout le petit monde.",
+       "composition": "medium shot",
+       "lighting": "poor grey visibility on the traverse, ground hard to read under ash",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the group pouring into the shelter in disorder. Medium shot. a green slope over porous black basalt, loose stones and dry red laterite earth showing through the grass, ridges stacked in haze beyond; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s9",
+    "scene_heading": "EXT. ABRI SOUS ROCHE - CONTINU",
+    "description": "Le groupe s'engouffre dans le grand surplomb ; Dodoli protège les plus jeunes Tangues de la cendre naissante avec une fronde de fougère pendant que l'Oiseau moqueur guette le retour de Gros-Louis.",
+    "characters": [
+     "Dodoli",
+     "Tec-Tec",
+     "Oiseau moqueur",
+     "Tangues"
+    ],
+    "mood": "protection tendre, attente anxieuse",
+    "shots": [
+     {
+      "shot_id": "s9_sh1",
+      "shot_type": "Medium shot",
+      "description": "Dodoli attrape une large fronde tombee pres de l'entree.",
+      "image_prompt": {
+       "scene_description": "Dodoli attrape une large fronde tombee pres de l'entree.",
+       "composition": "medium shot",
+       "lighting": "dim light at the shelter mouth, the outside world reduced to grey",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick seizing a fallen fern frond near the shelter mouth. Medium shot. dry pale dust and fallen grit under a black basalt overhang, the rock porous and dark above, daylight at the mouth; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh2",
+      "shot_type": "Medium shot",
+      "description": "Et la tend au-dessus des deux jeunes Tangues.",
+      "image_prompt": {
+       "scene_description": "Et la tend au-dessus des deux jeunes Tangues.",
+       "composition": "medium shot",
+       "lighting": "dim light at the shelter mouth, the outside world reduced to grey",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the frond held out as a canopy over two young tenrecs. Medium shot. dry pale dust and fallen grit under a black basalt overhang, the rock porous and dark above, daylight at the mouth; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh3",
+      "shot_type": "Close-up",
+      "description": "Leur couvrant les yeux du mieux qu'il peut.",
+      "image_prompt": {
+       "scene_description": "Leur couvrant les yeux du mieux qu'il peut.",
+       "composition": "close-up",
+       "lighting": "dim light at the shelter mouth, the outside world reduced to grey",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the frond shading two small faces from the drifting ash. Close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh4",
+      "shot_type": "Medium close-up",
+      "description": "Tec-Tec, blotti contre eux, cesse enfin de tiller.",
+      "image_prompt": {
+       "scene_description": "Tec-Tec, blotti contre eux, cesse enfin de tiller.",
+       "composition": "medium close-up",
+       "lighting": "dim light at the shelter mouth, the outside world reduced to grey",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the small bird pressed against them, finally silent. Medium close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh5",
+      "shot_type": "Medium shot",
+      "description": "L'Oiseau moqueur se poste bec vers l'entree.",
+      "image_prompt": {
+       "scene_description": "L'Oiseau moqueur se poste bec vers l'entree.",
+       "composition": "medium shot",
+       "lighting": "dim light at the shelter mouth, the outside world reduced to grey",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the mockingbird stationed at the shelter mouth, facing out. Medium shot. dry pale dust and fallen grit under a black basalt overhang, the rock porous and dark above, daylight at the mouth; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh6",
+      "shot_type": "Close-up",
+      "description": "Guettant la silhouette de Gros-Louis dans la grisaille.",
+      "image_prompt": {
+       "scene_description": "Guettant la silhouette de Gros-Louis dans la grisaille.",
+       "composition": "close-up",
+       "lighting": "dim light at the shelter mouth, the outside world reduced to grey",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the mockingbird's eye searching the grey for a shape that should be there. Close-up. dry pale dust and fallen grit, the black basalt above it porous and dark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh7",
+      "shot_type": "Extreme wide shot",
+      "description": "Le ciel entier a vire au gris cendre.",
+      "image_prompt": {
+       "scene_description": "Le ciel entier a vire au gris cendre.",
+       "composition": "extreme wide shot",
+       "lighting": "dim light at the shelter mouth, the outside world reduced to grey",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a sky gone entirely ash grey above the slopes. Extreme wide shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh8",
+      "shot_type": "Wide shot",
+      "description": "La visibilite se reduit a quelques metres.",
+      "image_prompt": {
+       "scene_description": "La visibilite se reduit a quelques metres.",
+       "composition": "wide shot",
+       "lighting": "dim light at the shelter mouth, the outside world reduced to grey",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the slope with visibility collapsed to a few metres of grey. Wide shot. grey ash filling the air over the black lava slope. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh9",
+      "shot_type": "Medium shot",
+      "description": "Un domaine ou Zaza ne devrait deja plus voler.",
+      "image_prompt": {
+       "scene_description": "Un domaine ou Zaza ne devrait deja plus voler.",
+       "composition": "medium shot",
+       "lighting": "dim light at the shelter mouth, the outside world reduced to grey",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the tropicbird still airborne in conditions no bird should fly in. Medium shot. dry pale dust and fallen grit under a black basalt overhang, the rock porous and dark above, daylight at the mouth; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh10",
+      "shot_type": "Close-up",
+      "description": "Elle refuse pourtant de se poser.",
+      "image_prompt": {
+       "scene_description": "Elle refuse pourtant de se poser.",
+       "composition": "close-up",
+       "lighting": "dim light at the shelter mouth, the outside world reduced to grey",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the bird's determined face, ash stinging her eyes. Close-up."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s10",
+    "scene_heading": "EXT. CIEL BAS AU-DESSUS DU PITON DE LA FOURNAISE - CONTINU",
+    "description": "Zaza refuse de se poser malgré la cendre qui envahit le ciel, rasant la pente en cercles bas pour repérer les retardataires ; elle guide Gros-Louis et la Tangue rescapée vers l'abri.",
+    "characters": [
+     "Zaza",
+     "Gros-Louis",
+     "Tangues"
+    ],
+    "mood": "sacrifice discret, guidage vital",
+    "shots": [
+     {
+      "shot_id": "s10_sh1",
+      "shot_type": "Wide shot",
+      "description": "Rasant la pente en larges cercles bas.",
+      "image_prompt": {
+       "scene_description": "Rasant la pente en larges cercles bas.",
+       "composition": "wide shot",
+       "lighting": "the greyest light of the episode, visibility a few metres, the light evenly spread, its source unreadable",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the bird sweeping the slope in low wide circles through falling ash. Wide shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh2",
+      "shot_type": "Close-up",
+      "description": "Malgre la cendre qui lui pique les yeux.",
+      "image_prompt": {
+       "scene_description": "Malgre la cendre qui lui pique les yeux.",
+       "composition": "close-up",
+       "lighting": "the greyest light of the episode, visibility a few metres, the light evenly spread, its source unreadable",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the bird blinking hard, grey dust caught in her lashes. Close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh3",
+      "shot_type": "Close-up",
+      "description": "Et alourdit ses longues plumes de queue.",
+      "image_prompt": {
+       "scene_description": "Et alourdit ses longues plumes de queue.",
+       "composition": "close-up",
+       "lighting": "the greyest light of the episode, visibility a few metres, the light evenly spread, its source unreadable",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of long tail streamers visibly heavy and grey with settled ash. Close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh4",
+      "shot_type": "Wide shot",
+      "description": "Elle repere enfin Gros-Louis, tout en bas.",
+      "image_prompt": {
+       "scene_description": "Elle repere enfin Gros-Louis, tout en bas.",
+       "composition": "wide shot",
+       "lighting": "the greyest light of the episode, visibility a few metres, the light evenly spread, its source unreadable",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot from the bird's height of a round shape labouring up through the ash. Wide shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh5",
+      "shot_type": "Medium shot",
+      "description": "Qui remonte peniblement, la petite Tangue serree contre lui.",
+      "image_prompt": {
+       "scene_description": "Qui remonte peniblement, la petite Tangue serree contre lui.",
+       "composition": "medium shot",
+       "lighting": "the greyest light of the episode, visibility a few metres, the light evenly spread, its source unreadable",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the tenrec climbing with the young one clutched to his belly. Medium shot. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh6",
+      "shot_type": "Close-up",
+      "description": "Criant a travers la cendre : Par la droite ! L'abri est la !",
+      "image_prompt": {
+       "scene_description": "Criant a travers la cendre : Par la droite ! L'abri est la !",
+       "composition": "close-up",
+       "lighting": "the greyest light of the episode, visibility a few metres, the light evenly spread, its source unreadable",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the bird calling down through the falling ash, wings working hard. Close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh7",
+      "shot_type": "Close-up",
+      "description": "Indifferente a ses propres plumes qui se couvrent de gris.",
+      "image_prompt": {
+       "scene_description": "Indifferente a ses propres plumes qui se couvrent de gris.",
+       "composition": "close-up",
+       "lighting": "the greyest light of the episode, visibility a few metres, the light evenly spread, its source unreadable",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of cream-yellow plumage going grey under ash, entirely disregarded. Close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh8",
+      "shot_type": "Wide shot",
+      "description": "La pluie de cendres s'abat desormais pour de bon.",
+      "image_prompt": {
+       "scene_description": "La pluie de cendres s'abat desormais pour de bon.",
+       "composition": "wide shot",
+       "lighting": "the greyest light of the episode, visibility a few metres, the light evenly spread, its source unreadable",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of dense ash falling across the whole slope, thick and constant. Wide shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh9",
+      "shot_type": "Extreme wide shot",
+      "description": "Recouvrant tout d'un voile gris qui efface le sommet.",
+      "image_prompt": {
+       "scene_description": "Recouvrant tout d'un voile gris qui efface le sommet.",
+       "composition": "extreme wide shot",
+       "lighting": "the greyest light of the episode, visibility a few metres, the light evenly spread, its source unreadable",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the summit outline disappearing entirely behind grey. Extreme wide shot. the summit cone going out behind falling grey ash. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s11",
+    "scene_heading": "EXT. ABRI SOUS ROCHE - MOMENT CULMINANT",
+    "description": "La pluie de cendres s'abat pour de bon ; Gros-Louis revient juste à temps et se recroqueville en bouclier, tandis que Zaza, Ti-Jacques et Dodoli couvrent chacun qui ils peuvent — climax choral de solidarité.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Gros-Louis",
+     "Zaza",
+     "Tec-Tec",
+     "Oiseau moqueur",
+     "Tangues"
+    ],
+    "mood": "climax héroïque choral",
+    "shots": [
+     {
+      "shot_id": "s11_sh1",
+      "shot_type": "Wide shot",
+      "description": "Gros-Louis surgit de la grisaille.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis surgit de la grisaille.",
+       "composition": "wide shot",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the tenrec emerging from the grey at the shelter mouth. Wide shot. dry pale dust and fallen grit under a black basalt overhang, the rock porous and dark above, daylight at the mouth; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh2",
+      "shot_type": "Medium shot",
+      "description": "La petite Tangue toujours calee contre lui.",
+      "image_prompt": {
+       "scene_description": "La petite Tangue toujours calee contre lui.",
+       "composition": "medium shot",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the young tenrec still held firmly against his belly. Medium shot. dry pale dust and fallen grit under a black basalt overhang, the rock porous and dark above, daylight at the mouth; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh3",
+      "shot_type": "Medium shot",
+      "description": "Il se recroqueville en une boule immense au bord de l'abri.",
+      "image_prompt": {
+       "scene_description": "Il se recroqueville en une boule immense au bord de l'abri.",
+       "composition": "medium shot",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the tenrec curling into a large dome at the shelter edge. Medium shot. dry pale dust and fallen grit under a black basalt overhang, the rock porous and dark above, daylight at the mouth; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh4",
+      "shot_type": "Close-up",
+      "description": "Dos herisse tourne vers la pluie de cendre.",
+      "image_prompt": {
+       "scene_description": "Dos herisse tourne vers la pluie de cendre.",
+       "composition": "close-up",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of bristling spines turned outward into the falling ash. Close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh5",
+      "shot_type": "Extreme wide shot",
+      "description": "La pluie de cendres s abat d un coup sur tout le massif.",
+      "image_prompt": {
+       "scene_description": "La pluie de cendres s abat d un coup sur tout le massif.",
+       "composition": "extreme wide shot",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of grey ash falling in a solid curtain over a whole volcanic slope. Extreme wide shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh6",
+      "shot_type": "Medium shot",
+      "description": "Menageant un dernier rempart pour ceux restes exposes.",
+      "image_prompt": {
+       "scene_description": "Menageant un dernier rempart pour ceux restes exposes.",
+       "composition": "medium shot",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the spiny dome shielding those still near the entrance. Medium shot. black basalt walls of the overhang close around them. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh7",
+      "shot_type": "Medium shot",
+      "description": "Zaza se pose dans le meme instant.",
+      "image_prompt": {
+       "scene_description": "Zaza se pose dans le meme instant.",
+       "composition": "medium shot",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the bird landing at the same moment, ash sheeting off her. Medium shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh8",
+      "shot_type": "Medium shot",
+      "description": "Replie ses ailes en voute au-dessus des deux jeunes.",
+      "image_prompt": {
+       "scene_description": "Replie ses ailes en voute au-dessus des deux jeunes.",
+       "composition": "medium shot",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of wings arched into a vault above two young tenrecs. Medium shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh9",
+      "shot_type": "Close-up",
+      "description": "Blotties sous la fronde de Dodoli.",
+      "image_prompt": {
+       "scene_description": "Blotties sous la fronde de Dodoli.",
+       "composition": "close-up",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of two small faces under both a fern frond and a feather roof. Close-up. dry pale dust and fallen grit, the black basalt above it porous and dark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh10",
+      "shot_type": "Insert shot",
+      "description": "Le ciel disparait derriere le gris.",
+      "image_prompt": {
+       "scene_description": "Le ciel disparait derriere le gris.",
+       "composition": "insert shot",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a sky reduced to featureless falling grey. Insert shot. dry pale dust and fallen grit, the black basalt above it porous and dark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh11",
+      "shot_type": "Medium shot",
+      "description": "Ti-Jacques, plaque contre la paroi.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques, plaque contre la paroi.",
+       "composition": "medium shot",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chameleon pressed flat along the shelter wall. Medium shot. dry pale dust and fallen grit under a black basalt overhang, the rock porous and dark above, daylight at the mouth; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh12",
+      "shot_type": "Close-up",
+      "description": "Etend sa queue en travers de l'entree.",
+      "image_prompt": {
+       "scene_description": "Etend sa queue en travers de l'entree.",
+       "composition": "close-up",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a ringed tail stretched across the shelter mouth as a last barrier. Close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh13",
+      "shot_type": "Medium close-up",
+      "description": "Comme une derniere barriere derisoire mais reelle.",
+      "image_prompt": {
+       "scene_description": "Comme une derniere barriere derisoire mais reelle.",
+       "composition": "medium close-up",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chameleon's tail holding position, small and entirely serious. Medium close-up. dry pale dust and fallen grit, the black basalt above it porous and dark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh14",
+      "shot_type": "Wide shot",
+      "description": "Chacun couvre qui il peut.",
+      "image_prompt": {
+       "scene_description": "Chacun couvre qui il peut.",
+       "composition": "wide shot",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the whole shelter, every creature shielding another. Wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh15",
+      "shot_type": "Medium close-up",
+      "description": "Dodoli couvre les plus petits de ses ailes rondes.",
+      "image_prompt": {
+       "scene_description": "Dodoli couvre les plus petits de ses ailes rondes.",
+       "composition": "medium close-up",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of small rounded wings spread over several tiny animals. Medium close-up. dry pale dust and fallen grit, the black basalt above it porous and dark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh16",
+      "shot_type": "Medium shot",
+      "description": "Dodoli sous sa fronde, Ti-Jacques en travers du seuil.",
+      "image_prompt": {
+       "scene_description": "Dodoli sous sa fronde, Ti-Jacques en travers du seuil.",
+       "composition": "medium shot",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the layered protection: frond, tail, feathers, spines. Medium shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh17",
+      "shot_type": "Close-up",
+      "description": "Zaza en voute de plumes, Gros-Louis en bouclier de piquants.",
+      "image_prompt": {
+       "scene_description": "Zaza en voute de plumes, Gros-Louis en bouclier de piquants.",
+       "composition": "close-up",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the outermost layer, spines and feathers taking the ash. Close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh18",
+      "shot_type": "Close-up",
+      "description": "Tout le petit monde serre ensemble.",
+      "image_prompt": {
+       "scene_description": "Tout le petit monde serre ensemble.",
+       "composition": "close-up",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of bodies pressed tight together in the dim shelter. Close-up. dry pale dust and fallen grit, the black basalt above it porous and dark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh19",
+      "shot_type": "Extreme close-up",
+      "description": "La cendre s accumule sur le rebord de l abri.",
+      "image_prompt": {
+       "scene_description": "La cendre s accumule sur le rebord de l abri.",
+       "composition": "extreme close-up",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of grey ash piling up along a rock shelter lip. Extreme close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh20",
+      "shot_type": "Medium close-up",
+      "description": "Chuchote, dans le noir : On tient. Tous ensemble.",
+      "image_prompt": {
+       "scene_description": "Chuchote, dans le noir : On tient. Tous ensemble.",
+       "composition": "medium close-up",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick whispering in the dark, ash crackling outside. Medium close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh21",
+      "shot_type": "Extreme close-up",
+      "description": "Personne ne dit rien ; on se serre.",
+      "image_prompt": {
+       "scene_description": "Personne ne dit rien ; on se serre.",
+       "composition": "extreme close-up",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of many small bodies pressed tight together in shelter. Extreme close-up. dry pale dust and fallen grit, the black basalt above it porous and dark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh22",
+      "shot_type": "Insert shot",
+      "description": "La jeune Tangue glisse de son dos, indemne.",
+      "image_prompt": {
+       "scene_description": "La jeune Tangue glisse de son dos, indemne.",
+       "composition": "insert shot",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a small tenrec sliding down off a grey-coated back, unhurt. Insert shot. dry pale dust and fallen grit, the black basalt above it porous and dark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh23",
+      "shot_type": "Wide shot",
+      "description": "Une silhouette ronde apparait dans le gris, en retard.",
+      "image_prompt": {
+       "scene_description": "Une silhouette ronde apparait dans le gris, en retard.",
+       "composition": "wide shot",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of one round shape emerging late from a wall of falling ash. Wide shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh24",
+      "shot_type": "Medium close-up",
+      "description": "Gros-Louis entre dans l abri, entierement gris.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis entre dans l abri, entierement gris.",
+       "composition": "medium close-up",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the tenrec arriving completely coated in grey ash. Medium close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh25",
+      "shot_type": "Insert shot",
+      "description": "Le gris efface le paysage jusqu au pied de l abri.",
+      "image_prompt": {
+       "scene_description": "Le gris efface le paysage jusqu au pied de l abri.",
+       "composition": "insert shot",
+       "lighting": "near dark inside the shelter, only a pale grey rectangle at the entrance",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of falling ash erasing everything up to the shelter mouth. Insert shot. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s12",
+    "scene_heading": "EXT. ABRI SOUS ROCHE - PLUS TARD",
+    "description": "Le calme revient ; chacun se dégage de l'abri, Gros-Louis rend la petite Tangue aux siens, et le groupe échange une gratitude sincère marquée par le rappel explicite de l'Épisode 2.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Gros-Louis",
+     "Zaza",
+     "Tangues"
+    ],
+    "mood": "gratitude, boucle bouclée",
+    "shots": [
+     {
+      "shot_id": "s12_sh1",
+      "shot_type": "Wide shot",
+      "description": "La pluie de cendres s'est tue peu a peu.",
+      "image_prompt": {
+       "scene_description": "La pluie de cendres s'est tue peu a peu.",
+       "composition": "wide shot",
+       "lighting": "warm light returning as the ash clears, everything softly grey-coated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the ash fall thinning and stopping across the slope. Wide shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh2",
+      "shot_type": "Extreme wide shot",
+      "description": "Ne laissant qu'un voile gris et tiede sur toute la pente.",
+      "image_prompt": {
+       "scene_description": "Ne laissant qu'un voile gris et tiede sur toute la pente.",
+       "composition": "extreme wide shot",
+       "lighting": "warm light returning as the ash clears, everything softly grey-coated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the whole slope under warm grey ash, like basalt snow. Extreme wide shot. warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh3",
+      "shot_type": "Medium shot",
+      "description": "Un a un, les silhouettes se degagent de l'abri.",
+      "image_prompt": {
+       "scene_description": "Un a un, les silhouettes se degagent de l'abri.",
+       "composition": "medium shot",
+       "lighting": "warm light returning as the ash clears, everything softly grey-coated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of figures emerging one by one from under the overhang. Medium shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh4",
+      "shot_type": "Close-up",
+      "description": "Secouant la poussiere de leur pelage ou de leurs plumes.",
+      "image_prompt": {
+       "scene_description": "Secouant la poussiere de leur pelage ou de leurs plumes.",
+       "composition": "close-up",
+       "lighting": "warm light returning as the ash clears, everything softly grey-coated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of ash being shaken out of fur and feathers in small grey clouds. Close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh5",
+      "shot_type": "Medium shot",
+      "description": "Gros-Louis se deplie le dernier.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis se deplie le dernier.",
+       "composition": "medium shot",
+       "lighting": "warm light returning as the ash clears, everything softly grey-coated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the tenrec uncurling last of all, stiff from holding position. Medium shot. dry pale dust and fallen grit under a black basalt overhang, the rock porous and dark above, daylight at the mouth; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh6",
+      "shot_type": "Extreme close-up",
+      "description": "Il secoue ses piquants : le brun reapparait sous le gris.",
+      "image_prompt": {
+       "scene_description": "Il secoue ses piquants : le brun reapparait sous le gris.",
+       "composition": "extreme close-up",
+       "lighting": "warm light returning as the ash clears, everything softly grey-coated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of warm brown spines reappearing from beneath grey ash. Extreme close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh7",
+      "shot_type": "Medium shot",
+      "description": "Depose la petite Tangue saine et sauve aupres des siens.",
+      "image_prompt": {
+       "scene_description": "Depose la petite Tangue saine et sauve aupres des siens.",
+       "composition": "medium shot",
+       "lighting": "warm light returning as the ash clears, everything softly grey-coated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the young tenrec set down safely beside her brothers. Medium shot. dry pale dust and fallen grit under a black basalt overhang, the rock porous and dark above, daylight at the mouth; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh8",
+      "shot_type": "Close-up",
+      "description": "Qui se pressent contre lui en un tas reconnaissant.",
+      "image_prompt": {
+       "scene_description": "Qui se pressent contre lui en un tas reconnaissant.",
+       "composition": "close-up",
+       "lighting": "warm light returning as the ash clears, everything softly grey-coated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of three young tenrecs piling against him in a grateful tangle. Close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh9",
+      "shot_type": "Close-up",
+      "description": "La plus jeune, blottie contre lui : Merci, Gros-Louis.",
+      "image_prompt": {
+       "scene_description": "La plus jeune, blottie contre lui : Merci, Gros-Louis.",
+       "composition": "close-up",
+       "lighting": "warm light returning as the ash clears, everything softly grey-coated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the smallest one pressed to his side, thanking him. Close-up. black basalt and settled grey ash under them. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh10",
+      "shot_type": "Medium close-up",
+      "description": "Bourru, emu malgre tout : On m'a sorti de la, un jour.",
+      "image_prompt": {
+       "scene_description": "Bourru, emu malgre tout : On m'a sorti de la, un jour.",
+       "composition": "medium close-up",
+       "lighting": "warm light returning as the ash clears, everything softly grey-coated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the tenrec gruff and visibly moved. Medium close-up. dry pale dust and fallen grit, the black basalt above it porous and dark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh11",
+      "shot_type": "Close-up",
+      "description": "Normal que je rende la pareille.",
+      "image_prompt": {
+       "scene_description": "Normal que je rende la pareille.",
+       "composition": "close-up",
+       "lighting": "warm light returning as the ash clears, everything softly grey-coated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the tenrec completing the thought, entirely matter of fact. Close-up. dry pale dust and fallen grit, the black basalt above it porous and dark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh12",
+      "shot_type": "Insert shot",
+      "description": "La cendre tombe en petits tas autour de lui.",
+      "image_prompt": {
+       "scene_description": "La cendre tombe en petits tas autour de lui.",
+       "composition": "insert shot",
+       "lighting": "warm light returning as the ash clears, everything softly grey-coated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of grey ash shaking loose into small piles on dark rock. Insert shot. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh13",
+      "shot_type": "Extreme close-up",
+      "description": "Ti-Jacques retrouve lentement un bleu calme.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques retrouve lentement un bleu calme.",
+       "composition": "extreme close-up",
+       "lighting": "warm light returning as the ash clears, everything softly grey-coated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of chameleon skin easing back into calm blue in stages. Extreme close-up. dry pale dust and fallen grit, the black basalt above it porous and dark; warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh14",
+      "shot_type": "Medium close-up",
+      "description": "Tu te souviens de cette crevasse ?",
+      "image_prompt": {
+       "scene_description": "Tu te souviens de cette crevasse ?",
+       "composition": "medium close-up",
+       "lighting": "warm light returning as the ash clears, everything softly grey-coated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chameleon exchanging a look with the chick. Medium close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh15",
+      "shot_type": "Close-up",
+      "description": "Souriant, couvert de cendre : Toute la vie, je crois.",
+      "image_prompt": {
+       "scene_description": "Souriant, couvert de cendre : Toute la vie, je crois.",
+       "composition": "close-up",
+       "lighting": "warm light returning as the ash clears, everything softly grey-coated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the chick grey with ash and smiling, entirely certain. Close-up. warm low light crosses the surface low from the right, the shadow drawn out to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh16",
+      "shot_type": "Medium shot",
+      "description": "Zaza secoue ses plumes grises d'un coup sec.",
+      "image_prompt": {
+       "scene_description": "Zaza secoue ses plumes grises d'un coup sec.",
+       "composition": "medium shot",
+       "lighting": "warm light returning as the ash clears, everything softly grey-coated",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the bird shaking hard, cream and gold reappearing from under the grey. Medium shot. dry pale dust and fallen grit under a black basalt overhang, the rock porous and dark above, daylight at the mouth; warm afternoon light comes low from the right, shadows stretching away across the ground."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "APRÈS-MIDI"
+   },
+   {
+    "scene_id": "s13",
+    "scene_heading": "EXT. SENTIER DESCENDANT DU PITON DE LA FOURNAISE - CRÉPUSCULE",
+    "description": "Toute la troupe redescend ensemble au crépuscule, mêlée sans distinction entre personnages principaux et petite faune, tandis que le panache du volcan redevient paisible derrière eux.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Gros-Louis",
+     "Zaza",
+     "Tec-Tec",
+     "Oiseau moqueur",
+     "Tangues"
+    ],
+    "mood": "solidarité apaisée, appartenance retrouvée",
+    "shots": [
+     {
+      "shot_id": "s13_sh1",
+      "shot_type": "Medium close-up",
+      "description": "Taquine, malgre la fatigue : J'ai eu de la cendre plein les yeux.",
+      "image_prompt": {
+       "scene_description": "Taquine, malgre la fatigue : J'ai eu de la cendre plein les yeux.",
+       "composition": "medium close-up",
+       "lighting": "deep orange sunset across the ash slope, grey dust glittering in low light",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the bird teasing through obvious exhaustion. Medium close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s13_sh2",
+      "shot_type": "Close-up",
+      "description": "Ca valait le coup.",
+      "image_prompt": {
+       "scene_description": "Ca valait le coup.",
+       "composition": "close-up",
+       "lighting": "deep orange sunset across the ash slope, grey dust glittering in low light",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the bird finishing, entirely sincere beneath the teasing. Close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s13_sh3",
+      "shot_type": "Wide shot",
+      "description": "Le sentier de cendre redescend vers les Hauts verdoyants.",
+      "image_prompt": {
+       "scene_description": "Le sentier de cendre redescend vers les Hauts verdoyants.",
+       "composition": "wide shot",
+       "lighting": "deep orange sunset across the ash slope, grey dust glittering in low light",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the ash path descending toward green highland country. Wide shot. amber dusk light comes low from the right, violet shadow pooling in the hollows."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s13_sh4",
+      "shot_type": "Close-up",
+      "description": "La fine poussiere grise scintillant comme du sable neuf.",
+      "image_prompt": {
+       "scene_description": "La fine poussiere grise scintillant comme du sable neuf.",
+       "composition": "close-up",
+       "lighting": "deep orange sunset across the ash slope, grey dust glittering in low light",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of ash catching low light and glittering like fresh sand. Close-up. fine grey volcanic ash lying on cracked black basalt. amber failing light comes low from the right, the shadow soft and violet at its edge."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s13_sh5",
+      "shot_type": "Wide shot",
+      "description": "Toute la troupe descend ensemble, melee sans distinction.",
+      "image_prompt": {
+       "scene_description": "Toute la troupe descend ensemble, melee sans distinction.",
+       "composition": "wide shot",
+       "lighting": "deep orange sunset across the ash slope, grey dust glittering in low light",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the entire group descending together, no separation between them. Wide shot. the cinder path down the black lava slope. amber dusk light comes low from the right, violet shadow pooling in the hollows."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s13_sh6",
+      "shot_type": "Medium shot",
+      "description": "Dodoli et Ti-Jacques en tete.",
+      "image_prompt": {
+       "scene_description": "Dodoli et Ti-Jacques en tete.",
+       "composition": "medium shot",
+       "lighting": "deep orange sunset across the ash slope, grey dust glittering in low light",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick and chameleon leading the way down. Medium shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s13_sh7",
+      "shot_type": "Medium shot",
+      "description": "Les trois Tangues trottinant autour des pattes de Gros-Louis.",
+      "image_prompt": {
+       "scene_description": "Les trois Tangues trottinant autour des pattes de Gros-Louis.",
+       "composition": "medium shot",
+       "lighting": "deep orange sunset across the ash slope, grey dust glittering in low light",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of three young tenrecs weaving around the older one's feet. Medium shot. cold black basalt and old dark cinder underfoot, matt and porous, the flat open caldera floor beyond and one thin white plume; amber dusk light comes low from the right, violet shadow pooling in the hollows."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s13_sh8",
+      "shot_type": "Medium shot",
+      "description": "Zaza fermant la marche a pied, par choix.",
+      "image_prompt": {
+       "scene_description": "Zaza fermant la marche a pied, par choix.",
+       "composition": "medium shot",
+       "lighting": "deep orange sunset across the ash slope, grey dust glittering in low light",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the tropicbird walking rather than flying, deliberately last. Medium shot. cold black basalt and old dark cinder underfoot, matt and porous, the flat open caldera floor beyond and one thin white plume; amber dusk light comes low from the right, violet shadow pooling in the hollows."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s13_sh9",
+      "shot_type": "Close-up",
+      "description": "Aile contre aile avec le plus jeune des Tangues.",
+      "image_prompt": {
+       "scene_description": "Aile contre aile avec le plus jeune des Tangues.",
+       "composition": "close-up",
+       "lighting": "deep orange sunset across the ash slope, grey dust glittering in low light",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a wing resting alongside the smallest tenrec as they walk. Close-up. cold black basalt and dark cinder, matt and porous, the grains dry; amber failing light comes low from the right, the shadow soft and violet at its edge."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s13_sh10",
+      "shot_type": "Extreme wide shot",
+      "description": "Le panache redevient ce mince filet blanc et paisible.",
+      "image_prompt": {
+       "scene_description": "Le panache redevient ce mince filet blanc et paisible.",
+       "composition": "extreme wide shot",
+       "lighting": "deep orange sunset across the ash slope, grey dust glittering in low light",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the summit exhaling one thin white plume again, entirely calm. Extreme wide shot. the summit cone with one thin white vapour plume above the black lava plain. amber dusk light comes low from the right, violet shadow pooling in the hollows."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s13_sh11",
+      "shot_type": "Wide shot",
+      "description": "Il se rendort. Comme toujours. — C'est chez moi, ici.",
+      "image_prompt": {
+       "scene_description": "Il se rendort. Comme toujours. — C'est chez moi, ici.",
+       "composition": "wide shot",
+       "lighting": "deep orange sunset across the ash slope, grey dust glittering in low light",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the whole troop walking down into evening light, the volcano settling behind them. Wide shot. the black basalt slope going warm in evening light. the light comes low from the right, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "CRÉPUSCULE"
+   }
+  ],
+  "revision_requested": false,
+  "revision_target": null
+ }
+}

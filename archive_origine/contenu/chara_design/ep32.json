@@ -1,0 +1,69 @@
+{
+ "episode_num": 32,
+ "episode_id": "ep_2a314f2d9a90",
+ "titre": "Le mystère des poissons-perroquets",
+ "plans": 0,
+ "sha256": "3d2abb1e8d78d11ed68c08cf784c5f57081714e2fa53ef5618c619debc1a8552",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Jeune dodo dodu : gros ventre rond, bec crochu épais recourbé vers le bas, peau nue et ridée autour de chaque œil, ailes vestigiales minuscules jamais fonctionnelles, pattes courtes et robustes, petite touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "bec crochu épais orange (#F2924A)",
+     "peau nue péri-oculaire orange, jamais emplumée",
+     "duvet bleu ciel dominant (#4FC3E8)",
+     "poitrine blanche (#FAFAF5) en écailles de plumes superposées",
+     "ailes vestigiales minuscules, jamais fonctionnelles pour voler"
+    ],
+    "proportions": "Grosse tête, gros ventre, pattes courtes et trapues — silhouette chibi mais anatomie de dodo clairement reconnaissable, jamais un poussin générique.",
+    "expression_range": "Application méticuleuse et fière en plantant le bâton-repère (s1), incrédulité émerveillée devant le monticule (s2), crédulité comique face aux théories de Ti-Jacques (s3), bond d'excitation raté sur le crabe (s4), frayeur muette face au 'fantôme' (s7), fascination mêlée de rire devant l'expulsion du sable (s10), satisfaction calme et complice en clôture (s12).",
+    "consistency_prompt": "Toujours le même dodo bébé qu'à l'Épisode 1 : bec crochu épais et peau nue péri-oculaire orange (#F2924A), ailes vestigiales, ventre rond, duvet bleu ciel (#4FC3E8) et poitrine blanche à plumes en écailles (#FAFAF5) — jamais de plumage gris/brun, jamais d'anatomie générique de poussin. Sous l'eau : plumage plaqué et brillant, mèches de bulles argentées à chaque mouvement, rayons de lune ou de soleil caustiques dansant sur le duvet selon l'heure de la scène."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Petit caméléon compact : corps rond, grands yeux ronds indépendants qui roulent chacun de leur côté, queue préhensile enroulée, petites mains griffues agrippantes, peau lisse et luisante qui change de couleur avec l'émotion.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "vert calme de base (#7CB342), vert foncé en ombre (#558B2F)",
+     "accent jaune (#FFD54F) sur les crêtes et replis de peau",
+     "yeux indépendants, toujours en mouvement, jamais alignés",
+     "queue préhensile qui s'enroule/se déroule selon la nervosité",
+     "peau qui change de couleur en direct (rouge=panique, bleu=sérénité, jaune=doute/méfiance)"
+    ],
+    "proportions": "Corps rond et compact, tête proportionnellement large pour loger les grands yeux indépendants, membres fins mais mains et queue surdimensionnées pour l'agrippement.",
+    "expression_range": "Précision presque cérémonieuse en traçant le repère (s1), méfiance jaune instantanée face au mystère (s2), fausse gravité de détective amateur devant son tableau d'enquête (s3), alerte rouge vif puis déception jaune sur le crabe (s4), embarras d'avoir dormi (s5), terreur blanche puis reconnaissance verte face au poisson-perroquet endormi (s7), fascination scientifique haute tension en notant les observations (s9), stupeur hilare devant l'expulsion du sable (s10), bleu tranquille et satisfait en clôture (s12).",
+    "consistency_prompt": "Même caméléon qu'à l'Épisode 1 : base verte (#7CB342), ombres vert foncé (#558B2F), crêtes jaune accent (#FFD54F), grands yeux indépendants, queue préhensile — la peau change de couleur en temps réel selon l'émotion (rouge panique, jaune doute/méfiance, vert calme retrouvé, bleu sérénité). Jamais représenté nageant seul et librement : toujours cramponné au dos de Dodoli des quatre pattes et de la queue dans les scènes sous-marines, cohérent avec sa nature terrestre prudente."
+   },
+   {
+    "name": "Poissons-perroquets",
+    "silhouette": "Poisson-perroquet dodu et individuel (le même déjà rencontré à l'Épisode 27) : corps ovale et charnu, bec dur arrondi façon bec de perroquet conçu pour racler le corail, nageoires en éventail déployées au repos, capable de sécréter la nuit un voile de mucus translucide et gonflé pour dormir.",
+    "palette": [
+     "#1FAA8C",
+     "#8E5FD1",
+     "#F4E9D8"
+    ],
+    "signature_traits": [
+     "dégradé d'écailles turquoise-émeraude (#1FAA8C) vers violet (#8E5FD1)",
+     "bec dur arrondi, toujours en mouvement de raclage une fois éveillé",
+     "nuage fin de poudre blanche (#F4E9D8) s'échappant du bec en mastiquant, et de l'arrière du corps en continu, jour et nuit",
+     "petit sourire fier et modeste, jamais théâtral, identique à son apparition de l'Épisode 27",
+     "NOUVEAU cette fois : voile de mucus translucide légèrement phosphorescent (nuance pâle de #F4E9D8), gonflé et fragile, enveloppant tout le corps pendant le sommeil nocturne"
+    ],
+    "proportions": "Corps ovale dodu, tête proportionnellement large pour loger le bec de raclage et, révélée en s10, une seconde mâchoire pharyngienne striée tout au fond de la gorge, nageoires courtes déployées en éventail.",
+    "expression_range": "Sommeil profond et paisible sous son voile de mucus (s7), réveil ensommeillé puis amusé en reconnaissant ses deux visiteurs (s8), concentration besogneuse et imperturbable en démonstration de mastication (s9), fierté tranquille et totalement sans gêne au moment de révéler la mâchoire pharyngienne et l'expulsion du sable (s10) — jamais interrompue dans le geste, jamais embarrassée.",
+    "consistency_prompt": "Reprendre exactement le design canon déjà établi à l'Épisode 27 : dégradé turquoise-émeraude (#1FAA8C) vers violet (#8E5FD1), corps ovale dodu, bec dur arrondi de raclage, fine traînée de sable blanc (#F4E9D8) s'échappant du bec en mastiquant. AJOUT SPÉCIFIQUE à cet épisode (s7-s8 seulement) : un voile de mucus translucide et gonflé, presque phosphorescent sous la lune, qui se déchire et se dégonfle progressivement à mesure que le poisson se réveille — jamais utilisé dans les scènes de jour. Le processus complet de mastication -> broyage pharyngien -> expulsion de sable doit être montré avec plus de détail anatomique qu'à l'Épisode 27, sans jamais devenir effrayant ni grossier : toujours traité avec la même fierté modeste et le même sourire discret."
+   }
+  ],
+  "turnaround_notes": "Épisode à dominante nocturne (scènes s4 à s8) : appliquer un éclairage cohérent de clair de lune argenté et de faible saturation bleu-nuit sur tous les turnarounds de ces scènes, avec un basculement progressif vers une lumière d'aube rose pâle dès s9, SANS jamais altérer les valeurs hexadécimales de base de chaque personnage — seul un effet de surface (clair de lune, mouillé, voile de mucus) s'ajoute. Le voile de mucus du poisson-perroquet (s7-s8) est un élément de turnaround unique à cet épisode, à ne pas réutiliser dans les scènes de jour ni dans d'autres épisodes sans continuité explicite."
+ }
+}

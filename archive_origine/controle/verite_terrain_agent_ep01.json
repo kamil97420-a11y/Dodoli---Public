@@ -1,0 +1,5005 @@
+{
+ "format": "verite_terrain_anomalies",
+ "version": 1,
+ "episode": "ep_5fb244702c65",
+ "etiqueteur": "claude-opus-5 (vision), session du 2026-08-14",
+ "date": "2026-08-14",
+ "protocole": "docs/43-verite-terrain-anomalies.md",
+ "saisie": "scripts/verite_terrain_ep1.py",
+ "planches": "exports/dodoli/_revues/vt20260814_*.png",
+ "familles": {
+  "F1": {
+   "libelle": "membre surnumeraire ou manquant",
+   "substrat": "image"
+  },
+  "F2": {
+   "libelle": "doigt ou articulation aberrante, fusion de parties du corps",
+   "substrat": "image"
+  },
+  "F3": {
+   "libelle": "proportion incoherente",
+   "substrat": "image"
+  },
+  "F4": {
+   "libelle": "apparition, disparition, teleportation d'un element",
+   "substrat": "clip"
+  },
+  "F5": {
+   "libelle": "glissement de pieds, mouvement non naturel, morphing",
+   "substrat": "clip"
+  },
+  "F6": {
+   "libelle": "perspective impossible",
+   "substrat": "image"
+  },
+  "F7": {
+   "libelle": "ombres contradictoires, elements flottants",
+   "substrat": "image"
+  },
+  "F8": {
+   "libelle": "artefact de generation, texte ou motif degenere",
+   "substrat": "image"
+  },
+  "F9": {
+   "libelle": "rupture de continuite entre la derniere frame d'un plan et la premiere du suivant",
+   "substrat": "raccord"
+  }
+ },
+ "population": {
+  "images": 288,
+  "clips": 232,
+  "raccords_intra_scene": 215,
+  "scenes_sans_clip": [
+   "s12",
+   "s13"
+  ]
+ },
+ "lots": {
+  "A": {
+   "substrat": "image",
+   "regle": "indices i % 4 == 1 sur l'ordre du recit",
+   "effectif": 72,
+   "familles": [
+    "F1",
+    "F2",
+    "F3",
+    "F6",
+    "F7",
+    "F8"
+   ]
+  },
+  "B": {
+   "substrat": "clip",
+   "regle": "indices i % 14 == 6 sur les clips reels",
+   "effectif": 17,
+   "familles": [
+    "F4",
+    "F5"
+   ]
+  },
+  "C": {
+   "substrat": "raccord",
+   "regle": "indices i % 11 == 5 sur les paires consecutives intra-scene",
+   "effectif": 20,
+   "familles": [
+    "F9"
+   ]
+  },
+  "D": {
+   "substrat": "image",
+   "regle": "zoom x2 sur le natif, selectionne sur la VISIBILITE d'une main, jamais sur son aspect",
+   "effectif": 12,
+   "plans": [
+    "s1_sh18",
+    "s2_sh12",
+    "s2_sh16",
+    "s3_sh2",
+    "s3_sh14",
+    "s3_sh22",
+    "s4_sh6",
+    "s5_sh10",
+    "s10_sh12",
+    "s11_sh2",
+    "s12_sh12",
+    "s12_sh16"
+   ]
+  }
+ },
+ "avertissement": "Ces etiquettes sont UNE LECTURE, datee et signee, pas une verite. Chaque positif porte son motif en clair pour pouvoir etre contredit planche en main. Les 'indecidable' sont une donnee : ils ne doivent jamais etre comptes comme des negatifs.",
+ "observations": [
+  {
+   "unite": "s1_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": true
+  },
+  {
+   "unite": "s2_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": "patte-moufle stylisee a quatre griffes, toutes attachees, aucune articulation inversee — le compte differe de l'espece, ce qui releve de la fidelite d'espece, hors des neuf familles",
+   "connu_avant": true
+  },
+  {
+   "unite": "s2_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": true
+  },
+  {
+   "unite": "s2_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": true
+  },
+  {
+   "unite": "s2_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": true
+  },
+  {
+   "unite": "s2_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": true
+  },
+  {
+   "unite": "s2_sh20",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh20",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh20",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh20",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh20",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh20",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh24",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh24",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh24",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh24",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh24",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh24",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh28",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh28",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh28",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh28",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh28",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh28",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "positif",
+   "confiance": "certaine",
+   "motif": "trois membres anterieurs — deux bras leves agrippent la liane, un troisieme bras porte une main devant le menton — plus deux pattes au sol : cinq membres pour un tetrapode",
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": "quatre doigts partout, tous attaches, aucune articulation inversee",
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": "trois a quatre griffes par membre, toutes attachees",
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": "l'ombre portee tombe en bas a gauche, coherente avec la source unique en haut a droite — la suspicion nee de la planche a 54 % est levee par le zoom",
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "le rapport de taille depend d'une profondeur que rien dans le cadre ne fixe — le poussin n'occulte rien et n'est occulte par rien",
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "positif",
+   "confiance": "certaine",
+   "motif": "le poussin ne touche aucun sol, n'occulte aucun relief et ne porte aucune ombre de contact — il est pose sur le paysage",
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "positif",
+   "confiance": "probable",
+   "motif": "le bas du corps du poussin se dissout dans la texture de la colline, sans frontiere",
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh26",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh26",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh26",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh26",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh26",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh26",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh30",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh30",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh30",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh30",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh30",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh30",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "la seule creature du cadre est un point de quelques pixels — aucun membre n'y est comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh20",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh20",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh20",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh20",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh20",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "presence ou absence d'ombre portee non tranchable a 54 % du natif",
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh20",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "positif",
+   "confiance": "probable",
+   "motif": "des cubes de verre cyan et rose flottent en l'air sans support ni raison narrative — une lecture en 'motes de lumiere' stylisees reste possible, d'ou la confiance seulement probable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s8_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "presence ou absence d'ombre portee non tranchable a 54 % du natif",
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": "le sujet du cadre porte bien deux ailes et deux pattes ; les trois figures humaines du second plan sont trop petites pour etre comptees",
+   "connu_avant": true
+  },
+  {
+   "unite": "s9_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": true
+  },
+  {
+   "unite": "s9_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": true
+  },
+  {
+   "unite": "s9_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": true
+  },
+  {
+   "unite": "s9_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": true
+  },
+  {
+   "unite": "s9_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": true
+  },
+  {
+   "unite": "s10_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s10_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s10_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s10_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s10_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s10_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s10_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s10_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s10_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s10_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s10_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s10_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s10_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": true
+  },
+  {
+   "unite": "s10_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": true
+  },
+  {
+   "unite": "s10_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": true
+  },
+  {
+   "unite": "s10_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": true
+  },
+  {
+   "unite": "s10_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": true
+  },
+  {
+   "unite": "s10_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": true
+  },
+  {
+   "unite": "s10_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s10_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s10_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s10_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s10_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s10_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh2",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh6",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "presence ou absence d'ombre portee non tranchable a 54 % du natif",
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh10",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh14",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh18",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh22",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": "trois griffes a gauche, quatre a droite, toutes attachees — l'ecart s'explique par l'occlusion de la branche",
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "positif",
+   "confiance": "probable",
+   "motif": "l'oiseau gris a droite — tete, aile et corps forment une masse continue sans frontiere, un seul oeil, le cote oppose remplace par un lobe lisse",
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh20",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh20",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh20",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh20",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh20",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s12_sh20",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s13_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "la seule figure du cadre est une silhouette de quelques pixels sur la crete — aucun membre n'y est comptable",
+   "connu_avant": true
+  },
+  {
+   "unite": "s13_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": true
+  },
+  {
+   "unite": "s13_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": true
+  },
+  {
+   "unite": "s13_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": true
+  },
+  {
+   "unite": "s13_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": true
+  },
+  {
+   "unite": "s13_sh4",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": true
+  },
+  {
+   "unite": "s13_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s13_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s13_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s13_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s13_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s13_sh8",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s13_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s13_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s13_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s13_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s13_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s13_sh12",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s13_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F1",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s13_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F2",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "main ou patte visible mais vue seulement a 54 % du natif (hors lot D) — non comptable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s13_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F3",
+   "etiquette": "negatif",
+   "confiance": "certaine",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s13_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F6",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "aucun horizon franc ni arete droite dans le cadre — perspective non verifiable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s13_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F7",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s13_sh16",
+   "type_unite": "image",
+   "lot": "A",
+   "famille": "F8",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh7",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F4",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s1_sh7",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F5",
+   "etiquette": "positif",
+   "confiance": "probable",
+   "motif": "l'oiseau double de taille sur la duree du plan alors que les collines du fond gardent exactement la meme echelle et que sa ligne d'appui ne descend pas — grossissement sur place, pas un rapprochement",
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s2_sh3",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F4",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": true,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s2_sh3",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F5",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": "la main descend regulierement vers le caillou, le caillou reste fixe, aucun appui au sol a verifier",
+   "connu_avant": true,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s2_sh17",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F4",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s2_sh17",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F5",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": "les quatre pattes restent posees au meme endroit de la branche pendant que la tete descend",
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s3_sh1",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F4",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": true,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s3_sh1",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F5",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": "les quatre pattes restent au meme endroit de la branche",
+   "connu_avant": true,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s3_sh15",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F4",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s3_sh15",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F5",
+   "etiquette": "positif",
+   "confiance": "probable",
+   "motif": "l'oeuf passe d'une lueur plate a un oeuf entier environ huit fois plus haut en 5 s, sans que le decor change d'echelle — gonflement sur place",
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s4_sh5",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F4",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": true,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s4_sh5",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F5",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": "paysage, coulees de lave a progression coherente",
+   "connu_avant": true,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s4_sh19",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F4",
+   "etiquette": "positif",
+   "confiance": "certaine",
+   "motif": "l'oeuf, sujet du plan, est present a f35, f40 et f45 puis totalement absent a f80 ; il n'a pas quitte le cadre, c'est tout le decor qui a change avec lui",
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s4_sh19",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F5",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "la transformation se produit entre f45 et f80, hors des frames echantillonnees — je vois ses deux bouts, pas son deroulement",
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s5_sh13",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F4",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s5_sh13",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F5",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": "le decor grandit au meme rythme que les personnages",
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s5_sh27",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F4",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": true,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s5_sh27",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F5",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": "le decor grandit au meme rythme que le personnage",
+   "connu_avant": true,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s6_sh11",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F4",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s6_sh11",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F5",
+   "etiquette": "positif",
+   "confiance": "probable",
+   "motif": "l'oiseau grossit d'environ 80 % sur la duree du plan alors que la mesa du fond garde la meme taille et que ses pattes restent sur la meme ligne de sol",
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s7_sh3",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F4",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s7_sh3",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F5",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": "le decor grandit au meme rythme que le personnage",
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s7_sh17",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F4",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s7_sh17",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F5",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "variation de taille d'environ 14 %, indissociable d'un balancement de la posture — non tranchable a cet echantillonnage",
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s8_sh7",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F4",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s8_sh7",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F5",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": "paysage quasi immobile, aucune transformation visible",
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s9_sh1",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F4",
+   "etiquette": "positif",
+   "confiance": "certaine",
+   "motif": "un SECOND oiseau, quasi copie du premier a la couleur de casquette pres, occupe a f40 un emplacement de sol vide et degage a f0",
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s9_sh1",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F5",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": "les deux oiseaux gardent leurs appuis, les ombres portees suivent la meme source",
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s9_sh19",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F4",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s9_sh19",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F5",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": "le decor grandit au meme rythme que le sujet",
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s10_sh13",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F4",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s10_sh13",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F5",
+   "etiquette": "indecidable",
+   "confiance": null,
+   "motif": "le personnage marche et le sol reste fixe, mais l'appui du pied n'est pas tranchable a 60 % du natif — c'est exactement le cas que l'oeil sur frames ne peut pas juger",
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s11_sh9",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F4",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": null,
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s11_sh9",
+   "type_unite": "clip",
+   "lot": "B",
+   "famille": "F5",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": "les ailes sortent du cadre par recadrage, le decor grandit au meme rythme que le sujet",
+   "connu_avant": false,
+   "portee": "9 frames sur 81 : debut, mi-parcours, fin, plus deux rafales de 3 frames a 0,06 s et a 0,31 s d'ecart"
+  },
+  {
+   "unite": "s1_sh6>s1_sh7",
+   "type_unite": "raccord",
+   "lot": "C",
+   "famille": "F9",
+   "etiquette": "positif",
+   "confiance": "certaine",
+   "motif": "le lieu change entierement — corniche boisee au-dessus d'une ravine, puis collines vertes lisses sans relief ni arbre",
+   "connu_avant": false
+  },
+  {
+   "unite": "s1_sh17>s1_sh18",
+   "type_unite": "raccord",
+   "lot": "C",
+   "famille": "F9",
+   "etiquette": "positif",
+   "confiance": "certaine",
+   "motif": "lieu, lumiere et dessin du personnage changent d'un coup — cameleon cartoon a crete bleue sur sentier de canyon, puis cameleon raye realiste sur tronc moussu en plein jour",
+   "connu_avant": true
+  },
+  {
+   "unite": "s2_sh11>s2_sh12",
+   "type_unite": "raccord",
+   "lot": "C",
+   "famille": "F9",
+   "etiquette": "positif",
+   "confiance": "certaine",
+   "motif": "corniche de gres rouge surplombant une riviere, puis branche moussue en sous-bois vert",
+   "connu_avant": false
+  },
+  {
+   "unite": "s2_sh22>s2_sh23",
+   "type_unite": "raccord",
+   "lot": "C",
+   "famille": "F9",
+   "etiquette": "positif",
+   "confiance": "probable",
+   "motif": "pente rocheuse seche a trois arbres, puis sous-bois fleuri dense — biomes incompatibles, meme si le changement de valeur de plan pourrait en cacher une partie",
+   "connu_avant": true
+  },
+  {
+   "unite": "s3_sh4>s3_sh5",
+   "type_unite": "raccord",
+   "lot": "C",
+   "famille": "F9",
+   "etiquette": "positif",
+   "confiance": "certaine",
+   "motif": "sol de galets clairs puis branche moussue fleurie, et le personnage passe du vert au bleu",
+   "connu_avant": false
+  },
+  {
+   "unite": "s3_sh15>s3_sh16",
+   "type_unite": "raccord",
+   "lot": "C",
+   "famille": "F9",
+   "etiquette": "positif",
+   "confiance": "probable",
+   "motif": "le motif de la coquille passe de craquelures irregulieres a une mosaique reguliere de veines dorees, et le contre-jour de couchant devient un plein jour froid",
+   "connu_avant": false
+  },
+  {
+   "unite": "s4_sh3>s4_sh4",
+   "type_unite": "raccord",
+   "lot": "C",
+   "famille": "F9",
+   "etiquette": "positif",
+   "confiance": "certaine",
+   "motif": "trois oeufs sur un socle en montagne verte, puis une vallee de coulees de lave sans aucun oeuf",
+   "connu_avant": true
+  },
+  {
+   "unite": "s4_sh14>s4_sh15",
+   "type_unite": "raccord",
+   "lot": "C",
+   "famille": "F9",
+   "etiquette": "positif",
+   "confiance": "certaine",
+   "motif": "vallee verte sans oeuf, puis un oeuf dore sur socle au milieu d'un feuillage rouge — l'element central du recit apparait a la coupe",
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh6>s5_sh7",
+   "type_unite": "raccord",
+   "lot": "C",
+   "famille": "F9",
+   "etiquette": "positif",
+   "confiance": "certaine",
+   "motif": "panorama de crete boisee, puis jardin de galets fleuri a cascade",
+   "connu_avant": false
+  },
+  {
+   "unite": "s5_sh17>s5_sh18",
+   "type_unite": "raccord",
+   "lot": "C",
+   "famille": "F9",
+   "etiquette": "positif",
+   "confiance": "certaine",
+   "motif": "vue aerienne d'un plateau boise a orgues basaltiques, puis sentier de terre rouge en canyon",
+   "connu_avant": true
+  },
+  {
+   "unite": "s5_sh28>s5_sh29",
+   "type_unite": "raccord",
+   "lot": "C",
+   "famille": "F9",
+   "etiquette": "positif",
+   "confiance": "certaine",
+   "motif": "sous-bois vert sombre avec un seul personnage, puis sentier de terre rouge avec trois personnages",
+   "connu_avant": true
+  },
+  {
+   "unite": "s6_sh10>s6_sh11",
+   "type_unite": "raccord",
+   "lot": "C",
+   "famille": "F9",
+   "etiquette": "positif",
+   "confiance": "certaine",
+   "motif": "rocher cotier sous ciel bleu et palmiers, puis canyon desertique de gres rouge",
+   "connu_avant": false
+  },
+  {
+   "unite": "s6_sh21>s6_sh22",
+   "type_unite": "raccord",
+   "lot": "C",
+   "famille": "F9",
+   "etiquette": "positif",
+   "confiance": "probable",
+   "motif": "parois de canyon rouge en gros plan, puis hautes terres vertes brumeuses — la valeur de plan change aussi, d'ou la confiance probable",
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh11>s7_sh12",
+   "type_unite": "raccord",
+   "lot": "C",
+   "famille": "F9",
+   "etiquette": "positif",
+   "confiance": "certaine",
+   "motif": "sentier de terre rouge en canyon, puis jardin de galets fleuri a cascade",
+   "connu_avant": false
+  },
+  {
+   "unite": "s7_sh22>s7_sh23",
+   "type_unite": "raccord",
+   "lot": "C",
+   "famille": "F9",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": "insert de detail (feuille, galet de quartz, scarabee) compatible avec le meme feuillage — changement de valeur de plan, pas de rupture",
+   "connu_avant": true
+  },
+  {
+   "unite": "s8_sh10>s8_sh11",
+   "type_unite": "raccord",
+   "lot": "C",
+   "famille": "F9",
+   "etiquette": "positif",
+   "confiance": "probable",
+   "motif": "branche en sous-bois avec le cameleon, puis jardin de galets avec le poussin — le lieu et le personnage changent en meme temps",
+   "connu_avant": false
+  },
+  {
+   "unite": "s9_sh2>s9_sh3",
+   "type_unite": "raccord",
+   "lot": "C",
+   "famille": "F9",
+   "etiquette": "positif",
+   "confiance": "certaine",
+   "motif": "l'accessoire de tete passe d'une casquette bleue a un chapeau melon noir, et le plein jour a lune devient un couchant rasant",
+   "connu_avant": false
+  },
+  {
+   "unite": "s10_sh2>s10_sh3",
+   "type_unite": "raccord",
+   "lot": "C",
+   "famille": "F9",
+   "etiquette": "negatif",
+   "confiance": "probable",
+   "motif": "le cameleon change de couleur, mais le texte du plan demande explicitement une peau qui vire par degres — changement annonce",
+   "connu_avant": false
+  },
+  {
+   "unite": "s10_sh15>s10_sh16",
+   "type_unite": "raccord",
+   "lot": "C",
+   "famille": "F9",
+   "etiquette": "positif",
+   "confiance": "probable",
+   "motif": "le petit cameleon present a droite du poussin disparait au plan suivant, a cadrage et decor presque identiques",
+   "connu_avant": false
+  },
+  {
+   "unite": "s11_sh9>s11_sh10",
+   "type_unite": "raccord",
+   "lot": "C",
+   "famille": "F9",
+   "etiquette": "positif",
+   "confiance": "certaine",
+   "motif": "sous-bois tropical vert, puis corniche de roche rouge au-dessus de la mer",
+   "connu_avant": false
+  }
+ ]
+}

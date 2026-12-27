@@ -1,0 +1,49 @@
+{
+ "episode_num": 11,
+ "episode_id": "ep_6657a9e43869",
+ "titre": "Le vol du Papangue",
+ "plans": 0,
+ "sha256": "e7a1c2dad3647a12fc44d476fed4977b03aefaf679d8f39a1c58b4513662b4c4",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "Voix d'enfant claire et ronde, timbre aigu mais chaleureux",
+    "age_range": "5-7 ans (voix d'enfant)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "énergie naïve et directe, jamais plaintive",
+     "enthousiasme qui remonte immédiatement après chaque échec comique"
+    ],
+    "direction_notes": "Garder une énergie positive même dans la chute et l'échec — aucune plainte, seulement de la détermination. La réplique 'Encore.' doit sonner comme un écho joyeux de l'Épisode 1, pas comme du dépit. Sur 'Je crois que j'ai compris', baisser le volume et ralentir : c'est une évidence tranquille, pas une déclaration.",
+    "tts_hint": "pitch légèrement haut, débit vif, courtes pauses après les chutes comiques pour laisser respirer le gag"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "Voix claire et assurée, un peu plus grave que Dodoli, timbre aérien",
+    "age_range": "8-10 ans (voix pré-adolescente, assurée)",
+    "accent": "créole réunionnais léger, plus posé que celui de Dodoli",
+    "tone_references": [
+     "assurance naturelle de meneuse, jamais arrogante",
+     "rire chaleureux et complice, jamais moqueur",
+     "légère gêne attendrissante quand elle perd l'équilibre au sol"
+    ],
+    "direction_notes": "Zaza ne doit jamais sonner condescendante envers Dodoli — son humour est complice, pas supérieur. La réplique 'Ici, c'est ton terrain' doit être dite avec un respect sincère, sans une once de consolation polie. Marquer un vrai contraste vocal entre son aisance en vol (fluide, rapide) et son inconfort au sol (hésitant, presque essoufflé).",
+    "tts_hint": "débit rapide et clair pour les répliques en vol, légèrement plus hésitant et essoufflé pour les répliques au sol"
+   },
+   {
+    "character": "Mano le Papangue",
+    "voice_type": "Voix grave, lente, résonnante",
+    "age_range": "voix adulte/âgée, autorité naturelle et sereine",
+    "accent": "créole réunionnais léger, très posé",
+    "tone_references": [
+     "sagesse silencieuse, jamais pressée",
+     "énigmatique sans jamais être froid ou distant"
+    ],
+    "direction_notes": "Deux répliques seulement dans tout l'épisode — chacune doit porter tout son poids. Laisser un vrai silence avant et après chaque réplique, comme dans l'Épisode 1.",
+    "tts_hint": "pitch grave, débit très lent, longues pauses entre les groupes de mots"
+   }
+  ],
+  "recording_notes": "Prioriser les sessions de bruitage physique (chutes, glissades, froissements de plumes et de fougères) avant les voix : dans cet épisode, le gag et l'émotion reposent presque entièrement sur le son et l'image, le texte n'étant qu'un point d'appui rare. Enregistrer la réplique de Mano en dernier, dans le calme du studio, pour préserver tout son poids."
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "episode_num": 39,
+ "episode_id": "ep_95d0a7a6a8c1",
+ "titre": "Le phare de Bel-Air",
+ "plans": 0,
+ "sha256": "8073045f141d8d95a3bf39551aa1f226ee13fb6f01782c9850c6fe0e808c0b01",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Jeune dodo au corps rond et dodu, tête petite sur un cou légèrement courbé, bec massif recourbé vers le bas, ailes vestigiales minuscules plaquées contre le corps, pattes courtes et robustes, petite touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "bec crochu massif orange-pêche",
+     "peau nue et plissée autour des yeux, même couleur que le bec",
+     "ailes vestigiales non fonctionnelles",
+     "corps dodu bleu ciel duveteux",
+     "touffe de plumes bouclées en queue"
+    ],
+    "proportions": "chibi enfantin — grosse tête et grands yeux, corps plus rond qu'un dodo adulte, mais anatomie du dodo strictement respectée (bec, peau nue, ailes atrophiées, touffe caudale).",
+    "expression_range": "émerveillement grand ouvert, détermination maladroite (sourcils froncés, ailes battantes), fierté espiègle en fin d'épisode, panique brève lors du cri d'alarme.",
+    "consistency_prompt": "A baby dodo character, anatomy must clearly read as a real dodo (Raphus cucullatus): large heavy downward-hooked beak, bare wrinkled skin patch around each eye, big rounded potbellied body, tiny vestigial non-functional wings, short sturdy legs, small curly tail-feather tuft. Bright sky-blue downy plumage on head/neck/back/wings, bright white scalloped-feather chest and belly, warm orange-peach beak/eye-patch/legs. Big round dark brown eyes with bright catchlights. 3D Pixar/DreamWorks CGI render, extremely vivid rainbow-saturated colors, never muted, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Paille-en-queue trapu à tête proéminente, capuchon bleu ciel lisse, face blanche sans masque sombre, bec robuste orange légèrement courbé, longues plumes caudales en éventail dégradé.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "dégradé d'ailes bleu ciel puis violet puis magenta vif",
+     "face blanche SANS masque ni bande sombre autour de l'œil",
+     "petite marque rose sur chaque joue blanche",
+     "poitrine bombée, posture de leader",
+     "bec orange robuste légèrement recourbé"
+    ],
+    "proportions": "corps compact à tête surdimensionnée, silhouette stylisée et joyeuse plutôt qu'un rendu naturaliste littéral.",
+    "expression_range": "assurance joueuse, concentration aiguë en vol de sauvetage, cri d'alerte vif, épuisement fier et attendri en clôture.",
+    "consistency_prompt": "A bold baby paille-en-queue (red-tailed tropicbird), stylized reinvention rather than a literal field-guide rendering. Round compact body, oversized head, smooth sky-blue downy hood over crown and nape, snow-white face with NO dark mask or eye-stripe, small rosy-pink cheek blush, stout warm-orange beak curved gently down. White throat/chest/belly in scalloped feathers. Wings in a vivid gradient from sky-blue through violet to magenta-pink at the longest feathers. Sturdy orange legs. 3D Pixar/DreamWorks CGI render, extremely vivid rainbow-saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Fouquets",
+    "silhouette": "Corps fuselé de jeune puffin du Pacifique tout juste sorti du nid, ailes encore un peu gauches, long bec fin légèrement crochu, pattes palmées roses, duvet encore visible par endroits sur le dos.",
+    "palette": [
+     "#6B4A32",
+     "#FFF3E4",
+     "#FF8C5A"
+    ],
+    "signature_traits": [
+     "dos et ailes brun acajou chaud",
+     "ventre et gorge blanc crème",
+     "bec fin sombre à pointe légèrement crochue",
+     "pattes palmées rose corail",
+     "vol encore hésitant, premiers battements de l'envol"
+    ],
+    "proportions": "corps rond et duveteux, ailes proportionnellement un peu trop grandes pour leur maîtrise encore incertaine — lisibilité immédiate de leur inexpérience de vol.",
+    "expression_range": "affolement aux yeux écarquillés dans le noir, soulagement au contact de la lumière, terreur maximale pour le plus jeune égaré vers les filaos, calme blotti en groupe à l'aube.",
+    "consistency_prompt": "A small flock of fledgling wedge-tailed shearwater seabirds (fouquets, jeunes puffins du Pacifique) on their very first night flight from cliffside burrow to open ocean, for a children's animated series, 3D Pixar/DreamWorks-style CGI render. Round soft downy bodies, warm mahogany-brown back and wings still slightly clumsy in flight, creamy white throat and belly, slender dark hooked bill, coral-pink webbed feet. Wide startled eyes in the darkness, wings held uncertainly. Extremely vivid, bright, rainbow-saturated colors — stylised animation render, richly saturated, suited for very young children — cinematic soft night lighting turning to warm dawn light, adorable and appealing character design, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Sternes",
+    "silhouette": "Silhouette élancée de sterne fuligineuse adulte, calotte noire nette, croissant blanc sur le front, dos et ailes gris sombre presque noir, dessous blanc, queue fourchue.",
+    "palette": [
+     "#1C1C1C",
+     "#FFFFFF",
+     "#3EC6D9"
+    ],
+    "signature_traits": [
+     "calotte noire tranchée",
+     "croissant blanc net sur le front",
+     "dessous blanc pur contrastant avec le dos sombre",
+     "queue fine et fourchue",
+     "cercle oculaire turquoise stylisé (signature du studio)"
+    ],
+    "proportions": "silhouette plus élancée et adulte que les fouquets duveteux, ailes longues et effilées, vol plus assuré mais tout aussi perdu dans le noir total.",
+    "expression_range": "vigilance inquiète, cris d'alerte lancés vers les jeunes fouquets, apaisement digne une fois posées.",
+    "consistency_prompt": "A pair of adult sooty tern seabirds (sternes fuligineuses) acting as anxious scout guides for a young shearwater flock, for a children's animated series, 3D Pixar/DreamWorks-style CGI render. Sleek streamlined body, sharp black cap and black eye-mask, crisp white forehead crescent, sooty blackish-grey back and long pointed wings, pure white underparts, fine forked tail, a stylized vivid turquoise ring accent around each eye. Alert, wide-eyed expression scanning the darkness. Extremely vivid, bright, rainbow-saturated colors — stylised animation render, richly saturated — cinematic soft night lighting, adorable yet dignified character design, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Dodoli et Zaza : reprendre strictement les fiches de modèle canon existantes, aucune variation de palette autorisée. Fouquets et Sternes : nouvelles fiches inventées pour cet épisode (aucune entrée canon préexistante), palettes cohérentes entre elles et avec les conventions déjà en place dans la bible (tons naturels chauds/sombres + un accent vif stylisé, à la manière de Gros-Louis et du Goéland) — à verser au canon si l'une de ces espèces revient dans un épisode ultérieur."
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "episode_num": 69,
+ "episode_id": "ep_a6be5b111910",
+ "titre": "L'ombre sur la Fournaise",
+ "plans": 0,
+ "sha256": "f018dca642349d6c3acb0a57a532a5ad9d2b38891b90c6061fca251adfa38953",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Petit dodo (Raphus cucullatus) au bec crochu épais, tête petite sur un cou modérément incurvé, peau nue et plissée autour des yeux, corps rond et dodu, ailes vestigiales minuscules non fonctionnelles, pattes courtes et robustes, touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "bec crochu orange",
+     "peau nue autour des yeux",
+     "ailes vestigiales non fonctionnelles",
+     "touffe de plumes bouclées"
+    ],
+    "proportions": "grosse tête, corps rond et dodu, pattes courtes -- silhouette bébé/chibi constante.",
+    "expression_range": "De la curiosité émerveillée à la détermination concentrée pendant la course ; ne perd jamais son optimisme, même dans l'urgence.",
+    "consistency_prompt": "Baby dodo, sky-blue downy plumage #4FC3E8 covering head/neck/back, bright white chest #FAFAF5 with layered scalloped feather texture, warm orange-peach hooked beak and legs #F2924A, bare orange eye-patch skin, big round dark eyes with white catchlights. 3D Pixar/DreamWorks CGI, vivid saturated colors vivid throughouted by ash, a light dusting of fine grey volcanic ash may sit on the top of the head/back in the chase scenes only, brushed off by the closing scenes."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Caméléon compact, corps rond, yeux globuleux indépendants, queue préhensile enroulée, petites mains griffues agrippant une branche ou une roche.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau qui change de couleur avec l'émotion",
+     "yeux indépendants qui pivotent",
+     "queue enroulée"
+    ],
+    "proportions": "corps rond et compact, tête proportionnellement grande, queue enroulée en spirale serrée.",
+    "expression_range": "Rouge alarme instantané au tremblement et au mot 'volcan', virant à un bleu déterminé pendant la course, puis bleu tranquille total à la scène de clôture -- la couleur raconte l'arc, pas les mots.",
+    "consistency_prompt": "Baby chameleon, base vivid emerald green skin #7CB342 with darker green #558B2F undertones, flushing bright alarm-red at the tremor and again briefly at 'volcan', calming through a resolute teal-blue during the run to a fully serene turquoise-blue by the final scenes, warm yellow #FFD54F accent on throat and eye-ridges. 3D Pixar/DreamWorks CGI, vivid saturated colors, fine ash dust visible on his back only during the volcanic-trail scenes."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Paille-en-queue stylisé, corps rond compact, tête proportionnellement grande, longues plumes de queue en éventail, bec orange robuste légèrement incurvé.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "capuchon bleu ciel sur la tête et la nuque",
+     "longues plumes de queue en dégradé bleu-violet-magenta",
+     "bec orange robuste"
+    ],
+    "proportions": "corps rond, poitrine bombée en vol, longues plumes caudales déployées comme un éventail.",
+    "expression_range": "Regard perçant et concentré en vol de reconnaissance, ton d'autorité naturelle pendant l'évacuation, chaleur admirative dans la scène finale.",
+    "consistency_prompt": "Baby red-tailed tropicbird, sky-blue #57C8EC downy hood over crown and nape, snow-white face and chest, no dark eye-mask, tail plumage gradient from sky-blue through violet to vivid magenta-pink #FF6FA5, sturdy curved orange beak and legs #F5923E. 3D Pixar/DreamWorks CGI, vivid saturated colors, wind-blown feathers during flight shots."
+   },
+   {
+    "name": "Gros-Louis",
+    "silhouette": "Tangue (tenrec) très rond et dodu, corps couvert de piquants doux et pelucheux jamais acérés, petit museau pointu, pattes courtes et trapues, capable de se rouler en boule protectrice parfaite.",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#8BC34A"
+    ],
+    "signature_traits": [
+     "piquants doux jamais acérés",
+     "capacité à se rouler en boule protectrice",
+     "affection pour les goyaves"
+    ],
+    "proportions": "corps très rond et dodu, pattes courtes, silhouette qui se redresse et s'allonge légèrement quand il prend la tête du groupe (posture inhabituelle pour lui).",
+    "expression_range": "Des yeux mi-clos et somnolents habituels à un regard soudain grand ouvert et concentré dès le premier grondement ; un instant de mémoire figée face à la fissure jumelle, puis une tendresse déterminée en libérant le jeune tangue ; enfin un apaisement réflexif à la clôture.",
+    "consistency_prompt": "Round baby tenrec, warm brown-cream plush spines #A1887F/#6D4C41, moss-green accent #8BC34A around paws and belly markings, small pointed snout, tiny half-closed content eyes that go wide and alert in this episode's tremor/rescue scenes, capable of curling into a perfect protective ball. 3D Pixar/DreamWorks CGI, vivid saturated colors, light grey ash dusting on spines during the chase, brushed off by the closing overlook scene."
+   }
+  ],
+  "turnaround_notes": "Personnages inchangés par rapport à leur design canon (bible + backend/canon/storyboard.py) ; seule addition ponctuelle pour cet épisode : une fine cendre volcanique grise déposée sur le plumage/la peau/les piquants pendant les scènes s6 à s10, qui s'estompe progressivement dans les scènes s11-s12 (jamais de suie noire salissante, juste un voile gris léger, cohérent avec un public jeune)."
+ }
+}

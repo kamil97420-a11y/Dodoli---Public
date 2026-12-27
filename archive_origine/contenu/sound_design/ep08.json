@@ -1,0 +1,251 @@
+{
+ "episode_num": 8,
+ "episode_id": "ep_1524a69cb4e6",
+ "titre": "La cascade cachée de Takamaka",
+ "plans": 0,
+ "sha256": "9c013ef54603c19db326d694c31201bce06cfd137e6992938085b0804a467bad",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "doux, ascendant, curieux",
+     "timing_note": "thème léger qui s'installe au fil de la descente, sans dominer les sons naturels"
+    },
+    "sfx": [
+     "pas légers sur la terre humide et les racines",
+     "gouttes d'eau tombant des frondes de fanjans",
+     "chant lointain d'un tec-tec",
+     "grondement très sourd, presque subliminal, en fond"
+    ],
+    "ambiance": "Hauts brumeux, fraîcheur matinale, calme avant la découverte",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "kayamb"
+     ],
+     "tone": "hésitant, syncopé",
+     "timing_note": "rythme irrégulier qui reflète l'hésitation de Ti-Jacques, s'arrête net sur sa réplique"
+    },
+    "sfx": [
+     "frottement d'écailles et de plumes contre la mousse humide",
+     "écho sourd rebondissant entre les premiers blocs de basalte",
+     "grondement d'eau qui se précise, encore lointain"
+    ],
+    "ambiance": "entrée de la vallée, air chargé d'humidité, résonance minérale",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler"
+     ],
+     "tone": "ludique, rebondissant",
+     "timing_note": "petite ponctuation rythmique sur le « pop » comique de Dodoli qui se libère"
+    },
+    "sfx": [
+     "raclement mouillé contre la roche moussue",
+     "« pop » sonore net quand Dodoli se libère",
+     "grondement de cascade amplifié par l'écho des corridors",
+     "petit rire étouffé de Dodoli"
+    ],
+    "ambiance": "labyrinthe minéral resserré, acoustique confinée et réverbérante",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "rouler grave"
+     ],
+     "tone": "tendu, suspendu",
+     "timing_note": "montée en tension progressive, coupée net à l'ouverture de la scène suivante"
+    },
+    "sfx": [
+     "sifflement fin de particules d'eau en suspension dans l'air",
+     "grondement grave et plein qui vibre dans la roche",
+     "souffle nerveux de Ti-Jacques à l'arrêt"
+    ],
+    "ambiance": "gorge sombre et suintante, pression sonore croissante",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "bobre",
+      "kayamb"
+     ],
+     "tone": "ample, émerveillé, en éclosion",
+     "timing_note": "silence musical d'une seconde pile à l'ouverture sur la cascade, puis entrée en crescendo du thème principal"
+    },
+    "sfx": [
+     "grondement puissant et clair de la chute d'eau en plein volume",
+     "sifflement continu de la bruine en suspension",
+     "échos multiples rebondissant sur les parois de la gorge",
+     "envol soudain d'oiseaux surpris par l'ampleur du bruit"
+    ],
+    "ambiance": "amphithéâtre naturel saturé du grondement de l'eau, acoustique immense",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler"
+     ],
+     "tone": "vif, joyeux, un peu chaotique",
+     "timing_note": "rythme qui accélère avec les éclaboussures de Dodoli, casse net sur le frisson de Ti-Jacques"
+    },
+    "sfx": [
+     "éclaboussures et clapotis énergiques",
+     "claquement de dents de Ti-Jacques",
+     "rire de Dodoli résonnant contre la roche mouillée",
+     "crépitement fin de gouttelettes sur les frondes de fanjans"
+    ],
+    "ambiance": "base de cascade, bruine froide omniprésente, résonance humide",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "bobre"
+     ],
+     "tone": "fluide, curieux, retenu",
+     "timing_note": "phrase mélodique fine et hésitante qui accompagne l'émergence progressive de l'anguille"
+    },
+    "sfx": [
+     "clapotis calme et régulier de la vasque",
+     "bulles discrètes remontant à la surface",
+     "frémissement de l'eau autour du corps sinueux de l'anguille",
+     "silence relatif de la vasque, contraste avec le grondement laissé en arrière-plan lointain"
+    ],
+    "ambiance": "vasque d'eau claire à l'écart, calme après le vacarme de la cascade",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "tendre, en gain de confiance",
+     "timing_note": "la phrase du bobre gagne une note supplémentaire, plus stable, à mesure que l'anguille se dévoile"
+    },
+    "sfx": [
+     "clapotis paisible et continu de la vasque",
+     "léger froissement de l'anguille contre la surface de l'eau",
+     "souffle calme des deux amis assis au bord"
+    ],
+    "ambiance": "vasque en fin de matinée, lumière plus douce, tension retombée",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "bobre"
+     ],
+     "tone": "coulant, contemplatif",
+     "timing_note": "ligne mélodique continue et descendante qui suit visuellement le fil de l'eau, sans paroles ni percussion marquée"
+    },
+    "sfx": [
+     "ruissellement continu sur les pierres plates",
+     "petit clapot des rapides",
+     "chuchotement du courant qui accélère par endroits",
+     "minuscules filets d'eau rejoignant le ruisseau depuis les berges moussues"
+    ],
+    "ambiance": "ruisseau en aval, atmosphère paisible et fluide, complicité silencieuse",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler"
+     ],
+     "tone": "nerveux puis résolu",
+     "timing_note": "rythme irrégulier et pressé pendant l'échec de Dodoli, qui se stabilise net sur la réplique calme de Ti-Jacques"
+    },
+    "sfx": [
+     "craquement sourd de bois mort coincé",
+     "grincement de branches et de feuilles emmêlées",
+     "clapotis agité de l'eau qui tourbillonne contre l'embâcle",
+     "éclaboussure nette quand Dodoli se prend la gerbe d'eau",
+     "soupir de soulagement de l'anguille une fois le passage dégagé"
+    ],
+    "ambiance": "embâcle du ruisseau, tension sonore localisée puis relâchement",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "bobre",
+      "kayamb"
+     ],
+     "tone": "ample, ému, à la fois joyeux et un peu nostalgique",
+     "timing_note": "thème principal repris en version ralentie et adoucie, s'estompant doucement avec le départ de l'anguille plutôt que de se conclure en fanfare"
+    },
+    "sfx": [
+     "murmure lointain et grave des vagues de l'océan, à peine audible sous le vent",
+     "vent chaud montant des Bas",
+     "cri lointain d'un oiseau marin porté par la brise",
+     "clapotis qui s'éloigne et s'estompe avec le départ de l'anguille"
+    ],
+    "ambiance": "belvédère en fin d'après-midi, immensité et adieu doux-amer",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "apaisé, tendre, en résolution",
+     "timing_note": "reprise très douce et dépouillée du thème du voyage de l'eau (s9/s11), qui se fond progressivement dans les grillons du soir"
+    },
+    "sfx": [
+     "brise du soir dans les tamarins des hauts",
+     "écho du ruisseau qui continue de couler, de plus en plus lointain",
+     "premiers grillons du crépuscule",
+     "pas tranquilles sur le sentier"
+    ],
+    "ambiance": "sentier du retour au crépuscule, calme retrouvé, clôture douce",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Le voyage de l'eau",
+    "description": "Ligne mélodique descendante (cordes occidentales + bobre) qui suit visuellement et sonorement le parcours de l'eau, des Hauts brumeux jusqu'à l'océan deviné au loin — amorcée en s1, développée en s9 (ruisseau), et résolue en s11/s12 sans jamais devenir explicative : elle épouse simplement le mouvement de l'eau à l'écran."
+   },
+   {
+    "character_or_theme": "Ti-Jacques - prudence",
+    "description": "Motif nerveux et syncopé au kayamb, rythme irrégulier qui s'apaise en rouler grave et stable dès que sa peau vire au bleu calme — utilisé en s2/s4 (hésitation) puis en s10/s12 (assurance retrouvée)."
+   },
+   {
+    "character_or_theme": "Anguille - migration silencieuse",
+    "description": "Phrase fluide et hésitante au bobre solo, qui gagne une note supplémentaire et un tempo légèrement plus stable à chacune de ses trois répliques (s7 -> s8 -> s11), sans jamais devenir triomphante — juste plus sûre, à l'image de son propre arc."
+   }
+  ]
+ }
+}

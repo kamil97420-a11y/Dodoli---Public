@@ -1,0 +1,36 @@
+{
+ "episode_num": 4,
+ "episode_id": "ep_e3ba90a56ea6",
+ "titre": "Le chant du Tec-Tec",
+ "plans": 0,
+ "sha256": "b5ac270c7ba2863f050dcfb6b7ac764059f04b8fcf5cdc89714731c6823f1696",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant claire et énergique, timbre rond et un peu criard dès qu'il s'excite, jamais agressive",
+    "age_range": "jeune enfant (équivalent 4-6 ans), toujours en pleine découverte de sa propre voix",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "héros jeunesse Pixar/DreamWorks, enthousiasme sincère sans cynisme",
+     "chant réel du dodo étant éteint, s'inspirer plutôt d'un gros pigeon/dindon pour le HONK caverneux et comique"
+    ],
+    "direction_notes": "Les tentatives d'imitation (scènes s2 à s5) doivent sonner franchement comiques et fausses -- jamais méchant, jamais gêné pour de vrai avant la scène s10. À la scène s12, le HONK final garde le même timbre que les précédents mais posé, assumé, sans la moindre gêne : c'est la même voix, juste acceptée.",
+    "tts_hint": "pitch haut, débit rapide et euphorique sur s1-s9 ; ralentir et adoucir nettement sur s10-s11 ; revenir à l'énergie mais avec de la chaleur (pas de la performance) sur s12-s13"
+   },
+   {
+    "character": "Tec-Tec",
+    "voice_type": "petite voix aiguë et vive, trilles rapides ponctuées de mots courts, jamais de longues phrases",
+    "age_range": "adulte mais minuscule (taille d'un jeune oiseau), vif et toujours en mouvement",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "chant réel du tarier de La Réunion (tec-tec) pour le rythme et l'attaque des trilles",
+     "petit oiseau-messager toujours au courant de tout, jamais posé plus de deux secondes"
+    ],
+    "direction_notes": "Chaque réplique doit garder une trille brève avant ou après les mots (même suggérée à l'écrit par les points de suspension). Alarme physique avant tout : le trille se fait plus aigu et plus dense à mesure que le danger grossit (s5-s7), puis retombe à un chant simple et posé, presque sans trille du tout, à la scène s11 -- moment de sincérité qui contraste avec toute sa fanfaronnade précédente.",
+    "tts_hint": "pitch très haut, débit staccato ; ajouter en post un léger effet de pépiement/trille sur les interjections ('Tec-tec', 'DODOLI') ; ralentir et adoucir nettement le timbre sur s10-s11"
+   }
+  ],
+  "recording_notes": "Prévoir deux passes de prise pour Dodoli : une version 'grande gueule' (HONK plein volume, s2-s9) et une version posée et sincère (s10-s13) -- ne pas mélanger les deux dans le montage, le contraste sert le thème de l'épisode. Pour Tec-Tec, s'appuyer si possible sur un enregistrement réel de tarier de La Réunion en référence d'oreille avant la session, sans jamais sampler l'animal lui-même."
+ }
+}

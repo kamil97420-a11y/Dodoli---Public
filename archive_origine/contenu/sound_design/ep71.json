@@ -1,0 +1,236 @@
+{
+ "episode_num": 71,
+ "episode_id": "ep_babb6d47b2ce",
+ "titre": "La grande cérémonie de l'île",
+ "plans": 0,
+ "sha256": "dcfe807299011d09da5b5e9a98aa0cb73eecc63ed4779edf2916228fa4cfaffe",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre",
+      "percussions légères"
+     ],
+     "tone": "montée collective, rythme qui s'accélère doucement",
+     "timing_note": "le rythme s'intensifie à mesure que les flux d'animaux convergent"
+    },
+    "sfx": [
+     "froissements de feuilles",
+     "petits éboulis de cailloux",
+     "battements d'ailes lointains",
+     "cris d'oiseaux épars"
+    ],
+    "ambiance": "bruits de l'île en fin de journée, vent chaud des Hauts",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "cordes",
+      "kayamb",
+      "chœur d'enfants très discret en fond"
+     ],
+     "tone": "ample, chaleureux, qui s'installe",
+     "timing_note": "monte en douceur à l'arrivée des quatre amis"
+    },
+    "sfx": [
+     "vent de sommet",
+     "murmure collectif de dizaines d'animaux qui s'installent"
+    ],
+    "ambiance": "sommet venteux, brouhaha discret et bienveillant",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "nappe de cordes tenue",
+      "un seul roulement de percussion lointain"
+     ],
+     "tone": "suspendu, majestueux",
+     "timing_note": "la musique s'efface presque entièrement à mesure que Mano descend"
+    },
+    "sfx": [
+     "vent dans les grandes ailes",
+     "silence progressif de la foule"
+    ],
+    "ambiance": "ciel du soir, vent d'altitude",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [],
+     "tone": "silence quasi total",
+     "timing_note": "aucune musique — seul le silence porte la scène"
+    },
+    "sfx": [
+     "froissement sec des ailes de Mano qui se replient",
+     "un souffle de vent unique"
+    ],
+    "ambiance": "silence total du sommet",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "kayamb léger",
+      "flûte traditionnelle discrète"
+     ],
+     "tone": "chaleureux, terrien",
+     "timing_note": "reprend doucement pour accompagner l'installation du cercle"
+    },
+    "sfx": [
+     "pas de gecko sur la roche",
+     "bêlement bref et lointain",
+     "battement d'ailes d'un tec-tec",
+     "gazouillis étouffé de Choka et Agave"
+    ],
+    "ambiance": "brouhaha discret et affectueux du cercle qui se referme",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "cordes graves",
+      "souffle de vent marin suggéré"
+     ],
+     "tone": "tendre, nostalgique, tourné vers le large",
+     "timing_note": "reprend une variation lointaine et très discrète du thème de Mémé Marguerite (Saison 2) sous les cordes"
+    },
+    "sfx": [
+     "cri de goéland essoufflé",
+     "vent qui forcit sur le versant océan",
+     "bruit sourd et lointain des vagues, à peine audible"
+    ],
+    "ambiance": "isolement face au vide, présence de l'océan suggérée par le son plus que par l'image",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "une seule note de cordes tenue"
+     ],
+     "tone": "grave, solennel",
+     "timing_note": "la musique se retire presque entièrement pour laisser porter la voix de Mano"
+    },
+    "sfx": [
+     "silence du sommet",
+     "un souffle de vent qui retombe"
+    ],
+    "ambiance": "recueillement total",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "cordes très douces, à peine perceptibles"
+     ],
+     "tone": "apaisé, intime",
+     "timing_note": "monte imperceptiblement sur la réplique de Dodoli"
+    },
+    "sfx": [
+     "silence, frôlement discret de la patte de Ti-Jacques sur l'aile de Dodoli"
+    ],
+    "ambiance": "intimité dans la foule silencieuse",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "chœur d'enfants",
+      "cordes amples",
+      "kayamb"
+     ],
+     "tone": "ample, communautaire, montant",
+     "timing_note": "crescendo doux qui accompagne le geste collectif d'inclinaison"
+    },
+    "sfx": [
+     "froissement synchronisé de dizaines d'ailes et de pattes qui s'inclinent"
+    ],
+    "ambiance": "communion sonore de tout le rassemblement",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "cordes qui s'effacent",
+      "premiers chants de criquets qui prennent le relais"
+     ],
+     "tone": "transition douce vers le silence naturel",
+     "timing_note": "la musique laisse progressivement place aux sons naturels du crépuscule"
+    },
+    "sfx": [
+     "chœur de criquets qui s'éveille",
+     "dernier souffle de vent du jour"
+    ],
+    "ambiance": "crépuscule sonore, transition jour-nuit",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "cordes hautes et légères",
+      "écho lointain du thème de Mano"
+     ],
+     "tone": "mystique, ascendant",
+     "timing_note": "reprend discrètement le thème de Mano de l'Épisode 1 à son envol final"
+    },
+    "sfx": [
+     "bruissement d'ailes qui s'éloigne",
+     "bourdonnement discret et suggéré des vers luisants"
+    ],
+    "ambiance": "nuit naissante, calme absolu",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "orchestre complet en sourdine",
+      "chœur d'enfants",
+      "kayamb final"
+     ],
+     "tone": "ample, chaleureux, ouvert",
+     "timing_note": "le thème principal de Dodoli revient en douceur sur le dernier échange, sans jamais devenir grandiloquent"
+    },
+    "sfx": [
+     "silence du sommet la nuit",
+     "un souffle de vent calme"
+    ],
+    "ambiance": "veillée nocturne partagée par toute l'île",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Dodoli",
+    "description": "Thème principal établi depuis l'Épisode 1, ici ralenti et apaisé, revient en sourdine à la toute fin de l'épisode pour marquer l'acceptation pleine du personnage."
+   },
+   {
+    "character_or_theme": "Mano le Papangue",
+    "description": "Motif grave aux cordes basses associé à ses apparitions silencieuses depuis l'Épisode 1, réentendu à son envol final (scène s11) comme boucle sonore de toute la saison."
+   },
+   {
+    "character_or_theme": "Mémé Marguerite / l'océan",
+    "description": "Variation lointaine et étouffée du thème de la Saison 2, jouée uniquement en sous-couche à la scène s6 (bobre et cordes graves) pour signifier sa présence en pensée seulement — jamais de retour de son thème complet, conformément à son absence physique justifiée par l'altitude du sommet."
+   },
+   {
+    "character_or_theme": "L'île réunie",
+    "description": "Nouveau motif choral introduit à cet épisode (chœur d'enfants + kayamb), amené à revenir à l'Épisode 72 pour clore l'ensemble de la série."
+   }
+  ]
+ }
+}

@@ -1,0 +1,409 @@
+{
+  "_source": "GENERE depuis backend/data/canon/personnages.json — ne pas editer a la main.",
+  "_regenerer": "python scripts/canon_personnages.py exporte",
+  "personnages": [
+    {
+      "canon_id": "choka_agave",
+      "role": "merles pays, chœur comique",
+      "traits": [
+        "bavards",
+        "farceurs",
+        "commentent depuis les branches"
+      ],
+      "voice": "bavards, se coupent la parole l'un l'autre, franc-parler comique",
+      "nom_bible": "Choka & Agave",
+      "name": "Choka & Agave",
+      "fr_name": "Choka & Agave (les merles pays)",
+      "aliases": [
+        "merles pays",
+        "myna",
+        "mynas",
+        "myna birds"
+      ],
+      "age": 5,
+      "description": "Un duo de merles pays bavards et farceurs, chœur comique inséparable qui commente depuis les branches.",
+      "personality": [
+        "talkative",
+        "mischievous",
+        "comic",
+        "inseparable"
+      ],
+      "color_palette": {
+        "primary": "#3E2723",
+        "secondary": "#5D4037",
+        "accent": "#FDD835"
+      },
+      "key_poses": [
+        "chattering",
+        "commenting_from_branch",
+        "bickering",
+        "gossiping"
+      ],
+      "backstory": "Deux merles pays inséparables depuis l'éclosion, incapables de se taire plus de dix secondes. Perchés au-dessus de chaque aventure, ils commentent, se chamaillent, et préviennent parfois du danger sans le vouloir.",
+      "site": {
+        "role": "Chœur comique",
+        "emoji": "🐦",
+        "couleur": "from-dodo-sun to-dodo-coral",
+        "image": "/characters/choka-agave.jpg",
+        "bio": "Deux merles pays bavards et farceurs — ils commentent tout, perchés sur leur branche.",
+        "nom_affiche": "Choka & Agave"
+      }
+    },
+    {
+      "canon_id": "dodoli",
+      "role": "héros principal, le jeune dodo",
+      "traits": [
+        "naïf",
+        "optimiste",
+        "maladroit physiquement",
+        "empathique"
+      ],
+      "force": "pureté de cœur, apprentissage rapide",
+      "faiblesse": "inexpérience, précipitation",
+      "arc": "d'enfant-dodo naïf (Ép.1) à Gardien Éternel (Ép.72)",
+      "voice": "curieux, direct, phrases courtes",
+      "nom_bible": "Dodoli",
+      "name": "Dodoli",
+      "fr_name": "Dodoli (le petit dodo)",
+      "aliases": [
+        "dodo",
+        "chick",
+        "hatchling",
+        "dodo chick",
+        "baby dodo"
+      ],
+      "age": 5,
+      "description": "Un jeune dodo naïf et optimiste, maladroit mais au cœur pur, héros de la série.",
+      "personality": [
+        "naive",
+        "optimistic",
+        "clumsy",
+        "empathetic"
+      ],
+      "color_palette": {
+        "primary": "#FF6FA0",
+        "secondary": "#4FC3E8",
+        "accent": "#F2924A"
+      },
+      "key_poses": [
+        "standing_curious",
+        "running_excited",
+        "sitting_thoughtful",
+        "helping_friend"
+      ],
+      "backstory": "Éclot d'un œuf magique découvert par Ti-Jacques à la Roche Écrite (Ép.1), sous le regard silencieux de Mano le Papangue. Grandit d'aventure en aventure jusqu'à devenir le Gardien Éternel de l'île (Ép.72).",
+      "site": {
+        "role": "Héros & mascotte",
+        "emoji": "🐤",
+        "couleur": "from-dodo-sky to-neon-blue",
+        "image": "/characters/dodoli.jpg",
+        "bio": "Naïf, optimiste et un brin maladroit — toujours le premier à foncer vers la prochaine aventure.",
+        "nom_affiche": "Dodoli"
+      }
+    },
+    {
+      "canon_id": "gros_louis",
+      "role": "tangue, comique loyal",
+      "traits": [
+        "rond",
+        "paresseux",
+        "amateur de goyaviers",
+        "loyal jusqu'à la mort"
+      ],
+      "voice": "lent, doux, un moment d'héroïsme par épisode où il apparaît",
+      "signature": "peut se rouler en boule protectrice",
+      "nom_bible": "Gros-Louis",
+      "name": "Gros-Louis",
+      "fr_name": "Gros-Louis (le tangue)",
+      "aliases": [
+        "tangue",
+        "tenrec"
+      ],
+      "age": 10,
+      "description": "Un tangue rond et paresseux, loyal jusqu'à la mort, amateur de goyaviers — introduit Épisode 2.",
+      "personality": [
+        "easygoing",
+        "lazy",
+        "loyal",
+        "gentle"
+      ],
+      "color_palette": {
+        "primary": "#A1887F",
+        "secondary": "#6D4C41",
+        "accent": "#8BC34A"
+      },
+      "key_poses": [
+        "napping",
+        "curling_into_ball",
+        "eating_guava",
+        "sudden_heroism"
+      ],
+      "backstory": "Rencontré coincé entre deux roches du Piton de la Fournaise, sa goyave serrée contre lui (Ép.2). Depuis, il suit le groupe au rythme de ses siestes — et se découvre un courage insoupçonné à chaque coup dur.",
+      "site": {
+        "role": "Force tranquille",
+        "emoji": "🦔",
+        "couleur": "from-dodo-orange to-dodo-sun",
+        "image": "/characters/gros-louis.jpg",
+        "bio": "Tangue rond, tranquille et loyal jusqu'au bout — un moment d'héroïsme se cache sous sa paresse.",
+        "nom_affiche": "Gros-Louis"
+      }
+    },
+    {
+      "canon_id": "kreo",
+      "role": "gecko vert, acrobate",
+      "traits": [
+        "hyperactif",
+        "frimeur",
+        "cœur d'or"
+      ],
+      "voice": "rapide, fanfaron, rit facilement de ses propres exploits",
+      "introduced_episode": 21,
+      "nom_bible": "Kréo",
+      "name": "Kréo",
+      "fr_name": "Kréo (le gecko)",
+      "aliases": [
+        "gecko vert",
+        "gecko",
+        "green gecko"
+      ],
+      "age": 7,
+      "description": "Un gecko vert hyperactif et frimeur au cœur d'or — introduit Épisode 21.",
+      "personality": [
+        "hyperactive",
+        "show-off",
+        "golden-hearted",
+        "energetic"
+      ],
+      "color_palette": {
+        "primary": "#4CAF50",
+        "secondary": "#2E7D32",
+        "accent": "#FFEE58"
+      },
+      "key_poses": [
+        "acrobatic_leap",
+        "showing_off",
+        "sticky_climb",
+        "proud_grin"
+      ],
+      "backstory": "Gecko vert des lataniers de la côte (Ép.21), star autoproclamée des lianes. Frime pour masquer sa peur de ne pas compter ; auprès du groupe, il apprend qu'on peut briller en aidant.",
+      "site": {
+        "role": "Acrobate des lianes",
+        "emoji": "🦎",
+        "couleur": "from-neon-lime to-dodo-mint",
+        "image": "/characters/kreo.jpg",
+        "bio": "Gecko vert hyperactif et frimeur — sous les cabrioles, un cœur d'or qu'il cache mal.",
+        "nom_affiche": "Kréo"
+      }
+    },
+    {
+      "canon_id": "mano_papangue",
+      "role": "rapace, mentor spirituel",
+      "traits": [
+        "sage",
+        "majestueux",
+        "énigmatique"
+      ],
+      "voice": "sage, majestueux, énigmatique, parle peu mais chaque mot compte",
+      "nom_bible": "Mano le Papangue",
+      "name": "Mano le Papangue",
+      "fr_name": "Mano le Papangue",
+      "aliases": [
+        "papangue",
+        "harrier"
+      ],
+      "age": 50,
+      "description": "Un rapace sage et majestueux, mentor spirituel énigmatique — présent dès l'Épisode 1.",
+      "personality": [
+        "wise",
+        "majestic",
+        "enigmatic",
+        "protective"
+      ],
+      "color_palette": {
+        "primary": "#6FC6E8",
+        "secondary": "#FF7FAE",
+        "accent": "#F2924A"
+      },
+      "key_poses": [
+        "perched_watching",
+        "wings_spread",
+        "silent_guidance",
+        "protective_swoop"
+      ],
+      "backstory": "Rapace solitaire qui veille sur la Roche Écrite depuis des générations. Témoin silencieux de l'éclosion de Dodoli, il guide le jeune dodo par énigmes, sans jamais tout révéler — le moment venu suffit.",
+      "site": {
+        "role": "Guide des hauteurs",
+        "emoji": "🪶",
+        "couleur": "from-dodo-grape to-neon-violet",
+        "image": "/characters/mano-papangue.jpg",
+        "bio": "Petit oiseau bleu et blanc aux ailes dégradées — il parle peu, mais chaque mot compte double.",
+        "nom_affiche": "Mano Papangue"
+      }
+    },
+    {
+      "canon_id": "meme_marguerite",
+      "role": "tortue marine centenaire, mentor de l'océan",
+      "traits": [
+        "lente d'élocution",
+        "sage",
+        "nostalgique"
+      ],
+      "voice": "très lente d'élocution, chaque mot pesé, ton nostalgique et affectueux",
+      "introduced_episode": 24,
+      "nom_bible": "Mémé Marguerite",
+      "name": "Mémé Marguerite",
+      "fr_name": "Mémé Marguerite (la tortue marine)",
+      "aliases": [
+        "tortue marine",
+        "sea turtle",
+        "turtle"
+      ],
+      "age": 100,
+      "description": "Une tortue marine centenaire, mentor de l'océan à l'élocution lente et nostalgique — introduite Épisode 24.",
+      "personality": [
+        "slow-spoken",
+        "wise",
+        "nostalgic",
+        "gentle"
+      ],
+      "color_palette": {
+        "primary": "#00897B",
+        "secondary": "#4E342E",
+        "accent": "#B2DFDB"
+      },
+      "key_poses": [
+        "floating_serene",
+        "slow_speech",
+        "nostalgic_gaze",
+        "gentle_guidance"
+      ],
+      "backstory": "Cent ans d'océan derrière elle, revenue pondre sur la plage où elle est née (Ép.24). Accueille le groupe au seuil du lagon et devient la mémoire vivante de la mer pour toute la Saison 2.",
+      "site": {
+        "role": "Mentor de l'océan",
+        "emoji": "🐢",
+        "couleur": "from-dodo-sun to-dodo-orange",
+        "image": "/characters/meme-marguerite.jpg",
+        "bio": "Tortue marine centenaire, sage et nostalgique — chaque mot est pesé, chaque histoire compte.",
+        "nom_affiche": "Mémé Marguerite"
+      }
+    },
+    {
+      "canon_id": "ti_jacques",
+      "role": "caméléon, meilleur ami de Dodoli",
+      "traits": [
+        "pragmatique",
+        "casanier",
+        "très prudent"
+      ],
+      "force": "analyse fine des dangers",
+      "faiblesse": "paranoïa, manque d'audace",
+      "arc": "apprend à lâcher prise et embrasser l'aventure",
+      "voice": "nerveux, hésitant, jamais de longues explications verbales - la couleur montre l'émotion",
+      "signature": "change de couleur avec ses émotions (rouge=panique, bleu=sérénité)",
+      "nom_bible": "Ti-Jacques",
+      "name": "Ti-Jacques",
+      "fr_name": "Ti-Jacques (le caméléon)",
+      "aliases": [
+        "caméléon",
+        "chameleon"
+      ],
+      "age": 6,
+      "description": "Un caméléon pragmatique et très prudent, meilleur ami de Dodoli depuis toujours.",
+      "personality": [
+        "pragmatic",
+        "cautious",
+        "loyal",
+        "anxious"
+      ],
+      "color_palette": {
+        "primary": "#7CB342",
+        "secondary": "#558B2F",
+        "accent": "#FFD54F"
+      },
+      "key_poses": [
+        "climbing_tree",
+        "color_changing_panic",
+        "color_changing_calm",
+        "hesitating"
+      ],
+      "backstory": "C'est lui qui découvre l'œuf magique et veille dessus malgré sa peur — premier ami de Dodoli, avant même sa naissance. Casanier des Hauts, il n'avait jamais quitté ses trois arbres familiers avant de suivre Dodoli.",
+      "site": {
+        "role": "Compagnon d'aventure",
+        "emoji": "🦎",
+        "couleur": "from-dodo-mint to-neon-lime",
+        "image": "/characters/ti-jacques.jpg",
+        "bio": "Caméléon prudent et casanier — sa couleur trahit toujours ce qu'il ressent vraiment.",
+        "nom_affiche": "Ti-Jacques"
+      }
+    },
+    {
+      "canon_id": "zaza",
+      "role": "paille-en-queue, intrépide",
+      "traits": [
+        "audacieuse",
+        "rapide",
+        "leader"
+      ],
+      "voice": "directe, encourageante, garde son indépendance",
+      "introduced_episode": 13,
+      "nom_bible": "Zaza",
+      "name": "Zaza",
+      "fr_name": "Zaza (le paille-en-queue)",
+      "aliases": [
+        "paille-en-queue",
+        "tropicbird",
+        "white-tailed tropicbird"
+      ],
+      "age": 9,
+      "description": "Un paille-en-queue audacieux et rapide, leader naturelle du groupe — introduite Épisode 13.",
+      "personality": [
+        "bold",
+        "fast",
+        "leader",
+        "independent"
+      ],
+      "color_palette": {
+        "primary": "#F3E2A9",
+        "secondary": "#6D4C41",
+        "accent": "#E8A33D"
+      },
+      "key_poses": [
+        "diving_flight",
+        "leading_the_way",
+        "perched_alert",
+        "encouraging"
+      ],
+      "backstory": "Paille-en-queue des falaises, blessée et secourue par Dodoli et Ti-Jacques au-dessus de Mafate (Ép.13). Vole en solitaire depuis toujours ; le groupe est la première attache qu'elle s'autorise, sans jamais renoncer à son ciel.",
+      "site": {
+        "role": "Intrépide du ciel",
+        "emoji": "🕊️",
+        "couleur": "from-dodo-bubble to-dodo-coral",
+        "image": "/characters/zaza.jpg",
+        "bio": "Paille-en-queue crème et brun, audacieuse et rapide — une meneuse qui garde son indépendance.",
+        "nom_affiche": "Zaza"
+      }
+    }
+  ],
+  "secondaires": [
+    "Ancêtres",
+    "Anguille",
+    "Baleines",
+    "Bernard-l'hermite",
+    "Brodeuses",
+    "Chouchou",
+    "Chèvre marronne",
+    "Dauphins",
+    "Esprit protecteur",
+    "Gardien de Hell-Bourg",
+    "Goéland",
+    "Oiseau moqueur",
+    "Poisson-chirurgien",
+    "Poissons-perroquets",
+    "Pétrels",
+    "Requin",
+    "Tangues",
+    "Tec-Tec",
+    "Tec-Tec royal",
+    "Tritons"
+  ]
+}

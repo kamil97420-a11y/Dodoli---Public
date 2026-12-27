@@ -1,0 +1,62 @@
+{
+ "episode_num": 39,
+ "episode_id": "ep_95d0a7a6a8c1",
+ "titre": "Le phare de Bel-Air",
+ "plans": 0,
+ "sha256": "0f39c4f47ce4da3501439361d757be47a200e14f9a96d19a5379307df290ecb8",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant garçon, timbre clair et rond, légèrement enroué sur les rires",
+    "age_range": "5-7 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "naïveté joyeuse",
+     "enthousiasme physique",
+     "émerveillement sincère"
+    ],
+    "direction_notes": "Toujours parler comme si chaque découverte était la première — même une lueur dans une flaque doit sonner comme un miracle. Jamais ironique.",
+    "tts_hint": "pitch légèrement haut, débit rapide sur les répliques d'action, ralentir nettement sur la dernière réplique pour la sincérité."
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix féminine juvénile, timbre clair et assuré, projection naturelle",
+    "age_range": "9 ans (voix), registre légèrement plus mûr que Dodoli",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "autorité bienveillante",
+     "énergie de leader",
+     "tendresse discrète en fin d'épisode"
+    ],
+    "direction_notes": "Directe et sans hésitation même dans l'urgence — ses ordres courts (« Je monte. Toi, trouve une lumière. ») doivent sonner comme des réflexes, pas des débats. Laisser percer la fatigue et la fierté dans la scène finale.",
+    "tts_hint": "débit ferme et rapide dans les scènes de sauvetage, projection plus forte sur les cris lancés depuis les airs, adoucir nettement sur les deux dernières répliques."
+   },
+   {
+    "character": "Fouquets",
+    "voice_type": "vocalisations non verbales uniquement — cris et pépiements de jeunes puffins du Pacifique",
+    "age_range": "juvéniles, tout juste sortis du nid",
+    "accent": "n/a — pas de dialogue parlé",
+    "tone_references": [
+     "cris paniqués de jeunes procellariidés réels",
+     "affolement puis apaisement progressif"
+    ],
+    "direction_notes": "Aucune ligne à doubler — uniquement du design sonore (SFX). Progression émotionnelle à respecter : affolement (s2-s4) → soulagement bref à chaque atterrissage (s8-s9) → terreur maximale pour le plus jeune (s10-s11) → calme respiré (s12-s13).",
+    "tts_hint": "aucun TTS requis — piste entièrement SFX, voir SOUND_DESIGN."
+   },
+   {
+    "character": "Sternes",
+    "voice_type": "vocalisations non verbales uniquement — cris d'éclaireuses adultes",
+    "age_range": "adultes",
+    "accent": "n/a — pas de dialogue parlé",
+    "tone_references": [
+     "cris d'alerte de sternes fuligineuses réelles",
+     "vigilance inquiète puis soulagée"
+    ],
+    "direction_notes": "Aucune ligne à doubler. Servent de relais sonore entre les fouquets paniqués et les héros — leurs cris ponctuent s2, s4 et s9.",
+    "tts_hint": "aucun TTS requis — piste entièrement SFX, voir SOUND_DESIGN."
+   }
+  ],
+  "recording_notes": "Aucune séance de doublage requise pour les oiseaux de mer (fouquets et sternes) — piste entièrement SFX. Prioriser l'enregistrement conjoint Dodoli/Zaza pour les scènes s3, s7 et s12 afin de garder le naturel des échanges courts et le liant émotionnel du duo."
+ }
+}

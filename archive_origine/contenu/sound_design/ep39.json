@@ -1,0 +1,247 @@
+{
+ "episode_num": 39,
+ "episode_id": "ep_95d0a7a6a8c1",
+ "titre": "Le phare de Bel-Air",
+ "plans": 0,
+ "sha256": "0f3d28f37dccb80a4c2ecc12f138a0996565da716933d8602c3989310e39dad9",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre"
+     ],
+     "tone": "légère, complice, presque un jeu",
+     "timing_note": "s'arrête net avec le kayamb au moment précis de la coupure de courant"
+    },
+    "sfx": [
+     "ressac de la côte au vent",
+     "cliquetis mécanique du phare qui tourne",
+     "bourrasque de vent",
+     "clic électrique suivi du silence"
+    ],
+    "ambiance": "vent constant dans les aiguilles de filaos, ressac profond de la côte est",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [],
+     "tone": "absence volontaire de musique, laisser la peur des cris parler",
+     "timing_note": "aucune musique sur toute la scène, seulement les cris et le vent"
+    },
+    "sfx": [
+     "cris aigus et paniqués de jeunes fouquets",
+     "pépiements affolés de sternes",
+     "froissements d'ailes qui se heurtent presque",
+     "vent et vagues au loin"
+    ],
+    "ambiance": "obscurité sonore, ressac lointain, cris épars",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "rouler",
+      "cordes occidentales pincées"
+     ],
+     "tone": "grave, montée d'urgence",
+     "timing_note": "entre au moment où Zaza annonce le partage des rôles"
+    },
+    "sfx": [
+     "vent qui forcit",
+     "cris de fouquets au loin qui se répondent"
+    ],
+    "ambiance": "tension palpable, vent sur la falaise",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales, pizzicato rapide"
+     ],
+     "tone": "tendue, dangereuse",
+     "timing_note": "accélère avec le frôlement de justesse, coupe net"
+    },
+    "sfx": [
+     "sifflement d'ailes qui manquent de se percuter",
+     "cri bref du jeune fouquet"
+    ],
+    "ambiance": "vide sonore du ciel nocturne, vent en rafales",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "bobre, note unique tenue"
+     ],
+     "tone": "émerveillement soudain",
+     "timing_note": "apparaît exactement au moment où l'eau s'illumine"
+    },
+    "sfx": [
+     "clapotis et éclaboussure dans les vasques",
+     "petit cri de surprise de Dodoli"
+    ],
+    "ambiance": "calme soudain de l'eau contre le chaos du ciel",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "kayamb, rythme qui s'accélère",
+      "bobre"
+     ],
+     "tone": "détermination joyeuse",
+     "timing_note": "rythme calé sur les pas de Dodoli dans l'eau"
+    },
+    "sfx": [
+     "éclaboussures répétées",
+     "souffle court de Dodoli qui court"
+    ],
+    "ambiance": "clapotis continu, vent en fond",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales, notes suspendues"
+     ],
+     "tone": "espoir qui prend forme",
+     "timing_note": "monte en hauteur avec la caméra qui s'élève vers Zaza"
+    },
+    "sfx": [
+     "battements d'ailes stationnaires de Zaza",
+     "cri encourageant"
+    ],
+    "ambiance": "vent en altitude, calme relatif",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler",
+      "cordes occidentales — montée orchestrale courte"
+     ],
+     "tone": "tension puis soulagement",
+     "timing_note": "coupe en un souffle de soulagement à l'atterrissage"
+    },
+    "sfx": [
+     "plongeon dans l'eau",
+     "éclaboussure lumineuse",
+     "petit cri apaisé du fouquet"
+    ],
+    "ambiance": "ressac et clapotis mêlés",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "kayamb rythmique, léger et répétitif"
+     ],
+     "tone": "élan collectif, presque une danse",
+     "timing_note": "un motif court par oiseau qui se pose, en boucle"
+    },
+    "sfx": [
+     "succession d'éclaboussures",
+     "cris qui s'apaisent un à un"
+    ],
+    "ambiance": "clapotis multiples, vent qui faiblit",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales, dissonance brève"
+     ],
+     "tone": "peur, danger maximal",
+     "timing_note": "coupe brutalement sur le cri de Dodoli"
+    },
+    "sfx": [
+     "froissement de branches de filaos",
+     "cri paniqué du jeune fouquet",
+     "cri d'alarme de Dodoli"
+    ],
+    "ambiance": "vent qui siffle fort dans les aiguilles de filaos",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [],
+     "tone": "silence musical volontaire, laisser l'action parler",
+     "timing_note": "aucune musique pendant le sauvetage, seulement le vent et les ailes"
+    },
+    "sfx": [
+     "froissement d'ailes de Zaza qui vire sec",
+     "branches frôlées",
+     "souffle d'air du battement d'ailes"
+    ],
+    "ambiance": "vide sonore tendu, vent seul",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "bobre et cordes occidentales, thème final apaisé",
+      "kayamb doux"
+     ],
+     "tone": "soulagement, fierté tranquille",
+     "timing_note": "le cliquetis mécanique du phare qui redémarre s'entend juste avant que la musique n'entre"
+    },
+    "sfx": [
+     "cliquetis mécanique du phare qui redémarre",
+     "clic électrique suivi du faisceau qui balaie de nouveau",
+     "clapotis calme des vasques",
+     "respirations apaisées des oiseaux"
+    ],
+    "ambiance": "calme retrouvé, ressac régulier",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s13",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre",
+      "cordes occidentales — thème de Dodoli en version douce et lente"
+     ],
+     "tone": "sérénité, clôture chaleureuse",
+     "timing_note": "monte doucement avec l'envol des oiseaux vers le large"
+    },
+    "sfx": [
+     "envol groupé d'ailes vers la mer",
+     "ressac de l'aube",
+     "chant d'un mainate au loin"
+    ],
+    "ambiance": "aube calme, vent léger, ressac régulier",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Dodoli",
+    "description": "Motif au kayamb, chaleureux et hésitant, qui trébuche rythmiquement comme ses pas, avant de devenir un rythme décidé et joyeux lors de la course dans les vasques lumineuses."
+   },
+   {
+    "character_or_theme": "Zaza",
+    "description": "Ligne de cordes occidentales rapide et ascendante, toujours en mouvement, jamais totalement résolue — reflète son indépendance de vol."
+   },
+   {
+    "character_or_theme": "Le phare et la lumière retrouvée",
+    "description": "Motif au bobre, une seule note tenue qui apparaît chaque fois qu'une lumière — artificielle ou bioluminescente — guide quelqu'un vers la sécurité."
+   }
+  ]
+ }
+}

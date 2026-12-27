@@ -1,0 +1,83 @@
+{
+ "episode_num": 26,
+ "episode_id": "ep_553b316e56d4",
+ "titre": "Le ballet des Tortues",
+ "plans": 0,
+ "sha256": "b490bdef543a411fcb18c1de245691f24ddc9110b23ca681c7679eff3089b14d",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "Voix d'enfant claire et ronde, timbre aigu mais chaleureux",
+    "age_range": "5-7 ans (voix d'enfant)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement sincère et physique devant un prodige naturel",
+     "douceur tendre dans le geste de guider sans jamais toucher"
+    ],
+    "direction_notes": "'La pleine lune. Comme elle avait dit.' doit sonner comme une attente confiante, presque impatiente, pas comme une récitation. 'Ils sont minuscules.' (s8) est un pur murmure d'émerveillement, à traiter presque comme un souffle. 'Par ici, petites. La mer vous attend.' (s10) doit rester d'une douceur constante même en pleine action -- jamais crié, toujours un ton de guidage. Sa dernière réplique doit sonner confiante et légère, jamais solennelle.",
+    "tts_hint": "pitch légèrement haut, quasi-chuchoté sur s8 et s10, débit détendu et rêveur sur la réplique finale de s12"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "Voix posée mais nerveuse, timbre un peu plus grave que Dodoli",
+    "age_range": "6-8 ans (voix un peu plus posée que Dodoli)",
+    "accent": "créole réunionnais léger, plus hésitant que celui de Dodoli",
+    "tone_references": [
+     "doute initial vite dépassé par la fidélité à une promesse d'adulte",
+     "reconnaissance immédiate et alarmée d'un danger déjà vécu (pollution lumineuse)"
+    ],
+    "direction_notes": "Arc porté surtout par la couleur de peau (langage muet canon) : jaune d'attente en s1, doré d'admiration inquiète en s3, jaune vif d'alerte en s7, rouge en s9, bleu argenté lumineux inédit en s10, vert habituel apaisé en s11. 'Comme les pétrels ! La mauvaise lumière !' (s9) doit sortir vite et fort, comme un réflexe plutôt qu'une déduction posée -- il reconnaît avant même de réfléchir. 'On a réussi. On a vraiment réussi.' (s11) doit être soufflé, épuisé mais sincère.",
+    "tts_hint": "débit hésitant sur s1, montée rapide en urgence sur s7 et s9, souffle audible et détendu sur s11"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "Voix claire et assurée, un peu plus grave que Dodoli, timbre aérien",
+    "age_range": "8-10 ans (voix pré-adolescente, assurée)",
+    "accent": "créole réunionnais léger, plus posé que celui de Dodoli",
+    "tone_references": [
+     "assurance tranquille dans son rôle de vigie aérienne",
+     "fierté sobre et sans emphase au terme de l'action"
+    ],
+    "direction_notes": "'Elle revient toujours. Cent ans qu'elle sait où.' (s1) doit sonner comme une évidence partagée, pas une leçon. 'Rien ne bouge. On veille.' (s4) chuchoté, presque professionnel. 'Leur tout premier voyage. Le plus dur.' (s11) doit tomber posé et fier, jamais démonstratif -- même registre que son constat lucide de l'Épisode 20.",
+    "tts_hint": "chuchotement net sur s4, débit calme et posé sur s11, aucune emphase pédagogique jamais"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "Voix lente, douce, un peu ensommeillée, grave et ronde",
+    "age_range": "adulte jeune, voix lente et posée quel que soit l'âge apparent",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "calme total brisé net par un réflexe de protection ferme",
+     "attendrissement immédiat et sans grands mots au lever du jour"
+    ],
+    "direction_notes": "'Pas ici, mademoiselle.' (s6) est LE moment d'héroïsme canon de l'épisode -- dire cette ligne posément, presque poliment, jamais en menace. Aussitôt après, il se rendort : la ligne ne doit pas sonner comme une victoire clamée. 'Elle a tout vu, je parie.' (s12) en clôture doit sonner comme une évidence somnolente et tendre, à moitié dans le sommeil.",
+    "tts_hint": "débit très lent et calme sur s6 malgré le geste soudain, voix presque endormie sur la réplique finale de s12"
+   },
+   {
+    "character": "Mémé Marguerite",
+    "voice_type": "Voix grave et très lente, chaleureuse comme une grand-mère, teintée par cent ans d'océan",
+    "age_range": "centenaire (voix de grand-mère très posée)",
+    "accent": "créole réunionnais léger et ancien, débit extrêmement lent",
+    "tone_references": [
+     "sagesse nostalgique et affectueuse, jamais sévère",
+     "confiance transmise sans autorité imposée, comme un cadeau plutôt qu'un ordre"
+    ],
+    "direction_notes": "Chaque phrase doit être isolée par une pause nette avant la suivante -- son trait canon (« très lente d'élocution, chaque mot pesé ») s'applique ici plus que jamais, y compris dans l'effort physique de la ponte. 'Chaque tortue creuse seule, petit.' (s3) doit rester doux, jamais un reproche. 'Vous. Si vous voulez bien.' (s5) est le cœur émotionnel de son rôle dans cet épisode -- dire ces quatre mots comme un vrai choix laissé au groupe, avec un silence avant et après.",
+    "tts_hint": "débit ralenti d'au moins 30% par rapport aux quatre autres personnages, pauses longues entre les phrases, grain de voix légèrement rauque et chaud"
+   },
+   {
+    "character": "Bébés tortues (nouveau-nés)",
+    "voice_type": "Aucune vocalisation articulée -- créatures instinctives et silencieuses",
+    "age_range": "nouveau-nés (aucun équivalent d'âge humain)",
+    "accent": "sans objet",
+    "tone_references": [
+     "silence total, seul le bruit de leurs petites nageoires sur le sable les caractérise"
+    ],
+    "direction_notes": "Ne jamais leur donner de voix ni de bruitage vocal -- fait biologique réel, les bébés tortues marines ne vocalisent pas en sortant du nid. Toute leur présence passe par le son design (crissement du sable, clapot de l'écume) et l'image, jamais par un enregistrement de voix.",
+    "tts_hint": "ne pas utiliser le moteur TTS -- aucune ligne à synthétiser pour ce rôle"
+   }
+  ],
+  "recording_notes": "Épisode à forte dominante silencieuse, comme l'Épisode 20 : prioriser l'enregistrement du ressac, du crissement du sable et du vent avant les voix. La voix de Mémé Marguerite doit être enregistrée séparément avec un débit délibérément ralenti en post-production si nécessaire -- ne jamais la caler sur le rythme des quatre comédiens principaux. Aucune piste de dialogue à créer pour les bébés tortues : leur présence sonore relève entièrement du sound design (scène s8 à s11)."
+ }
+}

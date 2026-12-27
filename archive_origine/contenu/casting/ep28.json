@@ -1,0 +1,72 @@
+{
+ "episode_num": 28,
+ "episode_id": "ep_35ef9e218f2d",
+ "titre": "L'alerte au plastique",
+ "plans": 0,
+ "sha256": "a018506b54c3af90140b262a7f13c6693e1fa5af81e9936275d29d14493f577e",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "jeune garçon, timbre clair et vif",
+    "age_range": "enfant",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité pure",
+     "enthousiasme sans filtre"
+    ],
+    "direction_notes": "Dodoli fonce toujours avant de réfléchir, mais par envie d'aider, jamais par peur -- l'urgence de sa réplique en s8 doit rester comique, pas anxieuse.",
+    "tts_hint": "voix haute, débit rapide, légère montée d'intonation en fin de phrase, énergie constante"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix fine et nerveuse, caméléon prudent",
+    "age_range": "enfant",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "hésitation qui devient détermination",
+     "peu de mots"
+    ],
+    "direction_notes": "Les deux répliques de la scène s6 marquent le vrai basculement du personnage (peur -> décision) : jouer une pause nette entre les deux, comme un souffle repris.",
+    "tts_hint": "voix légèrement aiguë, débit hésitant qui s'affermit, souffle audible avant les répliques d'alerte"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix nette et assurée, oiseau marin intrépide",
+    "age_range": "préadolescente",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "leader naturelle",
+     "efficacité sans effort"
+    ],
+    "direction_notes": "Ses répliques sont des constats d'action, jamais des questions ; garder une pointe d'essoufflement de vol sur sa réplique en s7.",
+    "tts_hint": "voix médium, projetée, légère réverbération sur la réplique criée depuis les airs en s3"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave et douce, tangue placide",
+    "age_range": "jeune adulte",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "lenteur affectueuse",
+     "héroïsme sans emphase"
+    ],
+    "direction_notes": "Sa réplique en s7 doit sonner comme un dernier soupir avant l'effort, pas comme une plainte -- il se lève déjà en la prononçant.",
+    "tts_hint": "voix basse, débit lent, légère traîne sur les voyelles finales, timbre chaud"
+   },
+   {
+    "character": "Bernard-l'hermite (voix collective)",
+    "voice_type": "petite voix aiguë et pressée, chœur de bernard-l'hermite",
+    "age_range": "variable (colonie, voix représentative unique)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "comique et haletant",
+     "soupirs de soulagement marqués"
+    ],
+    "direction_notes": "Une seule voix représente toute la colonie par convention studio -- jouer chaque réplique avec l'urgence essoufflée d'un petit corps qui n'arrête jamais de bouger ; distinguer nettement l'urgence de s5/s9 du soulagement de s9(CONT'D)/s10.",
+    "tts_hint": "voix aiguë et légère, débit rapide à micro-pauses haletantes, pitch qui redescend nettement sur les soupirs de soulagement"
+   }
+  ],
+  "recording_notes": "Toutes les voix restent légères et non forcées, adaptées à un public 4-9 ans ; l'accent créole réunionnais reste suggéré (rythme, quelques intonations) et jamais appuyé ni stéréotypé, conformément à dialogue_rules.creole_accent de la bible. Prévoir un enregistrement séparé pour les répliques de Bernard-l'hermite selon leur registre (essoufflé en s5/s9 vs émerveillé en s10) même si portées par la même voix, pour bien marquer l'arc émotionnel de la colonie."
+ }
+}

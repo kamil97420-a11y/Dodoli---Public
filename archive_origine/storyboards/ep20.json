@@ -1,0 +1,2242 @@
+{
+ "episode_num": 20,
+ "episode_id": "ep_b0eb3df3ccc2",
+ "titre": "Le mystère des Pétrels",
+ "plans": 147,
+ "sha256": "d447709b4baa1d0d28eab82c3ae93012e9ee12ca03d0b81856867454c2afb364",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "scene_heading": "EXT. DUNES DE L'ÉTANG-SALÉ - NUIT",
+    "description": "Le groupe atteint pour la première fois la côte de nuit ; Dodoli s'émerveille de l'immensité de l'océan étoilé pendant que Ti-Jacques, privé de tout arbre familier, se sent totalement désorienté par ce nouveau terrain.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "émerveillement, désorientation douce",
+    "shots": [
+     {
+      "shot_id": "s1_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "L'alize souffle sans relache a travers une rangee de filaos courbes.",
+      "image_prompt": {
+       "scene_description": "L'alize souffle sans relache a travers une rangee de filaos courbes.",
+       "composition": "extreme wide shot",
+       "lighting": "deep night under a full Milky Way, a thin crescent moon laying silver on the water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a row of wind-bent casuarina filao trees on night dunes under a huge starfield. Extreme wide shot. the light comes from high on the left, shadows drawn consistently to one side; every frond and blade tilted the same way, one leaf carried up off the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh2",
+      "shot_type": "Close-up",
+      "description": "Leurs longues aiguilles bruissent comme une pluie fine et continue.",
+      "image_prompt": {
+       "scene_description": "Leurs longues aiguilles bruissent comme une pluie fine et continue.",
+       "composition": "close-up",
+       "lighting": "deep night under a full Milky Way, a thin crescent moon laying silver on the water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of long thin needles streaming in a steady night wind. Close-up. dark wet silt and half-submerged roots at the waterline over rounded basalt, glossy and fine-grained; the light comes from high on the left, shadows drawn consistently to one side; every frond and blade tilted the same way, one leaf carried up off the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh3",
+      "shot_type": "Wide shot",
+      "description": "Au-dela des dunes couvertes d'une herbe rase et argentee, le sable noir s'etend.",
+      "image_prompt": {
+       "scene_description": "Au-dela des dunes couvertes d'une herbe rase et argentee, le sable noir s'etend.",
+       "composition": "wide shot",
+       "lighting": "deep night under a full Milky Way, a thin crescent moon laying silver on the water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of low silvery dune grass giving onto a polished expanse of black volcanic sand. Wide shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh4",
+      "shot_type": "Extreme wide shot",
+      "description": "La Voie lactee s'etire d'un horizon a l'autre.",
+      "image_prompt": {
+       "scene_description": "La Voie lactee s'etire d'un horizon a l'autre.",
+       "composition": "extreme wide shot",
+       "lighting": "deep night under a full Milky Way, a thin crescent moon laying silver on the water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the Milky Way arching from one horizon to the other above the sea. Extreme wide shot. flat tea-coloured water, smooth and glossy, half-submerged roots and reeds, dark silt and rounded basalt cobbles along the bank; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh5",
+      "shot_type": "Medium wide shot",
+      "description": "Un mince croissant de lune jette sur l'ocean une trainee d'argent liquide.",
+      "image_prompt": {
+       "scene_description": "Un mince croissant de lune jette sur l'ocean une trainee d'argent liquide.",
+       "composition": "medium wide shot",
+       "lighting": "deep night under a full Milky Way, a thin crescent moon laying silver on the water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of a thin crescent moon laying a ribbon of liquid silver across dark water. Medium wide shot. flat tea-coloured water, smooth and glossy, half-submerged roots and reeds, dark silt and rounded basalt cobbles along the bank; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh6",
+      "shot_type": "Medium shot",
+      "description": "Le grondement du ressac monte par vagues regulieres, plus vaste que les Hauts.",
+      "image_prompt": {
+       "scene_description": "Le grondement du ressac monte par vagues regulieres, plus vaste que les Hauts.",
+       "composition": "medium shot",
+       "lighting": "deep night under a full Milky Way, a thin crescent moon laying silver on the water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of long night swells rolling in regularly onto the dark shore. Medium shot. flat tea-coloured water, smooth and glossy, half-submerged roots and reeds, dark silt and rounded basalt cobbles along the bank; the light comes from high on the left, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh7",
+      "shot_type": "Low angle shot",
+      "description": "Dodoli apparait en haut d'une dune, silhouette ronde decoupee sur les etoiles.",
+      "image_prompt": {
+       "scene_description": "Dodoli apparait en haut d'une dune, silhouette ronde decoupee sur les etoiles.",
+       "composition": "low angle shot",
+       "lighting": "deep night under a full Milky Way, a thin crescent moon laying silver on the water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of the round rainbow-swirled chick standing on a dune crest against the stars. Low angle shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh8",
+      "shot_type": "Medium close-up",
+      "description": "Ti-Jacques s'arrete net au sommet, agrippant une touffe d'herbe.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques s'arrete net au sommet, agrippant une touffe d'herbe.",
+       "composition": "medium close-up",
+       "lighting": "deep night under a full Milky Way, a thin crescent moon laying silver on the water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the baby chameleon gripping a tuft of dune grass, wary of the shifting sand. Medium close-up. moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh9",
+      "shot_type": "Extreme close-up",
+      "description": "Sa peau passe au gris-vert pale : Ou sont les arbres, ici ?",
+      "image_prompt": {
+       "scene_description": "Sa peau passe au gris-vert pale : Ou sont les arbres, ici ?",
+       "composition": "extreme close-up",
+       "lighting": "deep night under a full Milky Way, a thin crescent moon laying silver on the water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of chameleon skin fading to an uncertain pale grey-green. Extreme close-up. dark wet silt and half-submerged roots at the waterline over rounded basalt, glossy and fine-grained; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh10",
+      "shot_type": "Full shot",
+      "description": "Gros-Louis ferme la marche, pattes enfoncees jusqu'aux chevilles.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis ferme la marche, pattes enfoncees jusqu'aux chevilles.",
+       "composition": "full shot",
+       "lighting": "deep night under a full Milky Way, a thin crescent moon laying silver on the water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the round tenrec labouring up loose sand while a bird skims past above him. Full shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh11",
+      "shot_type": "Medium shot",
+      "description": "Dodoli, fascine : C'est encore plus grand qu'en haut.",
+      "image_prompt": {
+       "scene_description": "Dodoli, fascine : C'est encore plus grand qu'en haut.",
+       "composition": "medium shot",
+       "lighting": "deep night under a full Milky Way, a thin crescent moon laying silver on the water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick facing the black scintillating immensity, entirely absorbed. Medium shot. flat tea-coloured water, smooth and glossy, half-submerged roots and reeds, dark silt and rounded basalt cobbles along the bank; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh12",
+      "shot_type": "Wide shot",
+      "description": "Il devale la dune, ailes ecartees comme pour embrasser l'horizon.",
+      "image_prompt": {
+       "scene_description": "Il devale la dune, ailes ecartees comme pour embrasser l'horizon.",
+       "composition": "wide shot",
+       "lighting": "deep night under a full Milky Way, a thin crescent moon laying silver on the water",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the chick tumbling down the dune slope with both small wings spread wide. Wide shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s2",
+    "scene_heading": "EXT. PLAGE DE L'ÉTANG-SALÉ - NUIT (CONTINU)",
+    "description": "Sur le sable noir tassé par la marée, Zaza retrouve avec bonheur son élément marin en plongeant au ras des vagues pendant que Gros-Louis inspecte un bois flotté et que Ti-Jacques reste sur ses gardes.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "joie retrouvée, curiosité prudente",
+    "shots": [
+     {
+      "shot_id": "s2_sh1",
+      "shot_type": "Wide shot",
+      "description": "Le sable noir, tasse par la maree descendante.",
+      "image_prompt": {
+       "scene_description": "Le sable noir, tasse par la maree descendante.",
+       "composition": "wide shot",
+       "lighting": "starlight and low moonlight on wet black sand, tide pools mirroring the sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of firm wet black sand left by a falling tide at night. Wide shot. the light comes from high on the left, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh2",
+      "shot_type": "Insert shot",
+      "description": "Garde encore l'empreinte fraiche des vagues precedentes.",
+      "image_prompt": {
+       "scene_description": "Garde encore l'empreinte fraiche des vagues precedentes.",
+       "composition": "insert shot",
+       "lighting": "starlight and low moonlight on wet black sand, tide pools mirroring the sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of fine ripple marks pressed into wet dark sand. Insert shot. moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh3",
+      "shot_type": "Close-up",
+      "description": "De petits crabes fantomes detalent vers leurs terriers.",
+      "image_prompt": {
+       "scene_description": "De petits crabes fantomes detalent vers leurs terriers.",
+       "composition": "close-up",
+       "lighting": "starlight and low moonlight on wet black sand, tide pools mirroring the sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of pale ghost crabs darting sideways towards their burrows. Close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh4",
+      "shot_type": "Extreme close-up",
+      "description": "Des flaques de maree refletent, immobiles, chaque etoile du ciel.",
+      "image_prompt": {
+       "scene_description": "Des flaques de maree refletent, immobiles, chaque etoile du ciel.",
+       "composition": "extreme close-up",
+       "lighting": "starlight and low moonlight on wet black sand, tide pools mirroring the sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a still tide pool mirroring the whole starfield. Extreme close-up. dark wet silt and half-submerged roots at the waterline over rounded basalt, glossy and fine-grained; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh5",
+      "shot_type": "Aerial shot",
+      "description": "Zaza plonge en pique au ras de l'ecume.",
+      "image_prompt": {
+       "scene_description": "Zaza plonge en pique au ras de l'ecume.",
+       "composition": "aerial shot",
+       "lighting": "starlight and low moonlight on wet black sand, tide pools mirroring the sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot of the cream-yellow tropicbird diving low over night surf. Aerial shot. flat tea-coloured water, smooth and glossy, half-submerged roots and reeds, dark silt and rounded basalt cobbles along the bank; the light comes from high on the left, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh6",
+      "shot_type": "Tracking shot",
+      "description": "Remonte, tourne sur elle-meme, un vol qui n'a plus rien de prudent.",
+      "image_prompt": {
+       "scene_description": "Remonte, tourne sur elle-meme, un vol qui n'a plus rien de prudent.",
+       "composition": "tracking shot",
+       "lighting": "starlight and low moonlight on wet black sand, tide pools mirroring the sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the bird rolling and climbing in a fearless night flight. Tracking shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh7",
+      "shot_type": "Medium close-up",
+      "description": "Enfin, mon vrai ciel.",
+      "image_prompt": {
+       "scene_description": "Enfin, mon vrai ciel.",
+       "composition": "medium close-up",
+       "lighting": "starlight and low moonlight on wet black sand, tide pools mirroring the sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the tropicbird in the salt wind, entirely in her element. Medium close-up. dark wet silt and half-submerged roots at the waterline over rounded basalt, glossy and fine-grained; moonlight comes from high on the left, one silver edge and cool blue shadow beside it; every frond and blade tilted the same way, one leaf carried up off the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh8",
+      "shot_type": "Medium shot",
+      "description": "Gros-Louis s'arrete devant un morceau de bois flotte en forme de goyavier.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis s'arrete devant un morceau de bois flotte en forme de goyavier.",
+       "composition": "medium shot",
+       "lighting": "starlight and low moonlight on wet black sand, tide pools mirroring the sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the tenrec inspecting a piece of driftwood shaped almost like a guava. Medium shot. flat tea-coloured water, smooth and glossy, half-submerged roots and reeds, dark silt and rounded basalt cobbles along the bank; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh9",
+      "shot_type": "Close-up",
+      "description": "Il le renifle avec espoir, le mordille, recrache le gout de sel.",
+      "image_prompt": {
+       "scene_description": "Il le renifle avec espoir, le mordille, recrache le gout de sel.",
+       "composition": "close-up",
+       "lighting": "starlight and low moonlight on wet black sand, tide pools mirroring the sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the tenrec biting the driftwood then spitting it out at once. Close-up. dark wet silt and half-submerged roots at the waterline over rounded basalt, glossy and fine-grained; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh10",
+      "shot_type": "Full shot",
+      "description": "Et s'assoit lourdement, un peu decu mais pas decourage.",
+      "image_prompt": {
+       "scene_description": "Et s'assoit lourdement, un peu decu mais pas decourage.",
+       "composition": "full shot",
+       "lighting": "starlight and low moonlight on wet black sand, tide pools mirroring the sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the round tenrec sitting down heavily on the sand beside the driftwood. Full shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh11",
+      "shot_type": "Medium close-up",
+      "description": "Ti-Jacques avance pas a pas, un oeil sur les dunes, l'autre sur l'ocean.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques avance pas a pas, un oeil sur les dunes, l'autre sur l'ocean.",
+       "composition": "medium close-up",
+       "lighting": "starlight and low moonlight on wet black sand, tide pools mirroring the sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chameleon with each eye swivelled a different way, tail coiling. Medium close-up. dark wet silt and half-submerged roots at the waterline over rounded basalt, glossy and fine-grained; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s3",
+    "scene_heading": "EXT. PROMENADE DES DUNES - NUIT (PLUS LOIN)",
+    "description": "Une guirlande de lumières artificielles orangées scintille au loin sur l'horizon ; Dodoli, intrigué, repère ensuite une petite forme duveteuse qui tourne en rond sur le sable, seule et désorientée.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "curiosité, premier trouble",
+    "shots": [
+     {
+      "shot_id": "s3_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Plus loin sur la cote, une guirlande de lumieres orangees scintille.",
+      "image_prompt": {
+       "scene_description": "Plus loin sur la cote, une guirlande de lumieres orangees scintille.",
+       "composition": "extreme wide shot",
+       "lighting": "cold blue moonlight on one side, a hard fixed orange coastal glare on the other",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a chain of orange coastal lights glittering low on the night horizon. Extreme wide shot. pale wind-rippled sand banked in smooth sweeping curves, coarse grasses combed inland, black basalt pebbles bared in the hollows; the light comes from high on the left, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh2",
+      "shot_type": "Wide shot",
+      "description": "Une lueur artificielle, chaude et fixe.",
+      "image_prompt": {
+       "scene_description": "Une lueur artificielle, chaude et fixe.",
+       "composition": "wide shot",
+       "lighting": "cold blue moonlight on one side, a hard fixed orange coastal glare on the other",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a hard fixed artificial orange glow above the far shoreline. Wide shot. pale wind-rippled sand banked in smooth sweeping curves, coarse grasses combed inland, black basalt pebbles bared in the hollows; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh3",
+      "shot_type": "Medium wide shot",
+      "description": "Qui tranche durement avec la lumiere bleutee et mouvante de la lune.",
+      "image_prompt": {
+       "scene_description": "Qui tranche durement avec la lumiere bleutee et mouvante de la lune.",
+       "composition": "medium wide shot",
+       "lighting": "cold blue moonlight on one side, a hard fixed orange coastal glare on the other",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot contrasting cold moving blue moonlight on water with static orange glare. Medium wide shot. pale wind-rippled sand banked in smooth sweeping curves, coarse grasses combed inland, black basalt pebbles bared in the hollows; the light comes from high on the left, shadows drawn consistently to one side; breath showing white for a moment, a fine bloom of frost on the shaded stone."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh4",
+      "shot_type": "Medium shot",
+      "description": "Dodoli s'arrete, intrigue par cette seconde lune immobile.",
+      "image_prompt": {
+       "scene_description": "Dodoli s'arrete, intrigue par cette seconde lune immobile.",
+       "composition": "medium shot",
+       "lighting": "cold blue moonlight on one side, a hard fixed orange coastal glare on the other",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick halted on the sand, staring towards the artificial lights. Medium shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh5",
+      "shot_type": "Close-up",
+      "description": "Une lune qui ne se reflete pas dans les vagues.",
+      "image_prompt": {
+       "scene_description": "Une lune qui ne se reflete pas dans les vagues.",
+       "composition": "close-up",
+       "lighting": "cold blue moonlight on one side, a hard fixed orange coastal glare on the other",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of dark waves carrying no reflection of the orange glow at all. Close-up. pale wind-rippled sand, its grains coarse and dry, a few dark basalt pebbles set in it; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh6",
+      "shot_type": "Medium close-up",
+      "description": "Puis son regard descend.",
+      "image_prompt": {
+       "scene_description": "Puis son regard descend.",
+       "composition": "medium close-up",
+       "lighting": "cold blue moonlight on one side, a hard fixed orange coastal glare on the other",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick lowering his gaze towards the sand near his feet. Medium close-up. moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh7",
+      "shot_type": "Extreme close-up",
+      "description": "Et il se fige tout a fait.",
+      "image_prompt": {
+       "scene_description": "Et il se fige tout a fait.",
+       "composition": "extreme close-up",
+       "lighting": "cold blue moonlight on one side, a hard fixed orange coastal glare on the other",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of the chick's round dark eyes going completely still. Extreme close-up. pale wind-rippled sand, its grains coarse and dry, a few dark basalt pebbles set in it; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh8",
+      "shot_type": "Wide shot",
+      "description": "A quelques pas, une petite forme duveteuse tourne en rond sur le sable.",
+      "image_prompt": {
+       "scene_description": "A quelques pas, une petite forme duveteuse tourne en rond sur le sable.",
+       "composition": "wide shot",
+       "lighting": "cold blue moonlight on one side, a hard fixed orange coastal glare on the other",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a tiny downy bird turning in circles alone on the open beach. Wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh9",
+      "shot_type": "High angle shot",
+      "description": "Ailes a demi ouvertes, comme perdue au milieu de nulle part.",
+      "image_prompt": {
+       "scene_description": "Ailes a demi ouvertes, comme perdue au milieu de nulle part.",
+       "composition": "high angle shot",
+       "lighting": "cold blue moonlight on one side, a hard fixed orange coastal glare on the other",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of the small bird with half-open wings, lost in the middle of nowhere. High angle shot."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s4",
+    "scene_heading": "EXT. PLAGE ÉCLAIRÉE - NUIT (CONTINU)",
+    "description": "Le groupe découvre de près un jeune pétrel de Barau échoué, ébloui et incapable de redécoller depuis le sable plat malgré tous ses efforts.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis",
+     "Pétrels"
+    ],
+    "mood": "tendre inquiétude, découverte",
+    "shots": [
+     {
+      "shot_id": "s4_sh1",
+      "shot_type": "Medium shot",
+      "description": "C'est un jeune petrel de Barau.",
+      "image_prompt": {
+       "scene_description": "C'est un jeune petrel de Barau.",
+       "composition": "medium shot",
+       "lighting": "flat orange coastal glare washing out the stars, shadows without direction",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a young Barau petrel chick standing on black sand. Medium shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh2",
+      "shot_type": "Close-up",
+      "description": "Boule de duvet gris argente a peine sortie de son terrier des Hauts.",
+      "image_prompt": {
+       "scene_description": "Boule de duvet gris argente a peine sortie de son terrier des Hauts.",
+       "composition": "close-up",
+       "lighting": "flat orange coastal glare washing out the stars, shadows without direction",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a silver-grey downy seabird chick, still fluffy from the burrow. Close-up. pale coral sand and smooth black pebbles, the grain of the sand dry and bright; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh3",
+      "shot_type": "Extreme close-up",
+      "description": "Calotte plus sombre, ventre et face d'un blanc pur.",
+      "image_prompt": {
+       "scene_description": "Calotte plus sombre, ventre et face d'un blanc pur.",
+       "composition": "extreme close-up",
+       "lighting": "flat orange coastal glare washing out the stars, shadows without direction",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a dark cap above a pure white face and breast, downy head feathers lifting in the sea wind above dark beach sand. Extreme close-up. moonlight comes from high on the left, one silver edge and cool blue shadow beside it; every frond and blade tilted the same way, one leaf carried up off the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh4",
+      "shot_type": "Extreme close-up",
+      "description": "Deux immenses yeux noirs faits pour voler sous les etoiles.",
+      "image_prompt": {
+       "scene_description": "Deux immenses yeux noirs faits pour voler sous les etoiles.",
+       "composition": "extreme close-up",
+       "lighting": "flat orange coastal glare washing out the stars, shadows without direction",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of two enormous black eyes built for starlight navigation. Extreme close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh5",
+      "shot_type": "Medium close-up",
+      "description": "Il cligne des yeux, ebloui par cette lumiere-la.",
+      "image_prompt": {
+       "scene_description": "Il cligne des yeux, ebloui par cette lumiere-la.",
+       "composition": "medium close-up",
+       "lighting": "flat orange coastal glare washing out the stars, shadows without direction",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick blinking hard, dazzled by the orange glare. Medium close-up. pale coral sand and smooth black pebbles, the grain of the sand dry and bright; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh6",
+      "shot_type": "High angle shot",
+      "description": "Et tourne, tourne encore.",
+      "image_prompt": {
+       "scene_description": "Et tourne, tourne encore.",
+       "composition": "high angle shot",
+       "lighting": "flat orange coastal glare washing out the stars, shadows without direction",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of the seabird chick circling helplessly on the flat sand. High angle shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh7",
+      "shot_type": "Point of view shot",
+      "description": "Comme si le sable entier s'etait mis a basculer sous lui.",
+      "image_prompt": {
+       "scene_description": "Comme si le sable entier s'etait mis a basculer sous lui.",
+       "composition": "point of view shot",
+       "lighting": "flat orange coastal glare washing out the stars, shadows without direction",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. point of view shot of a tilting disoriented beach under a smear of orange light, black sand grains and scattered dry vacoa leaves tilting past. Point of view shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh8",
+      "shot_type": "Medium shot",
+      "description": "Dodoli s'agenouille, tend une aile prudente.",
+      "image_prompt": {
+       "scene_description": "Dodoli s'agenouille, tend une aile prudente.",
+       "composition": "medium shot",
+       "lighting": "flat orange coastal glare washing out the stars, shadows without direction",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the round chick crouching and extending one small wing very carefully. Medium shot. pale coral sand, black volcanic pebbles worn smooth, turquoise shallows behind and the reef line white beyond; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh9",
+      "shot_type": "Wide shot",
+      "description": "Le petrel bat des ailes de toutes ses forces.",
+      "image_prompt": {
+       "scene_description": "Le petrel bat des ailes de toutes ses forces.",
+       "composition": "wide shot",
+       "lighting": "flat orange coastal glare washing out the stars, shadows without direction",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the seabird chick beating its long wings desperately on open sand. Wide shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh10",
+      "shot_type": "Tracking shot",
+      "description": "Decolle d'un souffle, retombe aussitot sur le ventre.",
+      "image_prompt": {
+       "scene_description": "Decolle d'un souffle, retombe aussitot sur le ventre.",
+       "composition": "tracking shot",
+       "lighting": "flat orange coastal glare washing out the stars, shadows without direction",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot of the bird lifting a hand's breadth then dropping flat onto its belly. Tracking shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh11",
+      "shot_type": "Close-up",
+      "description": "Incapable de reprendre l'air depuis le sable plat : Il n'arrive pas a voler.",
+      "image_prompt": {
+       "scene_description": "Incapable de reprendre l'air depuis le sable plat : Il n'arrive pas a voler.",
+       "composition": "close-up",
+       "lighting": "flat orange coastal glare washing out the stars, shadows without direction",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the grounded seabird chick, wings splayed uselessly on level sand. Close-up. moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh12",
+      "shot_type": "Medium close-up",
+      "description": "Ti-Jacques se penche, sa peau entre jaune perplexe et vert curieux.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques se penche, sa peau entre jaune perplexe et vert curieux.",
+       "composition": "medium close-up",
+       "lighting": "flat orange coastal glare washing out the stars, shadows without direction",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chameleon leaning in, skin wavering between yellow and green. Medium close-up. pale coral sand and smooth black pebbles, the grain of the sand dry and bright; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s5",
+    "scene_heading": "EXT. PLAGE ÉCLAIRÉE - NUIT (CONTINU)",
+    "description": "D'autres pétrels s'abattent en nombre sur le sable, tous attirés par la lueur artificielle plutôt que par la lune : ce n'est pas un cas isolé mais une véritable vague d'échouages.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis",
+     "Pétrels"
+    ],
+    "mood": "tension montante, ampleur du phénomène",
+    "shots": [
+     {
+      "shot_id": "s5_sh1",
+      "shot_type": "Close-up",
+      "description": "Un froissement d'ailes au-dessus d'eux.",
+      "image_prompt": {
+       "scene_description": "Un froissement d'ailes au-dessus d'eux.",
+       "composition": "close-up",
+       "lighting": "the same flat orange glare, now with grey falling shapes crossing it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of wingbeats brushing the dark air just overhead. Close-up. pale coral sand and smooth black pebbles, the grain of the sand dry and bright; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh2",
+      "shot_type": "Medium shot",
+      "description": "Puis un autre, et un autre encore.",
+      "image_prompt": {
+       "scene_description": "Puis un autre, et un autre encore.",
+       "composition": "medium shot",
+       "lighting": "the same flat orange glare, now with grey falling shapes crossing it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the night sky above the beach filling with unseen wingbeats. Medium shot. pale coral sand, black volcanic pebbles worn smooth, turquoise shallows behind and the reef line white beyond; the light comes from high on the left, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh3",
+      "shot_type": "Wide shot",
+      "description": "Un second petrel s'abat lourdement sur le sable a trois pas.",
+      "image_prompt": {
+       "scene_description": "Un second petrel s'abat lourdement sur le sable a trois pas.",
+       "composition": "wide shot",
+       "lighting": "the same flat orange glare, now with grey falling shapes crossing it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a second seabird chick landing heavily on the sand nearby. Wide shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh4",
+      "shot_type": "Medium wide shot",
+      "description": "Puis un troisieme, plus loin vers la lueur orangee.",
+      "image_prompt": {
+       "scene_description": "Puis un troisieme, plus loin vers la lueur orangee.",
+       "composition": "medium wide shot",
+       "lighting": "the same flat orange glare, now with grey falling shapes crossing it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of a third bird coming down further along, closer to the orange glow. Medium wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh5",
+      "shot_type": "Extreme wide shot",
+      "description": "Bientot des dizaines de petites formes grises tombent du ciel.",
+      "image_prompt": {
+       "scene_description": "Bientot des dizaines de petites formes grises tombent du ciel.",
+       "composition": "extreme wide shot",
+       "lighting": "the same flat orange glare, now with grey falling shapes crossing it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of dozens of small grey seabirds descending onto a wide black beach, onto black volcanic sand between low silvered vacoa clumps. Extreme wide shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh6",
+      "shot_type": "Aerial shot",
+      "description": "Comme une pluie douce et desorientee.",
+      "image_prompt": {
+       "scene_description": "Comme une pluie douce et desorientee.",
+       "composition": "aerial shot",
+       "lighting": "the same flat orange glare, now with grey falling shapes crossing it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot of scattered birds drifting down like a soft disoriented rain. Aerial shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh7",
+      "shot_type": "High angle shot",
+      "description": "Chacune attiree droit vers les lumieres de la cote.",
+      "image_prompt": {
+       "scene_description": "Chacune attiree droit vers les lumieres de la cote.",
+       "composition": "high angle shot",
+       "lighting": "the same flat orange glare, now with grey falling shapes crossing it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of every bird converging towards the orange coastal lights. High angle shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh8",
+      "shot_type": "Wide shot",
+      "description": "Plutot que vers la lune et la mer.",
+      "image_prompt": {
+       "scene_description": "Plutot que vers la lune et la mer.",
+       "composition": "wide shot",
+       "lighting": "the same flat orange glare, now with grey falling shapes crossing it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the empty silver moon path over the sea, with no birds heading for it. Wide shot. pale coral sand, black volcanic pebbles worn smooth, turquoise shallows behind and the reef line white beyond; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh9",
+      "shot_type": "Extreme close-up",
+      "description": "La peau de Ti-Jacques vire au rouge, presque phosphorescent.",
+      "image_prompt": {
+       "scene_description": "La peau de Ti-Jacques vire au rouge, presque phosphorescent.",
+       "composition": "extreme close-up",
+       "lighting": "the same flat orange glare, now with grey falling shapes crossing it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of chameleon skin flooding red, glowing faintly in the darkness. Extreme close-up. pale coral sand and smooth black pebbles, the grain of the sand dry and bright; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh10",
+      "shot_type": "Medium close-up",
+      "description": "Ils tombent du ciel !",
+      "image_prompt": {
+       "scene_description": "Ils tombent du ciel !",
+       "composition": "medium close-up",
+       "lighting": "the same flat orange glare, now with grey falling shapes crossing it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the alarmed red chameleon calling out to the others. Medium close-up. pale coral sand and smooth black pebbles, the grain of the sand dry and bright; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh11",
+      "shot_type": "Full shot",
+      "description": "Gros-Louis, deja debout malgre lui.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis, deja debout malgre lui.",
+       "composition": "full shot",
+       "lighting": "the same flat orange glare, now with grey falling shapes crossing it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the round tenrec on his feet without meaning to be, staring around him. Full shot. pale coral sand, black volcanic pebbles worn smooth, turquoise shallows behind and the reef line white beyond; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh12",
+      "shot_type": "Extreme wide shot",
+      "description": "La maree de duvet gris s'etend sur le sable noir a perte de vue.",
+      "image_prompt": {
+       "scene_description": "La maree de duvet gris s'etend sur le sable noir a perte de vue.",
+       "composition": "extreme wide shot",
+       "lighting": "the same flat orange glare, now with grey falling shapes crossing it",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of grey downy birds scattered across black sand as far as visible. Extreme wide shot."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s6",
+    "scene_heading": "EXT. ROCHERS DE LA POINTE - NUIT",
+    "description": "Un pétrel isolé s'approche dangereusement d'une vague qui s'écrase entre les blocs de basalte ; Gros-Louis se rue en boule pour l'intercepter juste à temps, son moment d'héroïsme de l'épisode.",
+    "characters": [
+     "Gros-Louis",
+     "Pétrels"
+    ],
+    "mood": "danger bref, héroïsme tendre",
+    "shots": [
+     {
+      "shot_id": "s6_sh1",
+      "shot_type": "Wide shot",
+      "description": "A l'ecart, la plage se resserre entre deux blocs de basalte noir.",
+      "image_prompt": {
+       "scene_description": "A l'ecart, la plage se resserre entre deux blocs de basalte noir.",
+       "composition": "wide shot",
+       "lighting": "orange glare fractured and shivering on churning water between black basalt",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a narrowing beach squeezed between two black basalt blocks. Wide shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh2",
+      "shot_type": "Medium shot",
+      "description": "Leches par l'ecume.",
+      "image_prompt": {
+       "scene_description": "Leches par l'ecume.",
+       "composition": "medium shot",
+       "lighting": "orange glare fractured and shivering on churning water between black basalt",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of night foam washing repeatedly over dark rock. Medium shot. the light comes from high on the left, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh3",
+      "shot_type": "Close-up",
+      "description": "Un petrel isole s'eloigne du groupe.",
+      "image_prompt": {
+       "scene_description": "Un petrel isole s'eloigne du groupe.",
+       "composition": "close-up",
+       "lighting": "orange glare fractured and shivering on churning water between black basalt",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of one small seabird walking away alone towards the rocks. Close-up. moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh4",
+      "shot_type": "Medium close-up",
+      "description": "Hypnotise par le scintillement des lumieres cotieres.",
+      "image_prompt": {
+       "scene_description": "Hypnotise par le scintillement des lumieres cotieres.",
+       "composition": "medium close-up",
+       "lighting": "orange glare fractured and shivering on churning water between black basalt",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the bird's black eyes fixed on the distant orange sparkle. Medium close-up. raw jagged black basalt, pitted and salt-crusted, the rock rough under the light; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh5",
+      "shot_type": "Insert shot",
+      "description": "Reflete, trompeur, sur l'eau agitee entre les rochers.",
+      "image_prompt": {
+       "scene_description": "Reflete, trompeur, sur l'eau agitee entre les rochers.",
+       "composition": "insert shot",
+       "lighting": "orange glare fractured and shivering on churning water between black basalt",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of orange light broken and shivering on churning water between rocks. Insert shot. moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh6",
+      "shot_type": "Tracking shot",
+      "description": "Il avance encore, un pas, deux.",
+      "image_prompt": {
+       "scene_description": "Il avance encore, un pas, deux.",
+       "composition": "tracking shot",
+       "lighting": "orange glare fractured and shivering on churning water between black basalt",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the small bird step by step towards the waterline. Tracking shot. raw jagged black basalt worn and pitted by the swell, salt crust in its hollows, white water bursting over the low shelf; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh7",
+      "shot_type": "Low angle shot",
+      "description": "Droit vers une vague plus haute que les autres.",
+      "image_prompt": {
+       "scene_description": "Droit vers une vague plus haute que les autres.",
+       "composition": "low angle shot",
+       "lighting": "orange glare fractured and shivering on churning water between black basalt",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of a wave rearing higher than the rest above the rocky point. Low angle shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh8",
+      "shot_type": "Extreme wide shot",
+      "description": "Qui s'apprete a s'ecraser sur la pointe rocheuse.",
+      "image_prompt": {
+       "scene_description": "Qui s'apprete a s'ecraser sur la pointe rocheuse.",
+       "composition": "extreme wide shot",
+       "lighting": "orange glare fractured and shivering on churning water between black basalt",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the big wave about to break across the whole rocky point. Extreme wide shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh9",
+      "shot_type": "Medium shot",
+      "description": "Gros-Louis, d'ordinaire si lent, se rue en avant sans reflechir.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis, d'ordinaire si lent, se rue en avant sans reflechir.",
+       "composition": "medium shot",
+       "lighting": "orange glare fractured and shivering on churning water between black basalt",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the round tenrec charging forward at unexpected speed. Medium shot. raw jagged black basalt worn and pitted by the swell, salt crust in its hollows, white water bursting over the low shelf; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh10",
+      "shot_type": "High angle shot",
+      "description": "Et se roule en boule juste devant le petit petrel.",
+      "image_prompt": {
+       "scene_description": "Et se roule en boule juste devant le petit petrel.",
+       "composition": "high angle shot",
+       "lighting": "orange glare fractured and shivering on churning water between black basalt",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of the tenrec curling into a tight ball directly in front of the small bird. High angle shot. raw jagged black basalt worn and pitted by the swell, salt crust in its hollows, white water bursting over the low shelf; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh11",
+      "shot_type": "Wide shot",
+      "description": "Encaissant de tout son corps rond le choc de l'ecume.",
+      "image_prompt": {
+       "scene_description": "Encaissant de tout son corps rond le choc de l'ecume.",
+       "composition": "wide shot",
+       "lighting": "orange glare fractured and shivering on churning water between black basalt",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the wave slamming into the small round shape braced on the rock. Wide shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh12",
+      "shot_type": "Extreme close-up",
+      "description": "Qui explose contre lui en gerbes blanches.",
+      "image_prompt": {
+       "scene_description": "Qui explose contre lui en gerbes blanches.",
+       "composition": "extreme close-up",
+       "lighting": "orange glare fractured and shivering on churning water between black basalt",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of white water bursting apart against wet bristled tenrec spines. Extreme close-up. raw jagged black basalt, pitted and salt-crusted, the rock rough under the light; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh13",
+      "shot_type": "Medium wide shot",
+      "description": "L'eau se retire, il se deroule lentement, trempe mais entier.",
+      "image_prompt": {
+       "scene_description": "L'eau se retire, il se deroule lentement, trempe mais entier.",
+       "composition": "medium wide shot",
+       "lighting": "orange glare fractured and shivering on churning water between black basalt",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the soaked tenrec uncurling as the water drains off the rocks. Medium wide shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh14",
+      "shot_type": "Close-up",
+      "description": "Le petrel tremblant mais indemne : Pas cette fois, mon petit.",
+      "image_prompt": {
+       "scene_description": "Le petrel tremblant mais indemne : Pas cette fois, mon petit.",
+       "composition": "close-up",
+       "lighting": "orange glare fractured and shivering on churning water between black basalt",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a trembling but unharmed seabird chick pressed against a wet round belly. Close-up. raw jagged black basalt, pitted and salt-crusted, the rock rough under the light; moonlight comes from high on the left, one silver edge and cool blue shadow beside it; loose grit skipping on the rock, fine dust jumping clear of it."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s7",
+    "scene_heading": "EXT. CIEL AU-DESSUS DE LA PLAGE - NUIT",
+    "description": "Zaza prend de la hauteur et comprend d'un coup d'œil le phénomène : les jeunes pétrels suivent la fausse lumière fixe de la côte au lieu du véritable reflet de la lune sur l'océan.",
+    "characters": [
+     "Zaza",
+     "Ti-Jacques"
+    ],
+    "mood": "prise de conscience, gravité lucide",
+    "shots": [
+     {
+      "shot_id": "s7_sh1",
+      "shot_type": "Full shot",
+      "description": "Zaza s'eleve d'un battement puissant.",
+      "image_prompt": {
+       "scene_description": "Zaza s'eleve d'un battement puissant.",
+       "composition": "full shot",
+       "lighting": "night seen from above, silver moon ribbon one side, static orange garland the other",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the tropicbird launching upward with one powerful wingbeat. Full shot. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh2",
+      "shot_type": "Tracking shot",
+      "description": "De plus en plus haut au-dessus du chaos doux sur le sable.",
+      "image_prompt": {
+       "scene_description": "De plus en plus haut au-dessus du chaos doux sur le sable.",
+       "composition": "tracking shot",
+       "lighting": "night seen from above, silver moon ribbon one side, static orange garland the other",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot climbing with her above a beach dotted with scattered birds. Tracking shot. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh3",
+      "shot_type": "Extreme wide shot",
+      "description": "De la-haut, tout devient clair d'un seul coup.",
+      "image_prompt": {
+       "scene_description": "De la-haut, tout devient clair d'un seul coup.",
+       "composition": "extreme wide shot",
+       "lighting": "night seen from above, silver moon ribbon one side, static orange garland the other",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the whole coastline seen from high above at night. Extreme wide shot. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; the light comes from high on the left, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh4",
+      "shot_type": "Wide shot",
+      "description": "D'un cote, le veritable chemin : la lune basse et son ruban d'argent.",
+      "image_prompt": {
+       "scene_description": "D'un cote, le veritable chemin : la lune basse et son ruban d'argent.",
+       "composition": "wide shot",
+       "lighting": "night seen from above, silver moon ribbon one side, static orange garland the other",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a low moon and its trembling silver ribbon on the open ocean. Wide shot. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges; loose grit skipping on the rock, fine dust jumping clear of it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh5",
+      "shot_type": "Aerial shot",
+      "description": "Tremblant sur l'ocean ouvert.",
+      "image_prompt": {
+       "scene_description": "Tremblant sur l'ocean ouvert.",
+       "composition": "aerial shot",
+       "lighting": "night seen from above, silver moon ribbon one side, static orange garland the other",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot straight down the silver moon path across black water. Aerial shot. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh6",
+      "shot_type": "Medium wide shot",
+      "description": "De l'autre, la fausse promesse orangee des lumieres cotieres.",
+      "image_prompt": {
+       "scene_description": "De l'autre, la fausse promesse orangee des lumieres cotieres.",
+       "composition": "medium wide shot",
+       "lighting": "night seen from above, silver moon ribbon one side, static orange garland the other",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the orange garland of coastal lights seen from the air. Medium wide shot. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh7",
+      "shot_type": "Extreme wide shot",
+      "description": "Immobile, sans maree, sans etoiles.",
+      "image_prompt": {
+       "scene_description": "Immobile, sans maree, sans etoiles.",
+       "composition": "extreme wide shot",
+       "lighting": "night seen from above, silver moon ribbon one side, static orange garland the other",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the static artificial glow, no movement and no stars above it. Extreme wide shot. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh8",
+      "shot_type": "High angle shot",
+      "description": "Les jeunes petrels affluent tous vers la mauvaise lumiere.",
+      "image_prompt": {
+       "scene_description": "Les jeunes petrels affluent tous vers la mauvaise lumiere.",
+       "composition": "high angle shot",
+       "lighting": "night seen from above, silver moon ribbon one side, static orange garland the other",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of many small birds streaming towards the wrong light. High angle shot. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh9",
+      "shot_type": "Medium shot",
+      "description": "Zaza replie ses ailes et pique droit vers ses amis.",
+      "image_prompt": {
+       "scene_description": "Zaza replie ses ailes et pique droit vers ses amis.",
+       "composition": "medium shot",
+       "lighting": "night seen from above, silver moon ribbon one side, static orange garland the other",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the tropicbird folding her chocolate-brown wings into a steep dive. Medium shot. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh10",
+      "shot_type": "Close-up",
+      "description": "Atterrissant dans une gerbe de sable : Ils suivent la mauvaise lumiere.",
+      "image_prompt": {
+       "scene_description": "Atterrissant dans une gerbe de sable : Ils suivent la mauvaise lumiere.",
+       "composition": "close-up",
+       "lighting": "night seen from above, silver moon ribbon one side, static orange garland the other",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the bird landing hard, black sand spraying up around her feet. Close-up. moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s8",
+    "scene_heading": "EXT. PLAGE - NUIT (CONTINU)",
+    "description": "Le groupe se regroupe autour des pétrels égarés ; Ti-Jacques, réfléchissant à voix haute, propose de cacher la lumière artificielle plutôt que de lutter contre elle.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis",
+     "Pétrels"
+    ],
+    "mood": "concentration collective, idée qui prend forme",
+    "shots": [
+     {
+      "shot_id": "s8_sh1",
+      "shot_type": "Wide shot",
+      "description": "Les quatre amis se regroupent instinctivement.",
+      "image_prompt": {
+       "scene_description": "Les quatre amis se regroupent instinctivement.",
+       "composition": "wide shot",
+       "lighting": "mixed light on the sand, orange from inland and silver from the sea on their faces",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the four small characters closing into a tight group on the beach, on black sand beside a stranded white coral block. Wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh2",
+      "shot_type": "Medium wide shot",
+      "description": "Entoures de petits petrels qui titubent et tombent autour d'eux.",
+      "image_prompt": {
+       "scene_description": "Entoures de petits petrels qui titubent et tombent autour d'eux.",
+       "composition": "medium wide shot",
+       "lighting": "mixed light on the sand, orange from inland and silver from the sea on their faces",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of dazed grey seabird chicks staggering all around the group. Medium wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh3",
+      "shot_type": "Close-up",
+      "description": "L'un d'eux bascule sur le sable a cote d'eux.",
+      "image_prompt": {
+       "scene_description": "L'un d'eux bascule sur le sable a cote d'eux.",
+       "composition": "close-up",
+       "lighting": "mixed light on the sand, orange from inland and silver from the sea on their faces",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of one small bird toppling sideways onto the sand. Close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh4",
+      "shot_type": "Medium close-up",
+      "description": "Ti-Jacques observe la guirlande de lumieres au loin.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques observe la guirlande de lumieres au loin.",
+       "composition": "medium close-up",
+       "lighting": "mixed light on the sand, orange from inland and silver from the sea on their faces",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chameleon studying the distant orange lights. Medium close-up. pale coral sand and smooth black pebbles, the grain of the sand dry and bright; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh5",
+      "shot_type": "Point of view shot",
+      "description": "Puis la lune basse au-dessus des vagues.",
+      "image_prompt": {
+       "scene_description": "Puis la lune basse au-dessus des vagues.",
+       "composition": "point of view shot",
+       "lighting": "mixed light on the sand, orange from inland and silver from the sea on their faces",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. point of view shot swinging from the orange lights to the low moon over the waves. Point of view shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh6",
+      "shot_type": "Extreme close-up",
+      "description": "Sa peau passe du rouge au jaune.",
+      "image_prompt": {
+       "scene_description": "Sa peau passe du rouge au jaune.",
+       "composition": "extreme close-up",
+       "lighting": "mixed light on the sand, orange from inland and silver from the sea on their faces",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of chameleon skin cooling from alarm red to thinking yellow. Extreme close-up. pale coral sand and smooth black pebbles, the grain of the sand dry and bright; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh7",
+      "shot_type": "Medium shot",
+      "description": "Puis a un vert plus pose, reflechi — il pense.",
+      "image_prompt": {
+       "scene_description": "Puis a un vert plus pose, reflechi — il pense.",
+       "composition": "medium shot",
+       "lighting": "mixed light on the sand, orange from inland and silver from the sea on their faces",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chameleon settling into a steady thoughtful green. Medium shot. pale coral sand, black volcanic pebbles worn smooth, turquoise shallows behind and the reef line white beyond; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh8",
+      "shot_type": "Medium close-up",
+      "description": "Et si on cachait la lumiere ?",
+      "image_prompt": {
+       "scene_description": "Et si on cachait la lumiere ?",
+       "composition": "medium close-up",
+       "lighting": "mixed light on the sand, orange from inland and silver from the sea on their faces",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the green chameleon speaking with quiet certainty. Medium close-up. pale coral sand and smooth black pebbles, the grain of the sand dry and bright; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh9",
+      "shot_type": "Close-up",
+      "description": "Dodoli suit son regard et comprend d'instinct.",
+      "image_prompt": {
+       "scene_description": "Dodoli suit son regard et comprend d'instinct.",
+       "composition": "close-up",
+       "lighting": "mixed light on the sand, orange from inland and silver from the sea on their faces",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the chick's face lighting up with immediate understanding. Close-up. pale coral sand and smooth black pebbles, the grain of the sand dry and bright; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh10",
+      "shot_type": "Full shot",
+      "description": "Il se tourne vers la dune la plus proche.",
+      "image_prompt": {
+       "scene_description": "Il se tourne vers la dune la plus proche.",
+       "composition": "full shot",
+       "lighting": "mixed light on the sand, orange from inland and silver from the sea on their faces",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the chick turned squarely towards the nearest dune, feet planted in dark sand. Full shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh11",
+      "shot_type": "Extreme wide shot",
+      "description": "Celle qui se dresse entre la plage et la lueur orangee.",
+      "image_prompt": {
+       "scene_description": "Celle qui se dresse entre la plage et la lueur orangee.",
+       "composition": "extreme wide shot",
+       "lighting": "mixed light on the sand, orange from inland and silver from the sea on their faces",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of one dune standing exactly between the beach and the distant glow. Extreme wide shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s9",
+    "scene_heading": "EXT. DUNE FACE À LA MER - NUIT",
+    "description": "Le plan s'exécute : Gros-Louis et Ti-Jacques masquent la lueur artificielle de leur silhouette pendant que Zaza guide par le vol et que Dodoli rassemble tendrement les pétrels vers l'ombre protectrice.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis",
+     "Pétrels"
+    ],
+    "mood": "coopération, tendresse en action",
+    "shots": [
+     {
+      "shot_id": "s9_sh1",
+      "shot_type": "Wide shot",
+      "description": "Gros-Louis grimpe, lourd et determine, jusqu'au sommet de la dune.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis grimpe, lourd et determine, jusqu'au sommet de la dune.",
+       "composition": "wide shot",
+       "lighting": "the orange glow progressively blocked, a widening band of true darkness on the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the round tenrec climbing a night dune with heavy determination. Wide shot. the light comes from high on the left, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh2",
+      "shot_type": "Low angle shot",
+      "description": "Et s'y installe de tout son long.",
+      "image_prompt": {
+       "scene_description": "Et s'y installe de tout son long.",
+       "composition": "low angle shot",
+       "lighting": "the orange glow progressively blocked, a widening band of true darkness on the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of the tenrec settling full length along the dune crest. Low angle shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh3",
+      "shot_type": "Extreme wide shot",
+      "description": "Silhouette massive qui masque d'un coup la moitie de la lueur.",
+      "image_prompt": {
+       "scene_description": "Silhouette massive qui masque d'un coup la moitie de la lueur.",
+       "composition": "extreme wide shot",
+       "lighting": "the orange glow progressively blocked, a widening band of true darkness on the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of his bulk blocking half the artificial glow from the beach below. Extreme wide shot. pale wind-rippled sand banked in smooth sweeping curves, coarse grasses combed inland, black basalt pebbles bared in the hollows; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh4",
+      "shot_type": "Medium shot",
+      "description": "Ti-Jacques se hisse a cote de lui sur un bloc de corail echoue.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques se hisse a cote de lui sur un bloc de corail echoue.",
+       "composition": "medium shot",
+       "lighting": "the orange glow progressively blocked, a widening band of true darkness on the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chameleon climbing onto a stranded block of white coral. Medium shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh5",
+      "shot_type": "Full shot",
+      "description": "Il s'etire de toute sa hauteur.",
+      "image_prompt": {
+       "scene_description": "Il s'etire de toute sa hauteur.",
+       "composition": "full shot",
+       "lighting": "the orange glow progressively blocked, a widening band of true darkness on the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the small chameleon stretching himself as tall as he possibly can. Full shot. pale wind-rippled sand banked in smooth sweeping curves, coarse grasses combed inland, black basalt pebbles bared in the hollows; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh6",
+      "shot_type": "Extreme close-up",
+      "description": "Sa peau vire a un vert sombre et concentre.",
+      "image_prompt": {
+       "scene_description": "Sa peau vire a un vert sombre et concentre.",
+       "composition": "extreme close-up",
+       "lighting": "the orange glow progressively blocked, a widening band of true darkness on the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of skin darkening to a deep concentrated green, against the pitted white coral block beneath. Extreme close-up. moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh7",
+      "shot_type": "Medium wide shot",
+      "description": "Completant l'ecran d'ombre.",
+      "image_prompt": {
+       "scene_description": "Completant l'ecran d'ombre.",
+       "composition": "medium wide shot",
+       "lighting": "the orange glow progressively blocked, a widening band of true darkness on the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the two silhouettes together sealing the gap in the light, on the dune crest above the black sand beach. Medium wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh8",
+      "shot_type": "Aerial shot",
+      "description": "Au-dessus, Zaza vole en cercles lents et bas.",
+      "image_prompt": {
+       "scene_description": "Au-dessus, Zaza vole en cercles lents et bas.",
+       "composition": "aerial shot",
+       "lighting": "the orange glow progressively blocked, a widening band of true darkness on the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot of the tropicbird circling slowly and low above the dark beach. Aerial shot. pale wind-rippled sand banked in smooth sweeping curves, coarse grasses combed inland, black basalt pebbles bared in the hollows; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh9",
+      "shot_type": "Medium close-up",
+      "description": "Son ventre creme offert a la lune comme un phare vivant.",
+      "image_prompt": {
+       "scene_description": "Son ventre creme offert a la lune comme un phare vivant.",
+       "composition": "medium close-up",
+       "lighting": "the orange glow progressively blocked, a widening band of true darkness on the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of her pale cream underside catching the moonlight in flight. Medium close-up. pale wind-rippled sand, its grains coarse and dry, a few dark basalt pebbles set in it; the light comes from high on the left, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh10",
+      "shot_type": "Tracking shot",
+      "description": "Guidant sans un mot les petits corps duveteux.",
+      "image_prompt": {
+       "scene_description": "Guidant sans un mot les petits corps duveteux.",
+       "composition": "tracking shot",
+       "lighting": "the orange glow progressively blocked, a widening band of true darkness on the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following her lead as small grey birds turn to follow beneath. Tracking shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh11",
+      "shot_type": "High angle shot",
+      "description": "Vers l'ombre grandissante que projette la dune.",
+      "image_prompt": {
+       "scene_description": "Vers l'ombre grandissante que projette la dune.",
+       "composition": "high angle shot",
+       "lighting": "the orange glow progressively blocked, a widening band of true darkness on the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of a widening band of true darkness spreading down from the dune. High angle shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh12",
+      "shot_type": "Medium shot",
+      "description": "Dodoli avance a quatre pattes parmi les petrels tombes.",
+      "image_prompt": {
+       "scene_description": "Dodoli avance a quatre pattes parmi les petrels tombes.",
+       "composition": "medium shot",
+       "lighting": "the orange glow progressively blocked, a widening band of true darkness on the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick moving low among fallen seabirds on the sand. Medium shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh13",
+      "shot_type": "Close-up",
+      "description": "Aile tendue, les rassemblant un a un.",
+      "image_prompt": {
+       "scene_description": "Aile tendue, les rassemblant un a un.",
+       "composition": "close-up",
+       "lighting": "the orange glow progressively blocked, a widening band of true darkness on the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of one small wing gently herding a downy chick forward. Close-up. pale wind-rippled sand, its grains coarse and dry, a few dark basalt pebbles set in it; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh14",
+      "shot_type": "Medium close-up",
+      "description": "Avec une douceur qui n'appartient qu'a lui : Par ici, petits.",
+      "image_prompt": {
+       "scene_description": "Avec une douceur qui n'appartient qu'a lui : Par ici, petits.",
+       "composition": "medium close-up",
+       "lighting": "the orange glow progressively blocked, a widening band of true darkness on the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick's face, patient and entirely gentle. Medium close-up. pale wind-rippled sand, its grains coarse and dry, a few dark basalt pebbles set in it; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh15",
+      "shot_type": "Wide shot",
+      "description": "Suivez la lune.",
+      "image_prompt": {
+       "scene_description": "Suivez la lune.",
+       "composition": "wide shot",
+       "lighting": "the orange glow progressively blocked, a widening band of true darkness on the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a line of small birds following the chick towards the shadowed dune. Wide shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s10",
+    "scene_heading": "EXT. CRÊTE DE LA DUNE - NUIT",
+    "description": "Au sommet de la dune, dans le vent du large, Dodoli et Ti-Jacques lancent un à un les pétrels dans la brise marine, seule façon pour eux de reprendre l'air depuis un sol plat.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis",
+     "Pétrels"
+    ],
+    "mood": "tendresse culminante, envol libérateur",
+    "shots": [
+     {
+      "shot_id": "s10_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Au sommet, face a l'ocean grand ouvert.",
+      "image_prompt": {
+       "scene_description": "Au sommet, face a l'ocean grand ouvert.",
+       "composition": "extreme wide shot",
+       "lighting": "clean moonlight only on the crest, the artificial glow entirely hidden behind the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the dune crest facing a wide open moonlit ocean. Extreme wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh2",
+      "shot_type": "Medium shot",
+      "description": "Le vent du large souffle plus fort, charge d'embruns.",
+      "image_prompt": {
+       "scene_description": "Le vent du large souffle plus fort, charge d'embruns.",
+       "composition": "medium shot",
+       "lighting": "clean moonlight only on the crest, the artificial glow entirely hidden behind the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of sea wind driving spray across the top of the dune. Medium shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges; every frond and blade tilted the same way, one leaf carried up off the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh3",
+      "shot_type": "Close-up",
+      "description": "Dodoli souleve avec precaution un premier petrel entre ses ailes.",
+      "image_prompt": {
+       "scene_description": "Dodoli souleve avec precaution un premier petrel entre ses ailes.",
+       "composition": "close-up",
+       "lighting": "clean moonlight only on the crest, the artificial glow entirely hidden behind the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the chick lifting a downy seabird carefully between both wings. Close-up. pale wind-rippled sand, its grains coarse and dry, a few dark basalt pebbles set in it; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh4",
+      "shot_type": "Extreme close-up",
+      "description": "Il sent son petit coeur battre affole contre ses plumes.",
+      "image_prompt": {
+       "scene_description": "Il sent son petit coeur battre affole contre ses plumes.",
+       "composition": "extreme close-up",
+       "lighting": "clean moonlight only on the crest, the artificial glow entirely hidden behind the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a tiny grey body pressed against rainbow-swirled chick feathers. Extreme close-up. pale wind-rippled sand, its grains coarse and dry, a few dark basalt pebbles set in it; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh5",
+      "shot_type": "Tracking shot",
+      "description": "Et le porte jusqu'au bord de la crete.",
+      "image_prompt": {
+       "scene_description": "Et le porte jusqu'au bord de la crete.",
+       "composition": "tracking shot",
+       "lighting": "clean moonlight only on the crest, the artificial glow entirely hidden behind the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the chick carrying his passenger to the edge of the crest. Tracking shot. pale wind-rippled sand banked in smooth sweeping curves, coarse grasses combed inland, black basalt pebbles bared in the hollows; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh6",
+      "shot_type": "Medium wide shot",
+      "description": "La ou l'air se souleve en cherchant la mer.",
+      "image_prompt": {
+       "scene_description": "La ou l'air se souleve en cherchant la mer.",
+       "composition": "medium wide shot",
+       "lighting": "clean moonlight only on the crest, the artificial glow entirely hidden behind the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the lip of the dune where the wind visibly lifts. Medium wide shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges; every frond and blade tilted the same way, one leaf carried up off the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh7",
+      "shot_type": "Medium close-up",
+      "description": "Il ouvre les ailes du petrel face au vent.",
+      "image_prompt": {
+       "scene_description": "Il ouvre les ailes du petrel face au vent.",
+       "composition": "medium close-up",
+       "lighting": "clean moonlight only on the crest, the artificial glow entirely hidden behind the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of long seabird wings being opened into the oncoming wind. Medium close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh8",
+      "shot_type": "Wide shot",
+      "description": "Et le relache.",
+      "image_prompt": {
+       "scene_description": "Et le relache.",
+       "composition": "wide shot",
+       "lighting": "clean moonlight only on the crest, the artificial glow entirely hidden behind the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the chick releasing the seabird from the crest into open air. Wide shot. pale wind-rippled sand banked in smooth sweeping curves, coarse grasses combed inland, black basalt pebbles bared in the hollows; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh9",
+      "shot_type": "High angle shot",
+      "description": "Le petit oiseau tombe un instant.",
+      "image_prompt": {
+       "scene_description": "Le petit oiseau tombe un instant.",
+       "composition": "high angle shot",
+       "lighting": "clean moonlight only on the crest, the artificial glow entirely hidden behind the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of the bird dropping briefly down the face of the dune. High angle shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh10",
+      "shot_type": "Low angle shot",
+      "description": "Puis le souffle marin le cueille.",
+      "image_prompt": {
+       "scene_description": "Puis le souffle marin le cueille.",
+       "composition": "low angle shot",
+       "lighting": "clean moonlight only on the crest, the artificial glow entirely hidden behind the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of the sea wind catching the falling bird from underneath. Low angle shot. pale wind-rippled sand banked in smooth sweeping curves, coarse grasses combed inland, black basalt pebbles bared in the hollows; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges; every frond and blade tilted the same way, one leaf carried up off the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh11",
+      "shot_type": "Full shot",
+      "description": "Ses ailes se deploient enfin pleinement.",
+      "image_prompt": {
+       "scene_description": "Ses ailes se deploient enfin pleinement.",
+       "composition": "full shot",
+       "lighting": "clean moonlight only on the crest, the artificial glow entirely hidden behind the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of long narrow seabird wings extending fully for the first time. Full shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh12",
+      "shot_type": "Extreme wide shot",
+      "description": "Et il s'eleve d'un coup net, vire vers le large.",
+      "image_prompt": {
+       "scene_description": "Et il s'eleve d'un coup net, vire vers le large.",
+       "composition": "extreme wide shot",
+       "lighting": "clean moonlight only on the crest, the artificial glow entirely hidden behind the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the bird rising cleanly and banking towards the open sea. Extreme wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh13",
+      "shot_type": "Medium shot",
+      "description": "Ti-Jacques en attrape un second avec une delicatesse inattendue.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques en attrape un second avec une delicatesse inattendue.",
+       "composition": "medium shot",
+       "lighting": "clean moonlight only on the crest, the artificial glow entirely hidden behind the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chameleon cradling a second seabird with surprising care. Medium shot. pale wind-rippled sand banked in smooth sweeping curves, coarse grasses combed inland, black basalt pebbles bared in the hollows; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh14",
+      "shot_type": "Close-up",
+      "description": "Il l'eleve au-dessus de sa tete.",
+      "image_prompt": {
+       "scene_description": "Il l'eleve au-dessus de sa tete.",
+       "composition": "close-up",
+       "lighting": "clean moonlight only on the crest, the artificial glow entirely hidden behind the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of small clawed hands raising a downy bird overhead. Close-up. pale wind-rippled sand, its grains coarse and dry, a few dark basalt pebbles set in it; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh15",
+      "shot_type": "Aerial shot",
+      "description": "Et le laisse filer dans la meme bourrasque salee.",
+      "image_prompt": {
+       "scene_description": "Et le laisse filer dans la meme bourrasque salee.",
+       "composition": "aerial shot",
+       "lighting": "clean moonlight only on the crest, the artificial glow entirely hidden behind the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot of the second bird sweeping away on the salted gust. Aerial shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh16",
+      "shot_type": "Wide shot",
+      "description": "L'un apres l'autre, les petrels s'envolent enfin de la crete.",
+      "image_prompt": {
+       "scene_description": "L'un apres l'autre, les petrels s'envolent enfin de la crete.",
+       "composition": "wide shot",
+       "lighting": "clean moonlight only on the crest, the artificial glow entirely hidden behind the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of seabirds launching one after another from the dune crest. Wide shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh17",
+      "shot_type": "Extreme close-up",
+      "description": "Le dernier, le plus petit, pousse un cri doux et tremblant.",
+      "image_prompt": {
+       "scene_description": "Le dernier, le plus petit, pousse un cri doux et tremblant.",
+       "composition": "extreme close-up",
+       "lighting": "clean moonlight only on the crest, the artificial glow entirely hidden behind the dune",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of the smallest chick's open beak giving a soft trembling call. Extreme close-up. pale wind-rippled sand, its grains coarse and dry, a few dark basalt pebbles set in it; moonlight comes from high on the left, one silver edge and cool blue shadow beside it; loose grit skipping on the rock, fine dust jumping clear of it."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s11",
+    "scene_heading": "EXT. CIEL AU-DESSUS DE L'OCÉAN - NUIT",
+    "description": "Les jeunes pétrels rejoignent enfin le ruban de lune sur l'eau, retrouvant des pétrels adultes venus à leur rencontre, et disparaissent peu à peu vers le large sous le regard silencieux du groupe.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis",
+     "Pétrels"
+    ],
+    "mood": "triomphe silencieux, immensité",
+    "shots": [
+     {
+      "shot_id": "s11_sh1",
+      "shot_type": "Wide shot",
+      "description": "Un par un puis par dizaines, les petrels rejoignent le ruban d'argent.",
+      "image_prompt": {
+       "scene_description": "Un par un puis par dizaines, les petrels rejoignent le ruban d'argent.",
+       "composition": "wide shot",
+       "lighting": "pure moonlight over open ocean, the silver ribbon the one bright thing in frame",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of many small seabirds converging on the moon path over the water. Wide shot. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh2",
+      "shot_type": "Extreme wide shot",
+      "description": "Que la lune trace sur l'eau noire.",
+      "image_prompt": {
+       "scene_description": "Que la lune trace sur l'eau noire.",
+       "composition": "extreme wide shot",
+       "lighting": "pure moonlight over open ocean, the silver ribbon the one bright thing in frame",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a long silver moon track across a black nocturnal ocean. Extreme wide shot. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; the light comes from high on the left, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh3",
+      "shot_type": "Aerial shot",
+      "description": "Minuscules silhouettes battantes.",
+      "image_prompt": {
+       "scene_description": "Minuscules silhouettes battantes.",
+       "composition": "aerial shot",
+       "lighting": "pure moonlight over open ocean, the silver ribbon the one bright thing in frame",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot of tiny beating silhouettes strung out above the sea. Aerial shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh4",
+      "shot_type": "Medium shot",
+      "description": "Bientot fondues avec d'autres, plus grandes, plus assurees.",
+      "image_prompt": {
+       "scene_description": "Bientot fondues avec d'autres, plus grandes, plus assurees.",
+       "composition": "medium shot",
+       "lighting": "pure moonlight over open ocean, the silver ribbon the one bright thing in frame",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of small birds joining larger steadier ones in the same flight line. Medium shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh5",
+      "shot_type": "Medium wide shot",
+      "description": "Des petrels adultes venus a leur rencontre depuis le large.",
+      "image_prompt": {
+       "scene_description": "Des petrels adultes venus a leur rencontre depuis le large.",
+       "composition": "medium wide shot",
+       "lighting": "pure moonlight over open ocean, the silver ribbon the one bright thing in frame",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of adult seabirds arriving from the open sea to meet the young. Medium wide shot. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh6",
+      "shot_type": "Close-up",
+      "description": "Comme si une famille invisible attendait cette nuit precise.",
+      "image_prompt": {
+       "scene_description": "Comme si une famille invisible attendait cette nuit precise.",
+       "composition": "close-up",
+       "lighting": "pure moonlight over open ocean, the silver ribbon the one bright thing in frame",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of an adult seabird turning its head to shepherd a smaller one. Close-up. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh7",
+      "shot_type": "Extreme wide shot",
+      "description": "Le flot d'ailes s'etire vers l'horizon.",
+      "image_prompt": {
+       "scene_description": "Le flot d'ailes s'etire vers l'horizon.",
+       "composition": "extreme wide shot",
+       "lighting": "pure moonlight over open ocean, the silver ribbon the one bright thing in frame",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a long thread of wings drawn out towards the sea horizon. Extreme wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh8",
+      "shot_type": "High angle shot",
+      "description": "Et disparait peu a peu dans l'obscurite de l'ocean.",
+      "image_prompt": {
+       "scene_description": "Et disparait peu a peu dans l'obscurite de l'ocean.",
+       "composition": "high angle shot",
+       "lighting": "pure moonlight over open ocean, the silver ribbon the one bright thing in frame",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of the flock thinning and fading into darkness over the water. High angle shot. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh9",
+      "shot_type": "Low angle shot",
+      "description": "Vers des mers que le groupe ne verra jamais.",
+      "image_prompt": {
+       "scene_description": "Vers des mers que le groupe ne verra jamais.",
+       "composition": "low angle shot",
+       "lighting": "pure moonlight over open ocean, the silver ribbon the one bright thing in frame",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of empty starlit sky where the last birds have gone. Low angle shot. far below, the ridge falls away in stacked layers of porous black basalt and green, the sea of clouds lying white across the lower slopes; the light comes from high on the left, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh10",
+      "shot_type": "Full shot",
+      "description": "Sur la crete, les quatre amis regardent, minuscules contre le ciel.",
+      "image_prompt": {
+       "scene_description": "Sur la crete, les quatre amis regardent, minuscules contre le ciel.",
+       "composition": "full shot",
+       "lighting": "pure moonlight over open ocean, the silver ribbon the one bright thing in frame",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of four small figures on the dune crest under an immense night sky. Full shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh11",
+      "shot_type": "Medium close-up",
+      "description": "Sans un mot, jusqu'au dernier battement d'aile.",
+      "image_prompt": {
+       "scene_description": "Sans un mot, jusqu'au dernier battement d'aile.",
+       "composition": "medium close-up",
+       "lighting": "pure moonlight over open ocean, the silver ribbon the one bright thing in frame",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the four faces turned seaward, silent and still, black sand and a thin line of foam just beyond them. Medium close-up. moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s12",
+    "scene_heading": "EXT. PLAGE - PREMIÈRES LUEURS DE L'AUBE",
+    "description": "À l'aube naissante face à l'océan, les quatre amis se reposent épuisés et satisfaits ; un dernier petit pétrel retardataire se blottit contre Gros-Louis, qui l'adopte sans hésiter.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis",
+     "Pétrels"
+    ],
+    "mood": "satisfaction paisible, tendresse, ouverture",
+    "shots": [
+     {
+      "shot_id": "s12_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Le ciel passe lentement du noir profond a un bleu d'encre.",
+      "image_prompt": {
+       "scene_description": "Le ciel passe lentement du noir profond a un bleu d'encre.",
+       "composition": "extreme wide shot",
+       "lighting": "first dawn, ink blue turning pale pink over the sea, then the first gold on the waves",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a night sky lifting slowly from black to deep ink blue, above the black sand beach and the low silvered vacoa crowns along the dune. Extreme wide shot. the light comes from high on the left, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh2",
+      "shot_type": "Wide shot",
+      "description": "Puis se teinte d'un rose pale du cote de l'horizon marin.",
+      "image_prompt": {
+       "scene_description": "Puis se teinte d'un rose pale du cote de l'horizon marin.",
+       "composition": "wide shot",
+       "lighting": "first dawn, ink blue turning pale pink over the sea, then the first gold on the waves",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of pale pink spreading along the sea horizon before sunrise. Wide shot. pale coral sand, black volcanic pebbles worn smooth, turquoise shallows behind and the reef line white beyond; the light comes from high on the left, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh3",
+      "shot_type": "Medium wide shot",
+      "description": "Le premier lever du jour observe face a la mer, non face aux montagnes.",
+      "image_prompt": {
+       "scene_description": "Le premier lever du jour observe face a la mer, non face aux montagnes.",
+       "composition": "medium wide shot",
+       "lighting": "first dawn, ink blue turning pale pink over the sea, then the first gold on the waves",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of a dawn breaking over open water instead of over mountains. Medium wide shot. pale coral sand, black volcanic pebbles worn smooth, turquoise shallows behind and the reef line white beyond; the light comes from high on the left, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh4",
+      "shot_type": "Full shot",
+      "description": "Les quatre amis, epuises et satisfaits, en tas au pied de la dune.",
+      "image_prompt": {
+       "scene_description": "Les quatre amis, epuises et satisfaits, en tas au pied de la dune.",
+       "composition": "full shot",
+       "lighting": "first dawn, ink blue turning pale pink over the sea, then the first gold on the waves",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of four small characters piled together against the base of a dune. Full shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh5",
+      "shot_type": "Medium close-up",
+      "description": "La peau de Ti-Jacques a repris son vert habituel, apaise.",
+      "image_prompt": {
+       "scene_description": "La peau de Ti-Jacques a repris son vert habituel, apaise.",
+       "composition": "medium close-up",
+       "lighting": "first dawn, ink blue turning pale pink over the sea, then the first gold on the waves",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chameleon back to a settled everyday green with a trace of gold. Medium close-up. pale coral sand and smooth black pebbles, the grain of the sand dry and bright; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh6",
+      "shot_type": "Close-up",
+      "description": "On devrait revenir, une autre nuit.",
+      "image_prompt": {
+       "scene_description": "On devrait revenir, une autre nuit.",
+       "composition": "close-up",
+       "lighting": "first dawn, ink blue turning pale pink over the sea, then the first gold on the waves",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the chameleon speaking quietly, eyes on the brightening horizon. Close-up. pale coral sand and smooth black pebbles, the grain of the sand dry and bright; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh7",
+      "shot_type": "Medium shot",
+      "description": "Un dernier petrel, reste en retrait, trop petit pour avoir suivi.",
+      "image_prompt": {
+       "scene_description": "Un dernier petrel, reste en retrait, trop petit pour avoir suivi.",
+       "composition": "medium shot",
+       "lighting": "first dawn, ink blue turning pale pink over the sea, then the first gold on the waves",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of one small grey seabird still on the sand, left behind by the flock. Medium shot. moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh8",
+      "shot_type": "Tracking shot",
+      "description": "S'approche en trottinant.",
+      "image_prompt": {
+       "scene_description": "S'approche en trottinant.",
+       "composition": "tracking shot",
+       "lighting": "first dawn, ink blue turning pale pink over the sea, then the first gold on the waves",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the little bird trotting across the sand towards the group. Tracking shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh9",
+      "shot_type": "Medium close-up",
+      "description": "Et vient se blottir contre le flanc rond de Gros-Louis.",
+      "image_prompt": {
+       "scene_description": "Et vient se blottir contre le flanc rond de Gros-Louis.",
+       "composition": "medium close-up",
+       "lighting": "first dawn, ink blue turning pale pink over the sea, then the first gold on the waves",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick nestling into soft brown spines without hesitation. Medium close-up. pale coral sand and smooth black pebbles, the grain of the sand dry and bright; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh10",
+      "shot_type": "Close-up",
+      "description": "Un sourire lent, une patte deja protectrice : Celui-la, il reste avec moi.",
+      "image_prompt": {
+       "scene_description": "Un sourire lent, une patte deja protectrice : Celui-la, il reste avec moi.",
+       "composition": "close-up",
+       "lighting": "first dawn, ink blue turning pale pink over the sea, then the first gold on the waves",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the tenrec's sleepy content face with one paw curved around the small bird. Close-up. pale coral sand and smooth black pebbles, the grain of the sand dry and bright; moonlight comes from high on the left, one silver edge and cool blue shadow beside it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh11",
+      "shot_type": "Medium shot",
+      "description": "Dodoli regarde l'horizon qui s'eclaire.",
+      "image_prompt": {
+       "scene_description": "Dodoli regarde l'horizon qui s'eclaire.",
+       "composition": "medium shot",
+       "lighting": "first dawn, ink blue turning pale pink over the sea, then the first gold on the waves",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the round chick watching the sea horizon fill with light. Medium shot. pale coral sand, black volcanic pebbles worn smooth, turquoise shallows behind and the reef line white beyond; moonlight comes from high on the left, cool blue shadow across the ground and silver on the edges."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh12",
+      "shot_type": "Extreme wide shot",
+      "description": "L'ocean s'etend a perte de vue : Demain, la mer nous attend encore.",
+      "image_prompt": {
+       "scene_description": "L'ocean s'etend a perte de vue : Demain, la mer nous attend encore.",
+       "composition": "extreme wide shot",
+       "lighting": "first dawn, ink blue turning pale pink over the sea, then the first gold on the waves",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of an endless dawn ocean opening beyond the black sand. Extreme wide shot. the light comes from high on the left, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh13",
+      "shot_type": "Wide shot",
+      "description": "Cinq silhouettes tranquilles, les premieres vagues dorees a leurs pieds.",
+      "image_prompt": {
+       "scene_description": "Cinq silhouettes tranquilles, les premieres vagues dorees a leurs pieds.",
+       "composition": "wide shot",
+       "lighting": "first dawn, ink blue turning pale pink over the sea, then the first gold on the waves",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of five small silhouettes on black sand as the first golden waves reach them. Wide shot."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   }
+  ],
+  "revision_requested": false,
+  "revision_target": null
+ }
+}

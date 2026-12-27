@@ -1,0 +1,229 @@
+{
+ "episode_num": 30,
+ "episode_id": "ep_cb8b5aa60c28",
+ "titre": "Le sauvetage de Ti-Jacques",
+ "plans": 0,
+ "sha256": "a150a7fb424c5fade10c2e47f5f43f25a2e56996eb090b4a7cd83437960665f3",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "kayamb léger"
+     ],
+     "tone": "calme, lumineux, presque somnolent",
+     "timing_note": "entre doucement dès le premier plan, s'efface presque totalement quand Ti-Jacques s'endort"
+    },
+    "sfx": [
+     "clapotis léger des mares",
+     "bourdonnement d'insecte lointain",
+     "raclement de coquille de bernard-l'hermite sur la roche"
+    ],
+    "ambiance": "ressac lointain régulier contre la barrière de récif",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler léger"
+     ],
+     "tone": "joyeux, rythmé, complice",
+     "timing_note": "monte en énergie à chaque éclaboussure, calé sur le rire des deux personnages"
+    },
+    "sfx": [
+     "éclaboussures",
+     "battements d'ailes de Zaza",
+     "rire aquatique de Dodoli"
+    ],
+    "ambiance": "vaguelettes du lagon, brise légère",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales tenues",
+      "bobre grave"
+     ],
+     "tone": "tension sourde, suspendue",
+     "timing_note": "presque inaudible, une seule note tenue qui monte imperceptiblement avec le niveau de l'eau"
+    },
+    "sfx": [
+     "clapotis de l'eau montante entre les roches",
+     "envol du héron",
+     "silence soudain des bernards-l'hermite qui désertent"
+    ],
+    "ambiance": "houle qui se renforce au loin derrière la barrière",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "rouler percussif",
+      "cordes occidentales staccato"
+     ],
+     "tone": "brutal, alarme, chaos soudain",
+     "timing_note": "explose au moment exact où la vague frappe le rocher"
+    },
+    "sfx": [
+     "fracas de la vague",
+     "éclaboussure violente",
+     "cri étranglé de Ti-Jacques",
+     "bois flotté qui s'entrechoque"
+    ],
+    "ambiance": "courant tumultueux, embruns",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales tendues"
+     ],
+     "tone": "alerte, basculement immédiat",
+     "timing_note": "coupe net la musique joyeuse de la scène précédente sur le cri au loin"
+    },
+    "sfx": [
+     "cri lointain de Ti-Jacques étouffé par les vagues",
+     "envol soudain de Zaza",
+     "éclaboussures de Dodoli replongeant"
+    ],
+    "ambiance": "vaguelettes du rivage, brise",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "kayamb rapide",
+      "rouler"
+     ],
+     "tone": "urgence, vitesse",
+     "timing_note": "rythme calé sur le battement d'ailes de Zaza en piqué"
+    },
+    "sfx": [
+     "vent dans les plumes de Zaza",
+     "claquement des vagues contre les patates de corail",
+     "grincement sourd de la noix de coco ballottée"
+    ],
+    "ambiance": "large tumultueux au niveau de la passe",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales montantes",
+      "kayamb"
+     ],
+     "tone": "effort, rapprochement, espoir fragile",
+     "timing_note": "crescendo continu jusqu'à l'accroche de Ti-Jacques au cou de Dodoli"
+    },
+    "sfx": [
+     "éclaboussures de nage intense",
+     "griffes de Ti-Jacques s'agrippant",
+     "froissement d'algues arrachées"
+    ],
+    "ambiance": "courant fort, embruns, vagues de la passe",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "rouler",
+      "cordes occidentales",
+      "kayamb"
+     ],
+     "tone": "tension maximale, effort collectif",
+     "timing_note": "pic musical exact sur la réplique « Jamais », puis relâchement amorcé dès le franchissement du rebord"
+    },
+    "sfx": [
+     "craquement de la liane tendue",
+     "battements d'ailes désespérés de Zaza",
+     "clapot violent contre le platier immergé"
+    ],
+    "ambiance": "courant au plus fort, grondement de la passe",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "bobre grave",
+      "cordes occidentales tenues et douces"
+     ],
+     "tone": "soulagement épuisé, tendre",
+     "timing_note": "entre très doucement après plusieurs secondes de silence total sur le sable"
+    },
+    "sfx": [
+     "respiration haletante des trois personnages",
+     "ressac léger sur le sable"
+    ],
+    "ambiance": "calme retrouvé du lagon intérieur",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "kayamb léger"
+     ],
+     "tone": "chaleureux, apaisé, complice",
+     "timing_note": "reprend doucement le motif d'ouverture de Ti-Jacques mais enrichi d'une voix de kayamb supplémentaire -- le motif du groupe"
+    },
+    "sfx": [
+     "tape de la queue de Ti-Jacques sur la roche",
+     "vent doux du soir dans les filaos"
+    ],
+    "ambiance": "lagon calme, marée haute tranquille",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales amples",
+      "bobre"
+     ],
+     "tone": "ample, paisible, résolu",
+     "timing_note": "thème final tenu, s'efface lentement sur le fondu"
+    },
+    "sfx": [
+     "ressac régulier contre la barrière de récif",
+     "brise du soir"
+    ],
+    "ambiance": "crépuscule sur le lagon entier",
+    "silence_intentionnel": true
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Ti-Jacques (prudence)",
+    "description": "Courte phrase descendante au bobre, trois notes espacées comme des pas prudents -- réapparaît à chaque fois qu'il teste une prise avant de s'y fier (s1, s10)."
+   },
+   {
+    "character_or_theme": "Dodoli (détermination)",
+    "description": "Motif de cordes occidentales ascendant, de plus en plus insistant à mesure qu'il approche du danger (s5, s7, s8) -- signe qu'il n'est plus le nageur hésitant de ses débuts."
+   },
+   {
+    "character_or_theme": "Zaza (vol)",
+    "description": "Roulement rapide de kayamb en triples croches, calé sur son battement d'ailes -- entendu à chaque envol ou piqué (s5, s6, s7)."
+   },
+   {
+    "character_or_theme": "Le lagon (menace et refuge)",
+    "description": "Nappe de cordes tenues qui bascule du grave inquiétant (marée montante, s3-s4) au chaud et apaisé (plage, s9-s11) -- le même lagon, deux visages."
+   },
+   {
+    "character_or_theme": "Le groupe (grandir ensemble)",
+    "description": "Reprise orchestrale discrète du thème du générique de l'Épisode 1 dans les dernières notes de s10-s11, superposée au motif de Ti-Jacques -- l'ancien sauvé (Dodoli) devenu sauveteur, aux côtés de Zaza."
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "episode_num": 10,
+ "episode_id": "ep_e57323c1006b",
+ "titre": "Le mystère de la Plaine des Palmistes",
+ "plans": 0,
+ "sha256": "c2c5f4cafcd7688f06e2b3ce84d659509677ad31b3436cb6497ba3d6440b07c4",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant claire et directe, légèrement flûtée",
+    "age_range": "5-7 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "enthousiasme d'enquêteur amateur",
+     "émerveillement sincère",
+     "précipitation joyeuse jamais découragée"
+    ],
+    "direction_notes": "Jouer le « détective » au premier degré total, jamais avec un clin d'œil ironique à la caméra — pour Dodoli, se déclarer détective (s2, « Je suis officiellement détective ») est aussi sérieux et sincère que n'importe quelle autre découverte du monde. Garder l'énergie identique entre les fausses pistes (s4, s6) et la scène de jeu final (s10) : c'est la même curiosité qui l'anime du début à la fin, jamais de déception dans la voix quand l'enquête se révèle être un jeu.",
+    "tts_hint": "pitch médium-aigu, débit vif, petite emphase espiègle sur les mots « détective » et « toujours »"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse, timbre fin, toujours un ton en dessous de l'assurance",
+    "age_range": "6-8 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "escalade d'inquiétude méthodique",
+     "cri de panique bref au sommet de la fausse piste",
+     "chaleur discrète en clôture"
+    ],
+    "direction_notes": "La couleur de peau porte l'essentiel de l'émotion (rappel : rouge=panique, bleu=sérénité, jaune=inquiétude, doré=rire sincère) — la voix doit rester en retrait et analytique la plupart de l'épisode, y compris dans ses déductions erronées (s4, il énonce sa fausse théorie du piège avec le même sérieux posé qu'une déduction juste, jamais hystérique). Seul le pic de panique en s6 justifie un vrai cri. La dernière réplique (s11) doit sonner comme un aveu tendre et amusé de lui-même, pas comme une blague appuyée.",
+    "tts_hint": "pitch aigu instable, débit ralenti sur les déductions, montée brève et sèche sur le cri de s6, adouci en fin d'épisode"
+   },
+   {
+    "character": "Rikiki",
+    "voice_type": "voix aiguë et rapide, pleine d'entrain, légèrement essoufflée",
+    "age_range": "voix d'enfant très jeune (tangue nouvellement introduit)",
+    "accent": "créole réunionnais léger, très enjoué",
+    "tone_references": [
+     "fierté du plus rapide de la bande",
+     "panique comique brève (s8)",
+     "invitation généreuse (s10)"
+    ],
+    "direction_notes": "Rikiki parle toujours comme s'il était déjà à mi-course — jamais de silence entre les mots, une réplique chasse l'autre. Son cri de panique (s8, « On est découverts ! ») doit rester joueur, jamais réellement effrayé : c'est un jeu d'enfant pris la main dans le sac, pas un vrai danger.",
+    "tts_hint": "pitch aigu, débit très rapide, légère respiration audible entre les répliques comme après une glissade"
+   },
+   {
+    "character": "Dodine",
+    "voice_type": "voix ronde et rieuse, entrecoupée de fous rires",
+    "age_range": "voix d'enfant très jeune (tangue nouvellement introduit)",
+    "accent": "créole réunionnais léger, chaleureux",
+    "tone_references": [
+     "fou rire à peine contenu",
+     "fausse indignation comique (s9)",
+     "insistance affectueuse (s10)"
+    ],
+    "direction_notes": "Le rire de Dodine doit affleurer même dans ses répliques les plus sérieuses en apparence — c'est elle qui manque de trahir le groupe en riant depuis le talus de fougères (s3), un running gag qui doit rester perceptible dans le timbre de sa voix tout au long de l'épisode.",
+    "tts_hint": "pitch aigu et rond, petites cassures de voix façon rire retenu, débit qui s'accélère quand elle est excitée"
+   },
+   {
+    "character": "Velours",
+    "voice_type": "voix posée et précise, faussement solennelle",
+    "age_range": "voix d'enfant très jeune (tangue nouvellement introduit)",
+    "accent": "créole réunionnais léger, très posé pour son âge",
+    "tone_references": [
+     "flegme total même en pleine panique du groupe (s8)",
+     "humour pince-sans-rire (s9)"
+    ],
+    "direction_notes": "Velours est le contrepoint comique de Rikiki et Dodine : il ne hausse jamais le ton, même dans sa réplique la plus dramatique en apparence (« Trop tard, Dodine. Beaucoup trop tard. »). Jouer chaque réplique comme un verdict officiel rendu par un juge très jeune et très sérieux de lui-même — c'est tout le comique du personnage.",
+    "tts_hint": "pitch médium, débit lent et régulier, quasi aucune inflexion émotionnelle, légère pause avant chaque « verdict »"
+   }
+  ],
+  "recording_notes": "Épisode d'introduction pour Rikiki, Dodine et Velours (bande de tangues distincte de Gros-Louis, cf. Ép.2 — ne pas confondre les voix ni les réutiliser telles quelles) : prévoir une session de groupe pour les trois tangues afin de capter le naturel des répliques qui se chevauchent (s8-s9, cf. voice_hints de la fiche 'Tangues' de la bible : chœur de petits cris joyeux, se coupent la parole). Attention à la cohérence de couleur/humeur de Ti-Jacques (s1 vert -> s3 jaune vif -> s4 orange-rouge -> s6 rouge vif -> s7 vert perplexe -> s9-s10 apaisé -> s11 doré) : le doublage doit toujours suivre la couleur, jamais la contredire. Aucune réplique de cet épisode ne doit sonner moqueuse envers les tangues une fois le malentendu résolu — l'humour vient de la situation, jamais des personnages entre eux."
+ }
+}

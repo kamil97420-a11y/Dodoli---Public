@@ -1,0 +1,52 @@
+{
+ "episode_num": 32,
+ "episode_id": "ep_2a314f2d9a90",
+ "titre": "Le mystère des poissons-perroquets",
+ "plans": 0,
+ "sha256": "279509bd426ae6f98f2232f2a4000ec00cdf92356f7d80a1160dfd1e3cfd6195",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "jeune garçon, timbre clair et enjoué",
+    "age_range": "enfant (équivalent développemental 5-7 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement sincère, jamais blasé",
+     "enthousiasme physique immédiat",
+     "candeur comique dans les fausses théories"
+    ],
+    "direction_notes": "Joue l'enquêteur du cœur plutôt que de la tête : il croit sincèrement à chaque théorie de Ti-Jacques l'instant où elle est énoncée, avant de l'oublier aussitôt à la suivante. Sous l'eau, répliques étouffées par des bulles ('(bulles)') — voix légèrement comprimée, jamais paniquée, même face au 'fantôme' de s7.",
+    "tts_hint": "voix haute, débit vif, léger effet de bulles/étouffement sur les répliques sous-marines"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fine, registre moyen-aigu",
+    "age_range": "enfant (équivalent développemental 6-8 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "fausse assurance de détective amateur",
+     "prudence tremblante",
+     "pointe d'humour involontaire",
+     "fascination scientifique sincère en s10"
+    ],
+    "direction_notes": "Sa paranoïa habituelle devient ici un atout comique : il présente ses théories les plus farfelues (monstre, lune, magie) avec le sérieux d'un vrai chercheur. Jouer 'Suspect numéro un/deux' comme une annonce solennelle, jamais comme une blague consciente — l'humour vient du décalage, pas de l'auto-dérision. Peau et voix reprennent ensemble le même mouvement d'émotion (rouge=alerte, jaune=doute, vert=retour au calme, bleu=sérénité finale).",
+    "tts_hint": "voix étouffée sous l'eau, chuchotements tendus en planque (s4, s6), pic de fascination en s10, teinte posée en s12"
+   },
+   {
+    "character": "Poissons-perroquets",
+    "voice_type": "voix grave et croquante, identique au timbre déjà établi à l'Épisode 27",
+    "age_range": "adulte (registre indéterminé)",
+    "accent": "créole réunionnais léger, texture rocailleuse",
+    "tone_references": [
+     "fierté modeste inchangée depuis l'Épisode 27",
+     "amusement tranquille face à la frayeur des deux amis",
+     "imperturbable même sur le sujet le plus embarrassant"
+    ],
+    "direction_notes": "Il s'agit du MÊME individu qu'à l'Épisode 27, retrouvé seul cette fois dans son abri nocturne — la voix doit rester reconnaissable, seulement plus ensommeillée à son réveil (s8) puis pleinement alerte et espiègle en s10. Sa réplique 'La dernière fois, je vous ai dit. Cette fois, je vous montre tout.' doit sonner comme un clin d'œil direct au spectateur qui suit la série, pas comme une explication pour les nouveaux venus. Jamais de gêne ni de ton professoral sur le sujet de l'expulsion du sable en s10 — la même fierté besogneuse que pour la mastication.",
+    "tts_hint": "texture granuleuse ajoutée à la voix, voix ralentie et pâteuse en s8 (réveil), crissement de fond synchronisé aux syllabes en s9-s10"
+   }
+  ],
+  "recording_notes": "Toutes les répliques marquées '(bulles)' dans le script (scènes s7 à s10, sous l'eau) doivent recevoir un traitement de voix étouffée/comprimée en post-production. Le crissement de mastication et le raclement de la mâchoire pharyngienne (sfx, s9-s10) ne doivent jamais couvrir les répliques de Ti-Jacques et du poisson-perroquet — équilibrage prioritaire sur l'intelligibilité, le cœur comique de l'épisode reposant sur ce contraste entre bruit organique et dialogue précis. Les répliques de Ti-Jacques en s3 ('Suspect numéro un/deux') doivent être enregistrées avec une respiration entre chaque suspect, comme une pause dramatique de présentateur."
+ }
+}

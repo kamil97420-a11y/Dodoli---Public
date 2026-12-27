@@ -1,0 +1,48 @@
+{
+ "episode_num": 34,
+ "episode_id": "ep_17f929718bcd",
+ "titre": "La menace de l'étoile de mer",
+ "plans": 0,
+ "sha256": "85ce3fd4e173afc01a21897da3151429033cf3f9bc8077548abcb34813687e86",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "Voix d'enfant claire, timbre aigu et chaleureux, souffle court dans l'effort",
+    "age_range": "5-7 ans (voix d'enfant)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité immédiate et sans peur face à l'inconnu, y compris face à des centaines d'étoiles de mer",
+     "précipitation initiale (s4) qui se transforme en patience apprise (s9) -- l'évolution doit s'entendre dans le débit"
+    ],
+    "direction_notes": "Jouer s4 comme une surprise physique brève, jamais une panique -- la douleur passe, la curiosité reste. À l'inverse, s9 doit sonner délibérément ralenti par rapport au reste de l'épisode : Dodoli choisit consciemment ce rythme, pour la première fois de la série.",
+    "tts_hint": "pitch élevé, débit vif sauf en s9 où il ralentit nettement et baisse le volume, légère respiration audible après l'effort"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "Voix de jeune fille assurée, timbre clair, plus sec et net en vol",
+    "age_range": "9-11 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "leadership naturel qui se réactive dès qu'une action concrète est possible (s7, s8)",
+     "gravité inhabituelle en s3 -- un des rares moments où son ton joueur habituel disparaît complètement"
+    ],
+    "direction_notes": "Le contraste entre l'insouciance de s1 et le sérieux de s3 doit être net et immédiat, sans transition adoucie -- c'est ce contraste qui installe l'urgence de l'épisode. Le cri de s10 (\"Ils sont là !\") est un soulagement, pas un cri de guerre : ton triomphal mais chaleureux, jamais dur.",
+    "tts_hint": "pitch moyen-aigu, débit rapide et net en vol (s8, s10), plus posé et grave au sol (s3, s11)"
+   },
+   {
+    "character": "Tritons",
+    "voice_type": "Voix collective grave et résonnante, comme un souffle dans une conque marine, cadence extrêmement lente",
+    "age_range": "voix ancienne, intemporelle -- ni jeune ni précisément âgée, plutôt géologique",
+    "accent": "créole réunionnais léger, très estompé par la lenteur et la résonance",
+    "tone_references": [
+     "détermination tranquille et sans urgence apparente, même face à l'ampleur du problème",
+     "chaque mot pesé comme s'il coûtait un effort physique réel à prononcer -- jamais de phrase longue"
+    ],
+    "direction_notes": "Ne jamais accélérer le débit, même si le montage autour d'eux est rapide (s8) -- le contraste de rythme EST le personnage. Traiter comme une seule voix collective représentant tous les Tritons rencontrés dans l'épisode, pas un individu nommé.",
+    "tts_hint": "pitch très grave, traitement de réverbération type conque/coquillage, débit extrêmement lent avec de longs silences entre les mots, pas d'inflexion émotive marquée"
+   }
+  ],
+  "recording_notes": "Enregistrer Dodoli et Zaza en groupe pour les scènes de découverte conjointe (s2, s3, s5) afin de garder le naturel du basculement d'insouciance à sérieux. La voix des TRITONS (s7) est à traiter en post-production avec un fort effet de réverbération grave et un ralenti du débit en plus du travail vocal -- l'objectif est une sensation géologique, jamais un simple monstre marin qui parle. Ne jamais donner aux étoiles de mer de voix ou de vocalisation propre dans cet épisode : elles restent un phénomène naturel silencieux, jamais un antagoniste qui s'exprime."
+ }
+}

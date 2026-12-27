@@ -1,0 +1,88 @@
+{
+ "episode_num": 9,
+ "episode_id": "ep_e2448e4773c7",
+ "titre": "Le festin des Goyaviers",
+ "plans": 0,
+ "sha256": "9df19fe9e312baffd020b00e5b479da796e68f9a0768d2febc0e93bc1e969e8f",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant claire et directe, légèrement flûtée",
+    "age_range": "5-7 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "empathie immédiate",
+     "initiative douce sans autorité imposée",
+     "chaleur sincère"
+    ],
+    "direction_notes": "Dodoli mène l'enquête du malentendu (s7) sans jamais hausser le ton ni accuser — sa curiosité reste la même que face à un scarabée ou un papillon (Ép.1) : il veut comprendre, pas gronder. La réplique finale (s12, « Merci, Gros-Louis. ») doit rester simple, presque murmurée, jamais démonstrative.",
+    "tts_hint": "pitch médium-aigu, débit vif sur l'enthousiasme initial (s1), ralenti et chaleureux sur l'aparté (s7) et la clôture (s12)"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse, timbre fin, toujours un ton en dessous de l'assurance",
+    "age_range": "6-8 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence sociale plutôt que physique",
+     "malaise silencieux porté par la peau",
+     "chaleur dorée en clôture"
+    ],
+    "direction_notes": "Épisode particulier pour Ti-Jacques : sa seule réplique parlée arrive dès s1 — pour le reste, toute son évolution émotionnelle (jaune pâle -> gris terne -> doré chaleureux) passe par la couleur de peau, jamais par la voix. Le doublage doit donc rester quasi muet après s1, avec seulement des réactions non verbales (soupirs, petits bruits de gorge) à synchroniser sur les changements de teinte.",
+    "tts_hint": "pitch aigu instable en s1, puis silence vocal presque total jusqu'à la clôture — prévoir uniquement des respirations et petits sons ambiants"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave et lente, jamais pressée, chaleur bourrue",
+    "age_range": "adulte jeune (voix, personnage introduit à 10 ans dans le canon)",
+    "accent": "créole réunionnais léger, plus prononcé et posé que Dodoli/Ti-Jacques",
+    "tone_references": [
+     "dignité tranquille inchangée depuis Ép.2",
+     "sincérité totale dans le malentendu (jamais de mauvaise foi)",
+     "humour pince-sans-rire en clôture de crise (s11)",
+     "vulnérabilité discrète au moment du partage de sa propre goyave (s12)"
+    ],
+    "direction_notes": "Rôle central de l'épisode. RÈGLE ABSOLUE : ne jamais jouer Gros-Louis comme goinfre ou égoïste, même dans les scènes s4-s6 où il mange toute la récolte — sa voix doit rester aussi digne et posée qu'à l'accoutumée, convaincu de bien faire. Le seul moment de rupture de ton est s7 (« Ils attendaient... que je partage ? ») : première fois qu'il perd son flegme, à jouer comme une stupeur sincère, jamais comme de la honte écrasante. s9-s10 : retour à sa placidité habituelle, mais avec une pointe d'entrain inhabituelle (pas plus vif que d'ordinaire). s12 doit sonner comme la confidence la plus intime de tout l'épisode — presque un secret partagé.",
+    "tts_hint": "pitch grave, débit lent et régulier constant sauf légère accélération d'entrain en s9, chute de volume et de débit en s12 (quasi-chuchoté)"
+   },
+   {
+    "character": "Tec-Tec",
+    "voice_type": "trilles rapides ponctuées de mots courts, énergique",
+    "age_range": "petit oiseau (voix enfantine, aiguë)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "excitation permanente",
+     "gratitude explosive et brève"
+    ],
+    "direction_notes": "Un seul mot parlé dans tout l'épisode (« Merci ! », s8), mais entouré de trilles et pépiements abondants à toutes ses apparitions — la joie du personnage se joue dans le son, pas dans les mots.",
+    "tts_hint": "pitch très aigu, débit rapide, montée mélodique franche sur l'unique mot prononcé"
+   },
+   {
+    "character": "Oiseau moqueur",
+    "voice_type": "moqueries légères, jamais cruelles",
+    "age_range": "jeune adulte (voix)",
+    "accent": "créole réunionnais léger, un peu frimeur",
+    "tone_references": [
+     "taquinerie affectueuse",
+     "jamais de méchanceté réelle"
+    ],
+    "direction_notes": "Sa seule réplique (s11) doit sonner comme une blague entre amis, pas comme une moquerie blessante — le sourire s'entend dans le ton, conforme au Golden Rule du studio (humour visuel/physique, jamais sarcastique/verbal au sens blessant).",
+    "tts_hint": "pitch médium, débit assuré et un peu frimeur, sourire audible dans l'intonation finale"
+   },
+   {
+    "character": "Tangues",
+    "voice_type": "chœur de petits cris joyeux, se coupent la parole",
+    "age_range": "petits (voix enfantine, très aiguë)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "déception muette et digne (s6)",
+     "joie éclatante et reconnaissante (s11)"
+    ],
+    "direction_notes": "C'est le plus jeune des trois Tangues qui porte la voix du groupe dans cet épisode (s6 et s11) — sa réplique en s6 doit être la plus délicate de l'épisode : aucune trace de reproche, seulement une petite déception sincère d'enfant. Le « Merci ! » de s11 doit au contraire éclater sans retenue, en écho direct au « Merci ! » de Tec-Tec en s8.",
+    "tts_hint": "pitch très aigu et fragile en s6 (presque un murmure), pitch aigu et éclatant en s11 (sans retenue)"
+   }
+  ],
+  "recording_notes": "Épisode choral autour de la petite faune des Hauts : prévoir une passe de mixage dédiée à l'équilibre entre les voix parlées (Dodoli, Ti-Jacques, Gros-Louis) et les vocalises non verbales (trilles de Tec-Tec, pépiements des Tangues) qui portent une grande partie de l'ambiance sonore du pique-nique. Attention particulière à Gros-Louis : sa voix ne doit JAMAIS trahir de goinfrerie ou d'égoïsme, y compris pendant les scènes s4-s6 où il termine seul toute la récolte de goyaviers — le jeu doit rester digne et sincère de bout en bout, la comédie venant du décalage entre son sérieux et la situation, jamais d'un trait de caractère négatif. Contrôle qualité recommandé sur la continuité de la couleur de peau de Ti-Jacques (s1-s2 jaune pâle, s5 gris terne, s12 doré chaleureux) en miroir du ton vocal joué."
+ }
+}

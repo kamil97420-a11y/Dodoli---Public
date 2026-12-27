@@ -1,0 +1,64 @@
+{
+ "episode_num": 64,
+ "episode_id": "ep_c887c8aeef51",
+ "titre": "La brume de Marla",
+ "plans": 0,
+ "sha256": "f180ae3937f5dcb6c3cfd197c8d2cf096efffb3b90f587d58142dc95bd64ad17",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix enfantine claire, medium-aigu, timbre doux",
+    "age_range": "5-7 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité tranquille",
+     "émerveillement contemplatif",
+     "calme volontaire"
+    ],
+    "direction_notes": "Épisode plus intérieur que d'habitude : Dodoli parle bas, sans précipitation, ses répliques portent une écoute réelle plutôt qu'une excitation physique. Sur 'Je voudrais voler au-dessus. Juste voir.', garder la frustration très légère, jamais larmoyante ni appuyée — un souffle, pas une plainte.",
+    "tts_hint": "pitch légèrement abaissé par rapport aux épisodes d'action, débit lent, pauses respirées entre les phrases"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse medium-aigu, tremblante sur les pointes d'inquiétude",
+    "age_range": "6-8 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence sonore",
+     "soulagement chaleureux",
+     "protecteur discret"
+    ],
+    "direction_notes": "La peur de perdre Gros-Louis (scène s5) doit rester contenue — un cri étouffé par la brume, jamais un hurlement de panique pure ; le ton reste celui d'un sanctuaire de paix (Mafate), pas d'un danger réel. Sur 'Ce ronflement... c'est lui !', laisser le soulagement adoucir la voix d'un coup.",
+    "tts_hint": "légers tremolos sur les mots répétés ('Gros-Louis ? Gros-Louis !'), respiration audible avant chaque réplique"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix assurée, medium, timbre net et clair",
+    "age_range": "voix adolescente/jeune adulte",
+    "accent": "créole réunionnais léger, diction très nette",
+    "tone_references": [
+     "leadership tranquille",
+     "franchise directe",
+     "tendresse pudique"
+    ],
+    "direction_notes": "Zaza porte la ligne-thèse de l'épisode ('On n'a plus d'yeux. On a des oreilles.') — la dire avec la certitude calme d'une évidence, pas comme une leçon. Sur 'Moi aussi, j'ai essayé. Écoute, plutôt.', baisser sensiblement le volume : c'est le seul moment de vraie douceur exposée de Zaza dans l'épisode.",
+    "tts_hint": "débit un peu plus rapide que Dodoli et Ti-Jacques sauf sur la ligne de réconfort s10, où il ralentit nettement"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave, très lente, pâteuse de sommeil",
+    "age_range": "voix adulte bonhomme",
+    "accent": "créole réunionnais léger, très arrondi",
+    "tone_references": [
+     "sieste ininterrompue",
+     "bonhomie totale",
+     "comique par contraste"
+    ],
+    "direction_notes": "Une seule réplique, à livrer comme si absolument rien ne s'était passé — aucune trace de l'inquiétude du groupe ne doit transparaître. Le ronflement lui-même (avant la réplique) doit être un motif sonore clairement identifiable, presque musical, pas un simple bruit générique.",
+    "tts_hint": "pitch très grave, fin de phrase en bâillement, quasi chantée sur 'goûter'"
+   }
+  ],
+  "recording_notes": "Épisode sonore par nature : enregistrer les quatre voix dans un espace légèrement réverbéré (jamais sec) pour que la brume et l'écho du rempart (scène s9) puissent être crédibles au mixage. Garder de larges espaces de silence technique entre les répliques — l'épisode vit du silence autant que de la parole, ne jamais combler ces blancs en post-production."
+ }
+}

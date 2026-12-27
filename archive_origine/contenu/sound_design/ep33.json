@@ -1,0 +1,239 @@
+{
+ "episode_num": 33,
+ "episode_id": "ep_edcc88f466dd",
+ "titre": "Le trésor de l'Ermitage",
+ "plans": 0,
+ "sha256": "43ba38dece64441ccdab0de4f0cc76ef15d7c41c2f64a5232ec22bf13147fea8",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "cordes occidentales"
+     ],
+     "tone": "doux, matinal, en éveil",
+     "timing_note": "entrée légère sous le générique de scène, monte doucement quand Dodoli s'arrête net"
+    },
+    "sfx": [
+     "ressac lointain sur la barrière de corail",
+     "vent dans les filaos",
+     "pas sur le sable humide"
+    ],
+    "ambiance": "lagon calme de marée basse, brise légère",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "kayamb"
+     ],
+     "tone": "curieux, en suspension, puis espiègle",
+     "timing_note": "pincement de bobre isolé au déroulement de la feuille, thème 'trésor' esquissé pour la première fois"
+    },
+    "sfx": [
+     "froissement de feuille de vacoa séchée",
+     "sable qui glisse",
+     "petit cri de surprise de Dodoli"
+    ],
+    "ambiance": "plage calme, ressac en fond",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "rouler",
+      "cordes occidentales"
+     ],
+     "tone": "élan, énergie ascendante",
+     "timing_note": "montée rythmique sur le piqué de Zaza, motif de vol de Zaza introduit"
+    },
+    "sfx": [
+     "battements d'ailes de Zaza",
+     "sifflement du vent",
+     "clapotis lointain du lagon"
+    ],
+    "ambiance": "air marin, hauteur, grand espace ouvert",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre"
+     ],
+     "tone": "léger, un brin comique",
+     "timing_note": "petite chute mélodique sur la découverte du crabe, remonte aussitôt sur la relance de Zaza"
+    },
+    "sfx": [
+     "clapotis de flaques",
+     "craquement de corail sec",
+     "détalement de crabe"
+    ],
+    "ambiance": "récif exposé, chaleur de milieu de matinée",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "kayamb"
+     ],
+     "tone": "tendu puis attendrissant",
+     "timing_note": "cordes nerveuses sur la peur de Ti-Jacques, adoucies dès qu'il grimpe sur Gros-Louis"
+    },
+    "sfx": [
+     "clapotis d'eau",
+     "petit cri étranglé de Ti-Jacques",
+     "pagayage lent de Gros-Louis"
+    ],
+    "ambiance": "chenal d'eau calme, tension contenue",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "rouler",
+      "cordes occidentales"
+     ],
+     "tone": "urgent, percussif",
+     "timing_note": "rythme précipité sur le courant qui arrache la carte, coupure nette sur 'Je l'ai.'"
+    },
+    "sfx": [
+     "clapotis de courant",
+     "roulement de Gros-Louis dans l'eau",
+     "cri de Dodoli"
+    ],
+    "ambiance": "passe de courant, tension physique",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler"
+     ],
+     "tone": "urgence contenue, avance déterminée",
+     "timing_note": "pulsation régulière évoquant la montée de la marée"
+    },
+    "sfx": [
+     "clapotis d'eau montante",
+     "pas mouillés dans l'eau peu profonde"
+    ],
+    "ambiance": "chenaux qui s'élargissent, lumière d'après-midi",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "bobre"
+     ],
+     "tone": "espoir fébrile, suspendu",
+     "timing_note": "montée continue jusqu'au geste de Dodoli dans la fissure, coupure nette à la fin de la scène"
+    },
+    "sfx": [
+     "éclaboussures de course",
+     "raclement de mains dans la fissure de corail"
+    ],
+    "ambiance": "îlot final, souffle court du groupe",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "bobre"
+     ],
+     "tone": "retombée douce, mélancolique",
+     "timing_note": "une seule note tenue de bobre, laissée mourir presque entièrement"
+    },
+    "sfx": [
+     "clapotis léger contre le creux",
+     "silence quasi complet"
+    ],
+    "ambiance": "déception feutrée, eau qui monte doucement",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "kayamb",
+      "bobre"
+     ],
+     "tone": "émerveillement, ample, sans emphase forcée",
+     "timing_note": "thème du 'trésor vivant' introduit ici pour la première fois, entrée très progressive, aucune percussion pour ne pas casser le silence des personnages"
+    },
+    "sfx": [
+     "clapotis d'eau montante",
+     "infimes bulles",
+     "un souffle de tortue en surface au loin"
+    ],
+    "ambiance": "révélation silencieuse, vie sous-marine en fond sonore ténu",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "cordes occidentales",
+      "bobre"
+     ],
+     "tone": "joie apaisée, lumineuse",
+     "timing_note": "reprise pleine et chaleureuse du thème du 'trésor vivant', mêlée au motif de vol de Zaza"
+    },
+    "sfx": [
+     "éclaboussures joyeuses",
+     "battements d'ailes de Zaza en piqué",
+     "clapotis doux"
+    ],
+    "ambiance": "lagon au couchant, légèreté retrouvée",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "kayamb"
+     ],
+     "tone": "tendre, apaisé, en résolution douce",
+     "timing_note": "thème principal de la série effleuré en sourdine sur les dernières secondes"
+    },
+    "sfx": [
+     "vent dans les filaos",
+     "pas sur le sable",
+     "ressac lointain"
+    ],
+    "ambiance": "crépuscule calme, clôture douce",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Zaza - motif de vol",
+    "description": "Ligne montante au rouler et aux cordes occidentales, toujours associée à ses piqués et à son rôle de meneuse ; réapparaît pleinement en s11 quand elle plonge parmi les poissons par pur plaisir."
+   },
+   {
+    "character_or_theme": "Ti-Jacques - motif chromatique",
+    "description": "Un accord instable au bobre qui glisse de teinte en teinte, calqué sur les changements de couleur de sa peau ; se résout en accord tenu et clair sur son tout nouveau doré-turquoise en s10."
+   },
+   {
+    "character_or_theme": "Le trésor vivant",
+    "description": "Thème central de l'épisode, absent tant que la carte guide l'histoire, introduit pour la première fois en s10 quand le groupe voit enfin la vie du récif, puis repris pleinement en s11 — incarne le basculement du trésor-objet au trésor-vivant sans jamais passer par un dialogue explicatif."
+   }
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "episode_num": 31,
+ "episode_id": "ep_491ecb7fbbca",
+ "titre": "La danse des Dauphins",
+ "plans": 0,
+ "sha256": "fd37f4941c2b6bf9d955da81d1a889d442ec6cc4feeec7aed1730a557062cef7",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "Voix d'enfant claire, timbre aigu mais chaleureux, un peu essoufflé d'excitation",
+    "age_range": "5-7 ans (voix d'enfant)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "énergie de jeune héros curieux et sans peur, jamais las de recommencer",
+     "enthousiasme physique constant, même trempé et à bout de souffle"
+    ],
+    "direction_notes": "Jouer chaque échec (s4, s6) comme une découverte amusante, jamais une honte -- l'enthousiasme ne retombe jamais. Sa ligne de la révélation (s8) doit sonner comme une trouvaille spontanée, pas une explication posée.",
+    "tts_hint": "pitch élevé, débit rapide et un peu irrégulier, micro-respirations audibles entre les mots"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "Voix de jeune fille assurée, timbre clair et légèrement rauque une fois mouillée",
+    "age_range": "9-11 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "leader naturelle, jamais autoritaire, garde son indépendance même en équipe",
+     "pointe d'agacement comique face à son propre échec dans l'eau, elle qui excelle pourtant dans les airs"
+    ],
+    "direction_notes": "Directe et vive en l'air (s10, cri du signal), plus sèche et piquée une fois mouillée (s4, s6, s7) -- jamais méchante, juste vexée dans son orgueil de meilleure voleuse du groupe qui se retrouve maladroite dans l'eau.",
+    "tts_hint": "pitch moyen-aigu, débit rapide, attaque nette et sèche sur le signal (s10, \"Maintenant !\")"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "Voix grave, lente et chaude, presque somnolente",
+    "age_range": "10-12 ans (voix, grave pour son âge)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "placidité amusée, jamais précipitée même en pleine action",
+     "chute de fin de phrase toujours un peu tardive, comme s'il finissait de se réveiller"
+    ],
+    "direction_notes": "Ne jamais précipiter son débit, même dans les scènes d'action -- son humour vient du décalage entre sa lenteur et le rythme du monde autour de lui. Sa réplique de s9 doit sonner comme une fierté tranquille, pas une plainte.",
+    "tts_hint": "pitch bas, débit lent, longues pauses avant chaque réplique, légère résonance chaleureuse"
+   },
+   {
+    "character": "Dauphins",
+    "voice_type": "Chœur juvénile non-verbal, sifflements aigus et clics rieurs superposés",
+    "age_range": "jeunes dauphins (juvéniles), voix de groupe",
+    "accent": "aucun accent verbal -- langage sifflé, traduit ponctuellement en une exclamation française collective",
+    "tone_references": [
+     "joie collective contagieuse, jamais moqueuse malgré les échecs répétés du trio",
+     "un seul sifflement-signal peut porter tout un sentiment d'invitation"
+    ],
+    "direction_notes": "La seule ligne verbale du groupe (s3) doit sonner comme une traduction approximative d'un sifflement plus qu'une phrase parlée -- débit rapide et rieur, en chœur, jamais individualisé, jamais de dialogue supplémentaire ailleurs dans l'épisode.",
+    "tts_hint": "traiter comme un design sonore choral plutôt qu'une voix TTS classique -- couche de sifflements superposés avec une seule syllabe française reconnaissable par-dessus"
+   }
+  ],
+  "recording_notes": "Enregistrer Dodoli, Zaza et Gros-Louis en groupe pour les scènes de réactions croisées (s4, s6, s11) afin de garder le naturel des rires, soupirs et essoufflements superposés. La ligne des DAUPHINS (s3) est à traiter en post-production comme un design sonore choral plutôt qu'une prise vocale classique -- prévoir un enregistrement séparé de sifflements bruts couplé à un vocodeur léger sur le mot \"nous\" pour garder une texture non humaine, jamais un dauphin qui parle comme un personnage à part entière."
+ }
+}

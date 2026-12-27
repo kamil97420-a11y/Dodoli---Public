@@ -1,0 +1,38 @@
+{
+ "episode_num": 5,
+ "episode_id": "ep_e32412305043",
+ "titre": "La brume de Grand Étang",
+ "plans": 0,
+ "sha256": "1a8a922f9345a885fa0ca07aeea4cabd0cfb938a90c570f40df85dc4a2aa3f97",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix enfantine, timbre clair et rond, légèrement essoufflée par l'enthousiasme",
+    "age_range": "jeune enfant (dodo tout juste éclos, quelques semaines d'existence)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité pure",
+     "assurance naïve",
+     "tendresse sincère"
+    ],
+    "direction_notes": "Dodoli ne baisse jamais la voix par peur — même perdu dans la brume, sa voix reste directe, juste plus concentrée et plus lente. Sa réplique-clé ('J'ai écouté toi. Et l'étang.') doit sonner comme une évidence tranquille, jamais comme une leçon récitée.",
+    "tts_hint": "pitch médium-aigu, débit vif sauf en s6-s7-s9 où il ralentit nettement, légère respiration audible entre les phrases courtes, aucune emphase dramatique appuyée"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fine, monte dans les aigus sous la panique, se pose et s'alourdit dans le calme",
+    "age_range": "jeune, une pointe d'aînesse d'expérience par rapport à Dodoli",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence chuchotée",
+     "panique contenue",
+     "tendresse pudique"
+    ],
+    "direction_notes": "Épisode charnière pour Ti-Jacques : privé du langage des couleurs le temps de la brume (s5 à s9), sa VOIX SEULE doit porter toute l'émotion que sa peau montre d'habitude — respiration audible, micro-hésitations, débit qui ralentit puis s'arrête net à s8. Le silence de s8 est une direction d'acteur à part entière : ne rien enregistrer par-dessus, laisser le vide.",
+    "tts_hint": "pitch variable large (grave posé en s2/s10/s11, aigu tendu en s5/s6/s8), micro-pauses avant chaque réplique une fois dans la brume, souffle nettement audible"
+   }
+  ],
+  "recording_notes": "Épisode centré sur l'oreille : les répliques de Ti-Jacques marquées (O.S.) en s5, s6 et s7 doivent être enregistrées puis mixées avec un traitement 'voix étouffée par la brume' (léger filtre passe-bas, reverb courte et mate, jamais de delay net) — la voix doit sembler proche en intensité mais floue en direction, cohérent avec une brume qui déforme le son plus qu'elle ne l'éloigne. Garder un vrai silence non traité (pas de room tone artificiel ajouté) sur le blanc de s8 avant la réponse de Dodoli — c'est la scène la plus silencieuse de l'épisode, et elle doit le rester."
+ }
+}

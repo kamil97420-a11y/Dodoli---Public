@@ -1,0 +1,72 @@
+{
+ "episode_num": 50,
+ "episode_id": "ep_671e411c86ef",
+ "titre": "La porte de Salazie",
+ "plans": 0,
+ "sha256": "0991b5b7f958adf684cc01a0df054bc4a26d2858ab437734312dba24bb19b4e0",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix enfantine claire et directe, timbre haut mais assuré",
+    "age_range": "enfant (équivalence narrative 5 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement enfantin sans naïveté niaise",
+     "curiosité immédiate et sans filtre face à la nouveauté"
+    ],
+    "direction_notes": "Sa ligne « On dirait qu'elles nous disent toutes bonjour » (s9) doit sonner comme une évidence spontanée, pas comme une phrase écrite pour expliquer le décor au spectateur. Sur « Demain, on ira voir le voile » (s12), débit ralenti, presque somnolent, sans emphase de cliffhanger.",
+    "tts_hint": "pitch légèrement enfantin, débit vif le jour, très ralenti et doux en fin d'épisode"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fine, hésitante mais chaleureuse",
+    "age_range": "enfant/pré-ado (équivalence narrative 6 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence qui cède plus vite qu'avant face à Chouchou",
+     "calme profond et stable dans les scènes de nuit"
+    ],
+    "direction_notes": "Sa peau reste globalement au vert stable tout au long de l'épisode — signal auditif à accompagner d'un débit plus posé que dans les épisodes précédents, y compris face à l'inconnu (Chouchou). Le jaune vif de surprise en s4 doit rester bref.",
+    "tts_hint": "voix fine, légèrement aiguë, débit qui se stabilise nettement par rapport aux épisodes antérieurs"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix claire, rapide, assurée",
+    "age_range": "jeune adulte (équivalence narrative 9 ans)",
+    "accent": "créole réunionnais léger, plus affirmé",
+    "tone_references": [
+     "énergie de meneuse",
+     "humilité amusée quand elle est prise au dépourvu par la pluie"
+    ],
+    "direction_notes": "Sur « Je n'aime pas être coincée au sol » (s8), jouer la contrariété sincère mais légère — jamais un vrai abattement, elle garde son ironie même grognon.",
+    "tts_hint": "débit rapide, intonation montante, légèrement traînante et boudeuse sur la réplique s8"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave, lente, chaleureuse",
+    "age_range": "adulte débonnaire (équivalence narrative 10 ans)",
+    "accent": "créole réunionnais léger, traînant",
+    "tone_references": [
+     "émerveillement gourmand",
+     "contentement placide même sous la pluie battante"
+    ],
+    "direction_notes": "Sa ligne sur Hell-Bourg (s6) doit sonner comme une vraie découverte enfantine, bouche pleine, jamais ironique.",
+    "tts_hint": "pitch grave, débit lent, petit sourire audible dans la voix"
+   },
+   {
+    "character": "Chouchou",
+    "voice_type": "voix ronde et facétieuse, pleine de malice affectueuse",
+    "age_range": "esprit espiègle, éternellement jeune (équivalence intemporelle)",
+    "accent": "créole réunionnais marqué et savoureux, jeux de mots et rimes spontanées",
+    "tone_references": [
+     "burlesque généreux, jamais moqueur méchamment",
+     "bascule soudaine vers un registre plus grave et conteur en s10 et s11"
+    ],
+    "direction_notes": "Personnage nouveau introduit dans cet épisode (déjà présent dans series_bible.json en secondary_characters — ne pas réinventer son identité). Registre comique et rebondissant sur presque tout l'épisode, mais sa réplique sur le Voile de la Mariée (s10) et son adieu (s11) doivent marquer une rupture de ton nette, plus lente et posée, sans perdre sa chaleur.",
+    "tts_hint": "pitch moyen-rond, débit rapide et rebondissant en comique, ralenti et adouci sur s10-s11"
+   }
+  ],
+  "recording_notes": "Réverbération légère et bruit d'eau constant en fond pour toutes les scènes extérieures du cirque (s1, s2, s3, s6, s9, s10, s11, s12) — le grondement des cascades ne doit jamais totalement disparaître du mix, même en dialogue. Réverbération plus étouffée et proche sous les fanjans pendant l'averse (s7, s8), avec la pluie elle-même comme élément sonore dominant sous les voix. Les répliques de Chouchou doivent être enregistrées dans les deux registres (facétieux et conteur) sans jamais perdre sa chaleur de fond, même dans son adieu (s11)."
+ }
+}

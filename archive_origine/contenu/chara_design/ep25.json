@@ -1,0 +1,83 @@
+{
+ "episode_num": 25,
+ "episode_id": "ep_d4e7ef7799b9",
+ "titre": "L'arrivée au lagon",
+ "plans": 0,
+ "sha256": "70425ea7ec5facb0945857d20a046e7989d805d5e34ac6ad7eac008cab45cda1",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Corps de dodo bébé rond et potelé, tête petite sur cou légèrement courbé, bec massif recourbé vers le bas, ailes vestigiales minuscules inutiles pour nager ou voler, pattes courtes robustes.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "bec crochu orange-pêche",
+     "peau nue autour des yeux (non emplumée)",
+     "duvet bleu ciel sur tête/cou/dos/ailes",
+     "poitrine blanche en écailles de plumes superposées",
+     "touffe de plumes bouclées en guise de queue"
+    ],
+    "proportions": "grosse tête, gros ventre rond, membres courts — silhouette bébé/chibi mais anatomie de dodo reconnaissable en toute circonstance, y compris à moitié immergé",
+    "expression_range": "émerveillement, détermination têtue, panique comique passagère jamais dramatique, triomphe éclatant",
+    "consistency_prompt": "Baby dodo bird character (Raphus cucullatus anatomy: heavy hooked beak, bare wrinkled eye-patch skin, tiny vestigial flightless wings, rounded potbelly, short sturdy legs, curly tail-tuft), bright sky-blue downy plumage (#4FC3E8), white scalloped-feather chest and belly (#FAFAF5), warm orange-peach beak/eye-patch/legs (#F2924A), big round dark brown eyes with bright catchlights. Now half-submerged in clear shallow lagoon water, wet feathers slightly darkened and clumped, water droplets beading on the duvet, same silhouette and colors as on land. 3D Pixar/DreamWorks-quality CGI render, vivid rainbow-saturated colors, never muted, adorable kawaii proportions, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Petit caméléon compact, yeux globuleux indépendants, queue préhensile enroulée, doigts griffus fins.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau qui change de couleur avec l'émotion (rouge=panique, bleu=sérénité, jaune=curiosité/embarras)",
+     "yeux qui pivotent chacun indépendamment",
+     "queue jamais tout à fait immobile"
+    ],
+    "proportions": "corps rond compact, tête large, membres fins et courts adaptés à l'agrippement — jamais adapté à la nage, ce qui doit rester visible dans sa gaucherie près de l'eau",
+    "expression_range": "prudence permanente, panique écarlate, embarras jaune, sérénité bleue rare et précieuse",
+    "consistency_prompt": "Cautious baby chameleon character, round compact plump body, oversized independently-swiveling eyes, curled prehensile tail, tiny clawed hands. Base skin vivid emerald green (#7CB342/#558B2F), able to flush alarm-red when panicked or calm to serene turquoise-blue, with warm yellow (#FFD54F) accent tones for curiosity/embarrassment. Standing cautiously at a lagoon's edge or with just a toe-claw dipped in shallow water — clearly out of his element compared to his usual tamarin branches, body language stiff and hesitant near the waterline. 3D Pixar/DreamWorks-quality CGI render, vivid rainbow-saturated colors, never muted, adorable kawaii proportions, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Paille-en-queue compact à tête arrondie, capuche bleu ciel, visage blanc, longues plumes caudales en dégradé bleu-violet-magenta.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "longues plumes de queue en éventail dégradé",
+     "bec orange incurvé",
+     "posture de meneuse, poitrine bombée"
+    ],
+    "proportions": "corps compact aérodynamique, tête surdimensionnée façon chibi, plumage lissé même mouillé",
+    "expression_range": "assurance joyeuse, encouragement franc, amusement affectueux face aux maladresses des autres",
+    "consistency_prompt": "Bold baby paille-en-queue (red-tailed tropicbird) character, round compact body with oversized head, sky-blue downy hood (#57C8EC), snow-white face/chest, gradient tail feathers from sky-blue through violet to vivid magenta-pink (#FF6FA5), stout warm-orange beak (#F5923E). Freshly emerged from a dive into clear lagoon water, feathers glossy and sleek even wet, floating confidently or banking in a joyful spin just above the surface, chest puffed in a natural, effortless leader stance. 3D Pixar/DreamWorks-quality CGI render, vivid rainbow-saturated colors, never muted, adorable kawaii proportions, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Poisson-chirurgien",
+    "silhouette": "Corps ovale aplati en disque, nageoire dorsale jaune vif, épine caudale orange rétractable façon canif, bouche légèrement tombante.",
+    "palette": [
+     "#1CA9E0",
+     "#F5D020",
+     "#FF7A1A"
+    ],
+    "signature_traits": [
+     "bleu électrique éclatant sur tout le corps",
+     "large bande dorsale et nageoire caudale jaune vif",
+     "petite épine orange près de la queue, repliée sauf quand il veut appuyer un point",
+     "sourire malicieux jamais méchant"
+    ],
+    "proportions": "corps ovale compact et aplati, tête arrondie, taille de jeune poisson de récif — nettement plus petit qu'un adulte pour rester cohérent avec le reste du casting bébé/juvénile",
+    "expression_range": "curiosité amusée à l'arrivée, fierté pédagogue patiente, rire à bulles franc, encouragement chaleureux au moment du succès",
+    "consistency_prompt": "Patient, gently teasing baby surgeonfish (poisson-chirurgien) character, 3D Pixar/DreamWorks-style CGI render. Oval, flattened, disc-shaped body in brilliant electric blue (#1CA9E0) with a bold yellow dorsal stripe and bright yellow tail (#F5D020), large round expressive eyes, small downturned mouth. Tiny bright-orange scalpel-like caudal spine (#FF7A1A) folded flat near the tail base, only flicking out for emphasis. Fins fanned mid-glide through clear turquoise lagoon water, one fin raised encouragingly as if coaching a younger fish through its first strokes, patient reassuring smile with a hint of playful mischief. Soft coral shapes blurred behind. Extremely vivid, bright, rainbow-saturated colors, cinematic soft underwater lighting, shallow depth of field, adorable kawaii character design, clean single-character studio-quality render, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Dodoli, Ti-Jacques et Zaza gardent exactement leurs palettes canon établies en Saison 1 — seule leur texture (plumage/peau mouillés, gouttes d'eau, reflets aquatiques) change dans ce nouveau décor. Le Poisson-chirurgien est un nouveau personnage secondaire : sa palette (#1CA9E0/#F5D020/#FF7A1A) est reprise telle quelle depuis backend/data/series_bible.json (secondary_characters), à ne jamais dévier vers un bleu ou jaune plus \"plausible\" inventé. Prévoir un turnaround sous-marin (vue de dessus, vue de face, vue de profil nageant) en plus du turnaround terrestre standard des trois personnages principaux."
+ }
+}

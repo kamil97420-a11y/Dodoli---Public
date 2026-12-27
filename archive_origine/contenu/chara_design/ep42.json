@@ -1,0 +1,66 @@
+{
+ "episode_num": 42,
+ "episode_id": "ep_5581e3a8ea91",
+ "titre": "L'arche d'Anse Cascade",
+ "plans": 0,
+ "sha256": "e73e564f64d2ffd139222c4180f8170cdb5023e5a182fec694199aecfe526c0e",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Jeune dodo (Raphus cucullatus stylisé) au corps rond et ventru, tête petite sur un cou modérément long et courbé, bec crochu massif, ailes vestigiales minuscules plaquées sur les flancs, pattes courtes et robustes, petite touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "duvet bleu ciel dominant sur tête, cou, dos et ailes",
+     "poitrine et ventre blancs à texture de plumes en écailles superposées",
+     "bec crochu et peau nue péri-oculaire orange chaude",
+     "grands yeux ronds brun foncé avec reflets blancs"
+    ],
+    "proportions": "chibi enfantin : tête et yeux surdimensionnés, corps potelé, pattes courtes — anatomie de dodo réelle conservée malgré la stylisation",
+    "expression_range": "émerveillement permanent, surprise comique (eau glacée), frayeur brève vite effacée par le sourire, fierté partagée",
+    "consistency_prompt": "A baby dodo bird character, anatomy clearly reading as a real dodo: large heavy downward-hooked beak, bare wrinkled orange-peach skin around each eye, small head on a curved neck, big round potbellied body, tiny vestigial wings tucked to the sides, short sturdy legs, small curly tail-feather tuft. Bright sky-blue downy plumage (#4FC3E8) on head, neck, back and wings, transitioning to a bright white (#FAFAF5) scalloped-feather chest and belly. Warm orange-peach beak, eye-patch, legs and feet (#F2924A). Big round dark brown eyes, bright catchlights. 3D Pixar/DreamWorks CGI render, vivid saturated colors, vivid throughout or naturalistic, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Petit caméléon compact et rondouillard, yeux globuleux capables de rouler indépendamment l'un de l'autre, queue préhensile enroulée, petites mains griffues agrippant toujours un support.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau lisse et brillante qui change de couleur avec l'émotion (base vert #7CB342, ombres vert foncé #558B2F, accents jaunes #FFD54F)",
+     "yeux indépendants toujours en mouvement, vigilance permanente",
+     "queue enroulée qui se tend et se détend selon le niveau de stress",
+     "rouge vif = panique (s8), jaune pâle = méfiance/surprise (s1, s4), bleu profond et calme = sérénité (s11) — teintes d'humeur additionnelles légitimes autour de la base verte canon"
+    ],
+    "proportions": "corps rond et trapu, tête large, membres courts et griffus, silhouette globalement plus petite que Dodoli",
+    "expression_range": "prudence appuyée, panique rouge écarlate, hésitation jaune-vert, sérénité bleu profond en fin d'épisode, fierté discrète dorée",
+    "consistency_prompt": "A cautious baby chameleon character, round compact plump body, oversized independently-swiveling eyes, curled prehensile tail, tiny clawed hands. Smooth glossy skin shifting color with emotion — base vivid emerald green (#7CB342) with deeper green shadow tones (#558B2F), flushing alarm-red when panicked, calming to serene deep blue when reassured, warm yellow (#FFD54F) highlights when hesitant or surprised. 3D Pixar/DreamWorks CGI render, extremely vivid rainbow-saturated colors, adorable kawaii design, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Jeune paille-en-queue (phaéton) au corps rond compact et à la tête surdimensionnée, longues plumes caudales fines et effilées, silhouette clairement adaptée au vol rapide et au piqué en mer.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "calotte bleu ciel (#57C8EC) sur la tête et la nuque, face blanche immaculée sans masque sombre",
+     "bec orangé (#F5923E), robuste, légèrement courbé vers le bas",
+     "plumage alaire en dégradé du bleu ciel au violet puis au magenta rose (#FF6FA5) sur les longues plumes caudales",
+     "posture fière, poitrine bombée, toujours en équilibre parfait même perchée en hauteur"
+    ],
+    "proportions": "corps rond compact, tête large, ailes proportionnellement longues, longues plumes caudales effilées deux fois la longueur du corps",
+    "expression_range": "assurance calme constante, concentration aiguisée en vol de sauvetage, sourire dans la voix plus que dans l'expression figée",
+    "consistency_prompt": "A bold baby paille-en-queue (red-tailed tropicbird) character, round compact body with oversized head. Soft sky-blue downy plumage (#57C8EC) capping crown and nape, snow-white face with no dark mask, small rosy-pink cheek blush. Stout warm orange beak (#F5923E) gently curved down. White scalloped chest and belly. Wings in a vivid gradient from sky-blue through violet to vibrant magenta-pink (#FF6FA5) on the long tail feathers. Sturdy orange legs, confident leader-like stance. 3D Pixar/DreamWorks CGI render, vivid rainbow-saturated colors, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Les trois personnages restent secs et poudrés de sable noir sur la moitié de l'épisode (s5-s9), puis trempés jusqu'à s10-s11 — prévoir une variante 'mouillée' cohérente pour chaque palette (plumage/peau plus sombre et brillant, mèches collées) sans jamais altérer les couleurs de base ci-dessus. Ti-Jacques change de couleur à vue dans quasiment chaque scène : garder la base verte canon (#7CB342) comme teinte de repos entre deux émotions, jamais une autre couleur de base."
+ }
+}

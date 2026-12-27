@@ -1,0 +1,2306 @@
+{
+ "episode_num": 15,
+ "episode_id": "ep_aeb7004aeaf8",
+ "titre": "La course des Tangues",
+ "plans": 151,
+ "sha256": "30926e4ed41bfe618343c9acc450e9e1fe02e73e2ad74f71691703d6fe08858a",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "scene_heading": "EXT. CLAIRIÈRE DES TAMARINS DES HAUTS - MATIN",
+    "description": "Matinée paisible dans la clairière familière des tamarins des hauts : Gros-Louis fait la sieste sous le goyavier pendant que Dodoli s'amuse avec une tour de galets.",
+    "characters": [
+     "Dodoli",
+     "Gros-Louis"
+    ],
+    "mood": "quiétude matinale, calme absolu",
+    "shots": [
+     {
+      "shot_id": "s1_sh1",
+      "shot_type": "Wide shot",
+      "description": "La meme clairiere ronde, cernee de tamarins noueux.",
+      "image_prompt": {
+       "scene_description": "La meme clairiere ronde, cernee de tamarins noueux.",
+       "composition": "wide shot",
+       "lighting": "clear morning light broken into trembling gold coins across the ferns",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the familiar round clearing ringed by gnarled tamarin trees in morning light. Wide shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; the light comes from the left, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh2",
+      "shot_type": "Close-up",
+      "description": "Leurs branches filtrent la lumiere en pieces d'or tremblantes.",
+      "image_prompt": {
+       "scene_description": "Leurs branches filtrent la lumiere en pieces d'or tremblantes.",
+       "composition": "close-up",
+       "lighting": "clear morning light broken into trembling gold coins across the ferns",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of trembling gold light patches scattered across a carpet of ferns. Close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside; loose grit skipping on the rock, fine dust jumping clear of it."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh3",
+      "shot_type": "Wide shot",
+      "description": "A l'oree, un vieux goyavier ploie sous des fruits murs.",
+      "image_prompt": {
+       "scene_description": "A l'oree, un vieux goyavier ploie sous des fruits murs.",
+       "composition": "wide shot",
+       "lighting": "clear morning light broken into trembling gold coins across the ferns",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of an old guava tree at the clearing edge bowed under ripe fruit. Wide shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh4",
+      "shot_type": "Close-up",
+      "description": "Son ombre tachetee s'etirant sur l'herbe fraiche.",
+      "image_prompt": {
+       "scene_description": "Son ombre tachetee s'etirant sur l'herbe fraiche.",
+       "composition": "close-up",
+       "lighting": "clear morning light broken into trembling gold coins across the ferns",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of dappled shade stretching across cool morning grass. Close-up. the light comes from the left, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh5",
+      "shot_type": "Medium shot",
+      "description": "Sous le goyavier, Gros-Louis dort en boule.",
+      "image_prompt": {
+       "scene_description": "Sous le goyavier, Gros-Louis dort en boule.",
+       "composition": "medium shot",
+       "lighting": "clear morning light broken into trembling gold coins across the ferns",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the round brown-cream tenrec asleep in a ball beneath the guava tree. Medium shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh6",
+      "shot_type": "Close-up",
+      "description": "Sa respiration lente soulevant regulierement ses piquants.",
+      "image_prompt": {
+       "scene_description": "Sa respiration lente soulevant regulierement ses piquants.",
+       "composition": "close-up",
+       "lighting": "clear morning light broken into trembling gold coins across the ferns",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of brown-cream spines rising and falling in a slow steady rhythm. Close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh7",
+      "shot_type": "Close-up",
+      "description": "Une feuille tombe, se pose sur son museau. Il ne bouge pas.",
+      "image_prompt": {
+       "scene_description": "Une feuille tombe, se pose sur son museau. Il ne bouge pas.",
+       "composition": "close-up",
+       "lighting": "clear morning light broken into trembling gold coins across the ferns",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a leaf settling on the sleeping tenrec's muzzle without waking him at all. Close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh8",
+      "shot_type": "Close-up",
+      "description": "La langue coincee entre le bec, ajoutant patiemment un caillou de plus.",
+      "image_prompt": {
+       "scene_description": "La langue coincee entre le bec, ajoutant patiemment un caillou de plus.",
+       "composition": "close-up",
+       "lighting": "clear morning light broken into trembling gold coins across the ferns",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the chick's tongue tip out with concentration as he balances one more stone. Close-up. clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s2",
+    "scene_heading": "EXT. CLAIRIÈRE DES TAMARINS DES HAUTS - CONTINU",
+    "description": "L'Oiseau moqueur atterrit en trombe, taquine Gros-Louis sur sa lenteur et le défie sur le Sentier des Tangues ; Gros-Louis, vexé mais digne, accepte calmement pour le lendemain.",
+    "characters": [
+     "Dodoli",
+     "Gros-Louis",
+     "Oiseau moqueur"
+    ],
+    "mood": "comique, provocation légère",
+    "shots": [
+     {
+      "shot_id": "s2_sh1",
+      "shot_type": "Medium shot",
+      "description": "La tour s'effondre. Il recommence, imperturbable.",
+      "image_prompt": {
+       "scene_description": "La tour s'effondre. Il recommence, imperturbable.",
+       "composition": "medium shot",
+       "lighting": "bright mid-morning light, shadows crisp, the clearing fully awake",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the pebble tower collapsing and the chick calmly starting again. Medium shot. clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh2",
+      "shot_type": "Close-up",
+      "description": "La feuille sur le museau de Gros-Louis glisse enfin au sol.",
+      "image_prompt": {
+       "scene_description": "La feuille sur le museau de Gros-Louis glisse enfin au sol.",
+       "composition": "close-up",
+       "lighting": "bright mid-morning light, shadows crisp, the clearing fully awake",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the leaf sliding off the sleeping tenrec muzzle, entirely unnoticed. Close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh3",
+      "shot_type": "Medium shot",
+      "description": "Oiseau moqueur jaillit en vrille serree.",
+      "image_prompt": {
+       "scene_description": "Oiseau moqueur jaillit en vrille serree.",
+       "composition": "medium shot",
+       "lighting": "bright mid-morning light, shadows crisp, the clearing fully awake",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a chestnut-orange mockingbird corkscrewing down out of the canopy. Medium shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh4",
+      "shot_type": "Wide shot",
+      "description": "Et atterrit dans un derapage tout en plumes.",
+      "image_prompt": {
+       "scene_description": "Et atterrit dans un derapage tout en plumes.",
+       "composition": "wide shot",
+       "lighting": "bright mid-morning light, shadows crisp, the clearing fully awake",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the bird skidding to a halt in a spray of feathers and leaf litter. Wide shot. clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh5",
+      "shot_type": "Medium shot",
+      "description": "Il repere la scene et ne peut visiblement pas resister.",
+      "image_prompt": {
+       "scene_description": "Il repere la scene et ne peut visiblement pas resister.",
+       "composition": "medium shot",
+       "lighting": "bright mid-morning light, shadows crisp, the clearing fully awake",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the bird taking in the sleeping ball and the collapsing tower, delighted. Medium shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh6",
+      "shot_type": "Medium shot",
+      "description": "Il marche en rond, imitant la lenteur legendaire de Gros-Louis.",
+      "image_prompt": {
+       "scene_description": "Il marche en rond, imitant la lenteur legendaire de Gros-Louis.",
+       "composition": "medium shot",
+       "lighting": "bright mid-morning light, shadows crisp, the clearing fully awake",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the bird parading in a slow exaggerated circle, mocking a heavy gait. Medium shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh7",
+      "shot_type": "Medium close-up",
+      "description": "Un sourcil-plume leve : Toujours en pleine sieste, Gros-Louis ?",
+      "image_prompt": {
+       "scene_description": "Un sourcil-plume leve : Toujours en pleine sieste, Gros-Louis ?",
+       "composition": "medium close-up",
+       "lighting": "bright mid-morning light, shadows crisp, the clearing fully awake",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the bird perched on a root with one brow feather raised. Medium close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh8",
+      "shot_type": "Extreme close-up",
+      "description": "Gros-Louis ouvre un oeil. Un seul.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis ouvre un oeil. Un seul.",
+       "composition": "extreme close-up",
+       "lighting": "bright mid-morning light, shadows crisp, the clearing fully awake",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of exactly one tenrec eye opening, the rest of him unmoved. Extreme close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh9",
+      "shot_type": "Medium close-up",
+      "description": "Dodoli leve le nez de sa tour, captive.",
+      "image_prompt": {
+       "scene_description": "Dodoli leve le nez de sa tour, captive.",
+       "composition": "medium close-up",
+       "lighting": "bright mid-morning light, shadows crisp, the clearing fully awake",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick abandoning his tower, instantly interested. Medium close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh10",
+      "shot_type": "Medium shot",
+      "description": "Pavanant, ailes ouvertes : Le sentier des Tangues attend son premier tangue.",
+      "image_prompt": {
+       "scene_description": "Pavanant, ailes ouvertes : Le sentier des Tangues attend son premier tangue.",
+       "composition": "medium shot",
+       "lighting": "bright mid-morning light, shadows crisp, the clearing fully awake",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the bird strutting with wings wide, delivering the provocation. Medium shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s3",
+    "scene_heading": "EXT. DÉPART DU SENTIER DES TANGUES - LENDEMAIN, AUBE",
+    "description": "Au petit matin, au pied du rocher gravé qui marque le départ du Sentier des Tangues, Dodoli explique les règles de la course pendant que les Tangues encouragent leur mentor et qu'Oiseau moqueur s'échauffe avec assurance.",
+    "characters": [
+     "Dodoli",
+     "Gros-Louis",
+     "Oiseau moqueur",
+     "Tangues"
+    ],
+    "mood": "effervescence sportive matinale",
+    "shots": [
+     {
+      "shot_id": "s3_sh1",
+      "shot_type": "Wide shot",
+      "description": "Un silence. Gros-Louis referme son oeil.",
+      "image_prompt": {
+       "scene_description": "Un silence. Gros-Louis referme son oeil.",
+       "composition": "wide shot",
+       "lighting": "warmer light with longer shadows, the first day drawing on",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the clearing gone quiet, the tenrec's eye closing again. Wide shot. a narrow red laterite path, its earth dry and fine-grained, porous black basalt cobbles set into it, roots ridging across it, green closing in on both sides; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh2",
+      "shot_type": "Medium shot",
+      "description": "L'oiseau vole en cercle paresseux au-dessus de lui.",
+      "image_prompt": {
+       "scene_description": "L'oiseau vole en cercle paresseux au-dessus de lui.",
+       "composition": "medium shot",
+       "lighting": "warmer light with longer shadows, the first day drawing on",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the bird circling lazily above the sleeping tenrec, taunting. Medium shot. a narrow red laterite path, its earth dry and fine-grained, porous black basalt cobbles set into it, roots ridging across it, green closing in on both sides; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh3",
+      "shot_type": "Extreme close-up",
+      "description": "Ses yeux a peine entrouverts se referment un instant.",
+      "image_prompt": {
+       "scene_description": "Ses yeux a peine entrouverts se referment un instant.",
+       "composition": "extreme close-up",
+       "lighting": "warmer light with longer shadows, the first day drawing on",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of the tenrec's half-open eyes closing — not from sleep. Extreme close-up. red laterite earth and black basalt cobbles of the path, the earth dry and fine-grained; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh4",
+      "shot_type": "Close-up",
+      "description": "Une vexation tranquille traverse son visage placide.",
+      "image_prompt": {
+       "scene_description": "Une vexation tranquille traverse son visage placide.",
+       "composition": "close-up",
+       "lighting": "warmer light with longer shadows, the first day drawing on",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a quiet flicker of hurt crossing the placid face and vanishing at once. Close-up. the carved trail-head rock, tamarin trunks draped in silvery lichen behind. clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh5",
+      "shot_type": "Medium shot",
+      "description": "Il se redresse, lentement.",
+      "image_prompt": {
+       "scene_description": "Il se redresse, lentement.",
+       "composition": "medium shot",
+       "lighting": "warmer light with longer shadows, the first day drawing on",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the tenrec rising with unhurried deliberation. Medium shot. a narrow red laterite path, its earth dry and fine-grained, porous black basalt cobbles set into it, roots ridging across it, green closing in on both sides; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh6",
+      "shot_type": "Medium close-up",
+      "description": "Avec la meme dignite qu'a son premier « Bonjour, vous tombez bien ».",
+      "image_prompt": {
+       "scene_description": "Avec la meme dignite qu'a son premier « Bonjour, vous tombez bien ».",
+       "composition": "medium close-up",
+       "lighting": "warmer light with longer shadows, the first day drawing on",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the tenrec drawing himself up with exactly his old dignity. Medium close-up. red laterite earth and black basalt cobbles of the path, the earth dry and fine-grained; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh7",
+      "shot_type": "Medium shot",
+      "description": "Bondissant, ravi : Une vraie course ! Je serai l'arbitre !",
+      "image_prompt": {
+       "scene_description": "Bondissant, ravi : Une vraie course ! Je serai l'arbitre !",
+       "composition": "medium shot",
+       "lighting": "warmer light with longer shadows, the first day drawing on",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick springing up on both feet, wings flung wide. Medium shot. a narrow red laterite path, its earth dry and fine-grained, porous black basalt cobbles set into it, roots ridging across it, green closing in on both sides; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh8",
+      "shot_type": "Close-up",
+      "description": "Comme si une derniere minute de sieste s'imposait avant de s'y preparer.",
+      "image_prompt": {
+       "scene_description": "Comme si une derniere minute de sieste s'imposait avant de s'y preparer.",
+       "composition": "close-up",
+       "lighting": "warmer light with longer shadows, the first day drawing on",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the tenrec's eyes shut and spines settled, breathing slow again. Close-up. red laterite earth and black basalt cobbles of the path, the earth dry and fine-grained; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s4",
+    "scene_heading": "EXT. DÉPART DU SENTIER DES TANGUES - CONTINU",
+    "description": "Dodoli donne le signal du départ : l'Oiseau moqueur s'envole en trombe tandis que Gros-Louis s'engage sur le sentier à son rythme habituel, sous les encouragements des Tangues.",
+    "characters": [
+     "Dodoli",
+     "Gros-Louis",
+     "Oiseau moqueur"
+    ],
+    "mood": "départ sportif, énergie éclatante",
+    "shots": [
+     {
+      "shot_id": "s4_sh1",
+      "shot_type": "Wide shot",
+      "description": "Un vieux rocher de basalte grave de sillons tres anciens.",
+      "image_prompt": {
+       "scene_description": "Un vieux rocher de basalte grave de sillons tres anciens.",
+       "composition": "wide shot",
+       "lighting": "cold dawn mist on the ferns, light thin and blue at the trail head",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of an old basalt marker stone carved with grooves so worn they are barely readable. Wide shot. clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh2",
+      "shot_type": "Medium shot",
+      "description": "Il marque le depart d'un sentier qui plonge sous la canopee.",
+      "image_prompt": {
+       "scene_description": "Il marque le depart d'un sentier qui plonge sous la canopee.",
+       "composition": "medium shot",
+       "lighting": "cold dawn mist on the ferns, light thin and blue at the trail head",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the stone at the head of a path dropping away under dense canopy. Medium shot. clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh3",
+      "shot_type": "Medium shot",
+      "description": "Les trois Tangues trepignent deja sur place.",
+      "image_prompt": {
+       "scene_description": "Les trois Tangues trepignent deja sur place.",
+       "composition": "medium shot",
+       "lighting": "cold dawn mist on the ferns, light thin and blue at the trail head",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of three young tenrecs fidgeting with excitement at the start line. Medium shot. a narrow red laterite path, its earth dry and fine-grained, porous black basalt cobbles set into it, roots ridging across it, green closing in on both sides; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh4",
+      "shot_type": "Close-up",
+      "description": "Leurs piquants herisses d'excitation.",
+      "image_prompt": {
+       "scene_description": "Leurs piquants herisses d'excitation.",
+       "composition": "close-up",
+       "lighting": "cold dawn mist on the ferns, light thin and blue at the trail head",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of small brown-cream spines standing up with anticipation. Close-up. red laterite earth and black basalt cobbles of the path, the earth dry and fine-grained; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh5",
+      "shot_type": "Medium shot",
+      "description": "Chacun masse autour de son mentor pour un dernier conseil.",
+      "image_prompt": {
+       "scene_description": "Chacun masse autour de son mentor pour un dernier conseil.",
+       "composition": "medium shot",
+       "lighting": "cold dawn mist on the ferns, light thin and blue at the trail head",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the three clustered around the older tenrec, silent and expectant. Medium shot. a narrow red laterite path, its earth dry and fine-grained, porous black basalt cobbles set into it, roots ridging across it, green closing in on both sides; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh6",
+      "shot_type": "Close-up",
+      "description": "Un cercle, un rocher, un autre cercle.",
+      "image_prompt": {
+       "scene_description": "Un cercle, un rocher, un autre cercle.",
+       "composition": "close-up",
+       "lighting": "cold dawn mist on the ferns, light thin and blue at the trail head",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the crude map: a circle, a rock, another circle. Close-up. clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh7",
+      "shot_type": "Medium close-up",
+      "description": "Il faut toucher le Rocher aux Orchidees. Puis revenir ici.",
+      "image_prompt": {
+       "scene_description": "Il faut toucher le Rocher aux Orchidees. Puis revenir ici.",
+       "composition": "medium close-up",
+       "lighting": "cold dawn mist on the ferns, light thin and blue at the trail head",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick explaining the rules with great official seriousness. Medium close-up. red laterite earth and black basalt cobbles of the path, the earth dry and fine-grained; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s5",
+    "scene_heading": "EXT. SENTIER DES TAMARINS TORDUS - MOMENTS PLUS TARD",
+    "description": "En pleine course, l'Oiseau moqueur multiplie les figures acrobatiques en l'air loin devant, pendant que Gros-Louis avance au sol d'un pas lourd et régulier, essoufflé mais jamais paniqué.",
+    "characters": [
+     "Gros-Louis",
+     "Oiseau moqueur"
+    ],
+    "mood": "contraste comique entre vitesse et endurance",
+    "shots": [
+     {
+      "shot_id": "s5_sh1",
+      "shot_type": "Medium close-up",
+      "description": "S'etirant avec emphase : Facile. Je serai deja rentre.",
+      "image_prompt": {
+       "scene_description": "S'etirant avec emphase : Facile. Je serai deja rentre.",
+       "composition": "medium close-up",
+       "lighting": "first sun reaching the start stone, mist beginning to lift",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the bird stretching his wings theatrically, entirely confident. Medium close-up. red laterite earth and black basalt cobbles of the path, the earth dry and fine-grained; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh2",
+      "shot_type": "Close-up",
+      "description": "Calme, sans se presser : On verra bien.",
+      "image_prompt": {
+       "scene_description": "Calme, sans se presser : On verra bien.",
+       "composition": "close-up",
+       "lighting": "first sun reaching the start stone, mist beginning to lift",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the tenrec's unbothered reply, no boast in it whatsoever. Close-up. red laterite earth and black basalt cobbles of the path, the earth dry and fine-grained; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh3",
+      "shot_type": "Medium shot",
+      "description": "Dodoli leve sa feuille-drapeau bien haut.",
+      "image_prompt": {
+       "scene_description": "Dodoli leve sa feuille-drapeau bien haut.",
+       "composition": "medium shot",
+       "lighting": "first sun reaching the start stone, mist beginning to lift",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick raising a large fern frond above his head as a starting flag. Medium shot. a narrow red laterite path, its earth dry and fine-grained, porous black basalt cobbles set into it, roots ridging across it, green closing in on both sides; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh4",
+      "shot_type": "Close-up",
+      "description": "Savourant visiblement son role d'arbitre officiel.",
+      "image_prompt": {
+       "scene_description": "Savourant visiblement son role d'arbitre officiel.",
+       "composition": "close-up",
+       "lighting": "first sun reaching the start stone, mist beginning to lift",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the chick's face, utterly delighted with his own importance. Close-up. red laterite earth and black basalt cobbles of the path, the earth dry and fine-grained; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh5",
+      "shot_type": "Medium shot",
+      "description": "Il abaisse la feuille d'un coup sec.",
+      "image_prompt": {
+       "scene_description": "Il abaisse la feuille d'un coup sec.",
+       "composition": "medium shot",
+       "lighting": "first sun reaching the start stone, mist beginning to lift",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the frond slashing down to start the race. Medium shot. a narrow red laterite path, its earth dry and fine-grained, porous black basalt cobbles set into it, roots ridging across it, green closing in on both sides; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh6",
+      "shot_type": "Wide shot",
+      "description": "Oiseau moqueur bondit dans une explosion de plumes.",
+      "image_prompt": {
+       "scene_description": "Oiseau moqueur bondit dans une explosion de plumes.",
+       "composition": "wide shot",
+       "lighting": "first sun reaching the start stone, mist beginning to lift",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the bird exploding upward off the ground in a burst of feathers. Wide shot. wind-twisted tamarin des hauts along the path, silvery lichen on their bark. clear morning light comes from the left, crisp shadows on every surface; every frond and blade tilted the same way, one leaf carried up off the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh7",
+      "shot_type": "Medium shot",
+      "description": "Gros-Louis se met en marche, exactement a son rythme habituel.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis se met en marche, exactement a son rythme habituel.",
+       "composition": "medium shot",
+       "lighting": "first sun reaching the start stone, mist beginning to lift",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the tenrec setting off at precisely his ordinary walking pace. Medium shot. a narrow red laterite path, its earth dry and fine-grained, porous black basalt cobbles set into it, roots ridging across it, green closing in on both sides; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh8",
+      "shot_type": "Wide shot",
+      "description": "Comme s'il partait faire une course jusqu'au goyavier voisin.",
+      "image_prompt": {
+       "scene_description": "Comme s'il partait faire une course jusqu'au goyavier voisin.",
+       "composition": "wide shot",
+       "lighting": "first sun reaching the start stone, mist beginning to lift",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the tenrec walking off unhurriedly while the three young ones cheer. Wide shot. a narrow red laterite path, its earth dry and fine-grained, porous black basalt cobbles set into it, roots ridging across it, green closing in on both sides; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s6",
+    "scene_heading": "EXT. LE ROCHER AUX ORCHIDÉES - CONTINU",
+    "description": "L'Oiseau moqueur atteint le premier point de contrôle très en tête et, cédant à la tentation, le contourne sans le toucher sous le regard partiellement distrait de Dodoli.",
+    "characters": [
+     "Oiseau moqueur",
+     "Dodoli"
+    ],
+    "mood": "tentation furtive, malice discrète",
+    "shots": [
+     {
+      "shot_id": "s6_sh1",
+      "shot_type": "Wide shot",
+      "description": "Un sentier etroit serpente entre des tamarins tordus par le vent.",
+      "image_prompt": {
+       "scene_description": "Un sentier etroit serpente entre des tamarins tordus par le vent.",
+       "composition": "wide shot",
+       "lighting": "long oblique blades of light through dense foliage onto the trail",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a narrow path winding between wind-twisted tamarin trunks. Wide shot. black basalt blocks worn and pitted, grey lichen crusts across the stone, small hardy ferns in the cracks, the rock porous and rough; clear morning light comes from the left, crisp shadows on every surface; every frond and blade tilted the same way, one leaf carried up off the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh2",
+      "shot_type": "Close-up",
+      "description": "Leurs racines noueuses affleurant comme des marches naturelles.",
+      "image_prompt": {
+       "scene_description": "Leurs racines noueuses affleurant comme des marches naturelles.",
+       "composition": "close-up",
+       "lighting": "long oblique blades of light through dense foliage onto the trail",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of gnarled roots breaking the soil like natural steps. Close-up. clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh3",
+      "shot_type": "Wide shot",
+      "description": "La lumiere filtre en longues lames obliques.",
+      "image_prompt": {
+       "scene_description": "La lumiere filtre en longues lames obliques.",
+       "composition": "wide shot",
+       "lighting": "long oblique blades of light through dense foliage onto the trail",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of long oblique blades of light cutting through dense foliage onto the path. Wide shot. oblique light through fine feathery tamarin foliage onto red earth. black basalt blocks worn and pitted, grey lichen crusts across the stone, small hardy ferns in the cracks, the rock porous and rough; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh4",
+      "shot_type": "Medium shot",
+      "description": "Multipliant les figures acrobatiques inutiles.",
+      "image_prompt": {
+       "scene_description": "Multipliant les figures acrobatiques inutiles.",
+       "composition": "medium shot",
+       "lighting": "long oblique blades of light through dense foliage onto the trail",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the bird performing an entirely unnecessary aerial roll. Medium shot. black basalt blocks worn and pitted, grey lichen crusts across the stone, small hardy ferns in the cracks, the rock porous and rough; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh5",
+      "shot_type": "Medium shot",
+      "description": "Loopings, vrilles, piques.",
+      "image_prompt": {
+       "scene_description": "Loopings, vrilles, piques.",
+       "composition": "medium shot",
+       "lighting": "long oblique blades of light through dense foliage onto the trail",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the bird stringing together showy manoeuvres one after another. Medium shot. black basalt blocks worn and pitted, grey lichen crusts across the stone, small hardy ferns in the cracks, the rock porous and rough; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh6",
+      "shot_type": "Close-up",
+      "description": "Plus interesse a impressionner un public invisible qu'a foncer.",
+      "image_prompt": {
+       "scene_description": "Plus interesse a impressionner un public invisible qu'a foncer.",
+       "composition": "close-up",
+       "lighting": "long oblique blades of light through dense foliage onto the trail",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the bird's satisfied expression, performing for nobody in particular. Close-up. black basalt, pitted and grain-rough, grey lichen crusting it, a fern in the crack; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh7",
+      "shot_type": "Medium shot",
+      "description": "Plus bas, Gros-Louis avance d'un pas lourd et regulier.",
+      "image_prompt": {
+       "scene_description": "Plus bas, Gros-Louis avance d'un pas lourd et regulier.",
+       "composition": "medium shot",
+       "lighting": "long oblique blades of light through dense foliage onto the trail",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the tenrec on the trail below, heavy and entirely steady. Medium shot. black basalt blocks worn and pitted, grey lichen crusts across the stone, small hardy ferns in the cracks, the rock porous and rough; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh8",
+      "shot_type": "Close-up",
+      "description": "Sa respiration audible mais jamais paniquee.",
+      "image_prompt": {
+       "scene_description": "Sa respiration audible mais jamais paniquee.",
+       "composition": "close-up",
+       "lighting": "long oblique blades of light through dense foliage onto the trail",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the tenrec's flanks working, breathing hard but perfectly controlled. Close-up. black basalt, pitted and grain-rough, grey lichen crusting it, a fern in the crack; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s7",
+    "scene_heading": "EXT. LE ROCHER AUX ORCHIDÉES - CONTINU",
+    "description": "Gros-Louis arrive au point de contrôle et touche honnêtement le rocher, encouragé par Dodoli, avant de reprendre sa route vers le Ravin des Fougères.",
+    "characters": [
+     "Gros-Louis",
+     "Dodoli"
+    ],
+    "mood": "application tranquille, intégrité tranquille",
+    "shots": [
+     {
+      "shot_id": "s7_sh1",
+      "shot_type": "Wide shot",
+      "description": "Un eperon de basalte noir emerge de la vegetation.",
+      "image_prompt": {
+       "scene_description": "Un eperon de basalte noir emerge de la vegetation.",
+       "composition": "wide shot",
+       "lighting": "bright open light on the orchid rock, blooms sharply lit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a black basalt spur rising out of dense greenery. Wide shot. clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh2",
+      "shot_type": "Medium shot",
+      "description": "Entierement drape d'orchidees sauvages mauves et blanches.",
+      "image_prompt": {
+       "scene_description": "Entierement drape d'orchidees sauvages mauves et blanches.",
+       "composition": "medium shot",
+       "lighting": "bright open light on the orchid rock, blooms sharply lit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the rock draped in wild mauve and white orchids. Medium shot. clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh3",
+      "shot_type": "Medium shot",
+      "description": "Dodoli est poste sur une souche moussue.",
+      "image_prompt": {
+       "scene_description": "Dodoli est poste sur une souche moussue.",
+       "composition": "medium shot",
+       "lighting": "bright open light on the orchid rock, blooms sharply lit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick stationed on a mossy stump with a marked leaf in hand. Medium shot. black basalt blocks worn and pitted, grey lichen crusts across the stone, small hardy ferns in the cracks, the rock porous and rough; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh4",
+      "shot_type": "Wide shot",
+      "description": "Il leve la tete juste a temps pour voir l'oiseau foncer droit sur le rocher.",
+      "image_prompt": {
+       "scene_description": "Il leve la tete juste a temps pour voir l'oiseau foncer droit sur le rocher.",
+       "composition": "wide shot",
+       "lighting": "bright open light on the orchid rock, blooms sharply lit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the bird streaking directly toward the orchid rock at full speed. Wide shot. clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh5",
+      "shot_type": "Medium shot",
+      "description": "Puis bifurquer legerement dans un battement a peine perceptible.",
+      "image_prompt": {
+       "scene_description": "Puis bifurquer legerement dans un battement a peine perceptible.",
+       "composition": "medium shot",
+       "lighting": "bright open light on the orchid rock, blooms sharply lit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the bird veering by a hair, one wingbeat barely visible. Medium shot. black basalt blocks worn and pitted, grey lichen crusts across the stone, small hardy ferns in the cracks, the rock porous and rough; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh6",
+      "shot_type": "Close-up",
+      "description": "Un sourire satisfait aux commissures du bec.",
+      "image_prompt": {
+       "scene_description": "Un sourire satisfait aux commissures du bec.",
+       "composition": "close-up",
+       "lighting": "bright open light on the orchid rock, blooms sharply lit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the bird's satisfied expression as he powers away down the trail. Close-up. black basalt, pitted and grain-rough, grey lichen crusting it, a fern in the crack; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh7",
+      "shot_type": "Close-up",
+      "description": "Dodoli cligne des yeux, sa marque suspendue a mi-geste.",
+      "image_prompt": {
+       "scene_description": "Dodoli cligne des yeux, sa marque suspendue a mi-geste.",
+       "composition": "close-up",
+       "lighting": "bright open light on the orchid rock, blooms sharply lit",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the chick's stick halted above his leaf, not quite sure what he just saw. Close-up. black basalt, pitted and grain-rough, grey lichen crusting it, a fern in the crack; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s8",
+    "scene_heading": "EXT. LE RAVIN DES FOUGÈRES - CONTINU",
+    "description": "Dans un ravin humide, Gros-Louis entend un couinement étouffé et découvre le plus jeune des Tangues à demi enseveli sous des fougères effondrées.",
+    "characters": [
+     "Gros-Louis",
+     "Tangues"
+    ],
+    "mood": "alerte douce, tension immédiate",
+    "shots": [
+     {
+      "shot_id": "s8_sh1",
+      "shot_type": "Medium shot",
+      "description": "Gros-Louis arrive quelques minutes plus tard.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis arrive quelques minutes plus tard.",
+       "composition": "medium shot",
+       "lighting": "green filtered gloom dropping into the ravine, damp and shadowed",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the tenrec arriving at the orchid rock some minutes behind. Medium shot. clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh2",
+      "shot_type": "Close-up",
+      "description": "Le souffle plus court mais le pas toujours mesure.",
+      "image_prompt": {
+       "scene_description": "Le souffle plus court mais le pas toujours mesure.",
+       "composition": "close-up",
+       "lighting": "green filtered gloom dropping into the ravine, damp and shadowed",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the tenrec breathing harder, his pace entirely unchanged. Close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh3",
+      "shot_type": "Close-up",
+      "description": "Il pose calmement une patte a plat sur la roche tiede.",
+      "image_prompt": {
+       "scene_description": "Il pose calmement une patte a plat sur la roche tiede.",
+       "composition": "close-up",
+       "lighting": "green filtered gloom dropping into the ravine, damp and shadowed",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a tenrec paw laid flat and deliberate on warm rock between two orchids. Close-up. clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh4",
+      "shot_type": "Extreme close-up",
+      "description": "Un couinement etouffe monte d entre deux fougeres.",
+      "image_prompt": {
+       "scene_description": "Un couinement etouffe monte d entre deux fougeres.",
+       "composition": "extreme close-up",
+       "lighting": "green filtered gloom dropping into the ravine, damp and shadowed",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of dense wet fern fronds with something moving beneath them. Extreme close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh5",
+      "shot_type": "Medium close-up",
+      "description": "Avec le meme soin que pour essuyer un goyavier.",
+      "image_prompt": {
+       "scene_description": "Avec le meme soin que pour essuyer un goyavier.",
+       "composition": "medium close-up",
+       "lighting": "green filtered gloom dropping into the ravine, damp and shadowed",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the tenrec's careful attention, exactly his fruit-wiping seriousness. Medium close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh6",
+      "shot_type": "Medium close-up",
+      "description": "Bien touche ! Continue, Gros-Louis !",
+      "image_prompt": {
+       "scene_description": "Bien touche ! Continue, Gros-Louis !",
+       "composition": "medium close-up",
+       "lighting": "green filtered gloom dropping into the ravine, damp and shadowed",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick marking his leaf and calling encouragement. Medium close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh7",
+      "shot_type": "Medium close-up",
+      "description": "Gros-Louis s arrete net en pleine course.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis s arrete net en pleine course.",
+       "composition": "medium close-up",
+       "lighting": "green filtered gloom dropping into the ravine, damp and shadowed",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the round tenrec stopping dead mid-stride on the trail. Medium close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh8",
+      "shot_type": "Medium shot",
+      "description": "Il reprend son souffle une seconde de plus que necessaire.",
+      "image_prompt": {
+       "scene_description": "Il reprend son souffle une seconde de plus que necessaire.",
+       "composition": "medium shot",
+       "lighting": "green filtered gloom dropping into the ravine, damp and shadowed",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the tenrec taking one extra breath before setting off again. Medium shot. steep water-polished black basalt walls, wet and dark, ferns clinging in the cracks, rounded boulders and red crumbling earth in the bed; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh9",
+      "shot_type": "Wide shot",
+      "description": "Puis disparait sous le couvert plus dense.",
+      "image_prompt": {
+       "scene_description": "Puis disparait sous le couvert plus dense.",
+       "composition": "wide shot",
+       "lighting": "green filtered gloom dropping into the ravine, damp and shadowed",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the tenrec vanishing into denser cover toward the ravine. Wide shot. steep water-polished black basalt walls, wet and dark, ferns clinging in the cracks, rounded boulders and red crumbling earth in the bed; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh10",
+      "shot_type": "Insert shot",
+      "description": "Ses pattes derapent sur les feuilles mouillees.",
+      "image_prompt": {
+       "scene_description": "Ses pattes derapent sur les feuilles mouillees.",
+       "composition": "insert shot",
+       "lighting": "green filtered gloom dropping into the ravine, damp and shadowed",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of plump tenrec paws skidding to a halt on wet leaf litter. Insert shot. clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh11",
+      "shot_type": "Wide shot",
+      "description": "Le sentier plonge dans un ravin etroit et humide.",
+      "image_prompt": {
+       "scene_description": "Le sentier plonge dans un ravin etroit et humide.",
+       "composition": "wide shot",
+       "lighting": "green filtered gloom dropping into the ravine, damp and shadowed",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the path dropping into a narrow humid ravine. Wide shot. steep water-polished black basalt walls, wet and dark, ferns clinging in the cracks, rounded boulders and red crumbling earth in the bed; clear morning light comes from the left, crisp shadows on every surface; water beading on every surface, dark wet patches spreading across the stone."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh12",
+      "shot_type": "Medium shot",
+      "description": "Ses parois moussues herissees de fanjans geants.",
+      "image_prompt": {
+       "scene_description": "Ses parois moussues herissees de fanjans geants.",
+       "composition": "medium shot",
+       "lighting": "green filtered gloom dropping into the ravine, damp and shadowed",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of mossy ravine walls bristling with giant tree ferns. Medium shot. steep water-polished black basalt walls, wet and dark, ferns clinging in the cracks, rounded boulders and red crumbling earth in the bed; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh13",
+      "shot_type": "Extreme close-up",
+      "description": "Il tourne la tete vers le ravin, pas vers l arrivee.",
+      "image_prompt": {
+       "scene_description": "Il tourne la tete vers le ravin, pas vers l arrivee.",
+       "composition": "extreme close-up",
+       "lighting": "green filtered gloom dropping into the ravine, damp and shadowed",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a small tenrec snout turning away from the trail towards a ravine. Extreme close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh14",
+      "shot_type": "Close-up",
+      "description": "Dont les frondes retombent comme des rideaux verts.",
+      "image_prompt": {
+       "scene_description": "Dont les frondes retombent comme des rideaux verts.",
+       "composition": "close-up",
+       "lighting": "green filtered gloom dropping into the ravine, damp and shadowed",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of huge fronds hanging down across the path like green curtains. Close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh15",
+      "shot_type": "Wide shot",
+      "description": "Une coulee de terre recente barre le passage le plus court.",
+      "image_prompt": {
+       "scene_description": "Une coulee de terre recente barre le passage le plus court.",
+       "composition": "wide shot",
+       "lighting": "green filtered gloom dropping into the ravine, damp and shadowed",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a fresh earth slip blocking the shortest line through the ravine. Wide shot. steep water-polished black basalt walls, wet and dark, ferns clinging in the cracks, rounded boulders and red crumbling earth in the bed; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh16",
+      "shot_type": "High angle shot",
+      "description": "Tout au fond, une forme minuscule coincee sous une racine.",
+      "image_prompt": {
+       "scene_description": "Tout au fond, une forme minuscule coincee sous une racine.",
+       "composition": "high angle shot",
+       "lighting": "green filtered gloom dropping into the ravine, damp and shadowed",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of a tiny spiny shape wedged under a root far down a ravine. High angle shot. steep water-polished black basalt walls, wet and dark, ferns clinging in the cracks, rounded boulders and red crumbling earth in the bed; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh17",
+      "shot_type": "Medium shot",
+      "description": "Un pan de fougeres a cede sous la pluie de la veille.",
+      "image_prompt": {
+       "scene_description": "Un pan de fougeres a cede sous la pluie de la veille.",
+       "composition": "medium shot",
+       "lighting": "green filtered gloom dropping into the ravine, damp and shadowed",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of collapsed ferns and roots, the soil still dark and wet from rain. Medium shot. clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh18",
+      "shot_type": "Close-up",
+      "description": "Un couinement etouffe, presque poli, monte de sous l'amas.",
+      "image_prompt": {
+       "scene_description": "Un couinement etouffe, presque poli, monte de sous l'amas.",
+       "composition": "close-up",
+       "lighting": "green filtered gloom dropping into the ravine, damp and shadowed",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the collapsed fronds with something small and muffled sounding beneath them. Close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh19",
+      "shot_type": "Insert shot",
+      "description": "La course continue sans lui sur le sentier.",
+      "image_prompt": {
+       "scene_description": "La course continue sans lui sur le sentier.",
+       "composition": "insert shot",
+       "lighting": "green filtered gloom dropping into the ravine, damp and shadowed",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of an empty trail with dust still settling from a runner. Insert shot. clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh20",
+      "shot_type": "Medium close-up",
+      "description": "Il regarde une derniere fois le sentier, puis descend.",
+      "image_prompt": {
+       "scene_description": "Il regarde une derniere fois le sentier, puis descend.",
+       "composition": "medium close-up",
+       "lighting": "green filtered gloom dropping into the ravine, damp and shadowed",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the tenrec glancing back at the trail then turning downhill. Medium close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s9",
+    "scene_heading": "EXT. LE RAVIN DES FOUGÈRES - MOMENTS PLUS TARD",
+    "description": "Gros-Louis dégage patiemment le jeune Tangue piégé, le rassure, et reprend la course à un rythme plus lent, désormais accompagné.",
+    "characters": [
+     "Gros-Louis",
+     "Tangues"
+    ],
+    "mood": "tendresse patiente, soulagement",
+    "shots": [
+     {
+      "shot_id": "s9_sh1",
+      "shot_type": "Medium close-up",
+      "description": "Gros-Louis s'arrete net, oreille tendue.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis s'arrete net, oreille tendue.",
+       "composition": "medium close-up",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the tenrec stopping dead, one ear turned toward the sound. Medium close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh2",
+      "shot_type": "Extreme close-up",
+      "description": "Il connait ce genre de son.",
+      "image_prompt": {
+       "scene_description": "Il connait ce genre de son.",
+       "composition": "extreme close-up",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of recognition arriving in the tenrec's face, unmistakable. Extreme close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh3",
+      "shot_type": "Close-up",
+      "description": "Il l'a pousse lui-meme, coince entre deux roches du Piton.",
+      "image_prompt": {
+       "scene_description": "Il l'a pousse lui-meme, coince entre deux roches du Piton.",
+       "composition": "close-up",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the tenrec's expression, the memory of his own trapped squeak entirely present in it. Close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh4",
+      "shot_type": "Medium shot",
+      "description": "Sous les frondes, une patte agitee en tous sens.",
+      "image_prompt": {
+       "scene_description": "Sous les frondes, une patte agitee en tous sens.",
+       "composition": "medium shot",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of one small tenrec paw waving frantically from beneath the fallen fronds. Medium shot. steep water-polished black basalt walls, wet and dark, ferns clinging in the cracks, rounded boulders and red crumbling earth in the bed; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh5",
+      "shot_type": "Extreme close-up",
+      "description": "Le jeune Tangue est pris par une patte sous la racine.",
+      "image_prompt": {
+       "scene_description": "Le jeune Tangue est pris par une patte sous la racine.",
+       "composition": "extreme close-up",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a young tenrec paw trapped beneath a thick wet root. Extreme close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh6",
+      "shot_type": "Close-up",
+      "description": "Le plus jeune des Tangues, celui du cornet vide.",
+      "image_prompt": {
+       "scene_description": "Le plus jeune des Tangues, celui du cornet vide.",
+       "composition": "close-up",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the youngest tenrec half buried, the same one from the empty guava cone. Close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh7",
+      "shot_type": "Close-up",
+      "description": "Voix etranglee : Je suis coince !",
+      "image_prompt": {
+       "scene_description": "Voix etranglee : Je suis coince !",
+       "composition": "close-up",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the young tenrec calling out, voice tight with panic. Close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh8",
+      "shot_type": "Medium close-up",
+      "description": "Deja penche : Je vois ca.",
+      "image_prompt": {
+       "scene_description": "Deja penche : Je vois ca.",
+       "composition": "medium close-up",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the older tenrec lowering his round body towards the collapsed pile. Medium close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh9",
+      "shot_type": "Insert shot",
+      "description": "Ses piquants tremblent sans arret.",
+      "image_prompt": {
+       "scene_description": "Ses piquants tremblent sans arret.",
+       "composition": "insert shot",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of small brown tenrec spines shaking continuously with fear. Insert shot. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh10",
+      "shot_type": "Medium shot",
+      "description": "Il degage fronde apres fronde avec une patience methodique.",
+      "image_prompt": {
+       "scene_description": "Il degage fronde apres fronde avec une patience methodique.",
+       "composition": "medium shot",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the tenrec lifting fronds away one at a time, entirely methodical. Medium shot. steep water-polished black basalt walls, wet and dark, ferns clinging in the cracks, rounded boulders and red crumbling earth in the bed; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh11",
+      "shot_type": "Close-up",
+      "description": "Ecartant la terre meuble exactement comme il creusait la cendre.",
+      "image_prompt": {
+       "scene_description": "Ecartant la terre meuble exactement comme il creusait la cendre.",
+       "composition": "close-up",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of tenrec paws scooping wet soil in precisely the motion he once used on volcanic ash. Close-up. clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh12",
+      "shot_type": "Medium shot",
+      "description": "Le petit Tangue, degage enfin, tremble encore.",
+      "image_prompt": {
+       "scene_description": "Le petit Tangue, degage enfin, tremble encore.",
+       "composition": "medium shot",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the young tenrec pulled free, still shaking badly. Medium shot. steep water-polished black basalt walls, wet and dark, ferns clinging in the cracks, rounded boulders and red crumbling earth in the bed; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh13",
+      "shot_type": "Medium close-up",
+      "description": "Gros-Louis creuse la terre autour de la racine.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis creuse la terre autour de la racine.",
+       "composition": "medium close-up",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the tenrec digging carefully around a trapped paw. Medium close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh14",
+      "shot_type": "Close-up",
+      "description": "Le hissant doucement sur ses pattes : Tiens bon. Voila. C'est fini.",
+      "image_prompt": {
+       "scene_description": "Le hissant doucement sur ses pattes : Tiens bon. Voila. C'est fini.",
+       "composition": "close-up",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the older tenrec steadying him upright with great gentleness. Close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh15",
+      "shot_type": "Medium close-up",
+      "description": "Il le hisse sur son dos herisse sans hesiter.",
+      "image_prompt": {
+       "scene_description": "Il le hisse sur son dos herisse sans hesiter.",
+       "composition": "medium close-up",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a small tenrec being settled onto a bristled brown back. Medium close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh16",
+      "shot_type": "Insert shot",
+      "description": "Gros-Louis regarde le haut du ravin : loin.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis regarde le haut du ravin : loin.",
+       "composition": "insert shot",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a steep ravin wall rising high above two small shapes. Insert shot. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh17",
+      "shot_type": "Extreme close-up",
+      "description": "Il ecarte la terre par petites poignees, sans tirer.",
+      "image_prompt": {
+       "scene_description": "Il ecarte la terre par petites poignees, sans tirer.",
+       "composition": "extreme close-up",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of soil being cleared in small handfuls, never pulling. Extreme close-up. clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh18",
+      "shot_type": "Wide shot",
+      "description": "Le jeune Tangue se blottit contre son flanc.",
+      "image_prompt": {
+       "scene_description": "Le jeune Tangue se blottit contre son flanc.",
+       "composition": "wide shot",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a very small tenrec pressing into a larger tenrec's side. Wide shot. steep water-polished black basalt walls, wet and dark, ferns clinging in the cracks, rounded boulders and red crumbling earth in the bed; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh19",
+      "shot_type": "Extreme close-up",
+      "description": "La patte se libere enfin, intacte.",
+      "image_prompt": {
+       "scene_description": "La patte se libere enfin, intacte.",
+       "composition": "extreme close-up",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a small tenrec paw sliding free from under the root, unhurt. Extreme close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh20",
+      "shot_type": "Medium close-up",
+      "description": "Il parle bas pendant tout le degagement.",
+      "image_prompt": {
+       "scene_description": "Il parle bas pendant tout le degagement.",
+       "composition": "medium close-up",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the tenrec's mouth moving quietly beside a frightened face. Medium close-up. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh21",
+      "shot_type": "Insert shot",
+      "description": "La racine cede d un millimetre, puis d un autre.",
+      "image_prompt": {
+       "scene_description": "La racine cede d un millimetre, puis d un autre.",
+       "composition": "insert shot",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a wet root lifting a hair at a time. Insert shot. water-polished black basalt and red crumbling earth, wet and dark, ferns in the cracks; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh22",
+      "shot_type": "Insert shot",
+      "description": "La terre remuee garde la forme de la petite patte.",
+      "image_prompt": {
+       "scene_description": "La terre remuee garde la forme de la petite patte.",
+       "composition": "insert shot",
+       "lighting": "dim wet light among the collapsed fronds, colours muted",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of loosened soil holding the imprint of a small freed tenrec paw. Insert shot. clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s10",
+    "scene_heading": "EXT. CLAIRIÈRE DES TAMARINS DES HAUTS - FIN DE MATINÉE",
+    "description": "L'Oiseau moqueur atterrit triomphalement le premier dans la clairière sous les applaudissements distraits des deux Tangues restés à attendre leur frère et leur mentor.",
+    "characters": [
+     "Oiseau moqueur",
+     "Tangues"
+    ],
+    "mood": "triomphe sportif, attente inquiète",
+    "shots": [
+     {
+      "shot_id": "s10_sh1",
+      "shot_type": "Close-up",
+      "description": "La voix encore fragile : Mais... la course ?",
+      "image_prompt": {
+       "scene_description": "La voix encore fragile : Mais... la course ?",
+       "composition": "close-up",
+       "lighting": "warm late-morning light returning as the trail climbs out",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the young tenrec asking, voice still unsteady. Close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh2",
+      "shot_type": "Medium close-up",
+      "description": "Imperturbable : Elle peut attendre. Toi, non.",
+      "image_prompt": {
+       "scene_description": "Imperturbable : Elle peut attendre. Toi, non.",
+       "composition": "medium close-up",
+       "lighting": "warm late-morning light returning as the trail climbs out",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the older tenrec answering while pinning back a last frond. Medium close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh3",
+      "shot_type": "Close-up",
+      "description": "Et se colle contre son flanc.",
+      "image_prompt": {
+       "scene_description": "Et se colle contre son flanc.",
+       "composition": "close-up",
+       "lighting": "warm late-morning light returning as the trail climbs out",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of small spines nestled into larger ones, refusing to be left. Close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh4",
+      "shot_type": "Medium shot",
+      "description": "Gros-Louis ne dit rien de plus.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis ne dit rien de plus.",
+       "composition": "medium shot",
+       "lighting": "warm late-morning light returning as the trail climbs out",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the older tenrec offering no comment at all. Medium shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh5",
+      "shot_type": "Medium shot",
+      "description": "Sans un regard en arriere vers le temps perdu.",
+      "image_prompt": {
+       "scene_description": "Sans un regard en arriere vers le temps perdu.",
+       "composition": "medium shot",
+       "lighting": "warm late-morning light returning as the trail climbs out",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the pair walking on, the older one never once looking back. Medium shot. the tamarin clearing with lichen-draped trunks around it. clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh6",
+      "shot_type": "Wide shot",
+      "description": "La clairiere s'est remplie sous une lumiere plus chaude.",
+      "image_prompt": {
+       "scene_description": "La clairiere s'est remplie sous une lumiere plus chaude.",
+       "composition": "wide shot",
+       "lighting": "warm late-morning light returning as the trail climbs out",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the clearing under warmer late-morning light, more crowded now. Wide shot. fine feathery tamarin foliage on low branches over the clearing. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; the light comes from the left, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh7",
+      "shot_type": "Close-up",
+      "description": "Guettant l'horizon du sentier avec des petits cris.",
+      "image_prompt": {
+       "scene_description": "Guettant l'horizon du sentier avec des petits cris.",
+       "composition": "close-up",
+       "lighting": "warm late-morning light returning as the trail climbs out",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of two small faces watching the empty trail head, calling anxiously. Close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh8",
+      "shot_type": "Wide shot",
+      "description": "Un dernier looping triomphal fend le ciel.",
+      "image_prompt": {
+       "scene_description": "Un dernier looping triomphal fend le ciel.",
+       "composition": "wide shot",
+       "lighting": "warm late-morning light returning as the trail climbs out",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the bird performing a final triumphant loop above the clearing. Wide shot. goyavier branches heavy with small guavas at the clearing edge. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s11",
+    "scene_heading": "EXT. CLAIRIÈRE DES TAMARINS DES HAUTS - CONTINU",
+    "description": "Gros-Louis arrive enfin, essoufflé mais fier, le jeune Tangue à son côté ; Dodoli révèle alors doucement que l'Oiseau moqueur n'a pas touché le rocher.",
+    "characters": [
+     "Dodoli",
+     "Gros-Louis",
+     "Oiseau moqueur",
+     "Tangues"
+    ],
+    "mood": "fierté essoufflée, gravité naissante",
+    "shots": [
+     {
+      "shot_id": "s11_sh1",
+      "shot_type": "Wide shot",
+      "description": "Oiseau moqueur plonge et se pose en beaute.",
+      "image_prompt": {
+       "scene_description": "Oiseau moqueur plonge et se pose en beaute.",
+       "composition": "wide shot",
+       "lighting": "full warm light in the clearing, everything clearly visible, nothing hidden",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the bird diving into the clearing and landing spectacularly. Wide shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh2",
+      "shot_type": "Medium shot",
+      "description": "Glissant sur trois metres avant de s'immobiliser au centre.",
+      "image_prompt": {
+       "scene_description": "Glissant sur trois metres avant de s'immobiliser au centre.",
+       "composition": "medium shot",
+       "lighting": "full warm light in the clearing, everything clearly visible, nothing hidden",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the bird sliding three metres to stop exactly at the circle's centre. Medium shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh3",
+      "shot_type": "Close-up",
+      "description": "Ailes largement deployees.",
+      "image_prompt": {
+       "scene_description": "Ailes largement deployees.",
+       "composition": "close-up",
+       "lighting": "full warm light in the clearing, everything clearly visible, nothing hidden",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of wings held wide in a full display of victory. Close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh4",
+      "shot_type": "Medium close-up",
+      "description": "Savourant chaque mot : Le premier ! Comme toujours.",
+      "image_prompt": {
+       "scene_description": "Savourant chaque mot : Le premier ! Comme toujours.",
+       "composition": "medium close-up",
+       "lighting": "full warm light in the clearing, everything clearly visible, nothing hidden",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the bird announcing it, relishing every syllable. Medium close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh5",
+      "shot_type": "Extreme wide shot",
+      "description": "Gros-Louis apparait enfin au bout du sentier.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis apparait enfin au bout du sentier.",
+       "composition": "extreme wide shot",
+       "lighting": "full warm light in the clearing, everything clearly visible, nothing hidden",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a small round shape appearing last at a trail head. Extreme wide shot. lichen-draped tamarin trunks ringing the clearing. clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh6",
+      "shot_type": "Medium shot",
+      "description": "Les deux Tangues applaudissent, ravis mais distraits.",
+      "image_prompt": {
+       "scene_description": "Les deux Tangues applaudissent, ravis mais distraits.",
+       "composition": "medium shot",
+       "lighting": "full warm light in the clearing, everything clearly visible, nothing hidden",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the two young tenrecs clapping while glancing repeatedly at the trail. Medium shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh7",
+      "shot_type": "Close-up",
+      "description": "Cherchant deja des yeux leur frere et leur mentor.",
+      "image_prompt": {
+       "scene_description": "Cherchant deja des yeux leur frere et leur mentor.",
+       "composition": "close-up",
+       "lighting": "full warm light in the clearing, everything clearly visible, nothing hidden",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of two small faces scanning the empty path, worry beneath the politeness. Close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh8",
+      "shot_type": "Wide shot",
+      "description": "Gros-Louis emerge enfin du sentier, hors d'haleine.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis emerge enfin du sentier, hors d'haleine.",
+       "composition": "wide shot",
+       "lighting": "full warm light in the clearing, everything clearly visible, nothing hidden",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the tenrec finally appearing from the trail, badly out of breath. Wide shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh9",
+      "shot_type": "Close-up",
+      "description": "Sa respiration lourde et sifflante.",
+      "image_prompt": {
+       "scene_description": "Sa respiration lourde et sifflante.",
+       "composition": "close-up",
+       "lighting": "full warm light in the clearing, everything clearly visible, nothing hidden",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the tenrec's sides heaving, breathing audible and rough. Close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh10",
+      "shot_type": "Medium close-up",
+      "description": "Mais son regard reste droit et fier, sans une once de honte.",
+      "image_prompt": {
+       "scene_description": "Mais son regard reste droit et fier, sans une once de honte.",
+       "composition": "medium close-up",
+       "lighting": "full warm light in the clearing, everything clearly visible, nothing hidden",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the tenrec's gaze entirely level, no shame anywhere in it. Medium close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh11",
+      "shot_type": "Medium close-up",
+      "description": "Le jeune Tangue est toujours sur son dos.",
+      "image_prompt": {
+       "scene_description": "Le jeune Tangue est toujours sur son dos.",
+       "composition": "medium close-up",
+       "lighting": "full warm light in the clearing, everything clearly visible, nothing hidden",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a very small tenrec riding on a larger one's back. Medium close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh12",
+      "shot_type": "Medium shot",
+      "description": "Le jeune Tangue trotte a son cote, encore chancelant.",
+      "image_prompt": {
+       "scene_description": "Le jeune Tangue trotte a son cote, encore chancelant.",
+       "composition": "medium shot",
+       "lighting": "full warm light in the clearing, everything clearly visible, nothing hidden",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the young tenrec walking unsteadily beside him. Medium shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh13",
+      "shot_type": "Medium close-up",
+      "description": "Soufflant, un sourire malgre tout : Me voila. Un peu en retard.",
+      "image_prompt": {
+       "scene_description": "Soufflant, un sourire malgre tout : Me voila. Un peu en retard.",
+       "composition": "medium close-up",
+       "lighting": "full warm light in the clearing, everything clearly visible, nothing hidden",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the tenrec managing a smile through his breathlessness. Medium close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh14",
+      "shot_type": "Wide shot",
+      "description": "Les deux autres se precipitent sur leur frere.",
+      "image_prompt": {
+       "scene_description": "Les deux autres se precipitent sur leur frere.",
+       "composition": "wide shot",
+       "lighting": "full warm light in the clearing, everything clearly visible, nothing hidden",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the two young tenrecs rushing their brother, piping with relief. Wide shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh15",
+      "shot_type": "Medium shot",
+      "description": "Dodoli arrive derriere, sa feuille de notes a la patte.",
+      "image_prompt": {
+       "scene_description": "Dodoli arrive derriere, sa feuille de notes a la patte.",
+       "composition": "medium shot",
+       "lighting": "full warm light in the clearing, everything clearly visible, nothing hidden",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick arriving with his marked leaf, expression suddenly grave. Medium shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh16",
+      "shot_type": "Close-up",
+      "description": "Le visage soudain grave.",
+      "image_prompt": {
+       "scene_description": "Le visage soudain grave.",
+       "composition": "close-up",
+       "lighting": "full warm light in the clearing, everything clearly visible, nothing hidden",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the chick's face, all the officiating fun gone out of it. Close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh17",
+      "shot_type": "Insert shot",
+      "description": "Ses pattes sont couvertes de boue jusqu au ventre.",
+      "image_prompt": {
+       "scene_description": "Ses pattes sont couvertes de boue jusqu au ventre.",
+       "composition": "insert shot",
+       "lighting": "full warm light in the clearing, everything clearly visible, nothing hidden",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of tenrec legs caked with ravine mud up to the belly. Insert shot. clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh18",
+      "shot_type": "Medium close-up",
+      "description": "Doucement : Tu n'as pas touche le rocher.",
+      "image_prompt": {
+       "scene_description": "Doucement : Tu n'as pas touche le rocher.",
+       "composition": "medium close-up",
+       "lighting": "full warm light in the clearing, everything clearly visible, nothing hidden",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick saying it quietly to the bird, without accusation. Medium close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh19",
+      "shot_type": "Medium close-up",
+      "description": "Il souffle fort mais se tient droit.",
+      "image_prompt": {
+       "scene_description": "Il souffle fort mais se tient droit.",
+       "composition": "medium close-up",
+       "lighting": "full warm light in the clearing, everything clearly visible, nothing hidden",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the tenrec breathing hard, standing straight anyway. Medium close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s12",
+    "scene_heading": "EXT. CLAIRIÈRE DES TAMARINS DES HAUTS - CONTINU",
+    "description": "L'Oiseau moqueur avoue sincèrement son raccourci, reconnaît la victoire morale de Gros-Louis, et le jeune Tangue le remercie chaleureusement de s'être arrêté pour lui.",
+    "characters": [
+     "Dodoli",
+     "Gros-Louis",
+     "Oiseau moqueur",
+     "Tangues"
+    ],
+    "mood": "réconciliation sincère, respect gagné",
+    "shots": [
+     {
+      "shot_id": "s12_sh1",
+      "shot_type": "Wide shot",
+      "description": "Un silence tombe sur la clairiere.",
+      "image_prompt": {
+       "scene_description": "Un silence tombe sur la clairiere.",
+       "composition": "wide shot",
+       "lighting": "softening afternoon light, shadows lengthening across the circle",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the whole clearing gone completely still. Wide shot. the tamarin clearing entirely still, silvery lichen on every trunk. clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh2",
+      "shot_type": "Medium shot",
+      "description": "Oiseau moqueur se fige, ailes mi-deployees.",
+      "image_prompt": {
+       "scene_description": "Oiseau moqueur se fige, ailes mi-deployees.",
+       "composition": "medium shot",
+       "lighting": "softening afternoon light, shadows lengthening across the circle",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the bird frozen with wings half open, caught mid-display. Medium shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh3",
+      "shot_type": "Close-up",
+      "description": "Le sourire de triomphe s'efface lentement de son bec.",
+      "image_prompt": {
+       "scene_description": "Le sourire de triomphe s'efface lentement de son bec.",
+       "composition": "close-up",
+       "lighting": "softening afternoon light, shadows lengthening across the circle",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the triumphant expression draining slowly from the bird's face. Close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh4",
+      "shot_type": "Medium close-up",
+      "description": "Un silence, puis un sourire penaud : ...J'ai coupe au plus court.",
+      "image_prompt": {
+       "scene_description": "Un silence, puis un sourire penaud : ...J'ai coupe au plus court.",
+       "composition": "medium close-up",
+       "lighting": "softening afternoon light, shadows lengthening across the circle",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the bird admitting it, sheepish and honest. Medium close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh5",
+      "shot_type": "Extreme close-up",
+      "description": "L Oiseau moqueur baisse son bec, pour une fois.",
+      "image_prompt": {
+       "scene_description": "L Oiseau moqueur baisse son bec, pour une fois.",
+       "composition": "extreme close-up",
+       "lighting": "softening afternoon light, shadows lengthening across the circle",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a chestnut-orange mockingbird lowering its beak. Extreme close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh6",
+      "shot_type": "Close-up",
+      "description": "Sans une trace de reproche : Ca arrive.",
+      "image_prompt": {
+       "scene_description": "Sans une trace de reproche : Ca arrive.",
+       "composition": "close-up",
+       "lighting": "softening afternoon light, shadows lengthening across the circle",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the older tenrec's calm face, eyes half closed, no tension in it. Close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh7",
+      "shot_type": "Medium shot",
+      "description": "L'oiseau regarde Gros-Louis, puis le jeune Tangue blotti contre lui.",
+      "image_prompt": {
+       "scene_description": "L'oiseau regarde Gros-Louis, puis le jeune Tangue blotti contre lui.",
+       "composition": "medium shot",
+       "lighting": "softening afternoon light, shadows lengthening across the circle",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the bird's gaze moving from the tenrec to the young one at his flank. Medium shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh8",
+      "shot_type": "Close-up",
+      "description": "Et semble enfin comprendre ce qui s'est passe sur ce sentier.",
+      "image_prompt": {
+       "scene_description": "Et semble enfin comprendre ce qui s'est passe sur ce sentier.",
+       "composition": "close-up",
+       "lighting": "softening afternoon light, shadows lengthening across the circle",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of full understanding arriving on the bird's face. Close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh9",
+      "shot_type": "Medium close-up",
+      "description": "Plus bas, sincere : Toi, tu t'es vraiment arrete.",
+      "image_prompt": {
+       "scene_description": "Plus bas, sincere : Toi, tu t'es vraiment arrete.",
+       "composition": "medium close-up",
+       "lighting": "softening afternoon light, shadows lengthening across the circle",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the bird speaking quietly, all performance gone. Medium close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh10",
+      "shot_type": "Medium shot",
+      "description": "Il s'incline, ailes balayant le sol.",
+      "image_prompt": {
+       "scene_description": "Il s'incline, ailes balayant le sol.",
+       "composition": "medium shot",
+       "lighting": "softening afternoon light, shadows lengthening across the circle",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the bird bowing deeply, wings sweeping the ground before the tenrec. Medium shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; clear morning light comes from the left, crisp shadows on every surface."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh11",
+      "shot_type": "Insert shot",
+      "description": "Il montre du bec le raccourci qu il a pris.",
+      "image_prompt": {
+       "scene_description": "Il montre du bec le raccourci qu il a pris.",
+       "composition": "insert shot",
+       "lighting": "softening afternoon light, shadows lengthening across the circle",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a beak indicating a shortcut line through the ferns. Insert shot. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh12",
+      "shot_type": "Close-up",
+      "description": "Un geste theatral mais parfaitement sincere.",
+      "image_prompt": {
+       "scene_description": "Un geste theatral mais parfaitement sincere.",
+       "composition": "close-up",
+       "lighting": "softening afternoon light, shadows lengthening across the circle",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the bow held, theatrical in form and entirely genuine in substance. Close-up. fine feathery tamarin foliage overhead. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh13",
+      "shot_type": "Medium close-up",
+      "description": "Le sentier a son vrai vainqueur.",
+      "image_prompt": {
+       "scene_description": "Le sentier a son vrai vainqueur.",
+       "composition": "medium close-up",
+       "lighting": "softening afternoon light, shadows lengthening across the circle",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the bird perched on the bow, feathers flat in the wind. Medium close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside; every frond and blade tilted the same way, one leaf carried up off the ground."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh14",
+      "shot_type": "Close-up",
+      "description": "Le jeune Tangue serre la patte de Gros-Louis dans les deux siennes.",
+      "image_prompt": {
+       "scene_description": "Le jeune Tangue serre la patte de Gros-Louis dans les deux siennes.",
+       "composition": "close-up",
+       "lighting": "softening afternoon light, shadows lengthening across the circle",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a small paw held in both of the young tenrec's, gripping tight. Close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh15",
+      "shot_type": "Medium close-up",
+      "description": "La voix pleine : Merci de t'etre arrete. — Toujours.",
+      "image_prompt": {
+       "scene_description": "La voix pleine : Merci de t'etre arrete. — Toujours.",
+       "composition": "medium close-up",
+       "lighting": "softening afternoon light, shadows lengthening across the circle",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the young one thanking him while a paw settles on his head. Medium close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh16",
+      "shot_type": "Medium close-up",
+      "description": "Il s ecarte pour laisser la place a Gros-Louis.",
+      "image_prompt": {
+       "scene_description": "Il s ecarte pour laisser la place a Gros-Louis.",
+       "composition": "medium close-up",
+       "lighting": "softening afternoon light, shadows lengthening across the circle",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the mockingbird stepping aside on the rock. Medium close-up. clear morning light crosses the surface from the left, a crisp small shadow alongside."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "MATIN"
+   },
+   {
+    "scene_id": "s13",
+    "scene_heading": "EXT. CLAIRIÈRE DES TAMARINS DES HAUTS - CRÉPUSCULE",
+    "description": "Au crépuscule, le petit groupe partage des goyaves en cercle ; l'Oiseau moqueur taquine chaleureusement Gros-Louis, qui s'endort avant même la fin du rire général.",
+    "characters": [
+     "Dodoli",
+     "Gros-Louis",
+     "Oiseau moqueur",
+     "Tangues"
+    ],
+    "mood": "apaisement complice, satisfaction tranquille",
+    "shots": [
+     {
+      "shot_id": "s13_sh1",
+      "shot_type": "Medium close-up",
+      "description": "Modeste : On n'a pas fini ensemble. Ca suffit.",
+      "image_prompt": {
+       "scene_description": "Modeste : On n'a pas fini ensemble. Ca suffit.",
+       "composition": "medium close-up",
+       "lighting": "low raking sunset gold between the tamarin trunks, long warm shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the older tenrec deflecting the praise toward the group. Medium close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; amber failing light comes low from the right, the shadow soft and violet at its edge."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s13_sh2",
+      "shot_type": "Wide shot",
+      "description": "Le soleil descend derriere les tamarins.",
+      "image_prompt": {
+       "scene_description": "Le soleil descend derriere les tamarins.",
+       "composition": "wide shot",
+       "lighting": "low raking sunset gold between the tamarin trunks, long warm shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the sun dropping behind the tamarin ring, light going low and gold. Wide shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; amber dusk light comes low from the right, violet shadow pooling in the hollows."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s13_sh3",
+      "shot_type": "Wide shot",
+      "description": "Embrasant la clairiere d'une lumiere doree et rasante.",
+      "image_prompt": {
+       "scene_description": "Embrasant la clairiere d'une lumiere doree et rasante.",
+       "composition": "wide shot",
+       "lighting": "low raking sunset gold between the tamarin trunks, long warm shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of raking golden light flooding the clearing from the side. Wide shot. golden light through fine feathery tamarin branches. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; amber dusk light comes low from the right, violet shadow pooling in the hollows."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s13_sh4",
+      "shot_type": "Close-up",
+      "description": "Chacun grignotant sa part sans que personne n'ait besoin d'y penser.",
+      "image_prompt": {
+       "scene_description": "Chacun grignotant sa part sans que personne n'ait besoin d'y penser.",
+       "composition": "close-up",
+       "lighting": "low raking sunset gold between the tamarin trunks, long warm shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of fruit being shared around without a moment's hesitation from anyone. Close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; amber failing light comes low from the right, the shadow soft and violet at its edge."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s13_sh5",
+      "shot_type": "Medium shot",
+      "description": "Oiseau moqueur, perche sur une racine basse, observe.",
+      "image_prompt": {
+       "scene_description": "Oiseau moqueur, perche sur une racine basse, observe.",
+       "composition": "medium shot",
+       "lighting": "low raking sunset gold between the tamarin trunks, long warm shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the bird on a low root watching the older tenrec settle. Medium shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; amber dusk light comes low from the right, violet shadow pooling in the hollows."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s13_sh6",
+      "shot_type": "Medium shot",
+      "description": "Gros-Louis s'installe contre le tronc du goyavier.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis s'installe contre le tronc du goyavier.",
+       "composition": "medium shot",
+       "lighting": "low raking sunset gold between the tamarin trunks, long warm shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the tenrec arranging himself comfortably against the guava trunk. Medium shot. an opening of deep leaf litter and moss over black basalt, red laterite earth showing through, the litter dry and rough underfoot, lichen-draped trunks standing round the clearing; amber dusk light comes low from the right, violet shadow pooling in the hollows."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s13_sh7",
+      "shot_type": "Close-up",
+      "description": "Les paupieres deja lourdes.",
+      "image_prompt": {
+       "scene_description": "Les paupieres deja lourdes.",
+       "composition": "close-up",
+       "lighting": "low raking sunset gold between the tamarin trunks, long warm shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of heavy eyelids sinking over two dark sleepy eyes. Close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; amber failing light comes low from the right, the shadow soft and violet at its edge."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s13_sh8",
+      "shot_type": "Close-up",
+      "description": "Deja les yeux mi-clos : On verra. Apres la prochaine sieste.",
+      "image_prompt": {
+       "scene_description": "Deja les yeux mi-clos : On verra. Apres la prochaine sieste.",
+       "composition": "close-up",
+       "lighting": "low raking sunset gold between the tamarin trunks, long warm shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the tenrec answering with his eyes already half shut. Close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; amber failing light comes low from the right, the shadow soft and violet at its edge."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s13_sh9",
+      "shot_type": "Wide shot",
+      "description": "Un rire leger parcourt le petit groupe.",
+      "image_prompt": {
+       "scene_description": "Un rire leger parcourt le petit groupe.",
+       "composition": "wide shot",
+       "lighting": "low raking sunset gold between the tamarin trunks, long warm shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the whole circle laughing together in golden light. Wide shot. guavas passed round on the leaf litter under lichen-draped tamarin trunks. amber dusk light comes low from the right, violet shadow pooling in the hollows."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s13_sh10",
+      "shot_type": "Close-up",
+      "description": "Gros-Louis s'endort avant meme la fin du rire, une goyave calee contre lui.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis s'endort avant meme la fin du rire, une goyave calee contre lui.",
+       "composition": "close-up",
+       "lighting": "low raking sunset gold between the tamarin trunks, long warm shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the tenrec already asleep, a guava tucked against his side, evening light sliding between the tamarins. Close-up. deep leaf litter and moss over red laterite earth, damp and matted, lichen on the bark; the light comes low from the right, shadows drawn consistently to one side."
+      },
+      "duration_sec": 5.0
+     }
+    ],
+    "_moment": "CRÉPUSCULE"
+   }
+  ],
+  "revision_requested": false,
+  "revision_target": null
+ }
+}

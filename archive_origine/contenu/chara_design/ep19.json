@@ -1,0 +1,82 @@
+{
+ "episode_num": 19,
+ "episode_id": "ep_9d08e009ee9f",
+ "titre": "Les vents de l'Étang Salé",
+ "plans": 0,
+ "sha256": "4f34e38c8281c44793c39cf3097c2f427193fb51431fa14d1fa0bc448893f1fa",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Jeune dodo (Raphus cucullatus) au corps rond et dodu, tête petite sur un cou courbé, bec massif recourbé vers le bas, peau nue et plissée autour de chaque œil, ailes vestigiales minuscules plaquées contre le corps, pattes courtes et robustes, petite touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "duvet bleu ciel dominant tête/dos/ailes",
+     "poitrine blanche à plumes en écailles",
+     "bec et peau nue orange chaud",
+     "grands yeux bruns cerclés d'un léger sourcil bleu foncé"
+    ],
+    "proportions": "Version bébé/chibi : tête et yeux surdimensionnés, corps plus rond qu'un dodo adulte, mais bec crochu, peau nue péri-oculaire, ailes vestigiales et touffe de queue bouclée restent tous clairement identifiables et correctement proportionnés.",
+    "expression_range": "Émerveillement grand ouvert, détermination naïve malgré les chutes, sourire immense sans retenue, silence recueilli face à la mer (s7, s11).",
+    "consistency_prompt": "Baby dodo (Raphus cucullatus) character, thick downward-hooked beak, bare wrinkled eye-patch skin, tiny vestigial wings, curly tail tuft, short sturdy legs — sky-blue downy plumage (#4FC3E8) on head/back/wings, bright white scalloped chest and belly (#FAFAF5), warm orange-peach beak/eye-patch/legs (#F2924A), big round dark brown eyes with bright catchlights. 3D Pixar/DreamWorks CGI quality, vivid saturated colors vivid throughout or naturalistic, adorable kawaii proportions, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Petit caméléon compact, corps rond, yeux globuleux tournant chacun de façon indépendante, queue préhensile enroulée, petites mains griffues agrippant toujours un appui.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau qui change de couleur avec l'émotion (base verte)",
+     "yeux indépendants toujours en mouvement",
+     "queue enroulée jamais tout à fait immobile"
+    ],
+    "proportions": "Corps rond et compact, tête légèrement bombée, proportions bébé exagérées (grands yeux, petit museau arrondi) sans perdre la silhouette caméléon reconnaissable.",
+    "expression_range": "Vert paisible (calme habituel), jaune pâle (curiosité/surprise), orange (effort/tension), bleu tranquille (sérénité pleinement assumée, dominant en fin d'épisode) — jamais de rouge panique dans cet épisode, marqueur silencieux de son arc terminé.",
+    "consistency_prompt": "Baby chameleon character, round compact plump body, oversized independently-swiveling eyes, curled prehensile tail, tiny clawed hands — glossy skin shifting between vivid emerald green (#7CB342) base, deep green shadow tones (#558B2F), and warm yellow (#FFD54F) curiosity accent, settling into calm turquoise-blue by episode's end. 3D Pixar/DreamWorks CGI quality, vivid saturated colors, adorable kawaii proportions, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Paille-en-queue stylisé, corps rond compact, tête arrondie, calotte bleu ciel, face blanche, long bec orange robuste légèrement courbé, plumes de queue effilées en dégradé de couleur.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "calotte et nuque bleu ciel",
+     "dégradé bleu-violet-magenta sur les longues plumes de queue",
+     "poitrine et joues blanches sans masque sombre",
+     "bec orange"
+    ],
+    "proportions": "Corps compact à tête surdimensionnée, poitrine bombée en posture de leader, longues plumes de queue proportionnellement spectaculaires même en version bébé.",
+    "expression_range": "Reconnaissance calme du vent marin (s4), autorité joyeuse criée dans la rafale (s6), rêverie tournée vers l'horizon (s11), pur allégresse en vol bas au-dessus des vagues (s12).",
+    "consistency_prompt": "Baby paille-en-queue (red-tailed tropicbird) character, round compact body, sky-blue downy crown/nape (#57C8EC), snow-white face and chest, no dark eye-mask, sturdy orange beak, wings folded in a vivid gradient from sky-blue through violet-purple to vibrant magenta-pink (#FF6FA5) at the longest tail feathers, warm orange legs (#F5923E). 3D Pixar/DreamWorks CGI quality, vivid saturated colors, confident leader-like stance, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Gros-Louis",
+    "silhouette": "Tangue très rond, corps couvert de piquants doux et duveteux, petit museau pointu, pattes courtes trapues, capable de se rouler en boule parfaite.",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#8BC34A"
+    ],
+    "signature_traits": [
+     "corps brun-crème très rond couvert de piquants pelucheux jamais piquants au toucher",
+     "petits yeux mi-clos content",
+     "toujours une goyave à portée de patte"
+    ],
+    "proportions": "Silhouette la plus ronde du groupe, tête et corps confondus en une masse sphérique, pattes courtes presque invisibles sous le pelage.",
+    "expression_range": "Nonchalance somnolente par défaut, surprise comique brève (sable brûlant, s5), concentration totale et immobile pendant l'acte héroïque (s9, invisible depuis l'intérieur de sa boule), attendrissement discret en fin d'épisode.",
+    "consistency_prompt": "Baby tenrec (tangue) character, very round plump body covered in soft plush-looking spines (soft-tipped and rounded), warm brown and cream coloring (#A1887F primary, #6D4C41 shadow tones), tiny half-closed content eyes, small pointed snout, capable of curling into a perfectly round protective ball, holding a ripe guava fondly, accent of fresh green (#8BC34A) in surrounding foliage/guava leaves. 3D Pixar/DreamWorks CGI quality, vivid saturated colors, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Aucun nouveau personnage principal introduit dans cet épisode — les quatre modèles existants (Dodoli, Ti-Jacques, Zaza, Gros-Louis) sont réutilisés tels quels, sans variante de costume ni de proportion. Seule variation notable : Ti-Jacques ne doit jamais afficher sa teinte rouge panique dans cet épisode (marqueur visuel de son arc complet) et doit terminer dominant bleu calme dès s7. Le petit oiseau des dunes et ses poussins (s8-s10) sont des figurants muets, non répertoriés en CHARA_DESIGN — traiter en arrière-plan simple, sans design de personnage dédié."
+ }
+}

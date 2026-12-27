@@ -1,0 +1,108 @@
+{
+ "episode_num": 59,
+ "episode_id": "ep_1abfa0c20c1d",
+ "titre": "L'envol du Tec-Tec royal",
+ "plans": 0,
+ "sha256": "87bea61028209e8f99173afbf2e4857c50e78a9246b926a370f2424e774989ec",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Petit dodo joufflu au ventre rond, bec massif et lourd recourbé vers le bas, tête petite sur un cou modérément incurvé, peau nue et ridée autour de chaque œil, ailes vestigiales minuscules plaquées le long du corps (non fonctionnelles), pattes courtes et robustes, petite touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "bec crochu massif orange-pêche",
+     "peau nue et ridée autour des yeux, orange-pêche",
+     "duvet bleu ciel dominant sur tête, nuque, dos et ailes",
+     "poitrine et ventre blancs en plumes superposées façon écailles",
+     "grands yeux bruns ronds, reflets blancs brillants",
+     "ailes vestigiales minuscules, jamais fonctionnelles"
+    ],
+    "proportions": "Proportions bébé/chibi canon : grosse tête, grands yeux, corps ventru plus large que haut. Silhouette jamais modifiée par la fatigue de cet épisode — pas d'amaigrissement dessiné, seulement la posture (dos rond, tête basse au début) et le regard qui changent.",
+    "expression_range": "De l'épuisement écrasé (paupières lourdes, tête basse, bec entrouvert soufflant, petits nuages de buée visibles) à l'immobilité fascinée (yeux grands ouverts, corps figé) puis à la détermination calme (tête relevée, regard droit devant, posture redressée sans emphase).",
+    "consistency_prompt": "Baby dodo bird character, anatomy MUST clearly read as a real dodo (Raphus cucullatus): large heavy downward-hooked beak, small head on a moderately curved neck, bare wrinkled skin patch around each eye, big rounded potbellied body, tiny vestigial non-functional wings tucked close to the sides, short sturdy legs, small curly tail-feather tuft. Bright sky-blue downy plumage (#4FC3E8) on head, neck, back and wings, bright white chest and belly (#FAFAF5) with layered scalloped feather texture, warm orange-peach beak, eye-patch skin, legs and feet (#F2924A). Big round dark brown eyes with bright catchlights. For this episode specifically: visible cold breath fog near the beak in early high-altitude scenes, feathers slightly ruffled by constant wind, dust on the legs — but the exact base palette above must never shift, even when exhausted or cold. 3D Pixar/DreamWorks-quality CGI render, vivid saturated colors vivid throughouted by the cold setting, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Petit caméléon rond et compact, grands yeux expressifs pivotant indépendamment, queue préhensile enroulée, petites mains griffues.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau lisse qui change de couleur avec l'émotion",
+     "base verte paisible habituelle",
+     "teinte gris-bleu pâle propre au grand froid (variante légitime pour cet épisode)",
+     "jaune pâle pour l'inquiétude",
+     "yeux indépendants toujours en mouvement de vigilance"
+    ],
+    "proportions": "Corps rond et compact, tête proportionnellement large, queue enroulée — silhouette canon inchangée.",
+    "expression_range": "De la prudence tendue habituelle (peau gris-bleu pâle de grand froid, cette fois par la température plutôt que par la peur) à l'inquiétude franche (jaune) au moment où Dodoli manque à l'appel, puis au soulagement (retour au bleu pâle calme) à son retour.",
+    "consistency_prompt": "Cautious baby chameleon, round compact plump body, oversized independently-swiveling eyes, curled prehensile tail, tiny clawed hands. Smooth glossy skin shifting color with emotion — base vivid emerald green (#7CB342), deepening to a rare pale cold blue-grey in this episode's high-altitude chill, flushing to pale yellow (#FFD54F-tinted) when worried about Dodoli, settling back to calm pale blue on relief. Never the alarm-red of true panic in this episode — the danger here is fatigue, not a threat. 3D Pixar/DreamWorks-quality CGI render, vivid saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Petit paille-en-queue trapu, tête large, capuchon de duvet bleu ciel, long bec orange, plumage en dégradé bleu-violet-magenta sur les longues plumes des ailes.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "capuchon bleu ciel duveteux",
+     "face blanche, joues rosées, pas de masque sombre",
+     "bec orange robuste légèrement recourbé",
+     "dégradé bleu vers magenta sur les longues plumes d'aile",
+     "posture de poitrine bombée, assurée"
+    ],
+    "proportions": "Corps compact à tête large, silhouette canon inchangée — vol bas et prudent contre le vent dans cet épisode, jamais son vol de croisière habituel plus haut et plus rapide.",
+    "expression_range": "De la détermination encourageante en tête de groupe (s1) à une brève inquiétude discrète pour Dodoli (s12), toujours maîtrisée en surface.",
+    "consistency_prompt": "Bold baby paille-en-queue (red-tailed tropicbird), round compact body, sky-blue downy hooded crown (#57C8EC), snow-white face with rosy cheek blush, no dark eye-mask, stout warm orange beak (#F5923E), folded wings in a gradient from sky-blue through violet to vibrant magenta-pink (#FF6FA5) at the longest feathers. For this episode: flying low and close to the rocky ridge, feathers pressed flatter by headwind, visible extra effort in the wingbeats compared to her usual easy cruising flight. 3D Pixar/DreamWorks-quality CGI render, vivid saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Gros-Louis",
+    "silhouette": "Tangue tout rond, corps couvert de piquants doux façon peluche, petit museau pointu, pattes courtes et trapues, tenant toujours sa goyave.",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#8BC34A"
+    ],
+    "signature_traits": [
+     "piquants doux jamais menaçants, rendus comme un pelage duveteux",
+     "petits yeux mi-clos, expression somnolente et douce",
+     "goyave serrée contre lui en toute circonstance",
+     "capable de s'enrouler en boule protectrice"
+    ],
+    "proportions": "Corps très rond, pattes courtes, silhouette canon inchangée — essoufflement marqué dans la posture (dos plus courbé, tête plus basse) sans jamais perdre la rondeur caractéristique.",
+    "expression_range": "De la fatigue comique et douce (s1) au soulagement chaleureux et légèrement gourmand en fin d'épisode (s13), toujours un sourire sous-jacent même épuisé.",
+    "consistency_prompt": "Round, sleepy-eyed baby tenrec (tangue), very round plump body covered in soft plush-looking spines (#A1887F base, #6D4C41 shading), small pointed snout, tiny half-closed content eyes, short stubby legs, holding a ripe guava fondly, accent green #8BC34A on foliage details near him. For this episode: visibly winded on the steep windy ridge, heavier breathing, small pauses to catch his breath, but keeps his characteristic gentle easygoing expression throughout. 3D Pixar/DreamWorks-quality CGI render, vivid saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Tec-Tec royal",
+    "silhouette": "Oiseau trapu et robuste, nettement plus grand et plus massif qu'un tec-tec ordinaire, silhouette dressée et verticale, une patte souvent plantée en avant comme une posture de vigie face au vent.",
+    "palette": [
+     "#2B2B2B",
+     "#C9601E",
+     "#E8E8E8"
+    ],
+    "signature_traits": [
+     "calotte et gorge noir profond frostées de quelques plumes argentées de vieillesse",
+     "poitrine roux brûlé intense et bombée",
+     "ailes brun sombre à fines stries pâles",
+     "petit croissant blanc de chaque côté du cou, comme une médaille ancienne",
+     "yeux ambrés calmes et fixes",
+     "posture verticale digne, même à bout de forces"
+    ],
+    "proportions": "Plus grand et plus massif qu'un tec-tec ordinaire tout en gardant les proportions rondes et attachantes propres à la série (tête assez forte, corps compact) — jamais une silhouette menaçante ou rapace : toujours un petit oiseau des Hauts, seulement plus âgé, plus imposant et plus digne.",
+    "expression_range": "De la concentration immobile avant chaque envol (regard fixe, corps figé face au vent, patte ancrée) à l'effort visible pendant les échecs (plumes ébouriffées, ailes repliées d'un coup, souffle court) jusqu'à la sérénité en plein vol réussi (ailes grandes ouvertes et immobiles, portées par le courant, regard toujours calme).",
+    "consistency_prompt": "A dignified elder Réunion stonechat (tec-tec royal), legendary doyen of all tec-tecs, rare high-altitude character. Larger and sturdier than an ordinary tec-tec, deep glossy black cap and throat (#2B2B2B) frosted with a few silvery-white feathers of old age, a rich burnt-orange chest (#C9601E), weathered dark brown wings with pale streaks, a tiny white neck crescent patch (#E8E8E8) worn like an ancestral medal. Calm, steady amber eyes. For this episode: repeatedly battling a strong headwind on an exposed wind-scoured volcanic promontory — feathers visibly ruffled and windblown after each failed attempt, one wing briefly folded awkwardly from impact, tail feather bent, but the exact base palette above must never shift. Dignified despite the round, appealing proportions typical of this cast. 3D Pixar/DreamWorks-quality CGI render, extremely vivid, bright, rainbow-saturated colors — stylised animation render, richly saturated — cinematic soft lighting, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Aucun personnage n'a besoin d'un nouveau design dans cet épisode — les cinq silhouettes (Dodoli, Ti-Jacques, Zaza, Gros-Louis, Tec-Tec royal) réutilisent strictement les palettes et traits canon déjà établis. Seule variation explicitement autorisée : la teinte de peau gris-bleu pâle de grand froid chez Ti-Jacques (variante légitime documentée dans la bible), l'essoufflement postural chez Dodoli et Gros-Louis, et le plumage ébouriffé par le vent chez le Tec-Tec royal après chaque tentative d'envol ratée — jamais un changement de couleur de base. Le Tec-Tec royal doit rester visuellement distinct du Tec-Tec ordinaire déjà utilisé ailleurs dans la série (silhouette plus grande et plus massive, plumes argentées de vieillesse, posture de vigie verticale)."
+ }
+}

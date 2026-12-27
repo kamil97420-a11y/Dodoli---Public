@@ -1,0 +1,74 @@
+{
+ "episode_num": 1,
+ "episode_id": "ep_5fb244702c65",
+ "titre": "L'œuf mystérieux de la Roche Écrite",
+ "plans": 0,
+ "sha256": "53dc1f11ce4d6cbdbb03bcfd29f2582e5bf013e76880bffa7452bb5c335db7ad",
+ "content": {
+  "visual_brief": "Episode pilote : eclosion de Dodoli a la Roche Ecrite, sous le regard silencieux de Mano le Papangue. Rendu 3D Pixar/DreamWorks hyper-detaille, couleurs vives et saturees jamais ternes, ancrage reunionnais authentique (falaises de basalte noir, tamarins des hauts, fanjans, lumiere d'aube doree). Alternance de moments contemplatifs (l'attente pres de l'oeuf, le belvedere final) et de pics d'action physique (chute vers la falaise, sauvetage aerien) -- jamais de dialogue moralisateur, les lecons passent par l'action et le jeu de couleur de Ti-Jacques.",
+  "color_palette": {
+   "dominant": "#F2A65A",
+   "secondary": "#1B1B1B",
+   "accent": "#3FA796"
+  },
+  "mood_keywords": [
+   "Roche Ecrite basalt cliffs",
+   "tamarin des hauts cloud forest",
+   "fanjans tree ferns",
+   "golden dawn haze",
+   "papangue silhouette"
+  ],
+  "reference_styles": [
+   "Pixar/DreamWorks 3D CGI",
+   "authentic Reunion Island cloud forest"
+  ],
+  "image_prompts": [
+   {
+    "prompt_id": "01",
+    "scene_description": "L'aube se lève sur les falaises de la Roche Écrite. Ti-Jacques explore prudemment les rochers, comme chaque matin, quand une lueur inhabituelle attire son regard méfiant.",
+    "composition": "wide establishing shot, low angle toward Ti-Jacques, slow pan across the cliffs",
+    "lighting": "golden misty dawn light, soft and diffuse",
+    "color_direction": "Dominant palette of dawn golds and deep basalt blacks/greens, warm and saturated, richly saturated, suited for very young children",
+    "style_reference": "3D Pixar/DreamWorks-style CGI render, hyper-detailed, extremely vivid rainbow-saturated colors, authentic Reunion Island cloud-forest setting",
+    "full_text_prompt": "3D Pixar/DreamWorks-style CGI render, golden misty dawn over the dramatic basalt cliffs of Roche Écrite (Réunion Island cloud forest), gnarled tamarin des hauts trees (Acacia heterophylla) clinging to the rock, volcanic rock ledges wrapped in violet morning haze, a small chameleon silhouette cautiously peering over a rock. Extremely vivid, bright, rainbow-saturated colors — stylised animation render, richly saturated, perfectly suited for very young children (ages 4-9) — cinematic soft lighting, wide establishing shot, sense of quiet mystery."
+   },
+   {
+    "prompt_id": "05",
+    "scene_description": "L'œuf éclot enfin : Dodoli, un tout jeune dodo, en sort en titubant, encore couvert de fragments de coquille dorée. Ses premiers regards se posent sur Ti-Jacques, ébahi.",
+    "composition": "centered close-up on the hatching, widening to include both characters",
+    "lighting": "cinematic soft golden morning light, warm and joyful",
+    "color_direction": "Dominant palette of dawn golds and deep basalt blacks/greens, warm and saturated, richly saturated, suited for very young children",
+    "style_reference": "3D Pixar/DreamWorks-style CGI render, hyper-detailed, extremely vivid rainbow-saturated colors, authentic Reunion Island cloud-forest setting",
+    "full_text_prompt": "3D Pixar/DreamWorks-style CGI render, a tiny fluffy baby dodo bird emerging from a cracked golden eggshell nestled among tree fern fronds on the basalt cliffside, blinking in the morning light for the first time, chameleon staring in wide-eyed wonder. Extremely vivid, bright, rainbow-saturated colors — stylised animation render, richly saturated, perfectly suited for very young children (ages 4-9) — cinematic soft golden lighting, warm and joyful composition."
+   },
+   {
+    "prompt_id": "08",
+    "scene_description": "Emporté par sa curiosité, Dodoli s'approche dangereusement du bord de la falaise pour suivre un papillon. Ti-Jacques, pris de panique, vire au rouge vif et se précipite.",
+    "composition": "low, close dynamic camera to emphasize vertigo",
+    "lighting": "dramatic low-angle lighting, high tension",
+    "color_direction": "Dominant palette of dawn golds and deep basalt blacks/greens, warm and saturated, richly saturated, suited for very young children",
+    "style_reference": "3D Pixar/DreamWorks-style CGI render, hyper-detailed, extremely vivid rainbow-saturated colors, authentic Reunion Island cloud-forest setting",
+    "full_text_prompt": "3D Pixar/DreamWorks-style CGI render, a baby dodo teetering curiously near a dramatic basalt cliff edge overlooking the misty Réunion highlands, chasing a butterfly past ericaceous cloud-forest shrubs, chameleon flushing alarm-red and lunging forward in panic. Extremely vivid, bright, rainbow-saturated colors — stylised animation render or muted, suited for very young children — dramatic lighting, low dynamic angle, high tension."
+   },
+   {
+    "prompt_id": "11",
+    "scene_description": "Mano le Papangue s'approche enfin et parle pour la première fois : il annonce, sans tout révéler, que ce dodo n'est pas ordinaire et que l'île aura besoin de lui un jour. Énigmatique, il repart aussitôt vers les hauteurs.",
+    "composition": "close-up on Mano's gaze, reaction shots on the two young animals",
+    "lighting": "soft mystical light rays breaking through morning mist",
+    "color_direction": "Dominant palette of dawn golds and deep basalt blacks/greens, warm and saturated, richly saturated, suited for very young children",
+    "style_reference": "3D Pixar/DreamWorks-style CGI render, hyper-detailed, extremely vivid rainbow-saturated colors, authentic Reunion Island cloud-forest setting",
+    "full_text_prompt": "3D Pixar/DreamWorks-style CGI render, a wise majestic harrier speaking gently to a wide-eyed baby dodo and chameleon on a cliffside ledge fringed with tamarin des hauts and tree ferns, soft mystical light rays breaking through the cloud-forest morning mist. Extremely vivid, bright, rainbow-saturated colors — stylised animation render, richly saturated, perfectly suited for very young children (ages 4-9) — cinematic soft lighting, reverent composition."
+   },
+   {
+    "prompt_id": "13",
+    "scene_description": "Du haut d'un belvédère, Dodoli découvre l'étendue de son nouveau monde. Il ne le sait pas encore, mais son aventure de Gardien de l'île ne fait que commencer.",
+    "composition": "wide panoramic shot revealing the whole island",
+    "lighting": "warm hopeful widescreen morning light",
+    "color_direction": "Dominant palette of dawn golds and deep basalt blacks/greens, warm and saturated, richly saturated, suited for very young children",
+    "style_reference": "3D Pixar/DreamWorks-style CGI render, hyper-detailed, extremely vivid rainbow-saturated colors, authentic Reunion Island cloud-forest setting",
+    "full_text_prompt": "3D Pixar/DreamWorks-style CGI render, baby dodo and chameleon standing on a highland overlook fringed with tamarin des hauts trees, the whole island's lush volcanic mountains, the Cirques in the distance, and the Indian Ocean coastline spread below under a rising sun, panoramic Réunion Island wonder. Extremely vivid, bright, rainbow-saturated colors — stylised animation render, richly saturated, perfectly suited for very young children (ages 4-9) — cinematic warm lighting, hopeful widescreen composition."
+   }
+  ],
+  "revision_requested": false
+ }
+}

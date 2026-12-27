@@ -1,0 +1,237 @@
+{
+ "episode_num": 65,
+ "episode_id": "ep_e883c3e54349",
+ "titre": "Le secret de Roche Plate",
+ "plans": 0,
+ "sha256": "d265e4237e453d36e011784789edef43885c19360583a59b67321a45da8657e7",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre",
+      "nappe de vent enregistrée"
+     ],
+     "tone": "traversée douce, presque un souffle, aucune percussion marquée",
+     "timing_note": "entre en fondu sous les premiers pas, s'efface avant l'arrivée à Roche Plate"
+    },
+    "sfx": [
+     "pas sur la roche",
+     "vent d'altitude",
+     "craquement de gravillon"
+    ],
+    "ambiance": "silence des hauts de Mafate, vent léger, un chevrettement lointain isolé",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "bobre seul",
+      "nappe grave tenue"
+     ],
+     "tone": "suspension, révérence face à l'immensité",
+     "timing_note": "un seul accord tenu et étiré à l'apparition du mur, puis silence total"
+    },
+    "sfx": [
+     "écho léger du vent contre la paroi"
+    ],
+    "ambiance": "silence quasi total, la roche semble absorber le son",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "kayamb doux",
+      "bobre"
+     ],
+     "tone": "curiosité prudente",
+     "timing_note": "reprend très bas sous le dialogue, se tait dès que Dodoli touche la roche"
+    },
+    "sfx": [
+     "griffe de Ti-Jacques sur la pierre",
+     "frottement léger de la patte de Dodoli dans le sillon"
+    ],
+    "ambiance": "silence minéral, souffle du vent qui tombe avec la nuit",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "nappe synthétique grave",
+      "cloche de pierre lointaine"
+     ],
+     "tone": "éveil, tension contenue",
+     "timing_note": "monte en crescendo très lent sous la lueur naissante"
+    },
+    "sfx": [
+     "craquement minéral sourd",
+     "bourdonnement grave et continu"
+    ],
+    "ambiance": "nuit tombée, silence rompu par le bourdonnement de la lueur",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "chœur a cappella (Ancêtres)",
+      "rouler très étouffé"
+     ],
+     "tone": "rituel, grave, première voix",
+     "timing_note": "le chœur entre exactement sur la réplique « Petit... nous t'attendions »"
+    },
+    "sfx": [
+     "résonance de pierre",
+     "souffle d'air chaud"
+    ],
+    "ambiance": "réverbération de caverne légère malgré l'extérieur, silence entre chaque mot",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "chœur a cappella élargi",
+      "kayamb très lent"
+     ],
+     "tone": "amplification du chœur, plusieurs voix superposées",
+     "timing_note": "les voix s'ajoutent une à une à mesure que les visages apparaissent"
+    },
+    "sfx": [
+     "pulsation lumineuse sourde"
+    ],
+    "ambiance": "chœur enveloppant, vent complètement retombé",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "nappe éthérée",
+      "bobre en trémolo"
+     ],
+     "tone": "mémoire, vision fugace, presque irréel",
+     "timing_note": "musique la plus abstraite de l'épisode, sans pulsation rythmique"
+    },
+    "sfx": [
+     "chuchotis indistincts sous la voix du chœur",
+     "souffle qui s'efface"
+    ],
+    "ambiance": "flottement, hors du temps",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "percussion cardiaque grave (rouler)"
+     ],
+     "tone": "tension, peur",
+     "timing_note": "coupe net le chœur, ne laisse que le battement grave sous la peur de Ti-Jacques"
+    },
+    "sfx": [
+     "respiration paniquée de Ti-Jacques",
+     "raclement de griffes reculant sur la roche"
+    ],
+    "ambiance": "tension palpable, silence du chœur qui accentue la peur",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "chœur a cappella",
+      "rouler grave et lent"
+     ],
+     "tone": "solennel, cyclique, apaisé après la tension",
+     "timing_note": "reprise du chœur, plus posée, presque berçante"
+    },
+    "sfx": [
+     "écho long après chaque mot"
+    ],
+    "ambiance": "calme retrouvé, chevrettement lointain qui répond puis se tait",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "chœur réduit à une seule voix grave"
+     ],
+     "tone": "intime, suspendu, grave",
+     "timing_note": "toute la musique s'efface sauf une voix unique sur « Toi. Nous te reconnaissons. »"
+    },
+    "sfx": [
+     "battement de cœur discret de Dodoli en sound design"
+    ],
+    "ambiance": "silence total autour de la voix unique, moment le plus intime de l'épisode",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "bobre doux",
+      "chœur en sourdine"
+     ],
+     "tone": "réconfort discret",
+     "timing_note": "entrée très douce sous « Pas encore. Mais bientôt, peut-être. »"
+    },
+    "sfx": [
+     "frottement d'épaule contre aile (Ti-Jacques se serre contre Dodoli)"
+    ],
+    "ambiance": "apaisement progressif, vent qui reprend très légèrement",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "chœur en decrescendo",
+      "kayamb très lent en fondu"
+     ],
+     "tone": "berceuse, adieu rituel",
+     "timing_note": "chaque voix du chœur se retire une à une jusqu'au silence complet"
+    },
+    "sfx": [
+     "extinction minérale sourde",
+     "dernier souffle de lueur"
+    ],
+    "ambiance": "retour progressif au silence des hauts",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s13",
+    "music_cue": {
+     "instruments": [
+      "bobre solo",
+      "vent d'altitude"
+     ],
+     "tone": "calme contemplatif, clôture douce",
+     "timing_note": "thème très simple et bas, s'efface complètement dans les dix dernières secondes"
+    },
+    "sfx": [
+     "pas qui s'éloignent sur la roche",
+     "vent nocturne"
+    ],
+    "ambiance": "ciel étoilé silencieux, retour au calme ordinaire du cirque",
+    "silence_intentionnel": true
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Le Chœur des Ancêtres",
+    "description": "Voix chorale grave a cappella, plusieurs voix superposées (timbres jeunes et âgés mêlés), toujours introduite a cappella avant tout instrument, légère réverbération de pierre — motif central de l'épisode, à réutiliser chaque fois que les Ancêtres ou Roche Plate réapparaîtront dans la série."
+   },
+   {
+    "character_or_theme": "Le regard reconnu",
+    "description": "Motif bref de trois notes graves au bobre, introduit uniquement en s10 sur « Toi. Nous te reconnaissons. » — à réserver aux moments où l'île elle-même semble reconnaître Dodoli comme futur gardien ; ne pas réutiliser avant l'Épisode 72."
+   }
+  ]
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "episode_num": 68,
+ "episode_id": "ep_177e8c83bae9",
+ "titre": "L'alignement des Cirques",
+ "plans": 0,
+ "sha256": "203d994daf9a8a0533a572e99e1760564dbd24c2643ae36451dfe67f8c034a67",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix enfantine claire et directe, timbre haut mais posé",
+    "age_range": "5-7 ans (voix d'enfant)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité émerveillée du tout premier matin (Ép.1)",
+     "calme nouveau, non anxieux — fruit de l'acceptation de soi acquise à l'Ép.67"
+    ],
+    "direction_notes": "Dodoli parle très peu dans cet épisode — chaque réplique doit porter le poids de toute la quête parcourue depuis l'Épisode 1. Éviter tout excès dramatique : privilégier la sobriété émue, jamais l'emphase. Sur \"Rien. Juste la montagne qui respire\", garder un ton parfaitement détendu, presque somnolent — aucune inquiétude, pour ne pas trahir la tonalité contemplative de la fin.",
+    "tts_hint": "débit posé, pauses respirées avant chaque réplique, pas d'emphase forcée"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse-hésitante qui s'apaise en fin d'épisode",
+    "age_range": "6-8 ans",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "reconnaissance émue au cercle de pierres",
+     "sursaut comique bien réel mais vite maîtrisé en fin d'épisode"
+    ],
+    "direction_notes": "Son émotion passe autant par le sous-texte de couleur de peau (indication scénique, non vocale) que par la voix — garder le ton mesuré même dans l'émerveillement de \"C'est... c'est ici\". Sur \"Senti quoi ?\", jouer le déni amusé plutôt que la panique : Ti-Jacques a grandi depuis l'Épisode 1, sa peur reste visible (la couleur) mais ne domine plus sa voix.",
+    "tts_hint": "voix mi-aiguë, légère hésitation sur les points de suspension, sinon stable"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix directe, assurée, chaleur retenue",
+    "age_range": "9-11 ans (timbre plus mûr que Dodoli/Ti-Jacques)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "autorité douce de leader",
+     "élan aérien, jamais essoufflée"
+    ],
+    "direction_notes": "Même dans l'émerveillement, Zaza garde une clarté de leader — le murmure \"C'est... magnifique\" doit rester net et posé, pas chuchoté à l'excès : c'est la seule voix qui parle pendant tout le pic du faisceau, elle doit porter ce silence plutôt que le rompre brutalement.",
+    "tts_hint": "articulation nette, une seule respiration par réplique, pas de sifflantes appuyées"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave et lente, essoufflée par endroits",
+    "age_range": "10-12 ans (timbre le plus grave du groupe)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "comique tendre",
+     "loyauté tranquille"
+    ],
+    "direction_notes": "Le comique de Gros-Louis vient du décalage — sortir une goyave après un moment sacré — jamais d'un sur-jeu appuyé : jouer la ligne \"Moi, j'ai surtout gardé une goyave\" au premier degré, avec une sincérité totale, sans clin d'œil à la caméra.",
+    "tts_hint": "débit lent, respirations audibles après l'effort de la montée, voix qui se détend en fin d'épisode"
+   },
+   {
+    "character": "Mano le Papangue",
+    "voice_type": "n'a aucune ligne dans cet épisode — présence purement visuelle et sonore (cri de rapace, bruissement d'ailes)",
+    "age_range": "adulte (mentor)",
+    "accent": "n/a — silencieux dans cet épisode",
+    "tone_references": [
+     "majesté silencieuse",
+     "veille patiente, comme à l'Épisode 1"
+    ],
+    "direction_notes": "Garder Mano intentionnellement muet ici, conforme à la bible de la Saison 3 : sa prise de parole et le rappel explicite de la prophétie de l'Épisode 1 sont réservés à l'Épisode 71. Ne pas anticiper ni faire dire un mot au personnage dans cet épisode, même une réplique courte.",
+    "tts_hint": "aucune voix à enregistrer pour cet épisode — prévoir uniquement le cri de papangue et le bruissement d'ailes en sound design"
+   }
+  ],
+  "recording_notes": "Séance courte : 17 répliques réparties sur 4 voix parlées (Mano reste muet, cf. direction_notes). Beaucoup de silence intentionnel entre les lignes (scènes s6, s8, s10) — enregistrer les respirations et les temps de silence des comédiens en continu plutôt que de les couper au montage, pour garder l'authenticité contemplative de l'épisode charnière de toute la Saison 3."
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "_lisez_moi": "LA CHARTE DE RENDU DE LA SÉRIE — ce qui ne doit PAS varier d'un épisode ni d'une saison à l'autre. Elle fait foi : la composition la lit AVANT la direction artistique de l'épisode. Chacun de ses nombres est TIRÉ des 72 palettes que Kamil a écrites, jamais choisi.",
+  "date": "2026-09-03",
+  "decide_par": "Kamil",
+  "citation": "Implémente point 1, la charte fait foi",
+  "pourquoi": "Le style était déclaré 72 fois, différemment : 71 épisodes disent « 3D Pixar/DreamWorks CGI », un dit « Pixar/DreamWorks 3D CGI » (ordre des mots), un ajoute « authentic Reunion Island cloud forest ». Trois rédactions font trois séries. Et les palettes dérivent : saturation de 0,247 à 0,808 (x3,3), luminosité de 0,463 à 0,929 (x2). Par saison, la 2 est 29 % plus claire que la 1.",
+
+  "style": {
+    "texte": "3D Pixar/DreamWorks CGI",
+    "source": "la rédaction de Kamil sur 71 des 72 épisodes — la seule qui fasse majorité. Les deux autres formulations sont conservées en base, elles ne sont simplement plus servies au moteur.",
+    "ce_qui_n_y_est_pas": "L'ancrage géographique (« authentic Reunion Island cloud forest », écrit une fois sur l'épisode 1) n'entre PAS dans le style : il est déjà porté, et par lieu réel, par backend/data/world_bible/. Le mettre ici l'appliquerait à un volcan et à un lagon."
+  },
+
+  "palette": {
+    "regle": "La TEINTE reste celle de l'épisode — un volcan n'est pas une forêt. La SATURATION et la LUMINOSITÉ moyennes sont ramenées aux cibles ci-dessous, par un facteur multiplicatif appliqué à chaque couleur.",
+    "saturation_cible": 0.576,
+    "luminosite_cible": 0.755,
+    "source_des_cibles": "le TROISIÈME QUARTILE des 72 palettes de Kamil (saturation q1 0,484 / médiane 0,517 / q3 0,576 ; luminosité q1 0,620 / médiane 0,710 / q3 0,755). Le quartile haut et non la médiane : viser la médiane assombrissait les épisodes vifs, alors que la demande est d'aller VERS le rendu vif des images d'Ovis, pas de s'en éloigner.",
+    "effet_mesure": {
+      "saturation": {"avant": {"mediane": 0.517, "ecart_type": 0.112, "min": 0.247, "max": 0.808}, "apres": {"mediane": 0.575, "ecart_type": 0.038, "min": 0.368, "max": 0.579}},
+      "luminosite": {"avant": {"mediane": 0.71, "ecart_type": 0.13, "min": 0.463, "max": 0.929}, "apres": {"mediane": 0.753, "ecart_type": 0.032, "min": 0.613, "max": 0.756}},
+      "lecture": "La dispersion est divisée par 3 (saturation) et par 4 (luminosité), et la médiane MONTE dans les deux cas. Les épisodes très vifs redescendent un peu — c'est le prix de l'uniformité, dans les deux sens."
+    },
+    "ce_qu_une_charte_de_palette_N_EST_PAS": "La cible n'est PAS la colorimétrie mesurée sur les images d'Ovis (saturation 0,456 / luminosité 0,616). Ce serait une erreur de catégorie : cette mesure porte sur un MILLION de pixels d'une image rendue, ciel et ombres compris ; une palette déclarée, ce sont TROIS couleurs. Viser l'une avec l'autre tirait les saisons vives vers le terne."
+  },
+
+  "ce_qui_reste_par_episode": [
+    "visual_brief — le lieu et le moment, et ils varient légitimement (Roche Écrite, Piton de la Fournaise, forêt de Bélouve)",
+    "les TEINTES de la palette — la charte ne touche que leur vivacité et leur clarté",
+    "mood_keywords — l'ambiance de l'épisode"
+  ],
+
+  "derogation": {
+    "comment": "Ajouter la clé `palette_hors_charte` à la `direction_art` de l'épisode, avec la RAISON en clair. La palette part alors telle qu'elle est écrite.",
+    "pourquoi_une_raison_et_pas_un_drapeau": "Un booléen se met à `true` et personne ne sait plus pourquoi. Une phrase se relit.",
+    "exemple": {"palette_hors_charte": "épisode de nuit : la clarté de la charte tuerait la scène"}
+  },
+
+  "ou_la_charte_s_applique": "backend/orchestrator.py::_build_video_prompt, juste avant l'envoi au moteur — JAMAIS dans la base. La direction artistique de Kamil reste intacte, `asset_manifest` reste append-only, et `CHARTE_DE_RENDU=0` rétablit l'ancien comportement. Même méthode que backend/canon/lexique_du_moteur.py : on traduit au moment de partir, on ne récrit pas le texte de l'auteur."
+}

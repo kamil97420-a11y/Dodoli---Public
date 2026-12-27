@@ -1,0 +1,108 @@
+{
+ "episode_num": 38,
+ "episode_id": "ep_eac5add49f6c",
+ "titre": "La tempête tropicale",
+ "plans": 0,
+ "sha256": "21f95b5852b2961441c2e8b46084acfbd1b93e53c82ddfa884b73ef65a3ad6b2",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant claire, timbre haut mais franc",
+    "age_range": "5-7 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "héros jeune et pur",
+     "curieux devenu meneur"
+    ],
+    "direction_notes": "Dans cet épisode, jouer la bascule : encore émerveillé en scène 3, mais net et décidé dès qu'il organise l'entraide (scènes 4-5) puis dans l'urgence (scène 10).",
+    "tts_hint": "pitch moyen-haut, débit vif, articulation nette sur les répliques courtes"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse, légèrement fluette, hésitante",
+    "age_range": "6-8 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence qui devient utilité",
+     "peau qui parle plus que la voix"
+    ],
+    "direction_notes": "Peu de répliques : laisser le changement de couleur de peau porter l'essentiel de l'émotion. Voix off suggérée en scène 1 (aucune ligne) : juste sa respiration inquiète.",
+    "tts_hint": "pitch aigu, débit hésitant sur l'attaque puis plus assuré à partir de la scène 5"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix directe, énergique, légèrement essoufflée en vol",
+    "age_range": "adolescente/jeune adulte (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "leader naturelle",
+     "efficacité sans panique"
+    ],
+    "direction_notes": "Rôle de commandement aérien dans cet épisode : répliques courtes et directives (scènes 7, 10, 13), jamais criées mais fermes.",
+    "tts_hint": "pitch moyen, débit rapide et rythmé, légère respiration audible entre les répliques en vol"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave, lente, chaleureuse",
+    "age_range": "adulte jeune (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "douceur somnolente",
+     "héroïsme discret sous l'effort"
+    ],
+    "direction_notes": "Une seule réplique, étouffée car dite depuis l'intérieur de sa propre boule protectrice (scène 8) -- jouer l'effort physique dans la voix, pas la peur.",
+    "tts_hint": "pitch grave, débit lent, léger grognement d'effort avant la ligne"
+   },
+   {
+    "character": "Bernard-l'hermite",
+    "voice_type": "voix pressée, un peu criarde, comique",
+    "age_range": "jeune adulte (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "anxiété chronique du logement",
+     "soulagement théâtral"
+    ],
+    "direction_notes": "Joue la panique avec humour, jamais avec détresse réelle pour le jeune public -- le \"...Merci.\" final doit être sincère et bref, en contraste avec son agitation précédente.",
+    "tts_hint": "pitch aigu, débit précipité sur les lignes paniquées, ralenti net sur le \"Merci\" final"
+   },
+   {
+    "character": "Tritons",
+    "voice_type": "voix double, très grave, résonnante comme dans une conque",
+    "age_range": "anciens (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "lenteur minérale",
+     "poids rassurant"
+    ],
+    "direction_notes": "Les deux Tritons parlent à l'unisson, une seule ligne dans tout l'épisode (scène 7) -- effet de résonance/écho léger au mixage.",
+    "tts_hint": "pitch très grave, débit extrêmement lent, léger effet de réverbération type conque"
+   },
+   {
+    "character": "Poisson-chirurgien",
+    "voice_type": "non-verbal -- vocalises aquatiques bullées, aucune ligne parlée",
+    "age_range": "jeune adulte (comportement)",
+    "accent": "créole réunionnais léger (pour toute future ligne)",
+    "tone_references": [
+     "patience pédagogue",
+     "efficacité silencieuse"
+    ],
+    "direction_notes": "Personnage muet dans cet épisode : joue son rôle de moniteur de natation entièrement en gestuelle (nageoire levée, cercles guidant les jeunes poissons) -- prévoir seulement des bulles et clappements d'eau au sound design.",
+    "tts_hint": "aucune ligne -- réserve vocale bulles/clics aquatiques uniquement"
+   },
+   {
+    "character": "Poissons-perroquets",
+    "voice_type": "non-verbal -- croquements réguliers du corail, aucune ligne parlée",
+    "age_range": "jeunes adultes (comportement)",
+    "accent": "créole réunionnais léger (pour toute future ligne)",
+    "tone_references": [
+     "application besogneuse",
+     "fierté discrète"
+    ],
+    "direction_notes": "Duo muet dans cet épisode : leur contribution passe par l'action physique (production du sable) -- prévoir uniquement le bruit régulier de mastication du corail au sound design.",
+    "tts_hint": "aucune ligne -- réserve sonore croquements/mastication uniquement"
+   }
+  ],
+  "recording_notes": "Épisode choral avec six personnages parlants et deux personnages muets (Poisson-chirurgien, Poissons-perroquets, dont l'action passe entièrement par le sound design) -- privilégier des sessions groupées Dodoli/Ti-Jacques/Zaza/Gros-Louis (déjà rodés ensemble) puis une session séparée pour Bernard-l'hermite et les Tritons, dont les lignes sont isolées et ne se chevauchent jamais avec les quatre héros dans une même réplique. Aucune réplique ne dépasse 10 mots (règle de la bible). Le vent et la pluie en arrière-plan doivent rester sous les dialogues, jamais les couvrir -- clarté d'élocution prioritaire pour le jeune public."
+ }
+}

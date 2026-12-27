@@ -1,0 +1,105 @@
+{
+ "episode_num": 24,
+ "episode_id": "ep_0f3028204b09",
+ "titre": "Cap sur l'Océan",
+ "plans": 0,
+ "sha256": "d6dc7972964393cf38464a1cafdf5e9f9ce503114436d735972910d0ad061e40",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "poussin de dodo dodu et arrondi, corps en forme de goutte, ailes vestigiales courtes, grosses pattes palmées disproportionnées, tête ronde surmontée d'un bec crochu proéminent",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "duvet bleu ciel dense sur tout le corps",
+     "poitrine et ventre blanc pur",
+     "bec crochu et peau nue orange autour des yeux",
+     "grands yeux ronds pleins de curiosité",
+     "démarche encore maladroite, trébuche souvent"
+    ],
+    "proportions": "tête = environ 40% de la hauteur totale, corps très rond, pattes courtes et larges, ailes vestigiales à peine visibles sous le duvet",
+    "expression_range": "émerveillement grand ouvert, sourire franc, moue déterminée après une chute, yeux plissés de bonheur",
+    "consistency_prompt": "young dodo bird chick, dense sky-blue down (#4FC3E8) covering a rounded teardrop body, pure off-white chest and belly (#FAFAF5), curved hooked beak and bare orange facial skin (#F2924A), large round curious eyes, stubby vestigial wings, oversized clumsy webbed feet, 3D Pixar/DreamWorks CGI render, soft cinematic lighting, extremely vivid saturated colors, never muted, consistent model-sheet turnaround"
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "petit caméléon élancé, queue enroulée en spirale, yeux globuleux indépendants qui roulent chacun de leur côté, crête dorsale discrète",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau qui change de couleur selon l'émotion (base verte calme, rouge = panique, bleu = sérénité, jaune = inquiétude/curiosité)",
+     "yeux en cônes rotatifs indépendants",
+     "queue préhensile toujours en mouvement nerveux",
+     "petites griffes fines"
+    ],
+    "proportions": "corps fin et allongé, queue aussi longue que le corps, tête triangulaire avec grands yeux protubérants",
+    "expression_range": "prudence figée, panique écarlate, apaisement bleu profond, curiosité jaune pâle — le registre émotionnel passe autant par la couleur de peau que par le visage",
+    "consistency_prompt": "small chameleon, calm base skin color vivid green (#7CB342) with darker green markings (#558B2F) and warm yellow accents (#FFD54F) that shift with emotion (red=panic, blue=serenity, pale yellow=worry), independently rotating bulging eyes, tightly spiraled prehensile tail, slender elongated body, triangular head, 3D Pixar/DreamWorks CGI render, soft cinematic lighting, extremely vivid saturated colors, consistent model-sheet turnaround"
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "paille-en-queue élancé, long plumage blanc, deux longues plumes caudales effilées, bec fin orange, silhouette aérodynamique faite pour le vol",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "plumage principalement blanc avec reflets bleu ciel (#57C8EC) sur le dos et les ailes",
+     "longues plumes de queue rose vif (#FF6FA5)",
+     "bec et pattes orange (#F5923E)",
+     "regard vif et direct",
+     "vol rapide en piqués et virages serrés"
+    ],
+    "proportions": "corps fuselé, ailes longues et pointues, queue-filament aussi longue que le corps entier",
+    "expression_range": "détermination joyeuse, concentration en vol, rare moment de vulnérabilité tendre",
+    "consistency_prompt": "red-tailed tropicbird (paille-en-queue), predominantly white plumage with sky-blue sheen (#57C8EC) on back and wings, long streaming vivid pink tail feathers (#FF6FA5), slender orange beak and legs (#F5923E), sleek aerodynamic silhouette built for fast diving flight, sharp alert eyes, 3D Pixar/DreamWorks CGI render, soft cinematic lighting, extremely vivid saturated colors, consistent model-sheet turnaround"
+   },
+   {
+    "name": "Gros-Louis",
+    "silhouette": "tangue rondouillard, corps en boule hérissée de piquants courts, museau pointu, petites pattes courtes, capable de se rouler complètement en boule",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#8BC34A"
+    ],
+    "signature_traits": [
+     "fourrure/piquants brun taupe (#A1887F) avec zones plus foncées (#6D4C41) sur le dos",
+     "toujours une goyave verte (#8BC34A) serrée contre lui",
+     "capacité à se rouler en boule protectrice complète",
+     "démarche lente et dandinante"
+    ],
+    "proportions": "corps très rond et bas sur pattes, museau pointu proéminent, silhouette qui se referme presque parfaitement en sphère quand roulé en boule",
+    "expression_range": "somnolence placide, contentement gourmand, bref éclair de détermination héroïque avant de se rouler en boule",
+    "consistency_prompt": "round tenrec (tangue), plump body bristling with short spines in taupe-brown (#A1887F) with darker brown patches (#6D4C41), pointed snout, short stubby legs, always clutching a green guava (#8BC34A) against its belly, able to curl into a near-perfect defensive ball, slow waddling gait, 3D Pixar/DreamWorks CGI render, soft cinematic lighting, extremely vivid saturated colors, consistent model-sheet turnaround"
+   },
+   {
+    "name": "Mémé Marguerite",
+    "silhouette": "tortue marine centenaire au visage rond et attendrissant (house-style 'baby-faced' malgré son grand âge), carapace massive et bombée, nageoires larges et puissantes tenues avec calme, mouvements toujours lents et délibérés",
+    "palette": [
+     "#00897B",
+     "#4E342E",
+     "#B2DFDB"
+    ],
+    "signature_traits": [
+     "carapace ronde vert-bleu profond (#00897B) burinée par le temps, texture de balanes et motifs d'usure douce",
+     "peau brun foncé (#4E342E) ridée autour du cou et des nageoires, tachetée de petites balanes",
+     "halo d'eau et de bulles vert pâle (#B2DFDB) qui accompagne chacun de ses mouvements",
+     "yeux mi-clos, chaleureux, pleins d'une sagesse tranquille",
+     "rides douces autour des yeux, jamais austères"
+    ],
+    "proportions": "carapace ronde occupant plus de la moitié de la silhouette totale (proportions rondes et attachantes propres au style de la maison, jamais photoréalistes), tête proportionnellement petite au bout d'un cou épais, nageoires antérieures immenses par rapport au corps — doit toujours lire comme démesurément grande à côté du groupe des quatre amis",
+    "expression_range": "patience immobile, sourire lent à peine esquissé, regard nostalgique tourné vers le large, tendresse discrète dans les yeux mi-clos, jamais de colère ni de dureté",
+    "consistency_prompt": "baby-faced centenarian sea turtle character, 3D Pixar/DreamWorks-style CGI render, round weathered shell (#00897B) with soft barnacle texture and age-worn darker ridges, dark brown wrinkled skin (#4E342E) around neck and flippers with gentle age wrinkles, pale seafoam-green (#B2DFDB) water glow and soft bubble halo trailing her, kind heavy-lidded eyes full of quiet wisdom, flippers held calmly even while emerging onto sand for the first time, round appealing house-style proportions despite her massive scale next to the group, adorable yet dignified, extremely vivid saturated colors, soft cinematic lighting, consistent model-sheet turnaround for Season 2"
+   }
+  ],
+  "turnaround_notes": "Mémé Marguerite doit toujours lire comme démesurément grande à côté du groupe (elle occupe à elle seule presque toute la largeur du cadre dans ses plans larges) — ne jamais la réduire à la taille des autres personnages dans les prochaines apparitions de Saison 2. Conserver exactement les trois teintes canon (#00897B/#4E342E/#B2DFDB), déjà celles de sa fiche dans backend/canon/storyboard.py, dans toutes ses apparitions futures. Les quatre amis gardent leurs silhouettes et palettes établies depuis les épisodes précédents, inchangées ; Ti-Jacques conserve sa gamme de teintes d'humeur (rouge/bleu/jaune/vert) en plus de sa base verte canon."
+ }
+}

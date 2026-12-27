@@ -1,0 +1,72 @@
+{
+ "episode_num": 20,
+ "episode_id": "ep_b0eb3df3ccc2",
+ "titre": "Le mystère des Pétrels",
+ "plans": 0,
+ "sha256": "52a435f5026c79fb72c91621d2aaf74f690cf1cbb45bd104c1ed8f3791933669",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "Voix d'enfant claire et ronde, timbre aigu mais chaleureux",
+    "age_range": "5-7 ans (voix d'enfant)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "empathie sincère et concrète, jamais démonstrative",
+     "douceur physique dans le geste de recueillir et lancer les pétrels"
+    ],
+    "direction_notes": "Cet épisode est plus contemplatif que les précédents : la voix de Dodoli doit rester basse et posée sur 'Il n'arrive pas à voler.' (inquiétude sincère, pas de panique), puis très douce et presque chuchotée sur 'Par ici, petits. Suivez la lune.' — un ton de berceuse plus que de commandement. Sa dernière réplique 'Demain, la mer nous attend encore.' doit sonner confiante et légère, jamais solennelle.",
+    "tts_hint": "pitch légèrement haut, débit ralenti par rapport aux épisodes d'action, quasi-murmure sur les répliques de la scène s9"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "Voix posée mais nerveuse, timbre un peu plus grave que Dodoli",
+    "age_range": "6-8 ans (voix un peu plus posée que Dodoli)",
+    "accent": "créole réunionnais léger, plus hésitant que celui de Dodoli",
+    "tone_references": [
+     "malaise net face à un terrain inconnu sans arbres où se réfugier",
+     "bascule progressive de l'analyse anxieuse vers l'idée pragmatique qui sauve la situation"
+    ],
+    "direction_notes": "Arc complet porté surtout par la couleur de peau (langage muet canon) : gris-vert incertain en s1, rouge vif en s5, vert posé et réfléchi en s8, vert habituel avec pointe dorée en s12. 'Où sont les arbres, ici ?' doit sonner comme une vraie question désorientée, pas comme une plainte comique. 'Et si on cachait la lumière ?' est LE tournant pragmatique de l'épisode — dire cette ligne lentement, comme une idée qui prend forme en la formulant.",
+    "tts_hint": "débit hésitant et pauses sur s1, plus ferme et posé sur s8, chaleureux et détendu sur la réplique finale de s12"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "Voix claire et assurée, un peu plus grave que Dodoli, timbre aérien",
+    "age_range": "8-10 ans (voix pré-adolescente, assurée)",
+    "accent": "créole réunionnais léger, plus posé que celui de Dodoli",
+    "tone_references": [
+     "joie physique sincère de retrouver son élément marin natal",
+     "gravité lucide et sans emphase au moment de comprendre le phénomène depuis les airs"
+    ],
+    "direction_notes": "'Enfin, mon vrai ciel.' doit être dit avec un vrai relâchement dans le souffle, la première fois de la série qu'elle est totalement dans son élément. À l'inverse, 'Ils suivent la mauvaise lumière.' (scène s7) doit tomber grave et net, sans aucune emphase pédagogique — un simple constat lucide, pas une leçon adressée au public.",
+    "tts_hint": "souffle audible et détendu sur s2, débit plus lent et grave sur la ligne de constat en s7"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "Voix lente, douce, un peu ensommeillée, grave et ronde",
+    "age_range": "adulte jeune, voix lente et posée quel que soit l'âge apparent",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "lenteur habituelle brisée net par un réflexe héroïque physique",
+     "tendresse immédiate et sans grands mots envers un petit animal en détresse"
+    ],
+    "direction_notes": "'Pas cette fois, mon petit.' est LE moment d'héroïsme canon de l'épisode — dire cette ligne à voix basse et essoufflée, juste après l'effort physique, jamais en posture de triomphe. 'Celui-là, il reste avec moi.' en clôture doit sonner comme une évidence tranquille, pas une décision annoncée.",
+    "tts_hint": "débit lent avec léger souffle après l'effort sur s6, ton attendri et sans emphase sur la réplique finale"
+   },
+   {
+    "character": "Pétrels",
+    "voice_type": "Cris flûtés doux, non verbaux — vocalises enfantines très légèrement modulées, jamais de texte articulé",
+    "age_range": "oisillons (aucun âge humain équivalent)",
+    "accent": "sans objet (vocalises, pas de parole articulée)",
+    "tone_references": [
+     "cri plaintif et fragile quand désorienté par la lumière",
+     "cri doux et apaisé, presque un murmure de gratitude, une fois guidé vers la mer"
+    ],
+    "direction_notes": "Ne jamais faire parler les pétrels en français articulé — leur voix canon est faite de cris doux et inquiets, apaisés en confiance. Le 'Piii... piii...' de la scène s10 doit être traité en design sonore (bruitage réel de jeune pétrel de Barau si disponible, sinon vocalise enfantine très légèrement traitée), jamais comme une réplique jouée normalement.",
+    "tts_hint": "ne pas utiliser le moteur TTS classique — privilégier un enregistrement de bruitage ou une vocalise courte très légèrement pitchée vers l'aigu, jamais de texte prononcé"
+   }
+  ],
+  "recording_notes": "Épisode à dominante quasi muette : prioriser l'enregistrement du ressac, du vent dans les filaos et des cris de pétrels réels avant les voix, car l'essentiel de l'émotion passe par l'ambiance sonore et le changement de couleur de Ti-Jacques plutôt que par le texte. Les quatre comédiens principaux peuvent être enregistrés séparément sans perte, aucune scène ne reposant sur un dialogue à rythme rapide ou superposé. Le cri du pétrel (s10) doit être traité en post-production comme un élément de sound design, pas comme une piste de dialogue standard."
+ }
+}

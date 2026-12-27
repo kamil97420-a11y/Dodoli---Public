@@ -1,0 +1,77 @@
+{
+ "episode_num": 24,
+ "episode_id": "ep_0f3028204b09",
+ "titre": "Cap sur l'Océan",
+ "plans": 0,
+ "sha256": "134b28793aee013aadbb0f2a87cb41682962f82b48f37a269f29e082ede9838b",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix enfantine claire et pleine d'entrain, timbre haut mais assuré",
+    "age_range": "enfant (quelques semaines de vie narrative)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité naïve",
+     "émerveillement immédiat",
+     "assurance tranquille malgré l'inexpérience"
+    ],
+    "direction_notes": "Jamais théâtral ni geignard ; chaque réplique part d'une découverte sincère. Phrases courtes, presque déclaratives, comme s'il nommait le monde au fur et à mesure qu'il le découvre. Dans la scène s9, la réplique sur l'œuf doit rester légère, jamais lourde de sens pour lui-même.",
+    "tts_hint": "pitch médium-aigu, débit vif, légère montée mélodique en fin de phrase sur l'émerveillement"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et légèrement aiguë, hésitante, qui se pose une fois rassuré",
+    "age_range": "jeune adulte, registre proche de Dodoli mais plus posé",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence anxieuse",
+     "tendresse protectrice sous-jacente",
+     "calme retrouvé progressif"
+    ],
+    "direction_notes": "La peur ou l'apaisement passent d'abord par la couleur de peau (indication visuelle) — la voix reste sobre, jamais criarde même dans l'inquiétude ; les silences et hésitations comptent autant que les mots. Sa dernière réplique (s13) doit sonner apaisée, presque endormie.",
+    "tts_hint": "débit hésitant avec micro-pauses avant les mots-clés, pitch qui redescend nettement dans les répliques 'bleu tranquille'"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix claire, rapide, légèrement rieuse, timbre de tête",
+    "age_range": "jeune adulte, énergique",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "assurance",
+     "indépendance affectueuse",
+     "audace joueuse"
+    ],
+    "direction_notes": "Ne jamais la rendre autoritaire ou cassante — son leadership est physique (elle avance, elle vole, elle montre l'exemple) plus que verbal. Ses deux répliques de l'épisode sont directes, sans détour, presque murmurées pour la première (s4, intime) et sèches pour la seconde (s6, sang-froid).",
+    "tts_hint": "débit rapide et fluide, légère énergie ascendante, jamais de ton geignard"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave et lente, un peu pâteuse, chaleureuse",
+    "age_range": "adulte, bonhomme",
+    "accent": "créole réunionnais léger, plus marqué et traînant que les autres",
+    "tone_references": [
+     "placidité amusée",
+     "tendresse",
+     "loyauté sans emphase"
+    ],
+    "direction_notes": "Débit très lent, presque somnolent, même dans son moment d'héroïsme silencieux de la scène s6 (l'action prime, pas la voix — il ne dit rien en se roulant en boule). Sa réplique de la scène s3 doit sonner comme un roupillon qui commence, jamais comme une blague appuyée.",
+    "tts_hint": "pitch grave, débit lent avec allongement des voyelles finales, quasi chuchoté en fin de ligne"
+   },
+   {
+    "character": "Mémé Marguerite",
+    "voice_type": "voix grave, très lente, posée, presque murmurée, empreinte d'une douceur centenaire",
+    "age_range": "très âgée (cent ans narratifs) — personnage PRINCIPAL introduit dans cet épisode",
+    "accent": "créole réunionnais léger, cadence ancienne et très lente",
+    "tone_references": [
+     "sagesse nostalgique",
+     "affection patiente",
+     "gravité douce jamais austère"
+    ],
+    "direction_notes": "Chaque mot est pesé — les points de suspension du script indiquent des silences volontaires réels entre les groupes de mots, jamais un débit hâché ou hésitant comme Ti-Jacques. Ne jamais accélérer, même dans les moments les plus chaleureux (s9, s11) : sa lenteur EST son caractère, pas un signe de fatigue ou de faiblesse. Toujours affectueuse, jamais solennelle au point de sembler froide.",
+    "tts_hint": "pitch grave, débit très lent avec pauses marquées après chaque groupe de 3-4 mots, résonance chaude et basse"
+   }
+  ],
+  "recording_notes": "Mémé Marguerite est un tout nouveau personnage PRINCIPAL de la bible : ménager de vraies pauses dans l'enregistrement TTS/voix (portées par la ponctuation en points de suspension du script) pour que sa lenteur ne soit jamais perçue comme un ralenti technique mais comme un choix de personnage assumé, en écho direct à Mano le Papangue (mentor des Hauts) mais pour l'océan. Garder l'accent créole réunionnais léger et non stéréotypé sur tout le casting, jamais appuyé comiquement (dialogue_rules de la bible : 'subtil, non stéréotypé'). Aucune réplique de cet épisode ne dépasse 10 mots, conformément à max_words_per_line."
+ }
+}

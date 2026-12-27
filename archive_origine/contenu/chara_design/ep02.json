@@ -1,0 +1,67 @@
+{
+ "episode_num": 2,
+ "episode_id": "ep_cf3c8d09666d",
+ "titre": "La traversée du Volcan",
+ "plans": 0,
+ "sha256": "1178a74507d389d297caa1dc44b0d159dab646e38d8bf963971c8097145ff50b",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Jeune dodo (Raphus cucullatus) au corps rond et potelé, bec crochu massif, peau nue et plissée autour des yeux, ailes vestigiales minuscules plaquées contre le corps, pattes courtes et robustes, petite touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "duvet bleu ciel éclatant sur tête/dos/ailes",
+     "poitrine blanche en écailles duveteuses superposées",
+     "bec et peau nue orange-pêche",
+     "grands yeux marron foncé au regard direct et curieux",
+     "maladresse physique constante (trébuche, roule, se relève sans se décourager)"
+    ],
+    "proportions": "chibi/bébé : tête surdimensionnée, corps rond, jambes courtes — silhouette stable, jamais modifiée par le décor volcanique",
+    "expression_range": "émerveillement (s1, s10) ; concentration curieuse (s2) ; effort physique soufflé (s4) ; panique fonctionnelle sans effondrement (s8) ; gratitude chaleureuse (s9)",
+    "consistency_prompt": "A baby dodo bird character, anatomy clearly reading as a real dodo (Raphus cucullatus): large downward-hooked beak, bare wrinkled eye-patch skin, tiny vestigial wings, big rounded potbellied body, short sturdy legs, small curly tail tuft. Bright sky-blue downy plumage on head/neck/back/wings, bright white scalloped-feather chest and belly, warm orange-peach beak/eye-patch/legs, big round dark brown eyes with white catchlights. In this episode, dusted with fine grey volcanic ash in later scenes (s8-s9) without altering the base palette underneath. 3D Pixar/DreamWorks-style CGI render, hyper-detailed feather texture, extremely vivid rainbow-saturated colors, richly saturated, soft cinematic lighting, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Caméléon compact et trapu, yeux globuleux indépendants, queue préhensile enroulée, petites mains griffues.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau qui change de couleur avec l'émotion (vert=calme/curiosité, jaune=inquiétude, rouge=panique, bleu=sérénité, doré=rire/chaleur)",
+     "queue qui s'enroule et se déroule quand nerveux",
+     "yeux qui bougent indépendamment, toujours en scan du danger",
+     "jamais de longues tirades — la couleur de peau porte l'émotion"
+    ],
+    "proportions": "corps rond et compact, tête proportionnellement grande, yeux surdimensionnés — identique au canon Ep.1, non modifié",
+    "expression_range": "jaune pâle (inquiétude de fond, s1-s2) ; rouge vif (panique, s1 et s6) ; jaune-vert (analyse prudente, s3-s4) ; jaune vif (alarme physique, s4) ; bleu profond (soulagement/sérénité, s9) ; doré (rire sincère, s10)",
+    "consistency_prompt": "A cautious baby chameleon character, round compact plump body, oversized independently-swiveling eyes, curled prehensile tail, tiny clawed hands. Smooth glossy skin shifting color with emotion across this episode: base vivid emerald green, pale anxious yellow, alarm-red panic, deep serene turquoise-blue calm, and a warm golden hue for genuine laughter (new shade, first shown in this episode as he warms to Gros-Louis). 3D Pixar/DreamWorks-style CGI render, extremely vivid rainbow-saturated colors, richly saturated, soft cinematic lighting, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Gros-Louis",
+    "silhouette": "Tangue (tenrec) très rond, corps couvert de piquants doux à l'aspect pelucheux, petit museau pointu, pattes courtes, capable de se rouler en boule parfaite.",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#8BC34A"
+    ],
+    "signature_traits": [
+     "se roule en boule protectrice parfaite (moment héroïque de cette scène, s8)",
+     "tient toujours une goyave mûre serrée contre lui, même coincé (s3) ou en pleine crise (s8-s9)",
+     "yeux mi-clos, sourire placide même dans l'urgence",
+     "dignité comique — ne se départit jamais de son calme, quelle que soit la situation"
+    ],
+    "proportions": "corps presque sphérique, tête petite proportionnellement, pattes courtes et trapues — silhouette conçue pour se transformer visuellement en boule sans rupture de design (les piquants restent visibles et cohérents dépliés comme roulés)",
+    "expression_range": "gêne digne (s3, coincé) ; calme total sous la contrainte (s4-s5) ; sérénité absolue au moment héroïque (s8, un œil entrouvert) ; fierté modeste (s9) ; malice discrète (s10, clin d'œil)",
+    "consistency_prompt": "A round, plush-spined baby tenrec (tangue) character, very round plump body covered in soft fuzzy-looking spines (soft-tipped and rounded, harmless to the touch), small pointed snout, tiny half-closed content eyes, short stubby legs, warm brown-and-cream coloring. Always seen clutching a ripe pink-fleshed guava fondly in tiny paws. In this episode: introduced wedged between two basalt lava blocks (s3-s7), then curling into a perfectly round protective ball to shelter friends from falling volcanic ash (s8, hero moment), then dusted grey with settling ash (s9-s10) without losing the base brown-and-cream palette beneath. 3D Pixar/DreamWorks-style CGI render, extremely vivid rainbow-saturated colors, richly saturated, soft cinematic lighting, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Gros-Louis est un personnage NOUVEAU (introduction canon Ép.2) : produire une planche de tournage complète incluant l'état « roulé en boule parfaite » comme pose clé distincte de l'état « déplié debout », les deux devant rester reconnaissables comme la même créature (mêmes piquants brun-crème, même goyave). Dodoli et Ti-Jacques gardent leur design canon intact de l'Épisode 1 — seule addition : une fine couche de cendre grise en surface (s8-s10), traitée comme un effet de surface temporaire, jamais comme une modification de palette de base."
+ }
+}

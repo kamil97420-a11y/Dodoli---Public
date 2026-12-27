@@ -1,0 +1,60 @@
+{
+ "episode_num": 51,
+ "episode_id": "ep_dd1db63c6823",
+ "titre": "Le voile de la Mariée",
+ "plans": 0,
+ "sha256": "fb4aa2d64adbd69bd83eb8d3dceaff1485c122061333f5d107b72df32d94fdb2",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix enfantine claire et directe, timbre haut mais assuré",
+    "age_range": "enfant (équivalence narrative 5 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement sincère devant la cascade",
+     "détermination tranquille, apprentissage visible de la patience"
+    ],
+    "direction_notes": "Le cri « Là ! L'arc-en-ciel touche la roche ! » doit exploser d'un coup après une longue scène de silence — contraste maximal avec l'attente qui précède. La déception sur « Ce n'est pas une pierre » doit rester brève et sincère, sans bouderie, pour laisser toute la place à la relance de Ti-Jacques.",
+    "tts_hint": "pitch légèrement enfantin, débit vif sur l'excitation, ralenti et doux sur les moments de calme"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fine, hésitante mais chaleureuse",
+    "age_range": "enfant/pré-ado (équivalence narrative 6 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence transformée en méthode",
+     "calme stable qui grandit à mesure que l'épisode avance"
+    ],
+    "direction_notes": "Ses répliques autour du bâton-gnomon (« À voir le temps passer. Sans le rater. ») doivent sonner pédagogiques sans être condescendantes — c'est sa prudence habituelle qui devient enfin utile aux yeux du groupe, moment clé de son arc dans cet épisode.",
+    "tts_hint": "voix fine, légèrement aiguë, débit qui se stabilise et ralentit à mesure que sa confiance grandit"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix claire, rapide, assurée",
+    "age_range": "jeune adulte (équivalence narrative 9 ans)",
+    "accent": "créole réunionnais léger, plus affirmé",
+    "tone_references": [
+     "énergie de meneuse mise à l'épreuve par l'attente",
+     "humilité nouvelle après l'échec de la méthode directe"
+    ],
+    "direction_notes": "Sa réplique « Il n'y a rien derrière. Juste... de la roche. » doit sonner trempée et dépitée, jamais boudeuse au point d'être antipathique. Sa ligne finale doit porter une fierté sincère d'avoir appris quelque chose, pas juste une réussite.",
+    "tts_hint": "débit rapide sur l'impatience, nettement ralenti et posé lors des scènes d'attente"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave, lente, chaleureuse",
+    "age_range": "adulte débonnaire (équivalence narrative 10 ans)",
+    "accent": "créole réunionnais léger, traînant",
+    "tone_references": [
+     "douceur somnolente au départ",
+     "enthousiasme débordant au retour"
+    ],
+    "direction_notes": "Apparaît seulement en ouverture et clôture (reste au campement pendant la quête) — jouer son accord à rester comme un geste naturel et content de lui, jamais comme un sacrifice ou une exclusion. Son « Alors ? Alors ? » final doit être pur enthousiasme, sans trace de regret d'avoir manqué l'aventure.",
+    "tts_hint": "pitch grave, débit lent au réveil, nettement plus vif et essoufflé au retour du groupe"
+   }
+  ],
+  "recording_notes": "Prise de son extérieure simulée avec réverbération légère et grondement d'eau constant en fond pour toutes les scènes au pied de la cascade (s3 à s9) — le niveau du grondement doit baisser sensiblement dans les scènes s10 et s11 pour marquer physiquement le passage derrière le rideau d'eau. Les scènes d'attente (s7, s8) doivent être enregistrées avec de larges silences non coupés au montage : le silence est ici un choix de mise en scène, pas un vide à combler. La réplique unique de Ti-Jacques en s8 (« Bientôt. ») doit être précédée d'au moins deux secondes de silence complet."
+ }
+}

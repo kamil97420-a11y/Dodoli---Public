@@ -1,0 +1,232 @@
+{
+ "episode_num": 17,
+ "episode_id": "ep_dbd5497cde9c",
+ "titre": "La légende de la Source Magique",
+ "plans": 0,
+ "sha256": "1c3b6434a50f2577d744777b28017c61d7f21d60f4d97b17017e80acee434d62",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre"
+     ],
+     "tone": "doux, berceur, dernière légèreté avant le doute",
+     "timing_note": "s'estompe progressivement à mesure que Ti-Jacques cache sa fatigue"
+    },
+    "sfx": [
+     "froissement de feuilles de tamarin",
+     "cri lointain d'un rouler",
+     "battement d'ailes maladroit de Dodoli"
+    ],
+    "ambiance": "brise du soir dans les fougères, cigales qui s'éteignent une à une",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales basses",
+      "bobre en tenue longue"
+     ],
+     "tone": "tendu, presque immobile, une seule note qui s'étire",
+     "timing_note": "entre exactement au moment où Dodoli sent le tremblement de son ami"
+    },
+    "sfx": [
+     "silence soudain des cigales",
+     "souffle court et sifflant de Ti-Jacques",
+     "craquement léger de la racine agrippée"
+    ],
+    "ambiance": "nuit dense, vent tombé, silence des Hauts",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "bobre solo fragile",
+      "cordes occidentales montantes"
+     ],
+     "tone": "fragile puis brusquement décidé",
+     "timing_note": "la musique se redresse net au moment où Dodoli dit +Je vais la trouver+"
+    },
+    "sfx": [
+     "murmure du vent qui forcit",
+     "craquement d'une brindille sous la patte de Dodoli qui se relève"
+    ],
+    "ambiance": "tension chuchotée du nid",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "rouler grave, un battement répété"
+     ],
+     "tone": "battement de cœur, pas de mélodie",
+     "timing_note": "un coup de rouler pour chaque pas prudent de Dodoli"
+    },
+    "sfx": [
+     "pas hésitant sur pierraille",
+     "souffle de Dodoli qui se concentre"
+    ],
+    "ambiance": "silence du seuil, vent complètement tombé",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales en nappe légère",
+      "bobre discret"
+     ],
+     "tone": "vaste, solitaire, inquiétant sans être effrayant",
+     "timing_note": "continu, en fond sonore"
+    },
+    "sfx": [
+     "froissement de feuilles géantes",
+     "cri lointain d'un oiseau de nuit",
+     "murmure d'un ruisseau caché"
+    ],
+    "ambiance": "brume, immensité silencieuse des tamarins",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "rouler, coup sec unique au sursaut",
+      "cordes qui se détendent aussitôt après"
+     ],
+     "tone": "sursaut puis soulagement comique",
+     "timing_note": "silence net juste avant le coup de rouler, pour l'effet de surprise"
+    },
+    "sfx": [
+     "froissement soudain de fronde de fanjan",
+     "chute de Dodoli dans la mousse",
+     "petit rire nerveux"
+    ],
+    "ambiance": "vent qui agite les frondes géantes",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales tendues, une seule ligne montante",
+      "kayamb très étouffé"
+     ],
+     "tone": "suspendu, chaque pas compte",
+     "timing_note": "la musique retient son souffle avec Dodoli, ne se libère qu'une fois la corniche passée"
+    },
+    "sfx": [
+     "grondement sourd de cascade invisible en contrebas",
+     "pierre qui roule et dévale le ravin",
+     "froissement d'ailes de Dodoli rétablissant son équilibre"
+    ],
+    "ambiance": "vide vertigineux, vent du ravin",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales amples et douces",
+      "bobre qui s'efface presque totalement"
+     ],
+     "tone": "contemplatif, ciel immense",
+     "timing_note": "silence quasi total sur le plan du ciel étoilé, reprise douce à +Ti-Jacques a besoin de moi+"
+    },
+    "sfx": [
+     "vent du plateau, plus froid, plus sec"
+    ],
+    "ambiance": "silence des sommets, immensité du ciel austral",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "kayamb léger comme des gouttes d'eau",
+      "cordes occidentales en accord suspendu"
+     ],
+     "tone": "émerveillement paisible, sacré sans grandiloquence",
+     "timing_note": "entre seulement au moment où le bassin apparaît, jamais avant"
+    },
+    "sfx": [
+     "goutte d'eau résonnant dans le bassin",
+     "clapotis léger de la fleur-coupe plongée dans l'eau"
+    ],
+    "ambiance": "silence presque parfait de la clairière, écho doux entre les parois de basalte",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "rouler et kayamb en accélération progressive",
+      "cordes occidentales qui montent avec l'aube"
+     ],
+     "tone": "urgence joyeuse, espoir qui grandit avec la lumière",
+     "timing_note": "le tempo s'accélère à mesure que le ciel s'éclaircit"
+    },
+    "sfx": [
+     "pas rapides et sûrs sur le sentier",
+     "premiers chants d'oiseaux de l'aube au loin"
+    ],
+    "ambiance": "transition nuit-aube, vent qui se réchauffe",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "bobre tendre",
+      "cordes occidentales chaleureuses"
+     ],
+     "tone": "soulagement, tendresse retenue",
+     "timing_note": "s'adoucit exactement à la première gorgée d'eau de Ti-Jacques"
+    },
+    "sfx": [
+     "gorgée d'eau",
+     "souffle apaisé de Ti-Jacques",
+     "froissement doux du duvet de Dodoli contre lui"
+    ],
+    "ambiance": "aube naissante, premiers oiseaux des Hauts",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "kayamb, bobre et cordes occidentales réunis, thème complet"
+     ],
+     "tone": "chaleureux, complice, plein de promesse",
+     "timing_note": "thème principal de la série en version douce et matinale"
+    },
+    "sfx": [
+     "rire léger de Ti-Jacques",
+     "chant d'oiseaux des Hauts en plein jour"
+    ],
+    "ambiance": "matin doré, brise tiède dans les fanjans",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Dodoli - courage naissant",
+    "description": "Une ligne de cordes occidentales simple, d'abord hésitante et fragmentée (s4, s7), qui se love progressivement en phrase complète et confiante au retour (s10, s12) — le courage s'entend avant de se voir."
+   },
+   {
+    "character_or_theme": "Ti-Jacques - langage des couleurs",
+    "description": "Chaque changement de teinte de peau est ponctué d'un timbre distinct : bobre grave et étouffé pour le gris de la fièvre, cordes suspendues pour le rouge de la peur, kayamb léger et rond pour le doré de la tendresse."
+   },
+   {
+    "character_or_theme": "La Source Magique",
+    "description": "Un accord suspendu et cristallin de kayamb et cordes, entendu une seule fois dans tout l'épisode (s9), jamais répété ni expliqué — pour que la clairière garde tout son mystère."
+   }
+  ]
+ }
+}

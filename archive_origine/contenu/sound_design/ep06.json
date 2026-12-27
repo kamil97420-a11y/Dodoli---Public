@@ -1,0 +1,210 @@
+{
+ "episode_num": 6,
+ "episode_id": "ep_7e81906cfe09",
+ "titre": "Le réveil du Piton des Neiges",
+ "plans": 0,
+ "sha256": "c1d14e12cdaca3589c65a1cab067def1eef8858b9c99bf65933f9a04e2024ae5",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "montée douce et curieuse, cordes qui s'élèvent avec la pente",
+     "timing_note": "entre en fondu léger quand le sommet apparaît à l'horizon"
+    },
+    "sfx": [
+     "crissement des pas sur les scories",
+     "bruissement des branles dans le vent",
+     "froissement des ailes de Dodoli"
+    ],
+    "ambiance": "vent léger de fin de journée, silence progressif des Hauts qui s'éloignent",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "kayamb léger",
+      "cordes occidentales"
+     ],
+     "tone": "rythme de marche, tension qui monte doucement",
+     "timing_note": "percussion discrète calée sur les pas de Dodoli"
+    },
+    "sfx": [
+     "éboulis de scories sous les pattes",
+     "petit choc mat de la chute de Dodoli",
+     "grattement des griffes de Ti-Jacques sur la roche"
+    ],
+    "ambiance": "vent qui forcit avec l'altitude, plus aucun chant d'oiseau",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "bobre seul"
+     ],
+     "tone": "fragile, intime, presque suspendu",
+     "timing_note": "une seule corde qui vibre longuement quand Dodoli enveloppe Ti-Jacques de ses ailes"
+    },
+    "sfx": [
+     "sifflement du vent sur l'arête",
+     "claquement discret des dents de Ti-Jacques"
+    ],
+    "ambiance": "vent constant et froid, absence totale de vie animale",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "kayamb"
+     ],
+     "tone": "grave puis résolu, bascule d'énergie",
+     "timing_note": "silence bref quand Dodoli s'effondre, le kayamb revient quand Ti-Jacques le relève"
+    },
+    "sfx": [
+     "souffle court de Dodoli",
+     "raclement du rocher"
+    ],
+    "ambiance": "vent de nuit sur la pente exposée",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "bobre"
+     ],
+     "tone": "flottant, ouaté, presque irréel",
+     "timing_note": "cordes en nappe continue sans rythme marqué, pour épouser l'apesanteur du nuage"
+    },
+    "sfx": [
+     "silence ouaté du brouillard",
+     "goutte-à-goutte fin de l'humidité sur la roche"
+    ],
+    "ambiance": "aucun vent perceptible à l'intérieur du nuage, sensation d'isolement total",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "cordes occidentales"
+     ],
+     "tone": "urgent, montée en tension puis relâchement",
+     "timing_note": "accélération brutale au moment du glissement, résolution en accord tenu une fois Ti-Jacques hissé"
+    },
+    "sfx": [
+     "éboulement de scories",
+     "cri étouffé de Ti-Jacques",
+     "souffle d'effort de Dodoli"
+    ],
+    "ambiance": "vent qui siffle depuis le vide en contrebas",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "cordes occidentales en sourdine"
+     ],
+     "tone": "intime, frileux, en attente",
+     "timing_note": "musique très en retrait, presque un souffle, pour laisser respirer le silence du sommet"
+    },
+    "sfx": [
+     "vent glacé continu",
+     "craquement du givre sous un léger mouvement"
+    ],
+    "ambiance": "froid mordant, calme absolu du sommet avant l'aube",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [],
+     "tone": "silence quasi total, un souffle de cordes à peine audible",
+     "timing_note": "toute la musique s'efface presque entièrement ; un très léger tapis de cordes subsiste sous le silence"
+    },
+    "sfx": [
+     "vent qui retombe",
+     "souffle suspendu des deux amis"
+    ],
+    "ambiance": "silence quasi complet, l'île entière semble retenir sa respiration",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler",
+      "cordes occidentales",
+      "bobre"
+     ],
+     "tone": "épique, triomphant, grandiose",
+     "timing_note": "montée orchestrale complète calée sur le premier rayon, kayamb et rouler qui explosent au moment où la roche s'embrase"
+    },
+    "sfx": [
+     "souffle du vent qui se lève avec le soleil",
+     "craquement chaleureux de la roche qui se réchauffe"
+    ],
+    "ambiance": "lumière et son se déploient ensemble, crescendo total",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "bobre"
+     ],
+     "tone": "chaleureux, apaisé, tendre",
+     "timing_note": "la musique redescend en douceur, tempo lent, pour accompagner le repos des deux amis"
+    },
+    "sfx": [
+     "craquements légers de la roche qui chauffe",
+     "souffle du vent qui faiblit"
+    ],
+    "ambiance": "chaleur matinale naissante, calme retrouvé",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler léger"
+     ],
+     "tone": "léger, guilleret, complice",
+     "timing_note": "rythme de marche joyeux calé sur les trébuchements de Dodoli"
+    },
+    "sfx": [
+     "éboulis de scories sous les pas",
+     "petit bruit mou de la chute de Dodoli",
+     "rire étouffé de Ti-Jacques"
+    ],
+    "ambiance": "matin clair, la mer de nuages qui se dissout au loin",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Ti-Jacques - couleur de peau",
+    "description": "Une seule corde de bobre qui suit chaque changement de teinte de Ti-Jacques : grave et tendue dans le gris du froid, elle s'éclaircit et se stabilise sur un accord tenu dès qu'il trouve le courage d'avancer sans trembler (s4), puis s'épanouit pleinement à son retour de chaleur (s10)."
+   },
+   {
+    "character_or_theme": "La roche rouge / lever du jour",
+    "description": "Un thème de cordes montantes introduit en filigrane dès la première scène, à peine perceptible, qui n'éclate en plein orchestre qu'au moment où la roche du sommet s'embrase (s9) — la promesse tenue de l'épisode."
+   }
+  ]
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "episode_num": 63,
+ "episode_id": "ep_0abd2070dc88",
+ "titre": "Les messagers de la Nouvelle",
+ "plans": 0,
+ "sha256": "ceccfb41b3fe233de30f86509402fee6b6779df3fa2c82b7535fca23b7fb8364",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "cordes occidentales légères"
+     ],
+     "tone": "paisible, matinal",
+     "timing_note": "s'installe doucement sous les sons ambiants du village, monte en douceur à l'apparition de Dodoli et Zaza."
+    },
+    "sfx": [
+     "coq lointain",
+     "poules qui picorent",
+     "cloche de vache créole",
+     "vent léger dans les orangers"
+    ],
+    "ambiance": "village de montagne au réveil, calme absolu, aucune circulation",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler léger"
+     ],
+     "tone": "joueur, rythmé",
+     "timing_note": "rythme primesautier calé sur les foulées de Dodoli et les loopings de Zaza."
+    },
+    "sfx": [
+     "pas précipités sur la terre sèche",
+     "battement d'ailes de Zaza",
+     "petits cailloux qui roulent"
+    ],
+    "ambiance": "sentier de montagne venteux, herbe sèche, grand air",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "rouler grave",
+      "cordes occidentales tendues"
+     ],
+     "tone": "tendu, suspendu",
+     "timing_note": "la musique s'efface presque totalement à la découverte de la fissure, ne laisse que le grondement."
+    },
+    "sfx": [
+     "grondement sourd et lointain",
+     "poussière qui souffle",
+     "petite pierre qui roule et s'arrête"
+    ],
+    "ambiance": "paroi rocheuse humide, silence pesant coupé de craquements",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "rouler",
+      "kayamb bref"
+     ],
+     "tone": "décidé, net",
+     "timing_note": "deux frappes sèches marquent la répartition des rôles."
+    },
+    "sfx": [
+     "froissement d'ailes qui se déploient",
+     "pas qui repartent sur la roche"
+    ],
+    "ambiance": "vent qui forcit légèrement sur la crête",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales amples",
+      "rouler en fond"
+     ],
+     "tone": "héroïque, aérien",
+     "timing_note": "montée en puissance progressive pendant tout le survol de Zaza."
+    },
+    "sfx": [
+     "vent sifflant dans les plumes",
+     "battements d'ailes puissants et réguliers"
+    ],
+    "ambiance": "altitude, grand vent du cirque, immensité",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "kayamb rapide",
+      "rouler pressant"
+     ],
+     "tone": "urgent, martelé",
+     "timing_note": "tempo qui s'accélère à chaque foulée de Dodoli dans le village."
+    },
+    "sfx": [
+     "pas précipités sur la terre battue",
+     "aboiement lointain surpris",
+     "voix de villageois qui s'alertent"
+    ],
+    "ambiance": "ruelles du village, échos entre les cases, agitation naissante",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "cordes occidentales tendres"
+     ],
+     "tone": "tendre puis pressant",
+     "timing_note": "un motif chaleureux glisse vers l'urgence quand les poules s'affolent."
+    },
+    "sfx": [
+     "caquètements affolés",
+     "canne sur le bois de la varangue",
+     "porte qui claque"
+    ],
+    "ambiance": "cour d'une case créole, geraniums et plumes qui volent",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "rouler",
+      "cordes occidentales"
+     ],
+     "tone": "héroïque, mobile",
+     "timing_note": "suit les virages aériens de Zaza, un accent sur chaque changement de cap."
+    },
+    "sfx": [
+     "sifflement d'aile en piqué",
+     "exclamations surprises des villageois en contrebas"
+    ],
+    "ambiance": "vue aérienne du village, vent en rafales",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "rouler fortissimo",
+      "percussions graves"
+     ],
+     "tone": "chaotique, culminant",
+     "timing_note": "pic sonore synchronisé avec le déclenchement de la coulée."
+    },
+    "sfx": [
+     "craquement massif de roche",
+     "grondement de l'éboulement",
+     "cri d'alerte de Zaza",
+     "pierres qui s'entrechoquent"
+    ],
+    "ambiance": "paroi rocheuse en pleine coulée, chaos sonore bref et intense",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler"
+     ],
+     "tone": "essoufflé, héroïque",
+     "timing_note": "rythme haletant qui ralentit net au moment du sauvetage de la fillette."
+    },
+    "sfx": [
+     "pas précipités qui font demi-tour",
+     "respiration haletante",
+     "sac de graines ramassé"
+    ],
+    "ambiance": "chemin d'évacuation, poussière lointaine de la coulée",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [],
+     "tone": "suspendu, silencieux",
+     "timing_note": "la musique s'arrête presque complètement, seul le crépitement des derniers cailloux subsiste, avant de revenir en douceur sur la dernière réplique."
+    },
+    "sfx": [
+     "derniers cailloux qui roulent et s'arrêtent",
+     "souffle de poussière qui retombe",
+     "respiration haletante de Dodoli et Zaza"
+    ],
+    "ambiance": "silence quasi total après le fracas, poussière en suspension",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "chaleureux, festif discret",
+     "timing_note": "motif communautaire qui s'enroule autour des retrouvailles et de la reconstruction du muret."
+    },
+    "sfx": [
+     "pierres qu'on empile",
+     "poules qu'on recompte",
+     "voix chaleureuses du village"
+    ],
+    "ambiance": "place du village en fin d'après-midi, vie qui reprend",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s13",
+    "music_cue": {
+     "instruments": [
+      "bobre solo",
+      "cordes occidentales douces"
+     ],
+     "tone": "nostalgique, apaisé",
+     "timing_note": "le thème du duo Dodoli/Zaza s'installe pleinement sur le coucher de soleil, teaser doux vers la suite de l'arc Mafate."
+    },
+    "sfx": [
+     "vent doux du soir",
+     "froissement d'une aile qui s'étire",
+     "grillons qui s'éveillent au loin"
+    ],
+    "ambiance": "belvédère au crépuscule, calme retrouvé sur tout le cirque",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Zaza, messagère du ciel",
+    "description": "Motif ample aux cordes occidentales porté par le rouler, associé à chaque survol héroïque de Zaza — reprend et amplifie son thème d'introduction de l'Épisode 13."
+   },
+   {
+    "character_or_theme": "Dodoli, courage obstiné",
+    "description": "Motif kayamb/rouler pressant au rythme de course haletant, qui accélère à chaque acte de bravoure terrestre de Dodoli malgré sa lenteur naturelle."
+   },
+   {
+    "character_or_theme": "Mafate, le refuge menacé",
+    "description": "Nappe grave de bobre et de cordes tendues qui monte en tension avec la fissure, puis retombe en apaisement communautaire une fois le village sauvé."
+   }
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "episode_num": 8,
+ "episode_id": "ep_1524a69cb4e6",
+ "titre": "La cascade cachée de Takamaka",
+ "plans": 0,
+ "sha256": "a5c022f6a3b3acacd7604a46072b80b65bc84608d1bef4b38421a02d04af2588",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant claire, timbre haut et rond",
+    "age_range": "5-7 ans (apparence enfantine)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité débordante",
+     "joie physique",
+     "naïveté touchante"
+    ],
+    "direction_notes": "Jamais de calcul dans la voix — chaque réplique jaillit sur l'instant, portée par l'enthousiasme du moment (le froid, l'eau, la découverte de l'anguille, l'océan au loin). Le rire doit sonner spontané, jamais forcé.",
+    "tts_hint": "pitch élevé, débit rapide et un peu pressé, énergie constante, légère respiration audible entre les mots quand il est essoufflé (scène de la bruine)"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse, timbre plus grave que Dodoli",
+    "age_range": "6-8 ans (apparence enfantine)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence tendre",
+     "analyse posée",
+     "affection pudique"
+    ],
+    "direction_notes": "La voix reste toujours en retrait par rapport à celle de Dodoli — hésitante par défaut, mais qui se raffermit nettement dans la scène de l'embâcle (s10), moment où sa force canon — l'analyse fine des dangers — s'exprime enfin sans trembler. Le frisson de froid (s6) doit s'entendre physiquement dans la voix (dents qui claquent), pas seulement se lire dans la couleur de peau.",
+    "tts_hint": "pitch moyen-bas, débit hésitant qui ralentit sur les mots-clés, léger tremblement vocal dans la scène du froid glacé, plus stable et posé aux scènes s10/s11"
+   },
+   {
+    "character": "Anguille",
+    "voice_type": "voix fine et fluide, presque liquide",
+    "age_range": "jeune (équivalent adolescente), voix non genrée marquée",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "murmure d'eau douce",
+     "timidité progressive vers l'assurance",
+     "détermination discrète"
+    ],
+    "direction_notes": "Arc vocal clair sur l'épisode : de la scène s7 (à peine un souffle, presque inaudible) à la scène s11 (dernière réplique, nettement plus posée et stable) — sans jamais devenir triomphante, juste plus sûre. Aucune réplique ne doit sonner comme un discours ; elle parle par phrases courtes, presque à contre-cœur au début.",
+    "tts_hint": "pitch clair et fluide, débit lent qui s'accélère légèrement à mesure qu'elle gagne en assurance, très léger effet de résonance aquatique sur les syllabes finales"
+   }
+  ],
+  "recording_notes": "Épisode particulièrement silencieux (7 prises de parole seulement pour Dodoli/Ti-Jacques réunis, 3 pour l'Anguille) : chaque réplique doit être enregistrée en solo, avec un temps de silence ambiant (bruit d'eau) avant et après, pour que le montage sonore puisse laisser respirer la scène sans couper le grondement de la cascade. Pas de doublage superposé — les silences font partie de la performance."
+ }
+}

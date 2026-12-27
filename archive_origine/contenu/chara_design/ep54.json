@@ -1,0 +1,84 @@
+{
+ "episode_num": 54,
+ "episode_id": "ep_e047de2f4153",
+ "titre": "La première pierre d'harmonie",
+ "plans": 0,
+ "sha256": "b3e3f111f5c22a202f829e8d35d0c4a6ed44b92423e94f7edaa20de74bdeeffd",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Petit dodo trapu au ventre rond, bec massif recourbé vers le bas, peau nue et plissée autour des yeux, ailes vestigiales minuscules plaquées contre le corps, pattes courtes et robustes, petite touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "bec crochu orange massif",
+     "peau nue orange autour des yeux",
+     "ailes vestigiales non fonctionnelles",
+     "duvet bleu ciel tête/dos/ailes, poitrine blanche à plumes écaillées"
+    ],
+    "proportions": "Proportions bébé chibi : tête et yeux surdimensionnés, corps rond et potelé, silhouette anatomique du dodo strictement conservée (bec, peau nue, ailes, touffe de queue).",
+    "expression_range": "Élan et détermination physique pendant l'effort collectif (sourcils froncés, corps entier tendu vers la pierre), triomphe pur au moment où le bloc cède, puis passage net à un émerveillement recueilli et presque intimidé devant la pierre modeste, enfin fierté douce en la tenant à bout de bras face au coucher de soleil.",
+    "consistency_prompt": "Baby dodo (Raphus cucullatus) character, thick downward-hooked orange beak, bare wrinkled orange skin patch around each eye, tiny vestigial wings tucked at sides, sky-blue downy plumage on head/neck/back/wings, bright white scalloped-feather chest and belly, orange legs and feet, curly tail-tuft, big round dark brown eyes with bright catchlights. Exact palette #4FC3E8 / #FAFAF5 / #F2924A only — never a different plumage color. 3D Pixar/DreamWorks CGI, hyper-detailed feather texture, extremely vivid rainbow-saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Petit caméléon rond et compact, yeux globuleux indépendants, queue préhensile enroulée, petites mains griffues agrippant une branche ou un rocher.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau qui change de couleur avec l'émotion (base verte)",
+     "yeux qui pivotent indépendamment l'un de l'autre",
+     "queue enroulée en spirale",
+     "posture toujours prête à se figer"
+    ],
+    "proportions": "Corps rond et trapu, tête légèrement plus petite que Dodoli mais yeux tout aussi surdimensionnés ; silhouette compacte, jamais élancée.",
+    "expression_range": "Vert concentré pendant l'observation et le comptage des repères en s1, doré vif à la découverte des marques anciennes gravées dans la racine, vert vif et déterminé en donnant le rythme du second essai, bleu tranquille et plein devant l'ouverture de la grotte puis face à la pierre découverte.",
+    "consistency_prompt": "Baby chameleon character, round compact plump body, oversized independently-swiveling eyes, curled prehensile tail, smooth glossy skin visibly shifting color with emotion. Base color vivid green #7CB342, deeper green #558B2F in shadow/calm/concentration states, yellow accent #FFD54F on curiosity/excitement — plus legitimate mood shifts (blue serenity) but the resting base must always read as this green. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Paille-en-queue trapu à tête surdimensionnée, capuchon bleu ciel sur la nuque, face blanche, long bec orange incurvé, longues plumes caudales en dégradé qui flottent derrière elle en vol.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "capuchon bleu ciel duveteux",
+     "face blanche sans masque sombre",
+     "plumes de queue en dégradé bleu-violet-magenta",
+     "posture fière, poitrine bombée — même essoufflée et couverte de terre"
+    ],
+    "proportions": "Corps compact et rond, tête surdimensionnée comme le reste du casting, longues plumes caudales qui rallongent visuellement la silhouette en vol sans jamais l'affiner.",
+    "expression_range": "Détermination immédiate à l'attaque du bloc en solo, frustration brève sans amertume après l'échec, concentration nouvelle et sincère au moment de comprendre la leçon du travail d'équipe, joie débordante et physique (plumes hérissées, cri muet) à la victoire finale.",
+    "consistency_prompt": "Baby red-tailed tropicbird (paille-en-queue) character, round compact body with oversized head, sky-blue downy hood over crown and nape, snow-white face with no dark eye-mask, stout orange beak gently curved down, white scalloped chest, wings folded in a gradient from sky-blue through violet to vibrant magenta-pink at the long outer tail feathers, orange legs, confident chest-forward stance. Exact palette #57C8EC / #FF6FA5 / #F5923E only. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Gros-Louis",
+    "silhouette": "Tangue très rond, corps couvert de piquants doux et duveteux, museau pointu, pattes courtes et trapues, capable de se rouler en boule parfaite.",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#8BC34A"
+    ],
+    "signature_traits": [
+     "corps rond couvert de piquants jamais piquants au toucher visuel",
+     "petit museau pointu",
+     "aptitude à se rouler en boule protectrice",
+     "toujours une goyave à portée de patte"
+    ],
+    "proportions": "Le plus rond et le plus massif du groupe, tête proportionnellement plus petite par rapport au corps que les autres personnages, pattes très courtes presque invisibles sous le corps — silhouette idéale pour servir d'ancre stable au levier de bois dans cet épisode.",
+    "expression_range": "Détermination essoufflée à l'arrivée après avoir couru pour rattraper le groupe, calme tout entier tendu dans l'effort de blocage de la branche-levier, douceur pensive et sans reproche lors de son observation clé, énergie débordante et inhabituelle à l'heure de la fête finale.",
+    "consistency_prompt": "Baby tenrec (tangue) character, very round plump body covered in soft plush-looking spines (soft-tipped and rounded), small pointed snout, tiny half-closed content eyes, short stubby legs, capable of curling into a perfect protective ball, bracing its whole round body against a wooden lever branch with quiet effort, holding a ripe guava fondly. Palette #A1887F / #6D4C41 with #8BC34A accent (fresh guava-leaf green) only. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Quatre personnages déjà établis, aucune création de nouvelle apparence : reprendre strictement les palettes canon ci-dessus sans variation, y compris pour Gros-Louis qui reste présent du début à la fin de cet épisode (contrairement à l'Épisode 51). Les teintes de peau de Ti-Jacques restent l'unique variable mobile (base verte imposée, variations d'humeur légitimes autour de cette base) — cet épisode ajoute un nouveau vert « déterminé/vif » distinct du vert calme habituel, à utiliser spécifiquement pour les moments de leadership actif (s6, s7)."
+ }
+}

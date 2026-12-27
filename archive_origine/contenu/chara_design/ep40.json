@@ -1,0 +1,67 @@
+{
+ "episode_num": 40,
+ "episode_id": "ep_415ed3b87c8a",
+ "titre": "La chanson du Bernard-l'hermite",
+ "plans": 0,
+ "sha256": "c85e1291c9bb83aae4efe711a6e189bb6fa272974f31d4223a6aa7fbff4eba63",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "petit dodo rond, gros bec crochu, ailes vestigiales, poitrine bombée",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "bec crochu orange",
+     "peau nue autour des yeux",
+     "petites ailes non fonctionnelles",
+     "touffe de plumes bouclées en queue"
+    ],
+    "proportions": "silhouette bébé/chibi -- grosse tête, grands yeux, corps rond et potelé, pattes courtes et robustes",
+    "expression_range": "de l'écoute attentive, tête penchée (s1-s3) à l'émerveillement de la découverte (s4), en passant par la fierté précipitée (s5) et la joie chaleureuse du dénouement (s10)",
+    "consistency_prompt": "Baby dodo (Raphus cucullatus) with a large hooked orange-peach beak, bare wrinkled orange-peach eye-patch skin, tiny vestigial wings, round potbellied body, short sturdy orange-peach legs, small curly tail-feather tuft. Bright sky-blue downy plumage (#4FC3E8) on head, neck, back and wings, bright white chest and belly (#FAFAF5) with scalloped feather texture, warm orange-peach beak/eye-patch/legs (#F2924A). Big round dark brown eyes, bright catchlights. 3D Pixar/DreamWorks CGI, vivid saturated colors, never muted, consistent model-sheet turnaround across all shots of this episode."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "petit caméléon compact, yeux indépendants globuleux, queue préhensile enroulée",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "yeux qui pivotent chacun de leur côté",
+     "peau qui change de couleur avec l'émotion",
+     "queue enroulée nerveuse",
+     "petites mains griffues"
+    ],
+    "proportions": "corps rond et compact, tête proportionnellement grande, membres fins mais fermes",
+    "expression_range": "vert calme du matin (s1) -> jaune pâle de perplexité pendant la traque du chant (s2-s3) -> concentration analytique posée devant le problème (s4-s5) -> bleu franc au moment de l'intuition de la chaîne (s8) -> bleu profond et tranquille au dénouement (s11) ; le langage de couleur PORTE l'émotion, jamais expliqué en mots",
+    "consistency_prompt": "Baby chameleon, round compact plump body, oversized independently-swiveling eyes, curled prehensile tail, tiny clawed hands. Base skin vivid emerald green (#7CB342) shifting to deep green (#558B2F) in shadow/calm states, warm yellow (#FFD54F) accent tones for curiosity and puzzlement, resolving to a bright determined turquoise-blue at the moment of insight. 3D Pixar/DreamWorks CGI, vivid saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Bernard-l'hermite",
+    "silhouette": "petit corps mou orange-rouge logé dans une coquille en spirale, deux pinces asymétriques, l'une gesticulant sans arrêt",
+    "palette": [
+     "#FF7A59",
+     "#F4E9D8",
+     "#2B6CB0"
+    ],
+    "signature_traits": [
+     "coquille rayée crème et corail (la même trouvée à la fin de l'Ép.28, aujourd'hui devenue trop étroite)",
+     "deux pinces dépareillées",
+     "yeux ronds en boule au bout de tiges mobiles, toujours en alerte",
+     "démarche pressée en crabe",
+     "chante sa détresse plutôt que de la dire"
+    ],
+    "proportions": "petit corps rond tassé dans la coquille, pinces et pattes fines proportionnellement longues, légèrement plus grand/dodu que lors de sa première apparition à l'Ép.28",
+    "expression_range": "détresse comique chantée, corps visiblement comprimé et pattes qui dépassent (s4-s7) -> excitation grandissante pendant la chaîne collective (s9) -> émerveillement total et danse de soulagement à l'essayage de la nouvelle coquille (s10)",
+    "consistency_prompt": "Endearingly anxious baby hermit crab (bernard-l'hermite), small round soft orange-red body (#FF7A59), two mismatched pincers, two bright bead-like eyes with a blue-toned catchlight (#2B6CB0) on wobbly stalks. For this episode: the same individual first seen in a prior episode, now visibly grown, squeezed into the same cream-and-coral striped spiral shell (#F4E9D8) that once fit him perfectly -- two legs now cramped and unable to fold in, one pincer knocking against the shell wall with each step, singing his complaint in a plaintive two-note melody rather than speaking it. Resolved at the end of the episode in a new, slightly larger cream-and-coral shell that fits properly. For colony scenes, show dozens of these crabs at varied small scales exchanging shells in a cascading size-order chain. 3D Pixar/DreamWorks CGI, vivid saturated colors, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Palettes strictement conformes au canon (backend/data/series_bible.json secondary_characters pour Bernard-l'hermite -- #FF7A59/#F4E9D8/#2B6CB0 -- et backend/canon/storyboard.py::DodoliCharacters pour Dodoli et Ti-Jacques) -- aucune couleur inventée. Continuité avec l'Ép.28 : ce bernard-l'hermite est explicitement le MÊME individu qui, à la fin de l'Ép.28, avait quitté un bouchon de bouteille en plastique pour une coquille crème et corail parfaitement ajustée ; cet épisode montre la suite logique et biologiquement réelle de cette histoire -- un bernard-l'hermite grandit et change régulièrement de coquille tout au long de sa vie, cette fois pour une raison entièrement naturelle (croissance), pas à cause de la pollution. Le design ne réutilise donc PAS le bouchon rouge (propre à l'Ép.28) : le seul écart visuel de cet épisode est la même coquille d'origine, désormais trop petite, jamais un nouveau substitut artificiel."
+ }
+}

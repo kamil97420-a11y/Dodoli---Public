@@ -1,0 +1,482 @@
+{
+ "domain": "relief",
+ "title": "Relief de l'Île de la Réunion",
+ "keywords": [
+  "three cirques",
+  "Piton des Neiges",
+  "Piton de la Fournaise volcano",
+  "vertical remparts",
+  "ravines",
+  "lava fields",
+  "waterfalls"
+ ],
+ "entries": [
+  {
+   "id": "roche_ecrite",
+   "name": "Roche Écrite",
+   "aliases": [
+    "Roche Écrite",
+    "Roche Ecrite"
+   ],
+   "keywords": [
+    "high panoramic summit 2277m",
+    "overlook of Mafate and Salazie",
+    "tamarin forest below",
+    "cold windswept ridge",
+    "home of the Tuit-tuit"
+   ],
+   "prompt_block": "Roche Écrite — a high panoramic summit (2277 m) above Saint-Denis looking straight down into the cirques of Mafate and Salazie, reached through the high highland cloud forest; a cold windswept rocky ridge, the last refuge of the Tuit-tuit bird. (Recurring key location of the series.)",
+   "location_tags": [
+    "Roche Écrite",
+    "sommet",
+    "hauts",
+    "forêt",
+    "tamarins",
+    "cirque"
+   ],
+   "default": false,
+   "staging": "foreground: wet black basalt slabs, grey lichen crusts, small hardy ferns in the cracks | midground: twisted tamarin trunks gripping the ridge, scattered boulders | background: the cirque falling away into blue depth, far ridges stacked in haze | motion: mist streaming over the ridge line, fine foliage trembling in the wind"
+  },
+  {
+   "id": "cirques",
+   "name": "Les trois cirques (Mafate, Cilaos, Salazie)",
+   "aliases": [
+    "cirque",
+    "Mafate",
+    "Cilaos",
+    "Salazie",
+    "caldera"
+   ],
+   "keywords": [
+    "vast amphitheatre calderas",
+    "sheer green walls kilometres high",
+    "Mafate accessible only on foot",
+    "scattered îlets villages",
+    "cloud-filled basins"
+   ],
+   "prompt_block": "Les cirques — three vast natural amphitheatres (Mafate, Cilaos, Salazie) collapsed around Piton des Neiges, ringed by sheer green walls over a kilometre high; Mafate reachable only on foot or by helicopter, dotted with tiny 'îlet' hamlets, the basins often brimming with cloud.",
+   "location_tags": [
+    "cirque",
+    "Mafate",
+    "Cilaos",
+    "Salazie",
+    "hauts",
+    "remparts",
+    "îlet"
+   ],
+   "default": true,
+   "staging": "foreground: a rocky rim or ledge the camera looks over, tussock grass, loose scree | midground: forested shoulders and terraced ilets far below, thread-thin paths | background: the encircling wall of vertical rempart, its top lost in cloud | motion: cloud pouring slowly over the rim, shadows of clouds sliding across the basin"
+  },
+  {
+   "id": "piton_des_neiges",
+   "name": "Piton des Neiges",
+   "aliases": [
+    "Piton des Neiges",
+    "highest peak"
+   ],
+   "keywords": [
+    "3070m highest point of the Indian Ocean",
+    "extinct volcano",
+    "bare rock summit at sunrise",
+    "sea of clouds below"
+   ],
+   "prompt_block": "Piton des Neiges — at 3070 m the highest peak of the Indian Ocean, an extinct volcano of bare reddish rock; hikers climb before dawn to watch sunrise ignite the summit above an endless sea of clouds, the whole island falling away below.",
+   "location_tags": [
+    "Piton des Neiges",
+    "sommet",
+    "hauts",
+    "montagne"
+   ],
+   "default": false,
+   "staging": "foreground: bare frost-shattered rock, cinder gravel, bare stone throughout | midground: the summit cone's stepped scree slopes | background: the whole island falling away, sea of cloud below the summit | motion: thin cold wind lifting dust, cloud level shifting underfoot"
+  },
+  {
+   "id": "piton_fournaise",
+   "name": "Piton de la Fournaise",
+   "aliases": [
+    "Piton de la Fournaise",
+    "le Volcan",
+    "Fournaise",
+    "active volcano"
+   ],
+   "keywords": [
+    "one of the most active volcanoes on Earth",
+    "shield volcano",
+    "Enclos Fouqué caldera",
+    "fountaining lava and glowing rivers",
+    "black lunar lava plain",
+    "Grand Brûlé flows to the sea"
+   ],
+   "prompt_block": "Piton de la Fournaise — 'le Volcan', one of the most active shield volcanoes on Earth: a vast black lunar caldera (Enclos Fouqué), gentle effusive eruptions fountaining orange lava and sending glowing rivers down the Grand Brûlé to the ocean, cooling into shining black basalt.",
+   "location_tags": [
+    "volcan",
+    "Fournaise",
+    "Enclos",
+    "Grand Brûlé",
+    "lave",
+    "sud",
+    "coulée"
+   ],
+   "default": false,
+   "staging": "foreground: cold black basalt and old cinder underfoot, dark and matt | midground: the wide flat caldera floor, the dark cone rising from it | background: the enclosing rampart of the Enclos, pale sky above | motion: only heat haze and a thin white vapour plume — the volcano is DORMANT, its lava long cooled to black basalt unless the scene asks for an eruption"
+  },
+  {
+   "id": "remparts",
+   "name": "Remparts",
+   "aliases": [
+    "remparts",
+    "rampart cliffs",
+    "falaises"
+   ],
+   "keywords": [
+    "immense vertical cliff walls",
+    "hundreds of metres of bare basalt",
+    "hanging waterfalls",
+    "green cloaked ridges",
+    "walls of the ravines and cirques"
+   ],
+   "prompt_block": "Remparts — the island's immense vertical cliff walls, hundreds of metres of bare or green-cloaked basalt that enclose the cirques and ravines, laced with thin hanging waterfalls after rain; a dizzying, monumental scale.",
+   "location_tags": [
+    "remparts",
+    "falaise",
+    "cirque",
+    "ravine",
+    "hauts"
+   ],
+   "default": false,
+   "staging": "foreground: talus of fallen blocks and ferns at the wall's foot | midground: the sheer face itself, banded basalt streaked with green | background: sky reduced to a narrow strip far above | motion: thin waterfalls drifting sideways in the updraft, birds crossing the face"
+  },
+  {
+   "id": "trou_de_fer",
+   "name": "Trou de Fer",
+   "aliases": [
+    "Trou de Fer",
+    "gorge",
+    "canyon"
+   ],
+   "keywords": [
+    "spectacular waterfall canyon",
+    "Bélouve forest",
+    "multiple falls into a deep pit",
+    "mist and rainbows",
+    "sheer jungle walls"
+   ],
+   "prompt_block": "Trou de Fer — a spectacular hidden canyon below the Bélouve forest where several rivers plunge in tall waterfalls into a deep green pit, walls draped in dripping vegetation, mist and rainbows rising from the abyss.",
+   "location_tags": [
+    "Trou de Fer",
+    "cascade",
+    "canyon",
+    "Bélouve",
+    "forêt",
+    "ravine",
+    "est"
+   ],
+   "default": false,
+   "staging": "foreground: dripping moss-covered ledges, tree ferns leaning over the void | midground: colossal waterfalls dropping in stages into the gorge | background: the gorge walls vanishing into permanent spray and cloud | motion: falling water, rising spray, constant drifting mist"
+  },
+  {
+   "id": "coulees_lave",
+   "name": "Coulées de lave / tunnels de lave",
+   "aliases": [
+    "coulée de lave",
+    "lava flow",
+    "tunnel de lave",
+    "lava tube",
+    "Grand Brûlé"
+   ],
+   "keywords": [
+    "black basalt lava fields to the sea",
+    "ropey pahoehoe and jagged aa lava",
+    "young flows dated on the road",
+    "lava tubes / caves",
+    "pioneer ferns"
+   ],
+   "prompt_block": "Coulées de lave — the black basalt lava fields of the Grand Brûlé where flows have poured across the coast road to the sea, ropey shining pahoehoe and jagged clinker, dated year-markers on the tarmac, hollow lava tubes beneath, first pioneer ferns colonising the young rock.",
+   "location_tags": [
+    "lave",
+    "Grand Brûlé",
+    "sud",
+    "côte",
+    "volcan",
+    "basalte",
+    "tunnel"
+   ],
+   "default": false,
+   "staging": "foreground: fresh black lava, sharp and glassy, first pioneer ferns in the cracks | midground: the frozen flow spreading downslope in rounded lobes | background: the sea meeting the flow, older vegetated flows either side | motion: heat shimmer, sea spray bursting where the flow meets the water"
+  },
+  {
+   "id": "ravines_terre_rouge",
+   "name": "Ravines & terre rouge",
+   "aliases": [
+    "ravine",
+    "terre rouge",
+    "red earth",
+    "bras rivière"
+   ],
+   "keywords": [
+    "deep eroded ravines",
+    "seasonal torrents 'bras'",
+    "red laterite earth banks",
+    "boulders of basalt",
+    "galets river stones"
+   ],
+   "prompt_block": "Ravines — the deep erosion gullies that split the island's slopes, carrying seasonal torrents ('bras') over rounded basalt boulders and pale river 'galets', cutting through banks of warm red laterite earth; dry and stony in winter, roaring after cyclonic rain.",
+   "location_tags": [
+    "ravine",
+    "rivière",
+    "bras",
+    "terre rouge",
+    "campagne",
+    "sentier"
+   ],
+   "default": false,
+   "staging": "foreground: deep red crumbling earth, exposed roots, water-cut channels | midground: the ravine bed with rounded boulders and a thin stream | background: green-cloaked ravine walls converging upstream | motion: dust lifting from the red earth, water threading between stones"
+  },
+  {
+   "id": "dimitile",
+   "name": "Le Dimitile",
+   "aliases": [
+    "Dimitile",
+    "Le Dimitile",
+    "plateau des marrons"
+   ],
+   "keywords": [
+    "high plateau above Saint-Louis",
+    "historic maroon refuge",
+    "sheer views over the cirque of Cilaos",
+    "wind-bent tamarins",
+    "grazing paths"
+   ],
+   "prompt_block": "Le Dimitile — a high windswept plateau above Saint-Louis, historic refuge of the Maroons (escaped enslaved people) who lived free in these highlands; wind-bent highland cloud-forest trees, narrow grazing paths along the rim, and sudden sheer views plunging into the Cilaos cirque below. A place of memory and quiet dignity.",
+   "location_tags": [
+    "Dimitile",
+    "hauts",
+    "plateau",
+    "cirque",
+    "Cilaos",
+    "sentier"
+   ],
+   "default": false,
+   "staging": "foreground: rough basalt outcrops, dry highland grasses | midground: forested slopes and hidden overhangs used as shelters | background: the cirque of Cilaos opening below, ridges beyond | motion: grass bending in the wind, cloud shadow crossing the slope"
+  },
+  {
+   "id": "hell_bourg",
+   "name": "Hell-Bourg (village thermal de Salazie)",
+   "aliases": [
+    "Hell-Bourg",
+    "Salazie village",
+    "village thermal"
+   ],
+   "keywords": [
+    "one of France's most beautiful villages",
+    "old thermal spa town",
+    "Creole cases with ornate lambrequins",
+    "ringed by the green walls of Salazie",
+    "cobbled lanes and gardens"
+   ],
+   "prompt_block": "Hell-Bourg — a jewel-box Creole village deep in the cirque of Salazie, officially one of France's most beautiful villages: colourful old cases dressed in the finest carved lambrequins, a faded grand thermal spa hotel, cobbled lanes, hydrangea gardens, and the sheer green ramparts of the cirque rising close on every side.",
+   "location_tags": [
+    "Salazie",
+    "cirque",
+    "village",
+    "case",
+    "hauts",
+    "thermal"
+   ],
+   "default": false,
+   "staging": "foreground: a pastel Creole house facade, lambrequins, a planted front garden | midground: the village street, corrugated roofs, flowering hedges | background: the towering green walls of Salazie closing the valley | motion: laundry and leaves stirring, mist descending the slopes"
+  },
+  {
+   "id": "ilets_mafate",
+   "name": "Îlets de Mafate",
+   "aliases": [
+    "îlet",
+    "Mafate",
+    "La Nouvelle",
+    "Marla",
+    "Roche Plate"
+   ],
+   "keywords": [
+    "tiny hamlet reachable only on foot",
+    "scattered across the cirque floor",
+    "terraced vegetable plots",
+    "helicopter supply drops",
+    "deep isolation and calm"
+   ],
+   "prompt_block": "Îlets de Mafate — tiny scattered hamlets (La Nouvelle, Marla, Roche Plate) reachable only on foot or by helicopter, a handful of cases and terraced vegetable plots perched on ledges deep inside the roadless cirque of Mafate, wrapped in silence and towering green walls.",
+   "location_tags": [
+    "Mafate",
+    "cirque",
+    "îlet",
+    "hauts",
+    "village",
+    "sentier"
+   ],
+   "default": false,
+   "staging": "foreground: dry-stone terraces, vegetable plots, a beaten earth path | midground: scattered small houses with tin roofs, a few fruit trees | background: the immense enclosing walls of Mafate, footpaths only | motion: smoke rising from a hearth, cloud filling the basin"
+  },
+  {
+   "id": "vallee_takamaka",
+   "name": "Vallée de Takamaka",
+   "aliases": [
+    "Vallée de Takamaka",
+    "Takamaka",
+    "vallee de takamaka"
+   ],
+   "keywords": [
+    "deep vertical green valley",
+    "dozens of thin waterfalls at once",
+    "Rivière des Marsouins far below",
+    "one of the wettest places on earth",
+    "permanent mist and spray"
+   ],
+   "prompt_block": "Vallée de Takamaka — a colossal amphitheatre valley above Saint-Benoît, carved by the Rivière des Marsouins: near-vertical walls smothered in dripping green, DOZENS of thin white waterfalls falling at once from the rim, permanent mist and spray, one of the rainiest places on Earth. Overwhelming vertical scale, the sky a narrow strip above.",
+   "location_tags": [
+    "Takamaka",
+    "vallée",
+    "cascade",
+    "rivière",
+    "hauts",
+    "forêt"
+   ],
+   "default": false,
+   "staging": "foreground: dripping ferns and moss on a wet rock ledge | midground: the near-vertical green valley wall, dozens of thin waterfalls | background: the valley closing into permanent spray and cloud | motion: many falling threads of water, spray drifting, foliage streaming"
+  },
+  {
+   "id": "embouchure",
+   "name": "Embouchure de rivière",
+   "aliases": [
+    "embouchure",
+    "estuaire",
+    "river mouth"
+   ],
+   "keywords": [
+    "river meeting the ocean",
+    "banks of grey basalt pebbles",
+    "black volcanic sand",
+    "brackish lagoon behind a pebble bar",
+    "line where fresh water meets swell"
+   ],
+   "prompt_block": "Embouchure — where a Réunion river reaches the sea: a wide bed of smooth grey basalt pebbles and black volcanic sand, the fresh water spreading in a visible brown-and-blue seam against the ocean swell, a shallow brackish pool held back by a pebble bar, vacoas and screwpines on the banks. Raw, open, wind-scoured: grey pebbles and black sand.",
+   "location_tags": [
+    "embouchure",
+    "rivière",
+    "mer",
+    "littoral",
+    "galets",
+    "plage"
+   ],
+   "default": false,
+   "staging": "foreground: smooth grey basalt pebbles and black sand, driftwood | midground: the river spreading in a visible seam against the swell | background: open ocean horizon, headland cliffs to one side | motion: the seam of fresh and salt water shifting, swell breaking, spray"
+  },
+  {
+   "id": "cap_mechant",
+   "name": "Cap Méchant",
+   "aliases": [
+    "Cap Méchant",
+    "cap mechant",
+    "Sud Sauvage"
+   ],
+   "keywords": [
+    "black basalt cliff hammered by the ocean",
+    "white explosions of spray",
+    "wind-bent vacoa forest",
+    "raw young lava rock",
+    "sheer rock into the swell"
+   ],
+   "prompt_block": "Cap Méchant — the 'wicked cape' of the Sud Sauvage (Saint-Philippe): a low jagged shelf of BLACK basalt, still raw and sharp, hammered head-on by the open Indian Ocean; every swell bursts into white spray over the rock. Behind it a forest of wind-bent vacoas. Dramatic, dark, deafening — the opposite of a lagoon.",
+   "location_tags": [
+    "Cap Méchant",
+    "littoral",
+    "basalte",
+    "océan",
+    "vacoa",
+    "sud"
+   ],
+   "default": false,
+   "staging": "foreground: raw jagged black basalt, sharp and pitted, salt crust | midground: the low rock shelf taking the swell head-on | background: open ocean to the horizon, wind-bent vacoa forest behind | motion: swell bursting white over the rock, vacoa fronds thrashing"
+  },
+  {
+   "id": "voile_mariee",
+   "name": "Voile de la Mariée",
+   "aliases": [
+    "Voile de la Mariée",
+    "voile de la mariee",
+    "bridal veil"
+   ],
+   "keywords": [
+    "waterfall in several lace-like veils",
+    "green cliff of Salazie",
+    "fine drifting spray",
+    "rainbow in the mist",
+    "roadside viewpoint"
+   ],
+   "prompt_block": "Voile de la Mariée — the bridal-veil waterfall on the road into Salazie: several separate falls spilling down one immense green cliff in thin lace-like veils side by side across the rock face, the lowest fanning into drifting spray with a rainbow in it, ferns and moss on every ledge. Delicate and lacy, every thread thin.",
+   "location_tags": [
+    "Voile de la Mariée",
+    "Salazie",
+    "cascade",
+    "cirque",
+    "falaise",
+    "hauts"
+   ],
+   "default": false,
+   "staging": "foreground: fern-covered ledges wet with spray, a roadside rail | midground: several lace-like falls spilling down one immense green cliff | background: the cliff top lost in vegetation and mist | motion: veils of water fanning into drifting spray, a rainbow shifting in it"
+  },
+  {
+   "id": "col_taibit",
+   "name": "Col du Taïbit",
+   "aliases": [
+    "Col du Taïbit",
+    "col du taibit",
+    "Taïbit",
+    "taibit"
+   ],
+   "keywords": [
+    "high pass at 2082 m",
+    "narrow notch between two cirques",
+    "Cilaos on one side, Mafate on the other",
+    "bare rock and low windswept scrub",
+    "clouds pouring through the gap"
+   ],
+   "prompt_block": "Col du Taïbit — the high pass (2082 m) that is the only walking gate between Cilaos and Mafate: a narrow notch bitten out of the ridge, bare red-brown rock and low wind-flattened scrub, a sheer drop into a different cirque on each side, clouds physically pouring through the gap. Thin air, immense space, bare rock all round.",
+   "location_tags": [
+    "Taïbit",
+    "col",
+    "cirque",
+    "Cilaos",
+    "Mafate",
+    "sommet",
+    "hauts"
+   ],
+   "default": false,
+   "staging": "foreground: bare red-brown rock, low wind-flattened scrub, loose stones | midground: the narrow notch of the pass itself | background: a different cirque dropping away on each side | motion: cloud pouring physically through the gap, scrub flattened by wind"
+  },
+  {
+   "id": "plaine_des_sables",
+   "name": "Plaine des Sables",
+   "aliases": [
+    "Plaine des Sables",
+    "plaine des sables"
+   ],
+   "keywords": [
+    "ochre and red volcanic sand desert",
+    "black cinder cones",
+    "lunar treeless plain",
+    "bare sand and cinder",
+    "dormant volcano on the horizon"
+   ],
+   "prompt_block": "Plaine des Sables — the ochre-and-red volcanic sand desert on the way to the Piton de la Fournaise: a lunar plain of red then ochre then almost orange sand, punctuated by perfectly conical black cinder cones, bare sand and cinder alone for kilometres. The volcano sleeps on the horizon, exhaling only a thin white plume. IMPORTANT: this is a quiet cold high-altitude sand desert — cold cinder, wind ripples and low cones under a pale sky, the volcano asleep.",
+   "staging": "foreground: fine ochre-red volcanic sand in wind ripples, scattered dark lapilli | midground: symmetrical black cinder cones casting long shadows | background: the low dark shield of the sleeping volcano with one thin white plume | motion: dust lifting off the ripples in the wind, the plume drifting slowly",
+   "location_tags": [
+    "Plaine des Sables",
+    "plaine",
+    "sable",
+    "desert",
+    "volcan",
+    "cendre"
+   ],
+   "default": false
+  }
+ ]
+}

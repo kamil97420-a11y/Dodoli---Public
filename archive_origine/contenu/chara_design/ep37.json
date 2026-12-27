@@ -1,0 +1,69 @@
+{
+ "episode_num": 37,
+ "episode_id": "ep_bc5dfbd66605",
+ "titre": "Le requin perdu",
+ "plans": 0,
+ "sha256": "d0ddaf16d86bcd12fc0a9547c9314d132b74b0b9bb5a85f0da15263f6a79527b",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Jeune dodo dodu : gros ventre rond, bec crochu épais recourbé vers le bas, peau nue et ridée autour de chaque œil, ailes vestigiales minuscules jamais fonctionnelles, pattes courtes et robustes, petite touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "bec crochu épais orange (#F2924A)",
+     "peau nue péri-oculaire orange, jamais emplumée",
+     "duvet bleu ciel dominant (#4FC3E8)",
+     "poitrine blanche (#FAFAF5) en écailles de plumes superposées",
+     "ailes vestigiales minuscules, jamais fonctionnelles pour voler"
+    ],
+    "proportions": "Grosse tête, gros ventre, pattes courtes et trapues — silhouette chibi mais anatomie de dodo clairement reconnaissable, jamais un poussin générique.",
+    "expression_range": "Peur brute et sidération à la première vue de l'aileron (s3), doute compassionnel naissant en observant la blessure du requin (s5), sortie de cachette presque malgré lui au silence soudain du requin immobile (s6), détermination tremblante en creusant (s7-s8), effort total au contact physique direct avec le requin (s9), apaisement fatigué et fierté discrète en fin d'épisode (s11-s12).",
+    "consistency_prompt": "Toujours le même dodo bébé qu'à l'Épisode 1 : bec crochu épais et peau nue péri-oculaire orange (#F2924A), ailes vestigiales, ventre rond, duvet bleu ciel (#4FC3E8) et poitrine blanche à plumes en écailles (#FAFAF5) — jamais de plumage gris/brun, jamais d'anatomie générique de poussin. Ici trempé et couvert de sable humide plutôt que de poudre dorée : plumage plaqué par l'eau de mer et l'effort, gouttes ruisselant sur le duvet, jamais de perte de couleur canon sous l'effet de l'humidité."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Paille-en-queue au corps compact et à la tête arrondie, capuchon duveteux bleu ciel, face blanche, long bec robuste orange légèrement courbé, ailes en dégradé de couleur de l'épaule à la pointe.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "capuchon bleu ciel (#57C8EC) sur la calotte et la nuque",
+     "face blanche, petite marque rose sur chaque joue, jamais de masque sombre",
+     "bec orange (#F5923E) robuste, légèrement courbé vers le bas",
+     "dégradé d'ailes bleu ciel vers magenta-rose (#FF6FA5) sur les longues plumes externes",
+     "posture fière, poitrine bombée, toujours en mouvement ou en vol stationnaire"
+    ],
+    "proportions": "Corps rond et compact, tête surdimensionnée, ailes proportionnellement longues et amples, déployées en éventail plutôt que repliées durant tout cet épisode.",
+    "expression_range": "Joueuse et taquine à l'ouverture (s1), tendue mais jamais paniquée face au requin coincé (s3-s4), factuelle et sans détour en énonçant l'urgence (s4), attentive et directive en vol stationnaire pendant le sauvetage (s7-s8), chaleureuse sans excès dans la scène finale (s11).",
+    "consistency_prompt": "Même paille-en-queue qu'à son introduction (Épisode 13) : capuchon bleu ciel (#57C8EC), face blanche sans masque, bec orange (#F5923E), ailes en dégradé bleu vers magenta-rose (#FF6FA5). Ici presque toujours en vol stationnaire ou posée en observation plutôt qu'en piqué de plongeon (comportement réel du paille-en-queue en surveillance aérienne) — plumage éclaboussé mais jamais totalement immergé dans cet épisode."
+   },
+   {
+    "name": "Requin",
+    "silhouette": "Jeune requin à pointes noires : corps profilé gris clair s'éclaircissant vers un ventre blanc, museau arrondi, bout de chaque nageoire (dorsale, pectorales, caudale) trempé de noir net.",
+    "palette": [
+     "#8A9BA8",
+     "#F4F7F8",
+     "#1A1A1A"
+    ],
+    "signature_traits": [
+     "corps gris profilé (#8A9BA8) s'éclaircissant vers un ventre presque blanc (#F4F7F8)",
+     "bouts de nageoires noirs (#1A1A1A) — dorsale, pectorales, caudale",
+     "grands yeux ronds et doux, bien plus gentils que sa réputation ne le laisse croire",
+     "museau arrondi, jamais anguleux ou menaçant",
+     "fine estafilade rouge apparaissant sur le flanc à partir de s5, blessure concrète et visible jusqu'à sa libération"
+    ],
+    "proportions": "Corps fin et profilé, museau arrondi, silhouette impressionnante en taille — deux fois la taille de Dodoli — mais rendue non menaçante par de grands yeux doux et des mouvements d'épuisement plutôt que des postures prédatrices.",
+    "expression_range": "Frénésie douloureuse et désordonnée en tentant de forcer un passage trop étroit (s3, s5), immobilité totale et respiration laborieuse à bout de forces (s6), passivité vulnérable pendant le sauvetage physique où il ne peut plus s'aider lui-même (s9), regard soutenu et geste unique de nageoire pectorale en signe de reconnaissance muette (s10).",
+    "consistency_prompt": "Reprendre exactement le personnage canon de la bible de série (même fiche que le jeune requin déjà croisé coincé entre deux blocs de corail lors d'une précédente aventure de Dodoli, mais traité ici comme un individu distinct de la même espèce et du même design canon, dans une situation différente et plus grave — un banc de sable qui l'emprisonne dans un bassin résiduel de marée basse, plutôt que des blocs de corail) : gris clair (#8A9BA8) vers ventre blanc (#F4F7F8), bouts de nageoires noirs nets (#1A1A1A), grands yeux ronds doux, museau arrondi — jamais de dents apparentes menaçantes, jamais de posture agressive ; ici visiblement blessé et épuisé plutôt que simplement gêné, sa détresse physique concrète est ce qui fait basculer la peur de Dodoli en compassion."
+   }
+  ],
+  "turnaround_notes": "Épisode presque entièrement en air libre et eau peu profonde (platier récifal à marée basse, bassin résiduel, banc de sable) plutôt qu'en immersion totale comme lors de précédentes aventures sous-marines : appliquer un rendu de peau et de plumage mouillé, ruisselant, éclaboussé par les remous, avec une lumière naturelle de plein air (aube dorée puis plein soleil de milieu de journée puis lumière chaude de fin d'après-midi), SANS jamais altérer les valeurs hexadécimales de base de chaque personnage — seul un effet de surface (mouillé, sableux, luisant) s'ajoute, la couleur canon reste identique du matin au soir."
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "episode_num": 72,
+ "episode_id": "ep_f0666fde368d",
+ "titre": "L'héritage du Dodo",
+ "plans": 0,
+ "sha256": "185ed79f42f97b541f7cc689ba8dc1c1142baa591d4cd6f812292c5af53e098b",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix enfantine claire et directe, timbre haut mais assuré, ici teinté d'une maturité tranquille",
+    "age_range": "enfant (équivalence narrative 5 ans, inchangée — aucun vieillissement visuel dans la série)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "retrouvailles paisibles avec le lieu de sa naissance",
+     "acceptation de soi totale et sereine, sans plus aucune trace de manque"
+    ],
+    "direction_notes": "« Bonjour. » d'ouverture doit sonner exactement comme sa toute première réplique de l'Épisode 1 — même simplicité, timbre identique, pour que le contraste de sens porte tout seul. « Je ne volerai jamais. Et ça n'a jamais eu d'importance. » doit être dit avec un calme total, jamais un ton de résignation ni de triomphe — une évidence paisible, pas une déclaration. Le tour de remerciement (scène s10) doit rester bref et sincère par ami, jamais un discours récité.",
+    "tts_hint": "pitch enfantin familier, débit posé et chaleureux tout du long, ralenti et très doux sur les lignes de clôture émotionnelle"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fine à l'origine, ici presque entièrement apaisée",
+    "age_range": "enfant/pré-ado (équivalence narrative 6 ans, inchangée)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "tendresse veillante devenue seconde nature",
+     "fierté discrète d'avoir accompagné toute la quête sans jamais renoncer"
+    ],
+    "direction_notes": "Sa peau reste bleu tranquille l'essentiel de l'épisode, virant au doré chaleureux dans les moments de rire — jamais de rouge panique ni de jaune inquiet, sauf une trace fugace et rapidement dissipée à la toute première scène. « Et le dernier que tu reverras, s'il ne tenait qu'à moi. » doit trembler légèrement d'émotion sincère, sans jamais sombrer dans le pathos.",
+    "tts_hint": "voix fine mais stable, chaleureuse, un vrai rire non retenu sur la toute dernière réplique de la série"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix claire, rapide, assurée, ici adoucie par moments",
+    "age_range": "jeune adulte (équivalence narrative 9 ans, inchangée)",
+    "accent": "créole réunionnais léger, plus affirmé",
+    "tone_references": [
+     "énergie de meneuse toujours présente, mais pleinement apaisée",
+     "gratitude sincère d'avoir appris à se poser sans perdre son ciel"
+    ],
+    "direction_notes": "« Tu ne les gardes pas ? » doit sonner comme une vraie surprise, pas une objection — elle apprend encore de Dodoli jusqu'au bout. « Et toi, qui m'as appris à me poser, parfois. » doit porter une émotion sincère et rare chez elle, sans jamais devenir mièvre.",
+    "tts_hint": "débit habituel rapide qui ralentit nettement sur ses deux répliques les plus intimes de l'épisode"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave, lente, chaleureuse, inchangée jusqu'au bout",
+    "age_range": "adulte débonnaire (équivalence narrative 10 ans, inchangée)",
+    "accent": "créole réunionnais léger, traînant",
+    "tone_references": [
+     "constance comique assumée jusqu'à la toute dernière scène",
+     "sagesse silencieuse et gestuelle plutôt que verbale"
+    ],
+    "direction_notes": "« Encore cinq minutes. » et « Alors. On fait quoi, maintenant ? » doivent rester purement comiques, sans une once de solennité — le personnage ne change jamais de nature, c'est précisément ce qui rend son unique mot « Toujours. » si fort par contraste.",
+    "tts_hint": "pitch grave, débit lent et paisible constant, un seul mot pesé et sincère sur « Toujours. »"
+   },
+   {
+    "character": "Mano le Papangue",
+    "voice_type": "voix grave, majestueuse, énigmatique — parle peu mais chaque mot compte",
+    "age_range": "adulte ancien (équivalence narrative indéterminée, mentor depuis toujours)",
+    "accent": "créole réunionnais posé, sans affectation",
+    "tone_references": [
+     "passage de témoin silencieux plutôt que discours d'adieu",
+     "reconnaissance d'égal à égal, jamais condescendante"
+    ],
+    "direction_notes": "Sa toute première prise de parole ACTIVE depuis l'Épisode 1 (au-delà du rappel bref de l'Épisode 71) doit rester sobre — pas de grand discours, quatre phrases courtes en tout dans tout l'épisode. Le fait qu'il se POSE au sol pour la première fois de toute la série (scène s7-s8) doit porter, à l'image, tout le poids que ses mots n'ont pas besoin de dire.",
+    "tts_hint": "voix grave et posée, débit lent, chaque phrase séparée d'un silence — dernière apparition parlée de tout le personnage dans la série"
+   }
+  ],
+  "recording_notes": "Épisode de clôture : privilégier partout le silence et la respiration au remplissage sonore — les scènes s1, s7 et s13 en particulier doivent conserver de larges plages sans dialogue, non coupées au montage. La réverbération des falaises de la Roche Écrite (s5 à s11) doit reprendre exactement l'ambiance sonore de l'Épisode 1 (ressac lointain, vent salé, cri occasionnel de papangue) pour que l'oreille reconnaisse le lieu avant même que l'image ne le confirme. La toute dernière scène (s13) doit se refermer sur un fondu sonore progressif de toute l'île — vent, ressac, oiseaux des Hauts mêlés — jusqu'au silence complet du FADE OUT final."
+ }
+}

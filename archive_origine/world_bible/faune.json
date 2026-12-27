@@ -1,0 +1,289 @@
+{
+  "domain": "faune",
+  "title": "Faune de l'Île de la Réunion",
+  "keywords": [
+    "endemic Mascarene wildlife", "Reunion birds", "day geckos",
+    "humpback whales", "sea turtles", "tropicbirds"
+  ],
+  "entries": [
+    {
+      "id": "dodo_anatomy",
+      "name": "Dodo (anatomie réelle — canon Dodoli)",
+      "aliases": ["dodo", "Raphus", "solitaire de Bourbon", "white dodo"],
+      "keywords": [
+        "large flightless pigeon-relative", "hooked down-curved beak",
+        "bare naked skin around the eyes", "tiny vestigial wings",
+        "plump rounded body", "sturdy yellow legs", "tuft tail feathers"
+      ],
+      "prompt_block": "Anatomically real dodo — a large flightless bird the size of a turkey, plump rounded body, a big hooked down-curved beak, bare naked pinkish skin around the eyes, tiny useless vestigial wings, thick sturdy legs, a little curled tuft of tail feathers; soft grey-brown plumage. A believable extinct Mascarene bird, rendered with real weight and texture.",
+      "location_tags": ["forêt", "tamarins", "hauts", "any"],
+      "default": true
+    },
+    {
+      "id": "tuit_tuit",
+      "name": "Tuit-tuit (Échenilleur de La Réunion)",
+      "aliases": ["Tuit-tuit", "Réunion cuckooshrike", "Coracina newtoni"],
+      "keywords": [
+        "critically endangered endemic bird", "grey and white songbird",
+        "found only around Roche Écrite", "black eye-mask on male"
+      ],
+      "prompt_block": "Tuit-tuit — the Réunion cuckooshrike, a small grey-and-white forest songbird found ONLY on the massif around Roche Écrite; the male has a fine black mask through the eye. Rare, shy, emblematic of the high tamarin forest.",
+      "location_tags": ["Roche Écrite", "forêt", "tamarins", "hauts"],
+      "default": false
+    },
+    {
+      "id": "papangue",
+      "name": "Papangue (Busard de Maillard)",
+      "aliases": ["Papangue", "Réunion harrier", "Circus maillardi"],
+      "keywords": [
+        "only endemic bird of prey", "harrier soaring over remparts",
+        "male black and white", "female brown", "broad wings"
+      ],
+      "prompt_block": "Papangue — the Réunion harrier, the island's only endemic raptor, soaring on broad wings along the ravines and remparts; adult male sharply black-and-white, female and juveniles chocolate brown. A majestic silhouette over the cirques.",
+      "location_tags": ["remparts", "ravine", "cirque", "hauts", "ciel"],
+      "default": false
+    },
+    {
+      "id": "paille_en_queue",
+      "name": "Paille-en-queue (Phaéton)",
+      "aliases": ["Paille-en-queue", "white-tailed tropicbird", "Phaethon lepturus"],
+      "keywords": [
+        "white seabird", "two long thin tail streamers", "black wing bars",
+        "nesting in cliff ravines", "gliding over lagoon"
+      ],
+      "prompt_block": "Paille-en-queue — the white-tailed tropicbird, a graceful pure-white seabird with two very long thin tail streamers and black wing markings, gliding and wheeling along the coastal cliffs and over the lagoon; nests on ledges deep in the ravines.",
+      "location_tags": ["lagon", "falaise", "ravine", "mer", "côte", "ciel"],
+      "default": false
+    },
+    {
+      "id": "zoiseau_blan",
+      "name": "Oiseau blanc (Zoizo blan)",
+      "aliases": ["Zoiseau blanc", "Réunion grey white-eye", "Zosterops borbonicus", "oiseau la Vierge"],
+      "keywords": [
+        "tiny endemic white-eye", "grey-brown plumage", "quick busy little bird",
+        "flocks in the forest and gardens"
+      ],
+      "prompt_block": "Zoizo blan — the Réunion grey white-eye, a tiny quick endemic songbird with soft grey-brown plumage, moving in busy little flocks through the forest canopy and Creole gardens. One of the most common and beloved small birds of the island.",
+      "location_tags": ["forêt", "jardin", "case", "hauts", "any"],
+      "default": false
+    },
+    {
+      "id": "gecko_vert",
+      "name": "Gecko vert de Bourbon",
+      "aliases": ["gecko vert", "Réunion day gecko", "Phelsuma borbonica", "lézard vert"],
+      "keywords": [
+        "bright emerald-green day gecko", "red-orange dorsal markings",
+        "blue eye-ring", "clinging to tree ferns and cases"
+      ],
+      "prompt_block": "Gecko vert de Bourbon — the endemic Réunion day gecko, brilliant emerald green with red-orange dashes down the back and a blue ring around the eye, basking on tree-fern trunks, vacoa leaves and the warm wooden walls of Creole cases.",
+      "location_tags": ["forêt", "fanjan", "vacoa", "case", "jardin", "hauts"],
+      "default": false
+    },
+    {
+      "id": "endormi",
+      "name": "Endormi (caméléon)",
+      "aliases": ["l'endormi", "caméléon", "panther chameleon", "Furcifer pardalis"],
+      "keywords": [
+        "slow chameleon", "swivelling eyes", "curled prehensile tail",
+        "colour-shifting", "gripping a branch"
+      ],
+      "prompt_block": "L'endormi — the local chameleon, moving with comic slowness along a branch, independently swivelling turret eyes, a tightly curled prehensile tail, colours shifting from leaf-green to warm ochre. A gentle, curious island creature.",
+      "location_tags": ["forêt", "jardin", "branche", "hauts"],
+      "default": false
+    },
+    {
+      "id": "baleine_bosse",
+      "name": "Baleine à bosse",
+      "aliases": ["baleine à bosse", "humpback whale", "Megaptera novaeangliae"],
+      "keywords": [
+        "humpback whale breaching offshore", "long white pectoral fins",
+        "mother and calf", "June to October season", "spout"
+      ],
+      "prompt_block": "Baleine à bosse — humpback whales that pass close to Réunion's west coast from June to October, breaching and slapping their long white pectoral fins offshore, mothers escorting calves in the deep blue beyond the reef.",
+      "location_tags": ["mer", "océan", "large", "côte", "lagon"],
+      "default": false
+    },
+    {
+      "id": "tortue_verte",
+      "name": "Tortue verte",
+      "aliases": ["tortue verte", "green sea turtle", "Chelonia mydas", "torti"],
+      "keywords": [
+        "green sea turtle", "gliding over coral", "in the lagoon and off Saint-Leu",
+        "gentle flippers"
+      ],
+      "prompt_block": "Tortue verte — green sea turtles gliding over the coral of the lagoon and along the west-coast reefs (Saint-Leu, l'Hermitage), unhurried flipper strokes, sunlight rippling on their shells through clear turquoise water.",
+      "location_tags": ["lagon", "récif", "mer", "corail", "côte"],
+      "default": false
+    },
+    {
+      "id": "tec_tec",
+      "name": "Tec-tec (Tarier de La Réunion)",
+      "aliases": ["Tec-Tec", "Tec-Tec royal", "Réunion stonechat", "Saxicola tectes", "tarier"],
+      "keywords": [
+        "small perky endemic stonechat", "orange-buff breast", "dark head",
+        "perches on bracken and fern tips", "sharp 'tec-tec' call", "common in the hauts"
+      ],
+      "prompt_block": "Tec-tec — the Réunion stonechat, a small perky endemic bird with a dark head, white half-collar and warm orange-buff breast, forever perched upright on a bracken frond or fence post in the hauts, flicking its tail and giving its sharp scolding 'tec-tec' call; the everyday chatterbox companion-bird of the highlands, unafraid of walkers.",
+      "location_tags": ["hauts", "forêt", "sentier", "jardin", "case", "montagne", "any"],
+      "default": true
+    },
+    {
+      "id": "tangue",
+      "name": "Tangue (tenrec)",
+      "aliases": ["tangue", "lesser hedgehog tenrec", "Echinops telfairi", "tangues"],
+      "keywords": [
+        "small spiny hedgehog-like mammal", "greyish-brown bristly fur",
+        "rummaging in leaf litter at dusk", "curls into a spiny ball",
+        "Plaine des Palmistes", "playful little troop"
+      ],
+      "prompt_block": "Tangue — a small spiny hedgehog-like mammal (tenrec) with bristly greyish-brown fur, a pointed snout and tiny bright eyes, snuffling through leaf litter and undergrowth at dusk in the highland plains, curling into a tight spiny ball when startled; often seen in playful little troops.",
+      "location_tags": ["forêt", "hauts", "plaine", "jardin", "sous-bois", "Plaine des Palmistes"],
+      "default": false
+    },
+    {
+      "id": "petrel_barau",
+      "name": "Pétrel de Barau",
+      "aliases": ["pétrel de Barau", "Barau's petrel", "Pterodroma baraui", "pétrels"],
+      "keywords": [
+        "endangered endemic seabird", "grey-and-white pelagic petrel",
+        "nests high on Piton des Neiges ridges", "flies at night", "dazzled by village lights",
+        "fragile downy chick"
+      ],
+      "prompt_block": "Pétrel de Barau — a critically endangered endemic seabird, sleek grey-above white-below, that nests in burrows high on the ridges near Piton des Neiges and flies far out to sea by day; young fledglings flying at night are sometimes dazzled and grounded by village lights, fragile and downy, needing gentle rescue back to the dark sky.",
+      "location_tags": ["Piton des Neiges", "sommet", "hauts", "ciel", "nuit", "village"],
+      "default": false
+    },
+    {
+      "id": "dauphins",
+      "name": "Dauphins (grand dauphin & dauphin long-bec)",
+      "aliases": ["dauphins", "dolphins", "spinner dolphin", "bottlenose dolphin", "Tursiops"],
+      "keywords": [
+        "pods of dolphins riding the bow wave", "spinning leaps", "clicks and whistles",
+        "west coast waters off Saint-Gilles", "silver flashes under turquoise water"
+      ],
+      "prompt_block": "Dauphins — pods of spinner and bottlenose dolphins playing in the deep blue waters off the west coast (Saint-Gilles, Saint-Leu), riding bow waves, leaping and spinning clear of the surface, silver-grey flashes glimpsed beneath the turquoise swell, chattering clicks and whistles.",
+      "location_tags": ["mer", "océan", "large", "côte", "ouest", "lagon"],
+      "default": false
+    },
+    {
+      "id": "poisson_perroquet",
+      "name": "Poisson-perroquet",
+      "aliases": ["poisson-perroquet", "parrotfish", "poissons-perroquets"],
+      "keywords": [
+        "vividly coloured reef fish", "fused beak-like teeth", "grazing on coral algae",
+        "turquoise and pink scales", "trail of fine white sand"
+      ],
+      "prompt_block": "Poisson-perroquet — a vividly coloured lagoon reef fish in turquoise, pink and gold, its fused beak-like teeth rasping algae off the coral with an audible crunch, leaving a fine trail of white sand behind it as it grazes unhurried over the reef.",
+      "location_tags": ["lagon", "récif", "corail", "mer", "côte"],
+      "default": false
+    },
+    {
+      "id": "poisson_chirurgien",
+      "name": "Poisson-chirurgien",
+      "aliases": ["poisson-chirurgien", "surgeonfish", "Acanthuridae"],
+      "keywords": [
+        "flat oval reef fish", "sharp scalpel spine near the tail",
+        "schooling over the reef flat", "blue and yellow banding"
+      ],
+      "prompt_block": "Poisson-chirurgien — a flat oval reef fish in bands of blue and yellow, a small sharp 'scalpel' spine folded near the tail, moving in unhurried schools over the shallow reef flat of the lagoon, unbothered and curious around swimmers.",
+      "location_tags": ["lagon", "récif", "corail", "mer", "côte"],
+      "default": false
+    },
+    {
+      "id": "anguille",
+      "name": "Anguille",
+      "aliases": ["anguille", "eel", "anguille de rivière"],
+      "keywords": [
+        "long river eel", "hiding under boulders in clear river pools",
+        "dark sinuous shape", "bras rivière and ravines"
+      ],
+      "prompt_block": "Anguille — a long, dark, sinuous river eel gliding between basalt boulders in the clear cool pools of a mountain 'bras rivière', mostly hidden by day, a rippling shadow that startles when disturbed.",
+      "location_tags": ["ravine", "rivière", "bras", "cascade", "forêt"],
+      "default": false
+    },
+    {
+      "id": "requin",
+      "name": "Requin (silhouette au large)",
+      "aliases": ["requin", "shark", "requin bouledogue", "requin tigre"],
+      "keywords": [
+        "distant shark silhouette beyond the reef", "respectful and calm",
+        "deep blue offshore water", "reminder of the wild ocean"
+      ],
+      "prompt_block": "Requin — a shark glimpsed only as a calm distant grey silhouette gliding in the deep blue water beyond the reef line, always far off and calm: a quiet reminder that the ocean beyond the lagoon is wild and vast, framed with respect for a young audience.",
+      "location_tags": ["mer", "océan", "large", "récif", "lagon"],
+      "default": false
+    },
+    {
+      "id": "goeland",
+      "name": "Goéland / paille-en-queue des rochers",
+      "aliases": ["goéland", "gull", "seabird"],
+      "keywords": [
+        "white and grey seabird", "wheeling over harbours and cliffs",
+        "riding the sea breeze", "calling harshly"
+      ],
+      "prompt_block": "Goéland — a white-and-grey seabird wheeling on stiff wings over the fishing harbours and coastal cliffs, riding the sea breeze with sharp calls, following boats in for scraps, a constant restless presence along the shore.",
+      "location_tags": ["côte", "mer", "falaise", "port", "littoral"],
+      "default": false
+    },
+    {
+      "id": "oiseau_moqueur",
+      "name": "Oiseau moqueur (Martin)",
+      "aliases": ["oiseau moqueur", "Martin", "common myna", "Acridotheres tristis"],
+      "keywords": [
+        "cheeky brown myna", "yellow eye-patch and bill", "struts and squabbles",
+        "loud chattering calls", "always racing or competing", "gardens and village squares"
+      ],
+      "prompt_block": "Oiseau moqueur (Martin) — a cheeky brown myna with a bold yellow eye-patch and bill, strutting and squabbling noisily in gardens, village squares and market stalls, always ready to race another bird to the last crumb; loud chattering calls, restless and endlessly competitive.",
+      "location_tags": ["jardin", "village", "case", "marché", "ville", "any"],
+      "default": false
+    },
+    {
+      "id": "chevre_marronne",
+      "name": "Chèvre marronne (du Dimitile)",
+      "aliases": ["chèvre marronne", "feral goat", "chèvre du Dimitile"],
+      "keywords": [
+        "wiry feral goat", "sure-footed on steep rocky paths", "shaggy brown-and-white coat",
+        "Le Dimitile plateau", "watches from a rocky outcrop", "memory of the maroon trails"
+      ],
+      "prompt_block": "Chèvre marronne — a wiry, sure-footed feral goat with a shaggy brown-and-white coat, standing sentinel on a rocky outcrop of Le Dimitile (the historic plateau refuge of the Maroons above Saint-Louis), utterly at ease on near-vertical paths, watching walkers pass with a steady unblinking gaze.",
+      "location_tags": ["Dimitile", "hauts", "sentier", "montagne", "rempart"],
+      "default": false
+    },
+    {
+      "id": "triton_lambi",
+      "name": "Triton (lambi géant)",
+      "aliases": ["triton", "lambi", "giant triton", "Charonia tritonis", "conque"],
+      "keywords": [
+        "giant spiral sea shell", "trumpet conch used as a horn",
+        "found on the reef flat", "cream and brown mottled pattern"
+      ],
+      "prompt_block": "Triton (lambi) — a magnificent giant spiral sea shell, cream and brown mottled, found washed onto the reef flat or the lagoon floor; blown like a horn it gives a deep resonant call once used to signal across the bay, a treasured, almost magical find.",
+      "location_tags": ["lagon", "récif", "plage", "corail", "mer"],
+      "default": false
+    },
+    {
+      "id": "chauve_souris_bourbon",
+      "name": "Chauve-souris de Bourbon (Molosse)",
+      "aliases": ["chauve-souris", "Mascarene free-tailed bat", "Mormopterus francoismoutoui", "molosse"],
+      "keywords": [
+        "island's only native land mammal", "small free-tailed bat",
+        "roosts in lava tubes and roof eaves", "swooping at dusk over the village"
+      ],
+      "prompt_block": "Chauve-souris de Bourbon — the island's only native land mammal, a small swift free-tailed bat roosting by day in lava tubes or under case roof eaves, pouring out at dusk in swirling numbers to hawk insects over the village lights and garden trees.",
+      "location_tags": ["case", "village", "grotte", "lave", "nuit", "ciel"],
+      "default": false
+    },
+    {
+      "id": "cigale_reunion",
+      "name": "Cigale (chant du soir)",
+      "aliases": ["cigale", "cicada", "chant des cigales"],
+      "keywords": [
+        "loud rhythmic cicada chorus", "rises at dusk", "hidden in filao and mango trees",
+        "signature evening soundscape"
+      ],
+      "prompt_block": "Cigale — the loud rhythmic chorus of cicadas rising from the filao and mango trees as the light turns gold at dusk, an invisible wall of sound that signals the end of the day across the whole island, from the coast to the mid-slopes.",
+      "location_tags": ["jardin", "case", "village", "campagne", "any"],
+      "default": false
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+ "episode_num": 70,
+ "episode_id": "ep_a698e11291c9",
+ "titre": "L'union des animaux",
+ "plans": 0,
+ "sha256": "4a0b496c34f44de389288750619564933095cbd62edbb1f3bd8433e76007ea66",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant fluette mais assurée, medium-aigu",
+    "age_range": "enfant (5 ans en équivalence humaine)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "héros de dessin animé jeunesse, curieux et direct",
+     "meneur naissant, calme sous la surprise"
+    ],
+    "direction_notes": "Dodoli a grandi depuis l'Épisode 67 : il ne cherche plus à prouver sa force, il organise. Phrases courtes et directes, jamais professorales.",
+    "tts_hint": "pitch médium-aigu, débit vif mais posé lors des consignes de coordination"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fluette, registre aigu quand l'inquiétude monte",
+    "age_range": "enfant (6 ans en équivalence humaine)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "ami prudent et attachant",
+     "peu de mots, la couleur de peau porte l'émotion"
+    ],
+    "direction_notes": "Très peu de répliques ici -- privilégier les didascalies de changement de couleur de peau plutôt que le texte pour exprimer la peur puis l'apaisement.",
+    "tts_hint": "voix tremblante sur la première réplique, chaude et posée en fin d'épisode"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix claire, assurée, légèrement essoufflée après le vol",
+    "age_range": "adolescente (9 ans en équivalence humaine)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "leader intrépide",
+     "rapporteuse de terrain factuelle, jamais alarmiste"
+    ],
+    "direction_notes": "Direct et sans fioriture -- elle constate, elle ne s'inquiète pas à voix haute.",
+    "tts_hint": "débit rapide, légère respiration audible après le vol"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave et lente, un brin pâteuse de sommeil",
+    "age_range": "adulte débonnaire (équivalent 10 ans)",
+    "accent": "créole réunionnais léger, voyelles étirées",
+    "tone_references": [
+     "doux géant placide",
+     "humour par understatement"
+    ],
+    "direction_notes": "Même sonné par sa chute, garder un ton flegmatique -- l'humour vient du contraste, jamais d'une voix paniquée.",
+    "tts_hint": "pitch grave, débit lent, petit temps de pause avant chaque réplique"
+   },
+   {
+    "character": "Kréo",
+    "voice_type": "voix vive, haut perchée, pleine d'énergie théâtrale",
+    "age_range": "enfant hyperactif (7 ans en équivalence humaine)",
+    "accent": "créole réunionnais plus marqué, phrasé rapide",
+    "tone_references": [
+     "frimeur de cour de récré",
+     "cœur d'or qui perce sous la bravade"
+    ],
+    "direction_notes": "Arc vocal clé de l'épisode : fanfaron et théâtral en scène 6, bascule vers une détermination sincère sans perdre son énergie, puis sobre et ému en scène 12 -- la baisse de volume et de tempo doit se sentir clairement.",
+    "tts_hint": "débit rapide et haut perché au début, ralentit et s'adoucit nettement dans la scène de célébration"
+   },
+   {
+    "character": "Choka",
+    "voice_type": "voix aiguë, staccato, toujours prête à couper la parole",
+    "age_range": "enfant (5 ans en équivalence humaine)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "chœur comique",
+     "moitié d'un duo qui termine les phrases de l'autre"
+    ],
+    "direction_notes": "Jouer en vrai dialogue croisé avec Agave -- jamais en solo, toujours en train de se répondre ou de se couper.",
+    "tts_hint": "débit rapide, timbre légèrement plus clair qu'Agave pour les distinguer à l'oreille"
+   },
+   {
+    "character": "Agave",
+    "voice_type": "voix aiguë, staccato, en écho immédiat de Choka",
+    "age_range": "enfant (5 ans en équivalence humaine)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "chœur comique",
+     "toujours la réplique qui rebondit sur celle de Choka"
+    ],
+    "direction_notes": "Timbre proche de Choka mais légèrement plus grave pour rester distinguable au mixage.",
+    "tts_hint": "débit rapide, timbre légèrement plus grave que Choka"
+   },
+   {
+    "character": "Chèvre marronne",
+    "voice_type": "voix rocailleuse et chaude, grave pour une si petite silhouette",
+    "age_range": "adulte farouche (équivalent enfant robuste)",
+    "accent": "créole réunionnais des Hauts, plus rugueux",
+    "tone_references": [
+     "gardienne solitaire des sentiers",
+     "fierté tranquille, jamais bavarde"
+    ],
+    "direction_notes": "Une seule réplique mais qui doit porter : grave, plantée, sans une once d'hésitation -- elle a déjà décidé avant même de parler.",
+    "tts_hint": "pitch grave pour sa taille, débit lent et posé"
+   },
+   {
+    "character": "Tangues",
+    "voice_type": "chœur de petites voix aiguës et joyeuses qui se chevauchent",
+    "age_range": "petits enfants (équivalent 4-5 ans)",
+    "accent": "créole réunionnais léger, très enjoué",
+    "tone_references": [
+     "bande de copains surexcités",
+     "cri collectif plus qu'un dialogue individuel"
+    ],
+    "direction_notes": "Enregistrer comme un vrai petit groupe qui parle en même temps -- pas une voix unique, un joyeux fouillis synchronisé.",
+    "tts_hint": "superposition de 3 voix aiguës légèrement désynchronisées pour un effet de chœur naturel"
+   }
+  ],
+  "recording_notes": "Épisode choral à grand effectif : prévoir des passes d'enregistrement de groupe pour Choka/Agave (scène 4) et pour les Tangues (scènes 8 et 12) plutôt que des voix isolées mixées après coup -- l'énergie de chevauchement doit être réelle, pas simulée. Attention particulière à l'arc vocal de Kréo, qui doit se dépouiller progressivement de son emphase théâtrale sans jamais perdre son énergie naturelle."
+ }
+}

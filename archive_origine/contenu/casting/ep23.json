@@ -1,0 +1,60 @@
+{
+ "episode_num": 23,
+ "episode_id": "ep_5956f1a0d1ad",
+ "titre": "L'appel du large",
+ "plans": 0,
+ "sha256": "8a4979ca09fd46fb84dbbaf91a14be4e4cc5fdd4a7f673642cdb0bdb6b8d5dc8",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant, aiguë et claire, pleine d'entrain",
+    "age_range": "voix enfantine, équivalent 5-7 ans",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement sincère",
+     "curiosité sans filtre"
+    ],
+    "direction_notes": "Garder une énergie naïve même dans les silences contemplatifs ; le mot unique 'Oh.' doit sonner comme un souffle coupé, jamais comme une exclamation jouée.",
+    "tts_hint": "pitch enfantin élevé, débit vif, légère respiration audible avant les répliques courtes"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et flûtée, qui se pose peu à peu au fil de l'épisode",
+    "age_range": "voix enfantine, équivalent 6-8 ans",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence qui cède du terrain",
+     "petit rire retenu"
+    ],
+    "direction_notes": "L'évolution vocale doit se sentir : nettement plus posé en fin d'épisode qu'au début, sans jamais perdre son hésitation naturelle.",
+    "tts_hint": "débit hésitant, micro-pauses avant les mots-clés, léger tremblo sur les répliques liées au vide"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix féminine claire, assurée, projetée comme portée par le vent",
+    "age_range": "voix jeune, équivalent 9-12 ans",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "assurance joyeuse",
+     "liberté sans arrogance"
+    ],
+    "direction_notes": "Toujours légèrement projetée, comme si elle parlait depuis les airs ou contre le vent — jamais chuchotée, même dans ses moments les plus tendres.",
+    "tts_hint": "débit rapide et énergique, fin de phrase qui monte, légère réverbération extérieure suggérée"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave, lente et douce",
+    "age_range": "voix posée, équivalent 10-12 ans",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "calme increvable",
+     "courage discret"
+    ],
+    "direction_notes": "Même sa réplique la plus courageuse reste douce et posée, jamais héroïque de façon appuyée — le courage se voit dans l'action, pas dans le ton de voix.",
+    "tts_hint": "débit lent, pauses généreuses entre les mots, léger souffle en fin de phrase"
+   }
+  ],
+  "recording_notes": "Épisode quasi sans dialogue (moins de 20 répliques pour ~13 minutes de contenu réel) : privilégier de longues prises d'ambiance extérieure (vent, ressac, embruns) entre les rares répliques — les acteurs doivent jouer le silence autant que les mots. Prise de son en extérieur recommandée pour capter la respiration réelle du vent sur les falaises ; éviter tout studio trop sec."
+ }
+}

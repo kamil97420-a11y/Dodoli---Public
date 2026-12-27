@@ -1,0 +1,102 @@
+{
+ "episode_num": 18,
+ "episode_id": "ep_386db6488fbf",
+ "titre": "La colère de la Fournaise",
+ "plans": 0,
+ "sha256": "789b7f0d77b093645331da5fdc2a9edddd0bc839031d2c9c95591a8a4fdb4c9e",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant claire et ronde, timbre aigu mais chaleureux",
+    "age_range": "5-7 ans (voix d'enfant)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "empathie collective immédiate",
+     "calme protecteur sous pression",
+     "chaleur fraternelle en clôture"
+    ],
+    "direction_notes": "Sur « Il faut prévenir les autres. » et « On tient. Tous ensemble. », jouer l'évidence enfantine plutôt que l'héroïsme forcé — Dodoli agit pour le groupe sans jamais se mettre en avant. Ralentir sensiblement le débit dans l'abri (s9, s11) pour marquer le contraste avec sa vivacité habituelle.",
+    "tts_hint": "pitch médium-aigu, débit qui ralentit nettement dans les scènes d'abri et de protection"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse, timbre fin, qui se stabilise avec la responsabilité",
+    "age_range": "6-8 ans (voix d'enfant)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "alerte franche et méthodique (compte les têtes, repère le danger)",
+     "autorité tranquille de guide technique pendant la descente",
+     "tendresse discrète en clôture"
+    ],
+    "direction_notes": "La couleur de peau porte l'essentiel de l'émotion (jaune vif s3/s6, rouge vif s6, bleu calme s12) — le jeu vocal doit rester factuel et précis même dans l'alerte, jamais criard. « Suivez mes pas, pas d'autres. » doit sonner comme un ordre calme de guide expérimenté, écho direct de son rôle à l'Épisode 13.",
+    "tts_hint": "pitch aigu qui se stabilise en un ton plus grave et posé à mesure qu'il prend la tête du groupe"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave et lente, jamais pressée, chaleur bourrue",
+    "age_range": "adulte jeune (voix, personnage introduit à 10 ans dans le canon)",
+    "accent": "créole réunionnais léger, plus prononcé et posé que celui des autres",
+    "tone_references": [
+     "nostalgie tranquille en ouverture",
+     "bascule sans un cri vers l'expertise du terrain",
+     "calme absolu au sauvetage de la Tangue",
+     "émotion pudique en clôture"
+    ],
+    "direction_notes": "RÈGLE ABSOLUE (identique à Ép.2/Ép.9/Ép.15) : ne JAMAIS jouer Gros-Louis paniqué, même en pleine chute de cendres — c'est tout le sel du personnage. « Je connais cette fissure. Je m'en occupe. » doit être dit avec exactement la même placidité que « C'est ici. Exactement ici. » en ouverture : la boucle de l'épisode se joue dans la continuité du ton, pas dans son intensification. « On m'a sorti de là, un jour. Normal que je rende la pareille. » — laisser une micro-pause avant « Normal », comme une émotion tue puis rattrapée par la pudeur.",
+    "tts_hint": "pitch grave, débit lent et régulier, aucune accélération même au sommet de l'action"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix claire et assurée, un peu plus grave que Dodoli, timbre aérien",
+    "age_range": "8-10 ans (voix pré-adolescente, assurée)",
+    "accent": "créole réunionnais léger, plus posé",
+    "tone_references": [
+     "alarme perçante et sans délai en ouvreuse du danger",
+     "détermination physique malgré l'inconfort (cendre dans les yeux)",
+     "malice retrouvée en clôture, signe qu'elle s'en sort bien"
+    ],
+    "direction_notes": "« Cendres ! Le volcan crache des cendres ! » doit claquer net, sans round d'observation — elle voit et elle crie, aucune hésitation. « Par la droite ! L'abri est là ! » jouer essoufflée et un peu enrouée par la cendre inhalée, contraste volontaire avec sa clarté aérienne habituelle. Le dernier échange (« J'ai eu de la cendre plein les yeux. Ça valait le coup. ») doit sonner comme une fierté badine, pas une plainte.",
+    "tts_hint": "débit rapide et clair en alerte (s2, s10), légèrement rauque et essoufflé après le vol bas dans la cendre"
+   },
+   {
+    "character": "Tec-Tec",
+    "voice_type": "trilles rapides ponctuées de mots courts, énergique",
+    "age_range": "tout jeune (voix d'oisillon)",
+    "accent": "vocalises non verbales, pas d'accent applicable",
+    "tone_references": [
+     "toujours au courant en premier",
+     "trille d'alerte distincte de son trille habituel"
+    ],
+    "direction_notes": "Aucune ligne de dialogue verbal dans cet épisode — son rôle passe entièrement par le bruitage vocal (trilles). Prévoir un motif de trille d'alarme nettement différent, plus rapide et plus aigu, de son trille bavard habituel, pour que le public le distingue sans sous-titre.",
+    "tts_hint": "non applicable — vocalise uniquement, à produire en sound design (voir SOUND_DESIGN s4)"
+   },
+   {
+    "character": "Oiseau moqueur",
+    "voice_type": "voix taquine qui devient sérieuse sous la menace",
+    "age_range": "jeune adulte (voix)",
+    "accent": "créole réunionnais léger, ton frondeur",
+    "tone_references": [
+     "moquerie légère coupée net par l'urgence",
+     "efficacité physique sans un mot de trop"
+    ],
+    "direction_notes": "« Tec-Tec ne trille jamais comme ça. » est sa seule réplique : jouer la surprise sincère de quelqu'un dont l'humour habituel s'efface d'un coup devant un vrai danger — pas de trace de sarcasme résiduel.",
+    "tts_hint": "pitch vif, une seule ligne à jouer avec une gravité inhabituelle pour le personnage"
+   },
+   {
+    "character": "Tangues",
+    "voice_type": "chœur de petits cris joyeux devenant inquiets, une voix isolée en clôture",
+    "age_range": "tout-petits (voix de bébés)",
+    "accent": "non applicable (trio choral, une ligne isolée)",
+    "tone_references": [
+     "jeu insouciant en ouverture",
+     "peur discrète une fois séparés du groupe",
+     "gratitude simple et sincère en clôture"
+    ],
+    "direction_notes": "Traiter le trio comme un chœur non verbal pendant l'essentiel de l'épisode (cris, couinements) ; la seule ligne parlée (« Merci, Gros-Louis. ») doit être dite par la plus jeune d'entre elles, avec une sincérité toute simple, sans mise en scène.",
+    "tts_hint": "voix de bébé aiguë et légère pour la ligne isolée de s12, vocalises de groupe pour le reste"
+   }
+  ],
+  "recording_notes": "Épisode choral à gros effectif : prévoir une session de groupe dédiée au sound design collectif de l'abri (s11) où les quatre voix principales doivent se chevaucher naturellement sans se couvrir — chacun couvre qui il peut, y compris vocalement. Enregistrer les trilles d'alerte de Tec-Tec et les cris du chœur des Tangues avant les voix principales pour caler leur rythme sur celui du sauvetage. Vérifier la continuité de ton de Gros-Louis avec ep2_content.py, ep9_content.py et ep15_content.py : jamais de panique jouée, quelle que soit l'urgence."
+ }
+}

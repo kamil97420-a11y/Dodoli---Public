@@ -1,0 +1,263 @@
+{
+ "episode_num": 31,
+ "episode_id": "ep_491ecb7fbbca",
+ "titre": "La danse des Dauphins",
+ "plans": 0,
+ "sha256": "aa7a1df03c3a7ba523d292a88cbb190cb2e377e933b443ff31b61566b1e6dd5c",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "kayamb léger"
+     ],
+     "tone": "douce, matinale, presque endormie",
+     "timing_note": "entrée en fondu avec le lever du jour, se tait dès l'irruption des dauphins en s2"
+    },
+    "sfx": [
+     "clapotis léger",
+     "éclaboussures de Dodoli",
+     "souffle du vent dans les filaos"
+    ],
+    "ambiance": "calme du lagon à l'aube, ressac lointain régulier",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler"
+     ],
+     "tone": "éclatante, surprise joyeuse, montée rythmique soudaine",
+     "timing_note": "entrée en accent brutal exactement au moment du premier saut des dauphins"
+    },
+    "sfx": [
+     "éclaboussure massive",
+     "sifflements de dauphins",
+     "cri de surprise étouffé de Dodoli"
+    ],
+    "ambiance": "énergie explosive, eau qui retombe en pluie",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler",
+      "bobre"
+     ],
+     "tone": "invitation rythmée, enjouée, presque dansante",
+     "timing_note": "le rythme du kayamb calque son tempo sur les sifflements des dauphins"
+    },
+    "sfx": [
+     "sifflements aigus en cascade",
+     "clapotis de nage",
+     "bruit de mastication rapide de Gros-Louis"
+    ],
+    "ambiance": "jeu et invitation, eau vive autour du groupe",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler",
+      "cordes occidentales"
+     ],
+     "tone": "comique, rythme qui déraille volontairement",
+     "timing_note": "la musique suit le timing des dauphins puis se désynchronise exprès sur les échecs du trio"
+    },
+    "sfx": [
+     "claquement du ventre de Zaza sur l'eau",
+     "clapotis raté de Dodoli",
+     "toux et suffocation"
+    ],
+    "ambiance": "remous et confusion joyeuse",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "bobre"
+     ],
+     "tone": "tension légère, urgence contenue",
+     "timing_note": "crescendo bref le temps que Dodoli dérive, retombe dès qu'il est récupéré"
+    },
+    "sfx": [
+     "clapotis de nage rapide",
+     "cri de Dodoli",
+     "éclaboussure du sauvetage de Zaza"
+    ],
+    "ambiance": "courant qui tire, léger frisson d'inquiétude",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler"
+     ],
+     "tone": "pédagogique, patient mais rythmé",
+     "timing_note": "trois répétitions nettes du même motif rythmique, une par tentative"
+    },
+    "sfx": [
+     "sifflement doux du jeune dauphin",
+     "plouf de Zaza qui s'enfonce",
+     "gerbe d'eau de l'échec de Dodoli"
+    ],
+    "ambiance": "jardin de corail vivant, eau claire agitée par les tentatives",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "bobre seul"
+     ],
+     "tone": "calme, un peu mélancolique, souffle court",
+     "timing_note": "quasi-silence musical, quelques notes espacées de bobre seulement -- silence volontaire pour laisser place au découragement"
+    },
+    "sfx": [
+     "gouttes qui tombent des plumes de Zaza",
+     "respiration essoufflée",
+     "clapotis discret des vaguelettes"
+    ],
+    "ambiance": "repli, essoufflement, basalte tiède sous le soleil",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "kayamb en sourdine"
+     ],
+     "tone": "suspendu, puis lumineux à l'instant du déclic",
+     "timing_note": "la musique se love sur le rythme du flottement de Gros-Louis avant de s'éclaircir d'un coup au sourire de Dodoli"
+    },
+    "sfx": [
+     "floc régulier de Gros-Louis qui dérive",
+     "sifflements lointains des dauphins"
+    ],
+    "ambiance": "eureka silencieux, clapotis rythmique presque hypnotique",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler",
+      "cordes occidentales"
+     ],
+     "tone": "déterminée, construction méthodique, énergie qui monte",
+     "timing_note": "le tempo se cale progressivement sur le battement de Gros-Louis jusqu'à devenir un métronome musical clair"
+    },
+    "sfx": [
+     "clapotis régulier du flottement",
+     "battement d'ailes de Zaza en vol stationnaire"
+    ],
+    "ambiance": "concentration joyeuse, préparation collective",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler",
+      "cordes occidentales",
+      "bobre"
+     ],
+     "tone": "triomphante, explosion rythmique totale",
+     "timing_note": "tout l'orchestre entre au même instant que le saut synchronisé, un seul accord net sur le bond"
+    },
+    "sfx": [
+     "cri \"Maintenant !\" de Zaza",
+     "gerbe d'eau unique et puissante",
+     "sifflements de toute la troupe"
+    ],
+    "ambiance": "apogée sonore, silence suspendu juste avant l'explosion de joie",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler"
+     ],
+     "tone": "festive, dansante, ininterrompue",
+     "timing_note": "boucle rythmique joyeuse qui accompagne les sauts répétés"
+    },
+    "sfx": [
+     "sifflements en continu",
+     "éclaboussures multiples",
+     "rires de Dodoli"
+    ],
+    "ambiance": "célébration collective, eau vive partout",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "tendre, apaisée, satisfaite",
+     "timing_note": "tempo qui ralentit avec le soleil qui descend, s'éteint presque totalement sur le ronflement de Gros-Louis"
+    },
+    "sfx": [
+     "ronflement de Gros-Louis",
+     "dernier sifflement lointain des dauphins",
+     "vaguelettes sur le sable"
+    ],
+    "ambiance": "lumière dorée, épuisement heureux",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s13",
+    "music_cue": {
+     "instruments": [
+      "bobre seul, presque inaudible"
+     ],
+     "tone": "mystérieuse, feutrée, en suspens",
+     "timing_note": "quasi-silence, une seule note tenue très longue sur la lueur énigmatique -- silence intentionnel pour le teaser"
+    },
+    "sfx": [
+     "clapotis infime",
+     "silence du soir"
+    ],
+    "ambiance": "crépuscule immobile, mystère naissant",
+    "silence_intentionnel": true
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Danse des dauphins",
+    "description": "Motif kayamb + rouler enjoué et syncopé, toujours en cascade rapide, associé à chaque saut collectif de la troupe."
+   },
+   {
+    "character_or_theme": "Gros-Louis - le métronome vivant",
+    "description": "Pulsation grave et régulière au bobre, calquée sur son flottement -- devient littéralement le tempo de la scène climax (s10)."
+   },
+   {
+    "character_or_theme": "Zaza - regard du ciel",
+    "description": "Ligne mélodique haute aux cordes occidentales, planante, qui redescend en piqué net au moment où elle donne le signal."
+   },
+   {
+    "character_or_theme": "Dodoli - élan maladroit",
+    "description": "Motif rythmique bondissant et légèrement décalé au kayamb, qui se corrige et se cale parfaitement au moment de la réussite finale."
+   }
+  ]
+ }
+}

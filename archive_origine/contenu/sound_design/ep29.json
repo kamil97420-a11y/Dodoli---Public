@@ -1,0 +1,234 @@
+{
+ "episode_num": 29,
+ "episode_id": "ep_05b93c3db2e6",
+ "titre": "Le chant des Baleines",
+ "plans": 0,
+ "sha256": "4bcf5c873576d98bc228edcab07d5980651389c03469bda368b61e791f2dfc17",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre"
+     ],
+     "tone": "légère, matinale, ludique",
+     "timing_note": "entre en fondu avec les premiers rayons de l'aube, s'accorde au rythme des sauts de Dodoli entre les mares"
+    },
+    "sfx": [
+     "clapotis des mares",
+     "cris lointains de sternes",
+     "grondement sourd et régulier du ressac sur la barrière"
+    ],
+    "ambiance": "lagon calme à marée basse, air salé, brise légère",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales"
+     ],
+     "tone": "suspendue, une seule note tenue qui s'étire",
+     "timing_note": "la musique s'efface presque entièrement pour laisser place au chant lointain qui émerge"
+    },
+    "sfx": [
+     "silence soudain du ressac qui s'estompe",
+     "vibration grave à peine audible remontant du sable"
+    ],
+    "ambiance": "attente tendue, air immobile",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "rouler"
+     ],
+     "tone": "épique, ample, qui explose au moment du saut",
+     "timing_note": "montée lente sur l'approche du dos de la baleine, éclat orchestral au moment de la gerbe d'écume, puis retombe aussitôt en respect du chant"
+    },
+    "sfx": [
+     "chant de baleine à bosse, grave et longuement tenu",
+     "impact sourd de la gerbe d'eau qui retombe",
+     "écho roulant sur l'eau"
+    ],
+    "ambiance": "immensité du grand large, vent plus soutenu qu'au lagon",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "inquiète, en suspens",
+     "timing_note": "un motif bref et dissonant souligne le premier cri du baleineau, contraste net avec le chant grave de la mère en s3"
+    },
+    "sfx": [
+     "cri de détresse aigu et saccadé du baleineau",
+     "clapotis affolé",
+     "raclement léger de peau contre le corail"
+    ],
+    "ambiance": "tension contenue au cœur du lagon",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre"
+     ],
+     "tone": "tendre, en apesanteur",
+     "timing_note": "le motif suit le tempo lent du chantonnement de Dodoli, ralentit avec le souffle du baleineau qui s'apaise"
+    },
+    "sfx": [
+     "souffle de l'évent qui se calme peu à peu",
+     "clapotis léger et régulier"
+    ],
+    "ambiance": "intimité chaude malgré l'échelle démesurée",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "kayamb"
+     ],
+     "tone": "ascendante, décidée",
+     "timing_note": "la musique monte avec l'altitude de Zaza jusqu'à un accord clair au moment où elle repère le chenal"
+    },
+    "sfx": [
+     "battements d'ailes puissants",
+     "vent qui siffle en altitude"
+    ],
+    "ambiance": "grand air, vue dégagée sur tout le lagon",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "rouler"
+     ],
+     "tone": "épique, tendue puis apaisée",
+     "timing_note": "le motif du chant de la mère (leitmotiv) revient en plein, la musique d'orchestre se retire quand Zaza frôle son dos"
+    },
+    "sfx": [
+     "long chant grave et continu de la mère",
+     "clapotis de la houle du grand large"
+    ],
+    "ambiance": "vastitude solennelle de l'océan ouvert",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "rouler",
+      "bobre"
+     ],
+     "tone": "urgente, rythme qui s'accélère",
+     "timing_note": "percussion qui monte en tempo avec la marée qui grimpe sur le platier"
+    },
+    "sfx": [
+     "clapotis plus fort de l'eau montante",
+     "raclement d'une nageoire frôlant le corail",
+     "cri d'alerte de Dodoli qui porte sur l'eau"
+    ],
+    "ambiance": "urgence douce, compte à rebours réel mais sans danger mortel",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler",
+      "cordes occidentales"
+     ],
+     "tone": "coopérative, rythmée en duo",
+     "timing_note": "le motif de Zaza, aigu et aérien, et celui de Dodoli, grave et chantonné, se superposent et se répondent en canon"
+    },
+    "sfx": [
+     "appels rythmés de Zaza qui portent au ras de l'eau",
+     "clapotis régulier du sillage du baleineau qui avance"
+    ],
+    "ambiance": "tension qui se transforme en élan collectif",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales"
+     ],
+     "tone": "suspendue puis triomphante",
+     "timing_note": "quasi-silence pendant le passage dans le chenal, puis éclat de cordes au moment où le baleineau jaillit dans le grand large"
+    },
+    "sfx": [
+     "frottement à peine audible de la peau contre le corail",
+     "explosion d'écume au moment de la sortie"
+    ],
+    "ambiance": "souffle coupé, puis libération",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "bobre"
+     ],
+     "tone": "ample, tendre, en apothéose douce",
+     "timing_note": "le chant de la mère, leitmotiv complet, prend toute la place ; la musique d'orchestre s'efface derrière lui par respect"
+    },
+    "sfx": [
+     "chant de baleine transformé, plus rond, presque une berceuse",
+     "cascade de gouttes retombant de la nageoire caudale"
+    ],
+    "ambiance": "émotion à fleur de peau, vibration ressentie jusque dans le récif",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "nostalgique, apaisée, en fondu",
+     "timing_note": "le motif du duo Dodoli et Zaza revient très doucement en toute fin, sur la dernière note du chant des baleines qui s'éteint"
+    },
+    "sfx": [
+     "chant des baleines qui s'éloigne et s'assourdit progressivement",
+     "ressac du soir",
+     "brise du crépuscule"
+    ],
+    "ambiance": "clôture douce et contemplative, jour qui tombe sur le lagon",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Chant des baleines (mère et baleineau)",
+    "description": "Motif grave et longuement tenu aux cordes occidentales, basé sur de vraies phrases de chant de baleine à bosse ralenties ; plus aigu et saccadé pour le baleineau en détresse (s4), réapparaît transformé et presque en berceuse lors des retrouvailles (s11)."
+   },
+   {
+    "character_or_theme": "Duo Dodoli & Zaza",
+    "description": "Motif léger au kayamb et au bobre qui ouvre et referme l'épisode, signature récurrente de leur amitié -- revient très doucement en clôture (s12) en écho au thème du chant qui vient de s'éteindre."
+   },
+   {
+    "character_or_theme": "Le chenal / la passe",
+    "description": "Motif rythmique bref au rouler qui apparaît dès que Zaza ou Dodoli marquent un chemin par le son (s6, s9, s10), symbolisant le guidage par l'écoute plutôt que la force physique."
+   }
+  ]
+ }
+}

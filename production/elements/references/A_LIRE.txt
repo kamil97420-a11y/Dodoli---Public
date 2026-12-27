@@ -1,0 +1,20 @@
+Ces 8 images font foi pour l'identité (décision du 26/12/2026, canon/ecarts.md). Ne pas les retoucher.
+
+Elles ont toutes un décor derrière le personnage, et un moteur le recopie volontiers (défaut « recopie du fond »
+mesuré dans l'ancien projet) :
+  Dodoli : jardin tropical, fleurs rouges, cascade.      Ti-Jacques : jungle turquoise, branche.
+  Choka & Agave : branche, montagnes, ciel bleu.         Mano : palmiers, herbe, bord de mer.
+  Gros-Louis, Kréo : dégradé arc-en-ciel.                Zaza : volcan, arc-en-ciel.     Marguerite : sous l'eau.
+Pour un plan, mieux vaut donc une PLANCHE : le même personnage, en entier, sur fond neutre
+(« python outils/rendu.py planche --element X »), que Kamil regarde puis copie dans production/elements/planches/.
+outils/rendu.py prend la planche si elle existe, sinon l'image officielle, et le dit.
+Générer une planche est payant (--accord). L'estimer (--cout) ne coûte aucun crédit mais téléverse l'image officielle
+chez Higgsfield : l'outil demande aussi --accord (docs/kit_higgsfield.md §2 et §4).
+
+Sur chaque planche générée d'après ces images, vérifier :
+  Ti-Jacques : sans l'anneau qui flotte près de la queue ; le corps entier, que l'image officielle ne montre pas.
+  Mano : une seule paire d'ailes (les pans rouges de l'image sont les flancs).
+  Gros-Louis : mains libres (la goyave est un accessoire à part) et yeux ouverts sur au moins une vue.
+  Zaza : taches autour des yeux conservées ; deux longues plumes à la queue vues de profil et de dos.
+Personnages secondaires : aucune image, planches à générer puis à valider.
+Si tes fiches d'origine (exports/dodoli/references) diffèrent, elles se comparent avant toute planche.

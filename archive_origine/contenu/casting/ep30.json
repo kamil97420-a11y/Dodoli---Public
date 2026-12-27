@@ -1,0 +1,48 @@
+{
+ "episode_num": 30,
+ "episode_id": "ep_cb8b5aa60c28",
+ "titre": "Le sauvetage de Ti-Jacques",
+ "plans": 0,
+ "sha256": "1b5116ba2cf046679d310c95ec591ba1b95c4b615a97df09c1a234e4b8c38810",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant claire, timbre chaleureux et direct",
+    "age_range": "6-8 ans (voix d'enfant)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "Nemo (Le Monde de Nemo) pour la spontanéité",
+     "Miguel (Coco) pour l'enthousiasme"
+    ],
+    "direction_notes": "Reste enjoué même à bout de souffle pendant le sauvetage (s7-s8) -- jamais paniqué comme Ti-Jacques, plutôt concentré et déterminé. La voix doit porter l'effort physique (souffle court, phrases coupées) sans jamais perdre l'optimisme de fond du personnage. Sur la réplique « Jamais » (s8), un ton grave et posé malgré l'épuisement -- la promesse doit sonner plus mûre que le reste de l'épisode.",
+    "tts_hint": "pitch mi-haut, rythme vif, légère respiration audible dans les scènes d'effort (s7-s9)"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fluette, respiration audible",
+    "age_range": "7-9 ans (voix d'enfant, timbre un peu plus haut perché que Dodoli)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "Porcinet (Winnie l'ourson) pour l'anxiété tendre",
+     "sidekick hésitant type Sven (La Reine des neiges) pour la prudence"
+    ],
+    "direction_notes": "Voix cassée et essoufflée dans les scènes s4 et s8 (panique physique réelle, jamais de surjeu comique) -- retrouve son débit hésitant habituel dès qu'il est en sécurité (s9-s10). Sur « Juste... cinq minutes » (s1), ton totalement paisible, contraste maximal voulu avec le cri de s4.",
+    "tts_hint": "pitch haut, débit hésitant avec micro-pauses, timbre qui se resserre (plus aigu, plus fin) dans la panique"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix assurée et rapide, timbre clair",
+    "age_range": "10-12 ans (voix pré-adolescente, plus mature que Dodoli et Ti-Jacques)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "Judy Hopps (Zootopie) pour la détermination",
+     "Merida (Rebelle) pour l'aplomb"
+    ],
+    "direction_notes": "Garde son sang-froid de leader même à l'instant où elle admet, dans l'action et non dans le dialogue, ne pas pouvoir porter Ti-Jacques seule -- jamais de panique dans la voix, juste de la vitesse d'exécution. Sur « Ti-Jacques. » (s5), un seul mot sec, déjà en mouvement.",
+    "tts_hint": "pitch moyen, débit rapide et énergique, quasi aucune hésitation même dans l'urgence"
+   }
+  ],
+  "recording_notes": "Prioriser une seule prise longue et continue pour les répliques s7-s8 (effort physique + tension) afin de garder un essoufflement naturel plutôt que reconstruit en post-production. Éviter tout surjeu comique sur la panique de Ti-Jacques (s4, s6, s8) -- la peur doit rester crédible pour que le sauvetage ait un vrai poids, tout en gardant une résolution rassurante et chaleureuse dès s9. Aucune réplique ne dépasse 10 mots (règle de la bible) ; enregistrer avec des respirations naturelles entre les mots plutôt qu'un débit récité."
+ }
+}

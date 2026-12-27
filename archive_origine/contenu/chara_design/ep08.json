@@ -1,0 +1,66 @@
+{
+ "episode_num": 8,
+ "episode_id": "ep_1524a69cb4e6",
+ "titre": "La cascade cachée de Takamaka",
+ "plans": 0,
+ "sha256": "e191f4e87cc527d67ce3baa50af275291f6ec690d703378ec5b5867801a17620",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Jeune dodo (Raphus cucullatus stylisé) : corps rond et potelé, tête proportionnellement grande, long cou légèrement courbé, bec massif recourbé vers le bas et crochu à la pointe, peau nue et plissée autour de chaque œil, ailes vestigiales minuscules plaquées contre le corps, pattes courtes et robustes, petite touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "duvet bleu ciel dominant sur tête/cou/dos/petites ailes",
+     "poitrine et ventre blancs à texture plumeuse en écailles superposées",
+     "bec massif et peau nue péri-oculaire orange chaud",
+     "grands yeux bruns sombres, brillants, avec reflets blancs"
+    ],
+    "proportions": "tête et yeux surdimensionnés (chibi), corps rond, ailes minuscules non fonctionnelles, pattes courtes",
+    "expression_range": "émerveillement grand ouvert (cascade), hilarité trempée (bruine), curiosité penchée (rencontre de l'anguille), souffle coupé silencieux (océan au loin)",
+    "consistency_prompt": "A baby dodo bird character for a children's animated series — anatomy must clearly read as a real dodo (Raphus cucullatus), not a generic round chick: large heavy downward-hooked beak, bare wrinkled skin patch around each eye, big rounded potbellied body, tiny vestigial wings tucked close to the sides, short sturdy legs, small curly tail tuft. Bright sky-blue downy plumage (#4FC3E8) covering head, neck, back and tiny wings, transitioning to a bright white chest and belly (#FAFAF5) with layered scalloped feather texture. Large hooked beak and bare eye-patch skin in warm orange-peach (#F2924A), matching orange-peach legs and feet. Big round dark brown eyes with bright catchlights. 3D Pixar/DreamWorks-style CGI render, extremely vivid rainbow-saturated colors, never muted, adorable kawaii proportions, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Jeune caméléon : corps rond et compact, yeux globuleux indépendants et mobiles, queue préhensile enroulée, petites mains griffues agrippant toute surface, peau lisse et glossy qui change de couleur avec l'émotion.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau verte de base (#7CB342), vert plus foncé en zones d'ombre du corps (#558B2F)",
+     "accents jaune doré (#FFD54F) sur crêtes/gorge, notamment quand détendu/chaleureux",
+     "teintes d'humeur additionnelles légitimes : rouge=panique, bleu=sérénité, jaune pâle=curiosité/anxiété, gris-bleu pâle=froid extrême (utilisée en s6) — la base reste toujours ce vert",
+     "queue et yeux en mouvement constant, langage corporel nerveux"
+    ],
+    "proportions": "corps rond et compact, yeux surdimensionnés indépendants, queue enroulée proéminente",
+    "expression_range": "prudence jaune-vert (entrée de vallée), émerveillement bleu (révélation de la cascade), frisson gris-bleu pâle (froid glacé de la bruine), assurance calme (résolution de l'embâcle), sérénité bleue finale",
+    "consistency_prompt": "A cautious baby chameleon character for a children's animated series, 3D Pixar/DreamWorks-style CGI render. Round compact plump body, oversized expressive independently-swiveling eyes, curled prehensile tail, tiny clawed hands. Smooth glossy skin whose base color is a vivid emerald-lime green (#7CB342) with darker green shadow tones (#558B2F) and warm golden-yellow accents (#FFD54F) on throat/crest highlights, visibly shifting with emotion — flushing alarm-red when panicked, calming to serene turquoise-blue when reassured, and turning a very pale grey-blue when chilled by cold waterfall spray — but always returning to the same base green identity. Extremely vivid, bright, rainbow-saturated colors, never muted, adorable kawaii proportions, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Anguille",
+    "silhouette": "Jeune anguille (z'amande) en migration : corps long, lisse et souplement sinueux, une nageoire continue en ruban courant du dos jusqu'au ventre, minuscules nageoires pectorales, petits yeux ronds.",
+    "palette": [
+     "#D8C070",
+     "#F4EBD0",
+     "#5B9BD5"
+    ],
+    "signature_traits": [
+     "peau jaune-argenté (#D8C070) s'éclaircissant vers un ventre crème pâle (#F4EBD0)",
+     "petits yeux ronds virant à un bleu-argenté déterminé (#5B9BD5) à mesure qu'elle approche de la mer",
+     "silhouette en S constant, jamais rigide, toujours en mouvement fluide",
+     "quasi invisible tapie dans l'ombre des pierres, argentée et nette en pleine lumière"
+    ],
+    "proportions": "corps long et fin, proportions non-anthropomorphisées mais grands yeux ronds expressifs",
+    "expression_range": "furtivité craintive (première apparition, tapie dans l'ombre), hésitation timide (première réplique), assurance grandissante (embâcle, s10), détermination calme (adieu au belvédère, s11)",
+    "consistency_prompt": "A shy, determined young freshwater eel (anguille / z'amande) character mid-migration for a children's animated series, 3D Pixar/DreamWorks-style CGI render. Long, smooth, gently sinuous body in soft silvery-yellow (#D8C070) fading to a pale cream belly (#F4EBD0), a continuous ribbon-like fin running along its back and underside, tiny round pectoral fins, small round eyes turning a determined silvery-blue (#5B9BD5) as she nears the sea. Winding bravely down a fern-fringed mountain stream, body curved mid-swim in a graceful S-shape, nervous but resolute expression easing into quiet confidence. Extremely vivid, bright, rainbow-saturated colors, stylised animation render or muted, adorable kawaii character design, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Dodoli et Ti-Jacques : aucune modification de palette par rapport aux épisodes précédents — reprendre strictement les designs canon existants, seule leur mise en situation (trempés, transis, émerveillés) change. L'Anguille apparaît ici pour la première fois à l'écran dans ce format d'épisode : prévoir une planche de tournage complète (profil gauche/droit, vue de dessus en S, gros plan des yeux) car sa silhouette allongée est inhabituelle par rapport au reste du cast et demandera un soin particulier en cohérence d'un plan à l'autre."
+ }
+}

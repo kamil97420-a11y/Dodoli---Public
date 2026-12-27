@@ -1,0 +1,73 @@
+{
+ "episode_num": 22,
+ "episode_id": "ep_4f2a9b44de4c",
+ "titre": "Le sentier des souvenirs",
+ "plans": 0,
+ "sha256": "9844debba6cc423baa9bacf64f0c209e734e2a12e38e07b024e1643f98b08df9",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "enfant, timbre clair et rond",
+    "age_range": "5-7 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité enfantine",
+     "vulnérabilité passagère",
+     "élan retrouvé"
+    ],
+    "direction_notes": "Registre plus bas et plus lent que d'habitude en début d'épisode (le doute pèse sur le débit) ; retrouve son énergie naturelle scène s16.",
+    "tts_hint": "voix_dodoli_enfant_chaleureuse"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "nerveux, timbre nasillard attendrissant",
+    "age_range": "voix enfant/pré-ado",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "tendresse pudique",
+     "gravité inhabituelle"
+    ],
+    "direction_notes": "Plus posé que dans les épisodes d'action — il porte ici la mémoire plutôt que la panique, débit ralenti sur ses répliques de souvenir.",
+    "tts_hint": "voix_ti_jacques_hesitant"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "assurée, timbre clair et projeté",
+    "age_range": "voix jeune adulte",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "franchise affectueuse",
+     "autorité naturelle"
+    ],
+    "direction_notes": "Directe sans dureté ; la réplique s6 doit sonner comme un constat aimant, jamais comme un reproche.",
+    "tts_hint": "voix_zaza_directe_chaleureuse"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "grave, très lent, chaleureux",
+    "age_range": "voix adulte posée",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "lenteur bienveillante",
+     "fierté tranquille inhabituelle"
+    ],
+    "direction_notes": "Sortir Gros-Louis de son registre comique habituel pour ces répliques : aucune emphase, juste une sincérité désarmante.",
+    "tts_hint": "voix_gros_louis_lent_doux"
+   },
+   {
+    "character": "Mano le Papangue",
+    "voice_type": "grave, ample, chaque mot posé",
+    "age_range": "voix adulte âgée",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "sagesse minérale",
+     "autorité tranquille"
+    ],
+    "direction_notes": "Entrée tardive : laisser un silence avant sa première réplique. Débit le plus lent de tout l'épisode, aucune hâte.",
+    "tts_hint": "voix_mano_grave_sage"
+   }
+  ],
+  "recording_notes": "Épisode rétrospectif : les répliques d'archive rejouées dans les flash-backs (Dodoli 'Bonjour.', Zaza 'Tes ailes ne te porteront jamais...') doivent être enregistrées avec un léger traitement sonore de mémoire (petite réverbération douce, très subtile, jamais caricaturale) pour les distinguer du présent sans casser l'immersion. Garder un silence d'au moins une seconde avant chaque entrée de Mano."
+ }
+}

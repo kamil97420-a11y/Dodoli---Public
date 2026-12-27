@@ -1,0 +1,26 @@
+[
+ {
+  "element": "OeufDore",
+  "nom_en": "the golden egg",
+  "motif": "\\begg\\b(?!'s two| melody)",
+  "descripteur_en": "the egg is a golden hen-sized egg with a smooth shell speckled with soft dots of light"
+ },
+ {
+  "element": "Eclats",
+  "nom_en": "the glowing shell shards",
+  "motif": "\\bshards?\\b",
+  "descripteur_en": "each shard is a curved golden piece of eggshell the size of a leaf, glowing warmly"
+ },
+ {
+  "element": "PocheFeuille",
+  "nom_en": "the leaf pouch",
+  "motif": "\\bpouch\\b|\\bpocket\\b",
+  "descripteur_en": "the pouch is one broad green leaf folded into three small pockets"
+ },
+ {
+  "element": "Goyave",
+  "nom_en": "the guava",
+  "motif": "\\bguava\\b",
+  "descripteur_en": "the guava is a yellow-green pear-shaped guava with one small green leaf"
+ }
+]

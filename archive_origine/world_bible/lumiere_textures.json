@@ -1,0 +1,260 @@
+{
+  "domain": "lumiere_textures",
+  "title": "Lumière, atmosphère & textures de l'Île de la Réunion",
+  "keywords": [
+    "trade-wind light",
+    "sea of clouds",
+    "turquoise lagoon",
+    "black basalt sand",
+    "tropical golden hour",
+    "misty cloud forest",
+    "vesicular basalt texture"
+  ],
+  "entries": [
+    {
+      "id": "mer_de_nuages",
+      "name": "Mer de nuages",
+      "aliases": [
+        "mer de nuages",
+        "sea of clouds",
+        "brume des hauts"
+      ],
+      "keywords": [
+        "afternoon sea of clouds rising up the slopes",
+        "peaks emerging like islands",
+        "soft diffuse light",
+        "cloud pouring over a ridge"
+      ],
+      "prompt_block": "Mer de nuages — the daily sea of clouds that wells up the slopes each afternoon as the trade winds meet the highlands, drowning the cirques and leaving only the peaks emerging like islands; soft diffuse silver light, cloud pouring silently over the ridges.",
+      "location_tags": [
+        "hauts",
+        "sommet",
+        "cirque",
+        "remparts",
+        "Maïdo",
+        "Roche Écrite",
+        "forêt"
+      ],
+      "default": true,
+      "staging": "foreground: a ridge edge or rock the camera stands on, clear air | midground: the cloud surface itself, dense and rolling, hiding everything below | background: distant peaks emerging like islands from the white | motion: the cloud welling up the slope and spilling over the ridge"
+    },
+    {
+      "id": "lumiere_alizes",
+      "name": "Lumière des alizés (heure dorée tropicale)",
+      "aliases": [
+        "alizés",
+        "trade winds",
+        "golden hour",
+        "lumière tropicale"
+      ],
+      "keywords": [
+        "clear high-UV equatorial light",
+        "warm low golden sun",
+        "long raking shadows on texture",
+        "sparkling wind-brushed foliage"
+      ],
+      "prompt_block": "Réunion light — clear, intense equatorial light brushed constantly by the south-east trade winds (alizés); at golden hour a warm low sun rakes across whatever the scene stands on, long soft shadows, foliage shivering and sparkling in the breeze.",
+      "location_tags": [
+        "any",
+        "plaine",
+        "côte",
+        "campagne",
+        "lagon",
+        "village"
+      ],
+      "default": true,
+      "staging": "foreground: surfaces raked by low warm light, long shadows across texture | midground: the subject lit from the side, rim-lit edges | background: haze softening the far ridges into pale layers | motion: light shifting as cloud crosses the sun, foliage flickering"
+    },
+    {
+      "id": "lagon_turquoise",
+      "name": "Lagon turquoise & récif",
+      "aliases": [
+        "lagon",
+        "turquoise lagoon",
+        "récif corallien",
+        "Hermitage",
+        "coral reef"
+      ],
+      "keywords": [
+        "shallow turquoise coral lagoon",
+        "white foam line on the reef",
+        "clear jade water over pale sand",
+        "west coast Hermitage Saint-Leu"
+      ],
+      "prompt_block": "Lagon — the shallow turquoise coral lagoon of the sheltered west coast (l'Hermitage, Saint-Leu, Saint-Gilles), jade-clear water over pale coral sand, a bright line of white surf breaking on the reef beyond, coconut palms and filaos along the shore.",
+      "location_tags": [
+        "lagon",
+        "plage",
+        "récif",
+        "côte",
+        "mer",
+        "ouest",
+        "corail"
+      ],
+      "default": false,
+      "staging": "foreground: pale coral sand under clear shallow water, ripple caustics | midground: the turquoise lagoon flat and bright, coral patches darker | background: the white line of surf on the reef, deep blue ocean beyond | motion: caustic light dancing on the sand, small waves at the reef line"
+    },
+    {
+      "id": "sable_noir",
+      "name": "Sable noir basaltique",
+      "aliases": [
+        "sable noir",
+        "black basalt sand",
+        "Étang-Salé",
+        "Grande Anse"
+      ],
+      "keywords": [
+        "black volcanic sand beach",
+        "glittering dark grains",
+        "wild surf",
+        "contrast with white foam",
+        "Étang-Salé Grande Anse"
+      ],
+      "prompt_block": "Sable noir — the dramatic black volcanic sand beaches of the south (Étang-Salé, Grande Anse), dark glittering grains hot underfoot, wild surf throwing brilliant white foam against the black shore, basalt boulders and vacoa above the tide line.",
+      "location_tags": [
+        "plage",
+        "sable noir",
+        "sud",
+        "côte",
+        "mer",
+        "littoral"
+      ],
+      "default": false,
+      "staging": "foreground: fine black volcanic sand, glinting mineral grains, wet sheen | midground: the beach curve, dark against bright surf | background: basalt headland and vegetation behind the shore | motion: white foam running up the black sand and draining back"
+    },
+    {
+      "id": "foret_humide",
+      "name": "Forêt humide & brume",
+      "aliases": [
+        "forêt humide",
+        "cloud forest",
+        "sous-bois",
+        "brume"
+      ],
+      "keywords": [
+        "dripping green cloud forest",
+        "moss and epiphytes on every branch",
+        "shafts of light through mist",
+        "wet fern understory",
+        "deep saturated greens"
+      ],
+      "prompt_block": "Forêt humide — the dripping highland cloud forest: every branch furred with moss and epiphytes, tree-fern understory glistening, shafts of soft light slanting through drifting mist, the deepest most saturated emerald greens, air thick and cool.",
+      "location_tags": [
+        "forêt",
+        "tamarins",
+        "hauts",
+        "Bélouve",
+        "ravine",
+        "cascade"
+      ],
+      "default": false,
+      "staging": "foreground: moss-covered roots, dripping leaves, deep leaf litter | midground: tree fern trunks and lianas, shafts of light through the canopy | background: the forest fading into green gloom and mist | motion: drifting mist between trunks, water dripping, light shafts moving"
+    },
+    {
+      "id": "texture_basalte",
+      "name": "Texture du basalte",
+      "aliases": [
+        "basalte",
+        "basalt texture",
+        "vesicular basalt",
+        "roche volcanique"
+      ],
+      "keywords": [
+        "rough vesicular black basalt",
+        "gas-bubble holes",
+        "ropey and jagged lava",
+        "warm to the touch",
+        "sharp broken edges"
+      ],
+      "prompt_block": "Basalte — the ubiquitous volcanic rock: rough black vesicular basalt pocked with gas-bubble holes, ropey pahoehoe and razor-sharp clinker, dry-stone walls and 'galets' worn round by rivers; a hard, dark, tactile foundation to every Réunion scene.",
+      "location_tags": [
+        "basalte",
+        "lave",
+        "volcan",
+        "ravine",
+        "côte",
+        "mur",
+        "sentier"
+      ],
+      "default": false
+    },
+    {
+      "id": "pluie_tropicale",
+      "name": "Pluie tropicale & cyclone",
+      "aliases": [
+        "pluie tropicale",
+        "averse",
+        "cyclone",
+        "tropical rain"
+      ],
+      "keywords": [
+        "sudden warm downpour",
+        "rain drumming on iron roofs",
+        "swollen waterfalls",
+        "steam rising after rain",
+        "dramatic cyclonic skies"
+      ],
+      "prompt_block": "Pluie des hauts — sudden warm tropical downpours that hammer on the corrugated-iron roofs and instantly conjure hundreds of waterfalls down the remparts; steam rising off the warm ground afterwards, air washed brilliant and clean, dramatic cyclonic cloudscapes over the ocean.",
+      "location_tags": [
+        "hauts",
+        "forêt",
+        "remparts",
+        "cascade",
+        "case",
+        "est"
+      ],
+      "default": false
+    },
+    {
+      "id": "sources_thermales",
+      "name": "Sources thermales (Cilaos / Salazie)",
+      "aliases": [
+        "source thermale",
+        "eau thermale",
+        "thermal spring",
+        "eaux chaudes"
+      ],
+      "keywords": [
+        "warm mineral spring water",
+        "steam rising over mossy rock",
+        "gentle sulphurous scent",
+        "stone basin fed by the mountain"
+      ],
+      "prompt_block": "Sources thermales — warm mineral spring water welling from mossy rock in Cilaos and Salazie, fine steam curling off the surface in the cool mountain morning, a gentle mineral scent in the air, collected in old stone basins fed straight from the mountain.",
+      "location_tags": [
+        "Cilaos",
+        "Salazie",
+        "cirque",
+        "hauts",
+        "thermal"
+      ],
+      "default": false
+    },
+    {
+      "id": "ciel_etoile",
+      "name": "Ciel étoilé des hauts",
+      "aliases": [
+        "ciel étoilé",
+        "starry sky",
+        "voie lactée",
+        "nuit claire"
+      ],
+      "keywords": [
+        "brilliant unpolluted night sky",
+        "dense Milky Way band",
+        "silhouette of peaks against stars",
+        "cold clear mountain air at altitude"
+      ],
+      "prompt_block": "Ciel étoilé — the brilliant, almost unpolluted night sky of the highlands, a dense bright band of the Milky Way arching overhead, countless stars down to the horizon, the jagged black silhouette of the peaks cutting into the glittering dome above; cold, clear, silent mountain air.",
+      "location_tags": [
+        "hauts",
+        "sommet",
+        "nuit",
+        "montagne",
+        "cirque",
+        "Dimitile"
+      ],
+      "default": false
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+ "episode_num": 19,
+ "episode_id": "ep_9d08e009ee9f",
+ "titre": "Les vents de l'Étang Salé",
+ "plans": 0,
+ "sha256": "9fc167a6b42debad3ae6e985c967e94ffcf194450f1b22d5d7fa13bc91301ecd",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant claire et chantante, légèrement fluette",
+    "age_range": "5-7 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement candide type jeune héros de conte",
+     "énergie physique jamais essoufflée"
+    ],
+    "direction_notes": "Aucune réplique longue ici — jouer l'émerveillement dans le souffle et les silences avant \"Elle est... immense\", pas dans le volume.",
+    "tts_hint": "pitch légèrement haut, débit vif, pauses marquées avant les mots clés (immense, on y va)"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et posée à la fois, timbre un peu aigu quand inquiet",
+    "age_range": "6-8 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence attachante, jamais ridicule",
+     "calme grave dans les moments bleus"
+    ],
+    "direction_notes": "Le mot \"Non\" en s11 doit porter tout le poids de son arc — le jouer plein, sans hésitation résiduelle, contrairement à ses hésitations habituelles.",
+    "tts_hint": "débit plus lent sur les répliques \"bleues\" (calme), plus haché sur les répliques \"jaunes\" (surprise)"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix claire, assurée, légèrement rauque en criant dans le vent",
+    "age_range": "adolescente/jeune adulte (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "autorité naturelle sans dureté",
+     "liberté joyeuse, jamais distante"
+    ],
+    "direction_notes": "\"Pliez les genoux !\" doit être criée par-dessus le vent (mixage sonore) — direction d'urgence enjouée, pas paniquée.",
+    "tts_hint": "projection plus forte et débit rapide sur s6, redescente douce et posée sur s10 et s11"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave, lente, chaleureuse, un peu pâteuse (bouche pleine de goyave)",
+    "age_range": "adulte débonnaire (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "nonchalance affectueuse",
+     "sobriété comique dans l'héroïsme"
+    ],
+    "direction_notes": "\"Je gère\" se joue étouffé, depuis l'intérieur de la boule (traitement voix avec réverbération sourde) — jamais crié, jamais dramatisé.",
+    "tts_hint": "pitch bas, débit très lent, légère respiration audible avant chaque réplique"
+   }
+  ],
+  "recording_notes": "Dialogue extrêmement rare sur cet épisode (16 répliques) — privilégier de longues prises de silence tenu et de respiration entre les mots pour laisser le sound design (vent, ressac) porter l'émotion. Les scènes s6 et s9 nécessitent un mixage voix/vent en post-production (répliques partiellement couvertes par la rafale, intelligibles mais jamais nettoyées à 100%)."
+ }
+}

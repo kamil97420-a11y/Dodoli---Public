@@ -1,0 +1,60 @@
+{
+ "episode_num": 62,
+ "episode_id": "ep_e9ff3cba5123",
+ "titre": "Le sanctuaire de Mafate",
+ "plans": 0,
+ "sha256": "b4b6685c350341086a781d6944fd18f9a5284315a49e76dfce39cffa0006f2a4",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix enfantine claire et directe, timbre haut, ici entièrement ralentie et apaisée",
+    "age_range": "enfant (équivalence narrative 5 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement sage plutôt qu'exclamatif",
+     "empathie douce envers Zaza en s9, jamais intrusive"
+    ],
+    "direction_notes": "Sur « Écoute... » (s4) et « On peut juste... être là. » (s5), débit extrêmement lent, presque chuchoté, pauses longues entre les mots — à l'opposé de sa précipitation habituelle. Sur « Elles peuvent attendre, elles aussi. » (s10), ton posé et définitif, sans hésitation ni regret.",
+    "tts_hint": "pitch enfantin, débit très lent et feutré sur tout l'épisode, quasi chuchoté en s4, s5 et s10"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fine d'ordinaire, ici entièrement apaisée du début à la fin",
+    "age_range": "enfant/pré-ado (équivalence narrative 6 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "calme profond de bout en bout, aucune trace de panique",
+     "curiosité respectueuse et sans peur face à la chèvre marronne (s7)"
+    ],
+    "direction_notes": "Sa peau reste verte tout l'épisode, du vert nerveux résiduel du col (s2) au vert calme et bleuté (s5) puis au bleu profond et apaisé du soir (s11) — à souligner par un débit toujours posé, jamais pressé, y compris sur ses répliques les plus courtes. « Le silence a un poids, ici. » (s11) doit sonner comme une observation vécue, jamais comme une morale énoncée.",
+    "tts_hint": "voix fine, débit lent et régulier, quasi murmuré en s2 et s11"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix claire et assurée d'ordinaire, ici exceptionnellement intime et recueillie",
+    "age_range": "jeune adulte (équivalence narrative 9 ans)",
+    "accent": "créole réunionnais léger, plus affirmé",
+    "tone_references": [
+     "sobriété tranquille plutôt que sidération (s5)",
+     "vulnérabilité rare et intime face à un souvenir non expliqué (s9)"
+    ],
+    "direction_notes": "Sur « Je connais cette falaise. » (s9), volume très bas, débit lent, comme une pensée qui échappe malgré elle — ne jamais expliquer ni développer, l'émotion doit rester en suspens, non résolue à l'oral.",
+    "tts_hint": "débit inhabituellement lent et bas pour ce personnage, presque un souffle en s9"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave, lente, chaleureuse",
+    "age_range": "adulte débonnaire (équivalence narrative 10 ans)",
+    "accent": "créole réunionnais léger, traînant",
+    "tone_references": [
+     "contentement placide devant l'immobilité retrouvée (s5)",
+     "présence tranquille en arrière-plan du reste de l'épisode"
+    ],
+    "direction_notes": "« Ça, je sais faire. » (s5) doit sonner comme un vrai sourire dans la voix, jamais une blague appuyée — son talent naturel pour ne rien faire devient, pour une fois, la qualité la plus utile du groupe.",
+    "tts_hint": "pitch grave, débit lent, sourire audible sur la réplique unique de s5"
+   }
+  ],
+  "recording_notes": "Réverbération naturelle très ouverte et absence quasi totale de bruit de fond pour les scènes s3 et s4 (le silence doit se sentir habité, jamais numériquement vide — laisser un souffle d'air minimal, jamais un silence total techniquement plat). Toutes les répliques de cet épisode, sans exception, doivent être enregistrées à volume bas et débit lent, plus encore que pour l'Épisode 56 (Cilaos) — la sagesse et le recueillement priment ici sur l'émerveillement exclamatif. Le bêlement de chèvre marronne en s4 doit être un son unique, lointain, jamais répété ni amplifié — un seul appel, une seule réponse du silence."
+ }
+}

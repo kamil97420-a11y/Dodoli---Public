@@ -1,0 +1,233 @@
+{
+ "episode_num": 21,
+ "episode_id": "ep_ac878e217033",
+ "titre": "Le gardien des Lataniers",
+ "plans": 0,
+ "sha256": "b28742566a40ff5148cebb68131108d8a2667cf63cb4a08a8a1bac8e51b980e3",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "kayamb sec et lent",
+      "nappe de chaleur (drone discret)"
+     ],
+     "tone": "accablé, lourd de chaleur",
+     "timing_note": "le kayamb égrène des grains isolés et espacés, au rythme lent et fatigué des pas de Dodoli"
+    },
+    "sfx": [
+     "chant strident et continu des cigales",
+     "souffle de Dodoli, haletant",
+     "froissement d'aile contre le duvet à chaque coup d'éventail improvisé"
+    ],
+    "ambiance": "chaleur écrasante de plein midi, air immobile, mer lointaine et plate",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bourdon grave (fraîcheur de l'ombre)"
+     ],
+     "tone": "soulagement, curiosité tentée",
+     "timing_note": "le drone de chaleur s'efface d'un coup à l'entrée dans l'ombre, remplacé par un bourdon plus doux"
+    },
+    "sfx": [
+     "soupir net de Dodoli en entrant dans l'ombre",
+     "froissement sec des grandes palmes rouges",
+     "silence relatif des cigales, étouffé par le feuillage"
+    ],
+    "ambiance": "ombre fraîche et dense sous le grand latanier, contraste net avec l'extérieur",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "kayamb (grain isolé et tendu)"
+     ],
+     "tone": "tension légère, tentation",
+     "timing_note": "un seul grain de kayamb suspendu, sans résolution, pendant que Dodoli tire sur la nervure"
+    },
+    "sfx": [
+     "raclement des griffes de Dodoli sur le basalte",
+     "craquement sourd et fibreux de la nervure qui résiste"
+    ],
+    "ambiance": "ombre calme, tension contenue avant l'irruption",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "percussion sèche soudaine (entrée de Kréo)"
+     ],
+     "tone": "explosif, comique, surprise",
+     "timing_note": "un coup de percussion unique et net à l'instant exact où Kréo jaillit des frondes"
+    },
+    "sfx": [
+     "froissement violent de feuillage",
+     "trois bruits de rebond secs le long du tronc",
+     "atterrissage sourd et précis devant Dodoli",
+     "cri suraigu de Kréo"
+    ],
+    "ambiance": "ombre du bosquet, silence brutalement rompu",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "kayamb enjoué",
+      "petit motif de cuivre comique (fanfaronnade de Kréo)"
+     ],
+     "tone": "flamboyant, léger, comique",
+     "timing_note": "le motif de cuivre ponctue exactement le salto arrière de Kréo puis sa présentation"
+    },
+    "sfx": [
+     "froissement d'un salto arrière dans les feuilles sèches",
+     "petit bruit sourd d'atterrissage assuré"
+    ],
+    "ambiance": "ombre du bosquet, ambiance apaisée après l'irruption",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "bambou léger",
+      "petites clochettes discrètes (vie cachée du tronc)"
+     ],
+     "tone": "émerveillement, curiosité douce",
+     "timing_note": "chaque cachette désignée par Kréo s'accompagne d'un tintement discret et différent"
+    },
+    "sfx": [
+     "grattement minuscule d'un insecte dans la fibre",
+     "léger raclement des toe-pads de Kréo suspendu au tronc"
+    ],
+    "ambiance": "lumière tachetée sur l'écorce, calme concentré",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "corde grave et tenue (gravité du chiffre)"
+     ],
+     "tone": "grave, tendre, révélateur",
+     "timing_note": "la corde grave s'installe juste avant 'Un bébé latanier sur cent survit' et reste tenue jusqu'à la fin de la scène"
+    },
+    "sfx": [
+     "souffle léger sur les pousses fragiles",
+     "silence marqué après 'Sur cent ?!'"
+    ],
+    "ambiance": "sable noir, ombre du tronc, gravité douce",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "kayamb (grain qui ralentit)",
+      "nappe de chaleur discrète"
+     ],
+     "tone": "fatigue, tension douce",
+     "timing_note": "le tempo du kayamb ralentit nettement pour épouser l'épuisement de Dodoli"
+    },
+    "sfx": [
+     "souffle fatigué et irrégulier de Dodoli",
+     "froissement mou de l'aile-éventail improvisée"
+    ],
+    "ambiance": "fin d'après-midi, chaleur toujours présente mais light déclinante",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "vent seul dans les palmes (aucune performance volontaire)"
+     ],
+     "tone": "tendre, vulnérable, vrai",
+     "timing_note": "aucune musique composée ici — seul le vent qui se lève pour la première fois de la journée porte la scène, moment le plus nu de tout l'épisode"
+    },
+    "sfx": [
+     "brise nouvelle qui fait onduler les palmes rouges",
+     "silence entre les deux répliques clés"
+    ],
+    "ambiance": "calme suspendu, première brise de la journée",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "kayamb (retour d'énergie)",
+      "petit motif de cuivre comique, plus posé qu'en s5"
+     ],
+     "tone": "solution, fierté retrouvée et mûrie",
+     "timing_note": "le motif de cuivre de Kréo revient mais en version plus posée, moins criarde, sur 'Suis-moi'"
+    },
+    "sfx": [
+     "froissement sec de la palme morte traînée sur l'herbe",
+     "pas décidés et rapides de Kréo"
+    ],
+    "ambiance": "lisière du bosquet, fin d'après-midi dorée",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "kayamb enjoué",
+      "bambou léger (rire partagé)"
+     ],
+     "tone": "joyeux, complice, comique",
+     "timing_note": "le rythme s'accélère et s'allège pendant la chute comique de Dodoli puis se stabilise sur le rire partagé"
+    },
+    "sfx": [
+     "froissement vif de la palme-éventail",
+     "raclement de griffes qui glissent sur l'écorce",
+     "bruit mou de chute dans le sable",
+     "rire clair et sincère de Kréo"
+    ],
+    "ambiance": "ombre du bosquet, fin d'après-midi joyeuse",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "cordes légères",
+      "kayamb discret",
+      "vent du soir"
+     ],
+     "tone": "doux, apaisé, plein de promesse",
+     "timing_note": "thème de clôture qui résume sans les rejouer les motifs de Kréo et du vent, s'estompant lentement jusqu'au silence final"
+    },
+    "sfx": [
+     "brise du soir chargée d'embruns",
+     "clapotis lointain du lagon contre le récif",
+     "froissement de l'herbe sèche autour d'eux"
+    ],
+    "ambiance": "coucher de soleil sur le lagon, calme total",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Dodoli - le souffle essoufflé",
+    "description": "Motif de kayamb au tempo qui ralentit avec sa fatigue croissante (s1-s8), puis qui repart vif et léger dès qu'il retrouve de quoi s'éventer (s10-s11) — la chaleur et le soulagement racontés uniquement par le rythme."
+   },
+   {
+    "character_or_theme": "Kréo - la fanfare et le silence",
+    "description": "Petit motif de cuivre comique et syncopé à chaque numéro de bravade (s4, s5, s10), totalement absent lors de sa réplique vulnérable en s9 où seul le vent porte la scène — le silence de l'instrument est lui-même le signe que Kréo a cessé de jouer un rôle."
+   },
+   {
+    "character_or_theme": "Le latanier - le gardien silencieux",
+    "description": "Bourdon grave et tenu qui s'installe dès que l'arbre lui-même est évoqué avec respect (s2, s7), rappelant que le vrai enjeu de l'épisode n'est ni Dodoli ni Kréo, mais ce géant patient et fragile qu'ils protègent tous les deux à la fin."
+   }
+  ]
+ }
+}

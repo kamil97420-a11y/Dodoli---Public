@@ -1,0 +1,49 @@
+{
+ "episode_num": 40,
+ "episode_id": "ep_415ed3b87c8a",
+ "titre": "La chanson du Bernard-l'hermite",
+ "plans": 0,
+ "sha256": "093c3ccc175c00082bc9756acc641732bdf8e9177b465cc3ab878f06c1ddc459",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "jeune garçon, timbre clair et vif",
+    "age_range": "enfant",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité pure",
+     "empathie sensible au son"
+    ],
+    "direction_notes": "Dodoli est ici le premier à ENTENDRE avant de comprendre -- jouer son attention comme sensorielle et instinctive, pas analytique ; sa précipitation en s5 (mauvaise coquille) doit rester tendre, jamais moqueuse envers le bernard-l'hermite.",
+    "tts_hint": "voix haute, débit rapide, légère montée d'intonation en fin de phrase, énergie constante"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix fine et nerveuse, caméléon prudent",
+    "age_range": "enfant",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "scepticisme qui devient intuition",
+     "peu de mots"
+    ],
+    "direction_notes": "Contrairement à l'Ép.28, son arc n'est pas peur -> décision mais indifférence -> éclat de compréhension : les deux répliques de s8 doivent sonner comme une idée qui se clarifie en temps réel, pas comme un sursaut de courage.",
+    "tts_hint": "voix légèrement aiguë, débit hésitant qui s'accélère vers la clarté, presque un rire retenu sur 'On a besoin d'une chaîne.'"
+   },
+   {
+    "character": "Bernard-l'hermite",
+    "voice_type": "petite voix aiguë et chantante, pressée, comique",
+    "age_range": "variable (individu récurrent de la colonie du lagon)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "complainte comique chantée",
+     "soupirs de soulagement marqués",
+     "chant de travail collectif rythmé"
+    ],
+    "direction_notes": "Rôle entièrement porté par le CHANT plutôt que la plainte parlée -- prévoir une prise vocale mélodique distincte pour le couplet mineur/essoufflé de s4-s7 et sa reprise majeure/dansante de s10 (mêmes deux notes, mode inversé) ; le cri collectif 'Suivant ! Suivant !' de s9 est porté par la même voix par convention studio, mais scandé en chœur de travail plutôt que chanté en solo.",
+    "tts_hint": "voix aiguë et légère, prosodie chantée à deux notes répétées, débit essoufflé et pincé pour le couplet de détresse, pitch qui s'élargit et se stabilise pour la reprise joyeuse"
+   }
+  ],
+  "recording_notes": "Toutes les voix restent légères et non forcées, adaptées à un public 4-9 ans ; l'accent créole réunionnais reste suggéré (rythme, quelques intonations) et jamais appuyé ni stéréotypé, conformément à dialogue_rules.creole_accent de la bible. Le couplet du bernard-l'hermite doit être composé comme une mélodie simple à deux notes, mémorisable, chantée par un(e) interprète (pas de parlé-chanté) : version mineure et essoufflée en s4/s5/s7, même motif renversé en mode majeur pour la reprise de s10 -- prévoir les deux prises dans la même séance pour garantir la cohérence du timbre. Ce bernard-l'hermite est l'individu déjà rencontré dans l'Ép.28 (même dessin de coquille crème et corail à l'origine) : garder le même grain de voix comique-essoufflé que sa précédente apparition, simplement plus mûr/fatigué au début de cet épisode."
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "episode_num": 56,
+ "episode_id": "ep_1cd7d8fba6ef",
+ "titre": "Bienvenue à Cilaos",
+ "plans": 0,
+ "sha256": "cea65376e9ef837e459cecd07e5d62e351d0fa9c9626ef8c73e9490eae24f017",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix enfantine claire et directe, timbre haut mais ici entièrement apaisé par l'émerveillement",
+    "age_range": "enfant (équivalence narrative 5 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement enfantin silencieux, presque recueilli",
+     "curiosité douce plutôt que précipitée face aux thermes"
+    ],
+    "direction_notes": "Sur « C'est... immense. » (s4) et « Il y a une pierre qui nous attend. Quelque part, ici. » (s11), débit très ralenti, presque murmuré — l'émotion prime sur le mot, à l'inverse de son énergie et de sa précipitation habituelles.",
+    "tts_hint": "pitch enfantin, débit très lent et feutré sur tout l'épisode, quasi chuchoté en s4 et s11"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fine d'ordinaire, ici entièrement apaisée du début à la fin",
+    "age_range": "enfant/pré-ado (équivalence narrative 6 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "calme profond de bout en bout, aucune trace de panique",
+     "émerveillement presque savant sur les thermes (s7)"
+    ],
+    "direction_notes": "Sa peau reste verte tout l'épisode, du vert doré de l'émerveillement (s4) au bleu profond et tranquille du soir (s11) — à souligner par un débit toujours posé, jamais pressé, y compris sur ses répliques les plus courtes.",
+    "tts_hint": "voix fine, débit lent et régulier, ton presque savant sur la réplique des thermes"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix claire et assurée d'ordinaire, ici exceptionnellement douce et basse",
+    "age_range": "jeune adulte (équivalence narrative 9 ans)",
+    "accent": "créole réunionnais léger, plus affirmé",
+    "tone_references": [
+     "silence inhabituel, sidération sincère face au cirque",
+     "tendresse rare et discrète (geste sur l'épaule de Gros-Louis, s8)"
+    ],
+    "direction_notes": "Sa seule réplique de l'épisode (« Je n'ai jamais rien vu de pareil. », s4) doit sonner comme un aveu murmuré, pas une déclaration de meneuse — volume bas, débit lent, à l'opposé total de son énergie habituelle.",
+    "tts_hint": "débit inhabituellement lent et bas pour ce personnage, presque un souffle"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave, lente, chaleureuse",
+    "age_range": "adulte débonnaire (équivalence narrative 10 ans)",
+    "accent": "créole réunionnais léger, traînant",
+    "tone_references": [
+     "soulagement physique sincère après l'effort (s1)",
+     "émerveillement gourmand jamais moqueur devant les terrasses (s6)"
+    ],
+    "direction_notes": "« Enfin. » (s1) doit sonner comme un vrai relâchement physique, pas une blague. « Je me demande si ça se mange. » (s6) reste tendre et enfantin, jamais irrespectueux du paysage qui l'entoure.",
+    "tts_hint": "pitch grave, débit lent, souffle audible après l'effort en s1"
+   }
+  ],
+  "recording_notes": "Réverbération ample et vent chaud constant en fond pour toutes les scènes de crête et de surplomb (s1 à s4) — le silence lui-même doit se sentir habité, jamais vide. Ambiance sonore globalement plus sèche et minérale (moins d'eau, plus de vent et de pierre) que les épisodes précédents situés à Salazie. Toutes les répliques de cet épisode, y compris celles de personnages habituellement plus vifs (Zaza, Gros-Louis), doivent être enregistrées à volume bas et débit lent — la contemplation prime sur l'énergie du début à la fin de l'épisode."
+ }
+}

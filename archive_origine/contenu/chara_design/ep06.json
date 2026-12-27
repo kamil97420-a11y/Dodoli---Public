@@ -1,0 +1,53 @@
+{
+ "episode_num": 6,
+ "episode_id": "ep_7e81906cfe09",
+ "titre": "Le réveil du Piton des Neiges",
+ "plans": 0,
+ "sha256": "9d89ca4501fc955ef9e5800c92ffcd328f6edbbca5814f044a9b1c4b55360440",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Silhouette ronde et duveteuse de dodo juvénile, corps en forme de poire, tête large surdimensionnée, bec crochu court, ailes vestigiales trop courtes pour voler, trois petites plumes rebelles dressées sur le crâne.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "trois plumes rebelles sur le crâne — invariant, jamais lissées, même trempées de brume (s5)",
+     "duvet bleu ciel éclatant sur tête/cou/dos/ailes, poitrine blanche en écailles duveteuses",
+     "bec crochu proéminent et peau nue orange-pêche autour des yeux (anatomie réelle du dodo)",
+     "ailes vestigiales toujours trop courtes pour voler ou porter",
+     "maladresse physique constante — retombe toujours en trébuchant, ne se décourage jamais"
+    ],
+    "proportions": "Tête et corps arrondis, environ 1,3x la hauteur de Ti-Jacques ; proportions bébé (grosse tête, petit corps, grands yeux) conservées même dans l'effort physique de la montée, pour rester attendrissant en tout plan.",
+    "expression_range": "De l'émerveillement enfantin (s5, s9) à la détermination têtue (s1, s2) et au doute sincère et bref (s4, s7) — jamais de vraie peur : au pire une surprise passagère qui se change aussitôt en curiosité ou en résolution.",
+    "consistency_prompt": "A young dodo bird character (Dodoli), hero of a children's animated series, 3D Pixar/DreamWorks-style CGI render. Round, pear-shaped huggable juvenile body, bright sky-blue downy plumage on head/neck/back/wings with a soft white scalloped-feather belly, an oversized head with three small rebellious tuft feathers standing up on the crown (always present, never smoothed down, even wind-blown or dew-damp), a short strongly hooked warm orange-peach beak, bare orange-peach skin rings around large expressive round dark brown eyes, vestigial stubby wings visibly too short for flight, sturdy orange legs built for scrambling and tripping over rocks and roots. Caught mid-stumble or mid-wonder, always leaning eagerly toward whatever has caught his attention. Extremely vivid, bright, rainbow-saturated colors — stylised animation render, richly saturated, perfectly suited for very young children (ages 4-9) — cinematic soft lighting, shallow depth of field, adorable and appealing (kawaii) character design, clean single-character studio-quality render, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Petit caméléon trapu et bas sur pattes, yeux ronds indépendants qui roulent chacun de leur côté, queue enroulée en spirale en mouvement quasi constant, pattes griffues aux doigts en pince zygodactyle, crête dorsale basse et arrondie.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F",
+     "#E63946",
+     "#3A6EA5",
+     "#7C8A99"
+    ],
+    "signature_traits": [
+     "peau changeant de couleur selon l'émotion : rouge = panique, bleu = sérénité/détermination, jaune = curiosité anxieuse, vert = calme ordinaire",
+     "gris-bleu pâle = froid extrême — extension ponctuelle de sa gamme, introduite dans cet épisode (altitude), à réserver aux scènes de froid glacial",
+     "yeux ronds indépendants, chacun pivote séparément, jamais synchronisés",
+     "queue toujours en mouvement ou enroulée en spirale nerveuse",
+     "prudence gestuelle constante : teste toujours un appui du bout des griffes avant d'y poser son poids"
+    ],
+    "proportions": "Corps trapu, environ 0,7x la hauteur de Dodoli, silhouette basse et ramassée, toujours proche du sol — se redresse un peu plus droit à partir de s4, quand il prend la tête de la marche.",
+    "expression_range": "Toute la gamme de l'anxiété à la sérénité se lit d'abord dans la couleur de peau avant le visage ; les yeux indépendants accentuent chaque état d'alerte. Le gris-bleu du froid (s2-s6) doit se lire comme un état physique subi, distinct des couleurs émotionnelles habituelles.",
+    "consistency_prompt": "A small stocky chameleon character (Ti-Jacques), best friend of Dodoli, 3D Pixar/DreamWorks-style CGI render. Compact round body low to the ground, two independently rotating round eyes that swivel separately, a tightly coiled spiral tail in constant slow motion, zygodactyle grasping toes tipped with tiny claws, a low rounded dorsal crest. Skin capable of shifting fully across a vivid emotional color range — calm sage-green at rest, panicked scarlet-red, anxious golden-yellow, serene deep blue, and, unique to extreme high-altitude cold, a pale slate grey-blue — always shown mid-transition between two of these tones to read as a living mood ring. Cautious stance, one foot always testing the ground before committing weight. Extremely vivid, bright, rainbow-saturated colors — stylised animation render, richly saturated, perfectly suited for very young children (ages 4-9) — cinematic soft lighting, shallow depth of field, adorable and appealing (kawaii) character design, clean single-character studio-quality render, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Les trois plumes de Dodoli et les yeux indépendants de Ti-Jacques doivent rester identiques sous tous les angles (face, 3/4, profil, dos) — ce sont les seuls repères de silhouette qui permettent de les reconnaître même à contre-jour ou en plan très large (s1, s9). Le gris-bleu pâle de Ti-Jacques introduit dans cet épisode (froid extrême d'altitude) est une extension ponctuelle de sa gamme canon : à réserver aux scènes de froid glacial en haute altitude, ne pas la réutiliser comme état par défaut dans les épisodes en climat tempéré des Hauts ou du littoral."
+ }
+}

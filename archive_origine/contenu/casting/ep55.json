@@ -1,0 +1,60 @@
+{
+ "episode_num": 55,
+ "episode_id": "ep_3b93c3b426bb",
+ "titre": "Le sentier des têtes brûlées",
+ "plans": 0,
+ "sha256": "b9acdb695fd306daa1c9c882925442b957fb82c224d4149f84e4f675d4efc1f9",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant, timbre clair et rond, légère aspiration sur les fins de phrase",
+    "age_range": "6-9 ans (voix d'enfant)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement contenu",
+     "détermination tranquille de quelqu'un qui a déjà appris de ses chutes"
+    ],
+    "direction_notes": "Sur « Les yeux sur la prochaine marche », jouer la réplique comme une leçon qu'il se répète à lui-même, pas comme un ordre donné au groupe — calme, presque murmuré, sans emphase héroïque.",
+    "tts_hint": "Pitch enfant moyen-aigu, débit posé, légère respiration audible avant chaque réplique pour marquer l'effort physique du sentier."
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fine, qui se resserre à la gorge sous la tension",
+    "age_range": "8-11 ans (voix d'enfant/pré-ado)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence appliquée",
+     "vulnérabilité contenue au moment de fermer les yeux (scène 8)"
+    ],
+    "direction_notes": "La couleur de peau porte déjà l'émotion à l'image — la voix reste mesurée même dans l'alerte (« Attention, la roche— »), jamais criée, coupée net par l'action plutôt que jouée en cri prolongé. Sur « D'accord... d'accord. », marquer une vraie hésitation avant le second mot, comme une décision qui se prend en le disant.",
+    "tts_hint": "Pitch aigu-moyen, débit hésitant avec micro-pauses, léger tremblement du souffle sur les scènes 6 et 8."
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix assurée et claire, plus posée qu'à l'habitude dans cet épisode",
+    "age_range": "12-14 ans (voix pré-adolescente)",
+    "accent": "créole réunionnais léger, plus neutre que les autres (personnage voyageuse)",
+    "tone_references": [
+     "autorité naturelle de meneuse",
+     "fragilité inédite puis reconstruction de l'assurance"
+    ],
+    "direction_notes": "Sur « Je... je crois que je vais marcher. », contraste net avec son ton habituel très sûr — voix plus petite, presque surprise d'elle-même, sans devenir plaintive. Elle retrouve pleinement son autorité dès « On te tient. Avance, Gros-Louis. » (scène 9).",
+    "tts_hint": "Pitch moyen, débit normalement rapide et net, ralenti et fragilisé uniquement à la scène 4."
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave, lente et chaleureuse",
+    "age_range": "voix adulte jeune, registre grave (le plus âgé du groupe dans l'univers de la série)",
+    "accent": "créole réunionnais marqué, doux",
+    "tone_references": [
+     "douceur tranquille",
+     "courage discret qui ne cherche jamais à se faire remarquer"
+    ],
+    "direction_notes": "Ne jamais appuyer l'humour — la légèreté de Gros-Louis vient du contraste entre sa lenteur habituelle et la fermeté soudaine de « Je tiens bon. Passez. », pas d'une blague. Sur « Merci. », un souffle sincère et bref, presque timide.",
+    "tts_hint": "Pitch grave, débit lent et régulier, respiration audible et posée, légère résonance suggérant sa carrure."
+   }
+  ],
+  "recording_notes": "Les quatre voix doivent rester perceptibles même dans les scènes sans dialogue (souffle, petits efforts, pas sur la roche) — le sound design s'appuie beaucoup sur la respiration physique du sentier. Prise groupée recommandée pour les scènes 8 et 9 (traversée de la brèche) afin de garder une cohérence naturelle de rythme entre les répliques qui s'enchaînent vite. Éviter tout ton de panique appuyée sur l'ensemble de l'épisode, y compris à la scène 6 — la tension reste réelle mais jamais criée."
+ }
+}

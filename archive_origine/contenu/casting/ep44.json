@@ -1,0 +1,51 @@
+{
+ "episode_num": 44,
+ "episode_id": "ep_f549c1d0a2ef",
+ "titre": "Les mystères de la nuit marine",
+ "plans": 0,
+ "sha256": "c4121fc9522adef796ecfe72aaa014084bbf28ef6a78c3e5136163a54d64b803",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant garçon, timbre clair et rond, souffle léger sur les mots d'émerveillement",
+    "age_range": "5-7 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement sensoriel sincère",
+     "curiosité douce",
+     "joie calme plutôt qu'excitation bruyante"
+    ],
+    "direction_notes": "Épisode presque entièrement contemplatif : éviter tout ton d'urgence ou d'action. Les répliques d'émerveillement (s3, s7) restent enjouées mais jamais criées ; la réplique de s8 doit être un quasi-murmure, à peine audible, pour respecter le silence de la scène de flottaison.",
+    "tts_hint": "pitch légèrement haut, débit lent et posé sur tout l'épisode, chuchoté presque entièrement sur la réplique de s8."
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse mais douce, se réchauffant progressivement au fil de l'épisode",
+    "age_range": "6-8 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence casanière initiale",
+     "émerveillement qui déborde la peur",
+     "tendresse apaisée en clôture"
+    ],
+    "direction_notes": "Arc vocal complet à jouer sur l'épisode entier : grogne et hésite en s1/s4 (peau verte terne), souffle un émerveillement sincère en s6 (bascule vers le doré), reste pensif et chaleureux en s9, conclut en s11/s12 avec une sérénité totale — la dernière réplique doit sonner comme l'exact inverse, en calme, de la toute première réplique de l'épisode.",
+    "tts_hint": "débit hésitant et pitch légèrement instable au début, ralentissant et s'adoucissant progressivement ; presque endormi et chaud sur la toute dernière réplique."
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix féminine juvénile, timbre clair et joueur, moins martiale qu'en mission de sauvetage",
+    "age_range": "9 ans (voix), registre légèrement plus mûr que Dodoli",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "complicité malicieuse",
+     "showmanship joyeux sans enjeu",
+     "douceur ensommeillée en clôture"
+    ],
+    "direction_notes": "Contrairement à ses interventions habituelles en situation de danger, Zaza n'a ici aucun rôle de commandement — ses lignes sont invitantes et joueuses (s1, s5, s10), jamais des ordres. Dernière réplique (s12) somnolente, sans emphase.",
+    "tts_hint": "débit fluide et léger, projection modérée même sur la réplique de vol (s5, joie plutôt qu'urgence), voix qui s'alanguit nettement sur s12."
+   }
+  ],
+  "recording_notes": "Épisode à dominante contemplative : privilégier des prises de voix douces et rapprochées plutôt que projetées, y compris pour les répliques d'émerveillement. Enregistrer Dodoli, Ti-Jacques et Zaza ensemble pour s8 (silence partagé, souffles synchronisés) et pour s11/s12 (clôture chorale à voix basse) afin de garder l'intimité du trio flottant côte à côte."
+ }
+}

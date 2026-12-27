@@ -1,0 +1,243 @@
+{
+ "episode_num": 13,
+ "episode_id": "ep_f341b6523086",
+ "titre": "Le paille-en-queue égaré",
+ "plans": 0,
+ "sha256": "13fcda1206b215abb8089f7b949b663e9bd8f1cbe539ef022fbd9e16929df7e8",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "bobre"
+     ],
+     "tone": "grandiose, éveil de l'inquiétude",
+     "timing_note": "s'élargit avec la vue du cirque, se tend légèrement en repérant Zaza au loin"
+    },
+    "sfx": [
+     "vent franc d'altitude",
+     "cri lointain de tec-tec",
+     "pas prudents de Ti-Jacques sur la roche"
+    ],
+    "ambiance": "grand air matinal du cirque de Mafate, échos lointains de cascades",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales aériennes"
+     ],
+     "tone": "libre puis brutalement rompu",
+     "timing_note": "mélodie ample et joyeuse coupée net au moment de l'impact du vent"
+    },
+    "sfx": [
+     "sifflement du vent dans les longues plumes de queue",
+     "rafale soudaine et violente",
+     "froissement d'ailes déséquilibrées"
+    ],
+    "ambiance": "grand ciel dégagé au-dessus du gouffre, vent qui forcit sans prévenir",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "rouler",
+      "cordes occidentales dissonantes"
+     ],
+     "tone": "choc puis désorientation",
+     "timing_note": "impact sourd sur un coup de rouler, puis dissolution progressive dans le silence brumeux"
+    },
+    "sfx": [
+     "impact sourd contre la roche",
+     "petit cri de douleur de Zaza",
+     "souffle de brume qui monte en sifflant"
+    ],
+    "ambiance": "paroi de basalte, brume qui avale tous les repères sonores",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "bobre (note tenue et grave)"
+     ],
+     "tone": "isolement, vulnérabilité",
+     "timing_note": "une seule note longue et sombre, quasi immobile tout au long de la scène"
+    },
+    "sfx": [
+     "goutte-à-goutte d'humidité sur la roche",
+     "froissement faible de plumes blessées",
+     "appel affaibli de Zaza qui se perd dans le silence"
+    ],
+    "ambiance": "brume stagnante au fond du ravin, silence oppressant",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler"
+     ],
+     "tone": "alerte, bascule vers l'urgence",
+     "timing_note": "rythme qui s'accélère brusquement dès que le cri est entendu"
+    },
+    "sfx": [
+     "cri lointain porté par le vent qui tourne",
+     "pas précipités de Dodoli sur la roche"
+    ],
+    "ambiance": "brume montante grignotant peu à peu l'arête",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales tendues",
+      "rouler"
+     ],
+     "tone": "peur, urgence, détermination",
+     "timing_note": "tension continue qui ne redescend qu'au moment où Ti-Jacques accepte de descendre"
+    },
+    "sfx": [
+     "souffle du vide qui remonte du ravin",
+     "brume qui tourbillonne",
+     "respiration inquiète de Ti-Jacques"
+    ],
+    "ambiance": "bord vertigineux du ravin, trouées de brume intermittentes",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "kayamb feutré",
+      "rouler"
+     ],
+     "tone": "tension, courage progressif",
+     "timing_note": "rythme lent et prudent, accident de percussion bref au moment de l'éboulement puis reprise stable"
+    },
+    "sfx": [
+     "griffes qui testent la roche humide",
+     "petit éboulement de pierre dans la brume",
+     "pas assurés de Dodoli sur les gradins mouillés"
+    ],
+    "ambiance": "paroi humide du ravin, brume qui réduit la visibilité",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales douces"
+     ],
+     "tone": "vulnérabilité, premier vrai contact",
+     "timing_note": "mélodie hésitante qui s'apaise à mesure que la fierté de Zaza cède"
+    },
+    "sfx": [
+     "pas prudents qui approchent",
+     "froissement d'aile qui refuse de s'ouvrir",
+     "souffle de soulagement partagé"
+    ],
+    "ambiance": "fond du ravin, brume qui se dissipe par endroits",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "cordes occidentales chaleureuses"
+     ],
+     "tone": "soin, coopération naissante",
+     "timing_note": "motif tricoté à trois voix qui se rejoignent pour la première fois"
+    },
+    "sfx": [
+     "froissement de la fronde de fanjan qu'on enroule",
+     "petits ajustements de l'attelle improvisée"
+    ],
+    "ambiance": "brume qui s'éclaircit par endroits, lumière tamisée du sous-bois",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "rouler",
+      "cordes occidentales en crescendo"
+     ],
+     "tone": "tension physique, franchissement, soulagement",
+     "timing_note": "montée sèche jusqu'au saut, résolution en accord chaud à l'atterrissage"
+    },
+    "sfx": [
+     "bond précis de Ti-Jacques",
+     "élan puis saut puissant de Dodoli",
+     "atterrissage solide de l'autre côté",
+     "petit rire nerveux et soulagé de Zaza"
+    ],
+    "ambiance": "corniche étroite, brume qui achève de se lever",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "bobre",
+      "kayamb léger"
+     ],
+     "tone": "tendresse, résolution, alliance scellée",
+     "timing_note": "les trois motifs individuels se fondent lentement en un seul thème chaud au moment de la réplique-pivot de Zaza"
+    },
+    "sfx": [
+     "vent doux du soir",
+     "craquement discret de l'attelle de fanjan",
+     "souffle apaisé partagé"
+    ],
+    "ambiance": "crépuscule doré sur le replat, brume violette montante au loin",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales aériennes",
+      "bobre",
+      "kayamb"
+     ],
+     "tone": "apaisé, tendre, promesse d'avenir",
+     "timing_note": "thème final ample en crescendo doux jusqu'au FADE OUT"
+    },
+    "sfx": [
+     "battement d'aile prudent et neuf",
+     "vol bas et silencieux",
+     "atterrissage léger tout près du duo"
+    ],
+    "ambiance": "nuit tombante sur le cirque, échos lointains de cascades invisibles",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Dodoli - le sauveteur tranquille",
+    "description": "Motif de kayamb et rouler, stable et sans hâte même dans l'urgence — contraste volontaire avec la tension des cordes environnantes, signe que sa détermination ne vacille jamais."
+   },
+   {
+    "character_or_theme": "Ti-Jacques - la peur surmontée",
+    "description": "Cordes occidentales tendues qui se dénouent progressivement au fil de la descente, du rouge tendu de s6 au vert stable de s9 — la couleur de sa peau et la couleur de la musique évoluent ensemble."
+   },
+   {
+    "character_or_theme": "Zaza - l'indépendance qui plie sans se briser",
+    "description": "Cordes occidentales aériennes amples, interrompues net par une dissonance à l'accident (s3), réduites à une seule note de bobre au fond du ravin (s4), puis retrouvant peu à peu leur ampleur jusqu'au vol prudent final (s12) — jamais tout à fait la même mélodie insouciante qu'avant l'accident."
+   },
+   {
+    "character_or_theme": "Le trio - l'alliance scellée",
+    "description": "Thème neuf qui n'existe pas avant s9 : les trois motifs individuels de Dodoli, Ti-Jacques et Zaza s'entrelacent pour la première fois pendant le sauvetage, et se fondent en un seul thème chaud et complet à la scène de résolution (s11) — la signature musicale de leur nouvelle alliance."
+   }
+  ]
+ }
+}

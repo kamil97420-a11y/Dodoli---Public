@@ -1,0 +1,61 @@
+{
+ "episode_num": 61,
+ "episode_id": "ep_76a836310180",
+ "titre": "Le passage du Taïbit",
+ "plans": 0,
+ "sha256": "a780f2953e7874d51f243d40e8f4a83bf58ecaa13d39a1d1eedc49b5f5ddc335",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant, timbre clair et rond, légère aspiration sur les fins de phrase",
+    "age_range": "6-9 ans (voix d'enfant)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "détermination concrète face à un problème",
+     "pudeur silencieuse sur sa propre douleur"
+    ],
+    "direction_notes": "Sur « On va t'en fabriquer. Ensemble. », jouer l'action plus que la promesse — un enfant qui passe déjà à l'exécution en parlant. Sur « Un pas. Je te tiens. », voix stable et posée malgré l'effort physique, jamais essoufflée au point de couvrir le sens des mots.",
+    "tts_hint": "Pitch enfant moyen-aigu, débit posé, respiration audible avant les répliques des scènes 7 et 8 pour marquer l'effort physique cumulé sans jamais aller jusqu'à la plainte."
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fine, qui se durcit légèrement quand il cache quelque chose",
+    "age_range": "8-11 ans (voix d'enfant/pré-ado)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "fausse décontraction (scène 3)",
+     "honte sincère puis soulagement (scènes 4 et 5)",
+     "fierté tendre finale"
+    ],
+    "direction_notes": "Sur « Ça va. Juste... un caillou. », la voix doit sonner légèrement trop détendue pour être crédible — un enfant qui joue l'indifférence. Sur « Je ne voulais pas... vous ralentir. », vraie vulnérabilité, débit plus lent, aucune ironie. Sur « Ne lâche pas. », souffle court mais volonté ferme, contraste net avec sa prudence habituelle.",
+    "tts_hint": "Pitch aigu-moyen, débit hésitant avec micro-pauses sur les points de suspension, léger tremblement du souffle aux scènes 3, 4 et 8."
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix assurée et claire, avec une nuance protectrice nouvelle dans cet épisode",
+    "age_range": "12-14 ans (voix pré-adolescente)",
+    "accent": "créole réunionnais léger, plus neutre que les autres (personnage voyageuse)",
+    "tone_references": [
+     "vigilance de vigie aérienne",
+     "choix mûri plutôt que contrainte subie"
+    ],
+    "direction_notes": "Sur « Ti-Jacques, tes pattes... », inquiétude immédiate mais jamais alarmiste — elle constate avant de s'inquiéter. Sur « Le ciel peut attendre un peu. », ton posé et sans regret, clairement un choix assumé et non une nouvelle mésaventure comme à l'Épisode 55.",
+    "tts_hint": "Pitch moyen, débit normalement rapide et net, ralenti volontairement sur la scène 7 pour souligner qu'il s'agit d'une décision et non d'un accident."
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave, lente et chaleureuse",
+    "age_range": "voix adulte jeune, registre grave (le plus âgé du groupe dans l'univers de la série)",
+    "accent": "créole réunionnais marqué, doux",
+    "tone_references": [
+     "endurance tranquille",
+     "générosité qui ne se formule jamais comme un sacrifice"
+    ],
+    "direction_notes": "Sur « Monte. Je te porte, cette fois. », ton neutre et évident, comme une chose qui va de soi entre amis — jamais présenté comme un exploit. Sur « On y est. Le sommet. », relâchement sincère, sourire audible dans la voix après l'effort.",
+    "tts_hint": "Pitch grave, débit lent et régulier, respiration plus marquée qu'à l'accoutumée pour souligner l'effort physique du portage à la scène 6."
+   }
+  ],
+  "recording_notes": "Le sound design de cet épisode s'appuie fortement sur le bruit du basalte sous les pattes (crissement, petits éboulis, grattements) — prévoir des prises de respiration physique distinctes pour chaque personnage, cohérentes avec leur endurance relative (Gros-Louis le plus stable, Ti-Jacques le plus marqué). Prise groupée recommandée pour la scène 8 (dernière paroi) afin de garder un rythme naturel entre les répliques brèves qui s'enchaînent vite. Aucune réplique de cet épisode ne doit sonner comme une plainte prolongée — la douleur s'exprime par le souffle et le silence plus que par les mots, conformément à la règle MONTRER, NE PAS DIRE de la bible de série."
+ }
+}

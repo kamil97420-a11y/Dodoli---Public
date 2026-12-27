@@ -1,0 +1,278 @@
+{
+ "domain": "culture",
+ "title": "Culture & vie créole de l'Île de la Réunion",
+ "keywords": [
+  "maloya and séga music",
+  "kabar gathering",
+  "Creole métissage",
+  "cari and rougail",
+  "forain market",
+  "20 Désanm",
+  "Dipavali"
+ ],
+ "entries": [
+  {
+   "id": "maloya_sega",
+   "name": "Maloya & séga (kabar)",
+   "aliases": [
+    "maloya",
+    "séga",
+    "kabar",
+    "musique réunionnaise"
+   ],
+   "keywords": [
+    "maloya UNESCO music",
+    "night 'kabar' gathering",
+    "percussion and chant",
+    "dancing by firelight",
+    "roots music of the Kaf people"
+   ],
+   "prompt_block": "Maloya & kabar — the deep percussion-and-chant roots music of Réunion (maloya, UNESCO heritage) and the lighter séga; played at a 'kabar', a warm night-time gathering where people sing, clap and dance by firelight and lantern, drums answering a lead voice.",
+   "location_tags": [
+    "fête",
+    "kabar",
+    "village",
+    "case",
+    "nuit",
+    "cour",
+    "plage"
+   ],
+   "default": false
+  },
+  {
+   "id": "instruments",
+   "name": "Instruments traditionnels",
+   "aliases": [
+    "kayamb",
+    "rouler",
+    "bobre",
+    "instruments"
+   ],
+   "keywords": [
+    "kayamb flat rattle of cane and seeds",
+    "rouler big hand drum",
+    "bobre musical bow with gourd",
+    "triangle piker sati"
+   ],
+   "prompt_block": "Instruments — the kayamb (a flat rectangular rattle of sugarcane stems filled with 'safran' seeds, swayed side to side), the rouler (a large barrel hand-drum the player sits astride), the bobre (a musical bow with a gourd resonator), plus triangle and shakers; the sound-world of maloya.",
+   "location_tags": [
+    "fête",
+    "kabar",
+    "musique",
+    "village",
+    "case"
+   ],
+   "default": false
+  },
+  {
+   "id": "cuisine",
+   "name": "Cuisine créole",
+   "aliases": [
+    "cari",
+    "rougail",
+    "cuisine créole",
+    "bonbon piment",
+    "samoussa"
+   ],
+   "keywords": [
+    "cari and rougail simmering",
+    "rice grains and lentils",
+    "rougail saucisse",
+    "bonbon piment and samoussas",
+    "spices turmeric 'safran péi'",
+    "letchis and mangoes"
+   ],
+   "prompt_block": "Cuisine créole — a simmering 'cari' or 'rougail' in a heavy pot over the fire, served with mounded rice, 'grains' (lentils/beans) and fiery 'rougail' chutney; street snacks of bonbon piment and samoussas; baskets of letchis, mangoes and pineapples; the warm turmeric-gold 'safran péi' colour of island cooking.",
+   "location_tags": [
+    "case",
+    "cuisine",
+    "marché",
+    "fête",
+    "village",
+    "cour"
+   ],
+   "default": false
+  },
+  {
+   "id": "marche_forain",
+   "name": "Marché forain",
+   "aliases": [
+    "marché forain",
+    "forain market",
+    "marché de Saint-Paul"
+   ],
+   "keywords": [
+    "lively open-air market",
+    "stalls of fruit vegetables spices",
+    "woven vacoa baskets",
+    "colourful pareos",
+    "Saint-Paul seafront market"
+   ],
+   "prompt_block": "Marché forain — the lively open-air market (the famous Saint-Paul seafront one), rows of stalls heaped with tropical fruit, vegetables, spices and 'brèdes', woven vacoa baskets and bright pareos, the smell of samoussas frying, a cheerful crowd bargaining in Creole.",
+   "location_tags": [
+    "marché",
+    "ville",
+    "Saint-Paul",
+    "bord de mer",
+    "rue"
+   ],
+   "default": false
+  },
+  {
+   "id": "metissage",
+   "name": "Métissage réunionnais",
+   "aliases": [
+    "métissage",
+    "peuplement",
+    "Créole Kaf Malbar Zarab Chinois Yab"
+   ],
+   "keywords": [
+    "multicultural island people",
+    "African Malagasy Indian Chinese European",
+    "Creole language 'kréol'",
+    "living together 'vivre ensemble'"
+   ],
+   "prompt_block": "Métissage — Réunion's people are a proud blend of African, Malagasy, Tamil-Indian, Muslim-Indian, Chinese and European roots (Kaf, Malbar, Zarab, Chinois, Yab, Créole), speaking Réunion Creole ('kréol'); a warm ideal of 'vivre ensemble', mirrored in temples, mosques, churches and pagodas side by side.",
+   "location_tags": [
+    "village",
+    "ville",
+    "fête",
+    "marché",
+    "any"
+   ],
+   "default": false
+  },
+  {
+   "id": "fetes",
+   "name": "Fêtes (20 Désanm, Dipavali)",
+   "aliases": [
+    "20 Désanm",
+    "Fèt Kaf",
+    "Dipavali",
+    "fêtes"
+   ],
+   "keywords": [
+    "20 Désanm abolition of slavery Dec 20",
+    "street maloya and dancing",
+    "Dipavali festival of lights",
+    "oil lamps and rangoli",
+    "fireworks and colour"
+   ],
+   "prompt_block": "Fêtes — '20 Désanm' (Fèt Kaf, 20 December, celebrating the 1848 abolition of slavery) fills the streets with maloya, dancing and shared food; 'Dipavali', the Tamil festival of lights, lines the roads of the east with tiny oil lamps, rangoli patterns, colour and fireworks.",
+   "location_tags": [
+    "fête",
+    "village",
+    "ville",
+    "rue",
+    "nuit",
+    "est"
+   ],
+   "default": false
+  },
+  {
+   "id": "brodeuses_cilaos",
+   "name": "Brodeuses de Cilaos (jour créole)",
+   "aliases": [
+    "brodeuses",
+    "broderie de Cilaos",
+    "jour créole",
+    "embroidery"
+   ],
+   "keywords": [
+    "delicate openwork embroidery tradition",
+    "'jour créole' drawn-thread technique",
+    "women working on a varangue",
+    "fine white cotton cloth",
+    "Cilaos thermal village"
+   ],
+   "prompt_block": "Brodeuses de Cilaos — women seated on a shaded varangue in the thermal mountain town of Cilaos, patiently working the delicate 'jour créole' openwork embroidery on fine white cotton, threads drawn and gathered into intricate lace-like patterns passed down through generations.",
+   "location_tags": [
+    "Cilaos",
+    "cirque",
+    "case",
+    "varangue",
+    "hauts",
+    "village"
+   ],
+   "default": false
+  },
+  {
+   "id": "kont_sorbet",
+   "name": "Kont & sorbet (veillée de contes)",
+   "aliases": [
+    "kont",
+    "sorbet",
+    "veillée",
+    "conte créole",
+    "Esprit protecteur",
+    "Ancêtres"
+   ],
+   "keywords": [
+    "evening storytelling gathering",
+    "elder telling old Creole tales",
+    "lamplight and firelight circle",
+    "ancestor spirits and island legends",
+    "hushed children listening"
+   ],
+   "prompt_block": "Kont & sorbet — an evening 'veillée' where an elder gathers children close by lamplight or firelight to tell old Creole 'kont' tales, voices hushed and eyes wide, stories of ancestor spirits, guardian animals and island legends passed down unchanged from generation to generation.",
+   "location_tags": [
+    "case",
+    "cour",
+    "nuit",
+    "village",
+    "fête",
+    "kabar"
+   ],
+   "default": false
+  },
+  {
+   "id": "lentilles_cilaos",
+   "name": "Lentilles de Cilaos",
+   "aliases": [
+    "lentilles de Cilaos",
+    "Cilaos lentils",
+    "champs de lentilles"
+   ],
+   "keywords": [
+    "terraced lentil fields",
+    "Cilaos cirque altitude crop",
+    "delicate pale-green plants",
+    "harvest dried on tarpaulins in the sun"
+   ],
+   "prompt_block": "Lentilles de Cilaos — small terraced fields of delicate pale-green lentil plants clinging to the steep slopes inside the Cilaos cirque, the prized harvest laid out to dry on tarpaulins in the mountain sun, a fragile crop unique to this one high valley.",
+   "location_tags": [
+    "Cilaos",
+    "cirque",
+    "hauts",
+    "terrasse",
+    "campagne"
+   ],
+   "default": false
+  },
+  {
+   "id": "train_lontan",
+   "name": "Ti Train Lontan (chemin de fer d'antan)",
+   "aliases": [
+    "ti train",
+    "train lontan",
+    "vieux chemin de fer",
+    "voie ferrée"
+   ],
+   "keywords": [
+    "old narrow steam railway heritage",
+    "rusting rails along the coast",
+    "vintage locomotive memory",
+    "coastal viaducts and tunnels"
+   ],
+   "prompt_block": "Ti Train Lontan — the memory of the old coastal steam railway that once linked the island's towns, rusting rails and stone viaducts still traced along the shoreline and through short tunnels, a nostalgic echo of a slower, storied past.",
+   "location_tags": [
+    "côte",
+    "littoral",
+    "ville",
+    "campagne",
+    "tunnel"
+   ],
+   "default": false
+  }
+ ]
+}

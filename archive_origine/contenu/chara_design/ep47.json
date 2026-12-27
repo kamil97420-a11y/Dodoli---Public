@@ -1,0 +1,67 @@
+{
+ "episode_num": 47,
+ "episode_id": "ep_b2b3f864532b",
+ "titre": "La promesse de l'Océan",
+ "plans": 0,
+ "sha256": "b161842e6953bc24a4f5efe18ded498e57bbb6980c39131b71dad23a6ab3d554",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Jeune dodo — grosse tête, bec crochu épais à la base et recourbé en pointe, cou modérément long et courbe, corps rond et potelé, minuscules ailes vestigiales collées au corps, pattes courtes et robustes, petite houppe de plumes bouclées à l'arrière comme une queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "duvet bleu ciel sur tête, cou, dos et ailes",
+     "poitrine et ventre blancs à texture de plumes en écailles superposées",
+     "bec crochu et peau nue autour des yeux orange-pêche",
+     "grands yeux bruns ronds avec reflets vifs"
+    ],
+    "proportions": "proportions chibi : tête surdimensionnée, corps rond, pattes courtes — cohérent avec le reste du bestiaire",
+    "expression_range": "Dans cet épisode : absorption totale et émerveillement calme, très loin de son agitation habituelle — quelques instants de sourire rêveur, jamais d'excitation débordante.",
+    "consistency_prompt": "A baby dodo bird character, anatomy clearly reading as a real dodo (Raphus cucullatus): large heavy downward-hooked beak, bare wrinkled skin patch around each eye, big rounded potbellied body, tiny vestigial wings tucked to the sides, short sturdy legs, small curly tail-tuft. Bright sky-blue downy plumage (#4FC3E8) on head, neck, back and wings, bright white chest and belly (#FAFAF5) with scalloped layered feather texture, warm orange-peach beak, eye-patch skin and legs (#F2924A). Big round dark brown eyes, warm direct gaze. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, never muted."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Jeune caméléon — corps rond et compact, grands yeux indépendants et mobiles, queue préhensile enroulée, petites mains griffues agrippant les branches ou le sable.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau lisse et glacée qui change de couleur avec l'émotion",
+     "vert calme de base (#7CB342), vert plus foncé en ombre (#558B2F)",
+     "accents jaunes (#FFD54F) aux moments de curiosité",
+     "yeux qui pivotent chacun indépendamment"
+    ],
+    "proportions": "corps rond compact, tête surdimensionnée, proportions chibi cohérentes avec le reste du bestiaire",
+    "expression_range": "Épisode rare où sa peau reste presque tout du long dans les teintes calmes du spectre (vert paisible, bleu-vert, doré de curiosité) — le rouge de panique n'apparaît jamais ; teinte finale : un vert calme traversé de lumière, inédit pour lui, à la scène s12.",
+    "consistency_prompt": "A cautious baby chameleon character, round compact plump body, oversized independently-swiveling eyes, curled prehensile tail, tiny clawed hands. Smooth glossy skin shifting color with emotion — base vivid emerald green (#7CB342), darker green shadow tones (#558B2F), warm golden-yellow (#FFD54F) at moments of calm curiosity — NOT the alarm-red he shows when panicked, since this episode keeps him calm throughout. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, never muted."
+   },
+   {
+    "name": "Mémé Marguerite",
+    "silhouette": "Tortue marine centenaire — grande carapace ronde et patinée, nageoires larges et puissantes mais aux gestes lents et mesurés, visage ridé et doux, paupières lourdes de sagesse.",
+    "palette": [
+     "#00897B",
+     "#4E342E",
+     "#B2DFDB"
+    ],
+    "signature_traits": [
+     "carapace teal profond (#00897B) marquée de motifs façon balanes/coraux usés",
+     "peau brun sombre (#4E342E) au visage, au cou et aux nageoires",
+     "sous-carapace et accents clairs vert d'eau très pâle (#B2DFDB)",
+     "yeux mi-clos, rides douces autour des yeux",
+     "nageoire avant droite utilisée comme un pinceau pour tracer dans le sable — geste central de cet épisode"
+    ],
+    "proportions": "grande et ronde, imposante mais jamais menaçante, mouvements toujours lents et amples",
+    "expression_range": "de la nostalgie tranquille à la fierté discrète, jamais pressée, jamais froide",
+    "consistency_prompt": "A centenarian baby-faced sea turtle character, round weathered shell patterned with soft barnacle textures (#00897B primary shell color), dark warm brown skin on face, neck and flippers (#4E342E), pale mint green-blue underside and accent markings (#B2DFDB). Kind heavy-lidded eyes full of quiet wisdom, gentle wrinkles around the eyes, one front flipper extended and pressed into wet sand mid-gesture, tracing a slow deliberate line — the character's signature action this episode. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, never muted."
+   }
+  ],
+  "turnaround_notes": "Prévoir des inserts en gros plan sur la nageoire de Mémé Marguerite traçant dans le sable (s4, s6, s8, s10, s12) — le geste doit rester identique à lui-même d'un plan à l'autre (même angle de nageoire, même pression dans le sable humide). Suivre scrupuleusement la couleur de peau de Ti-Jacques plan par plan : jamais de rouge de panique dans cet épisode, seulement vert calme / bleu-vert / doré de curiosité, jusqu'au vert traversé de lumière de la scène s12. Dodoli garde son duvet bleu ciel #4FC3E8 identique même sous la lumière chaude du crépuscule — ajuster l'éclairage ambiant de la scène, jamais la teinte native du personnage."
+ }
+}

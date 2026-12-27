@@ -1,0 +1,37 @@
+{
+ "episode_num": 45,
+ "episode_id": "ep_cafe50fdb649",
+ "titre": "La révolte des Bernard-l'hermite",
+ "plans": 0,
+ "sha256": "ece0e8866df35bff06ee1cee2d1d8308da91f5d3137e77221fe5f617fa623d02",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "jeune garçon, timbre clair et vif",
+    "age_range": "enfant",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité pure",
+     "empathie maladroite mais sincère"
+    ],
+    "direction_notes": "Dodoli navigue seul cet épisode (sans Ti-Jacques) — jouer son enthousiasme solitaire sans jamais le rendre solennel ; son malentendu comique en s5 doit rester tendre, jamais moqueur envers les bernard-l'hermite, et son triomphe en s8 doit sonner comme une pure explosion de joie enfantine plutôt qu'un exploit héroïque.",
+    "tts_hint": "voix haute, débit rapide, légère montée d'intonation en fin de phrase, énergie constante"
+   },
+   {
+    "character": "Bernard-l'hermite (meneur / voix collective)",
+    "voice_type": "petite voix aiguë et pressée, chœur de bernard-l'hermite avec un meneur individualisé",
+    "age_range": "variable (colonie), l'individu meneur est le récurrent déjà rencontré aux Ép.28 et 40",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "détermination comique et attendrissante",
+     "chœur scandé de manifestation pacifique",
+     "soulagement émerveillé final"
+    ],
+    "direction_notes": "Une seule voix représente le meneur ET la colonie en chœur par convention studio — distinguer nettement le cri de ralliement scandé (s4, plusieurs voix en écho) de l'aparté bas et personnel qui suit immédiatement (s4 CONT'D, une seule voix) et du clin d'œil savoureux de la résolution (s10). Ce meneur porte le poids de deux crises de logement passées (bouchon de plastique puis coquille trop petite) sans jamais le dire explicitement : son autorité doit se sentir dans l'assurance du ton, pas dans les mots.",
+    "tts_hint": "voix aiguë et légère, débit pressé qui se durcit en fermeté sur le cri de ralliement, pitch qui se détend et s'arrondit sur la réplique finale émerveillée"
+   }
+  ],
+  "recording_notes": "Toutes les voix restent légères et non forcées, adaptées à un public 4-9 ans ; l'accent créole réunionnais reste suggéré (rythme, quelques intonations) et jamais appuyé ni stéréotypé, conformément à dialogue_rules.creole_accent de la bible. Le chœur scandé de s4 ('Assez ! On ne bouge plus ! / Des coquilles ! Des coquilles !') doit être enregistré avec plusieurs superpositions de la même voix pour suggérer une foule sans jamais recruter d'acteurs supplémentaires — même traitement que le 'Un, deux, un, deux !' de l'Ép.28 et le 'Suivant ! Suivant !' de l'Ép.40, dont ce chœur est le troisième avatar de la même convention studio. Aucune voix humaine n'est nécessaire ni prévue dans cet épisode : les visiteurs restent entièrement hors-champ, jamais entendus, jamais doublés."
+ }
+}

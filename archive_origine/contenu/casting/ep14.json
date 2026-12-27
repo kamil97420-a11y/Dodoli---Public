@@ -1,0 +1,38 @@
+{
+ "episode_num": 14,
+ "episode_id": "ep_bd7a06d29267",
+ "titre": "L'écho du Maïdo",
+ "plans": 0,
+ "sha256": "b0fc8d4d0cd1b6e297373b02d4cf67eae58360bd619169bb698fb00ee32bc0fd",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix enfantine claire, timbre haut et rond",
+    "age_range": "5 ans (apparence de jeune dodo)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité enthousiaste",
+     "énergie physique",
+     "politesse instinctive même paniqué"
+    ],
+    "direction_notes": "Jamais ironique ni blasé -- même terrifié dans le tourbillon de chauves-souris, garder une sincérité totale et une politesse désarmante (il s'excuse en pleine panique). Débit rapide, phrases courtes, jamais plus de dix mots.",
+    "tts_hint": "pitch enfantin élevé, débit vif, légère respiration audible entre les répliques physiques (course, chute, panique)"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fine, registre moyen-aigu",
+    "age_range": "6 ans (apparence de jeune caméléon)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence chronique",
+     "tendresse pudique",
+     "panique brève et sincère"
+    ],
+    "direction_notes": "La voix reste secondaire à la couleur de peau -- ne jamais expliciter verbalement ce que le changement de couleur montre déjà. Répliques rares, hésitantes, jamais de longue tirade explicative.",
+    "tts_hint": "pitch moyen-aigu, courtes hésitations avant les répliques, montée brusque de pitch sur le cri de panique (scène s7)"
+   }
+  ],
+  "recording_notes": "Grotte (s6-s8) : prévoir une légère réverbération avec court delay pour l'écho, puis un mix dense de petits cris aigus superposés (couinements) pour le tourbillon de chauves-souris -- jamais un grondement grave qui ferait basculer la scène vers l'effroi plutôt que la panique comique. Les deux seules répliques criées (Ti-Jacques en s7, Dodoli en s8) doivent rester dans un registre comique, jamais horrifique."
+ }
+}

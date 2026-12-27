@@ -1,0 +1,3105 @@
+{
+ "episode_num": 49,
+ "episode_id": "ep_a71a926f90f2",
+ "titre": "L'appel des montagnes",
+ "plans": 209,
+ "sha256": "56143316f7dddb953b0efb568d1e5cb3ab4e95e0eb46f7895e666fc03d77d439",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "scene_heading": "EXT. SENTIER DU PITON DES NEIGES - NUIT",
+    "description": "Avant l'aube, les quatre amis grimpent le sentier volcanique glacé du Piton des Neiges, chacun à son rythme, dans le silence complice d'un rituel déjà connu.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "froid, effort joyeux, rituel nocturne",
+    "shots": [
+     {
+      "shot_id": "s1_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Un sentier de pierres volcaniques grimpe en lacets dans l'obscurite.",
+      "image_prompt": {
+       "scene_description": "Un sentier de pierres volcaniques grimpe en lacets dans l'obscurite.",
+       "composition": "extreme wide shot",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a stone path zigzagging up a black slope under stars. Extreme wide shot. A switchback path of loose black cinder and broken basalt up a bare volcanic slope, frost glazing every stone; deep night, a low moon from behind the ridge, the path a pale thread and the rest deep blue shadow; rough porous stone, dry grain and frost."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh2",
+      "shot_type": "Wide shot",
+      "description": "Des branles rabougris couverts de givre bordent le sentier.",
+      "image_prompt": {
+       "scene_description": "Des branles rabougris couverts de givre bordent le sentier.",
+       "composition": "wide shot",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of stunted mountain heath bushes furred with frost along a track. Wide shot. A switchback path of loose black cinder and broken basalt up a bare volcanic slope, frost glazing every stone; deep night, a low moon from behind the ridge, the path a pale thread and the rest deep blue shadow; rough porous stone, dry grain and frost."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh3",
+      "shot_type": "Extreme close-up",
+      "description": "Le givre scintille a la lueur des etoiles.",
+      "image_prompt": {
+       "scene_description": "Le givre scintille a la lueur des etoiles.",
+       "composition": "extreme close-up",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of ice crystals on a small leaf catching starlight. Extreme close-up. Loose black cinder and frost-glazed basalt chips underfoot; rough porous stone, dry grain and frost."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh4",
+      "shot_type": "Insert shot",
+      "description": "Chaque souffle se change en petit nuage dans l'air glace.",
+      "image_prompt": {
+       "scene_description": "Chaque souffle se change en petit nuage dans l'air glace.",
+       "composition": "insert shot",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a small cloud of breath hanging in freezing black air. Insert shot. Loose black cinder and frost-glazed basalt chips underfoot; deep night, a low moon from behind the ridge, the path a pale thread and the rest deep blue shadow; rough porous stone, dry grain and frost; breath steaming white, thin cold air combing dust off the cinder."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh5",
+      "shot_type": "Low angle shot",
+      "description": "Tres haut, tres proches, les etoiles semblent a portee de bec.",
+      "image_prompt": {
+       "scene_description": "Tres haut, tres proches, les etoiles semblent a portee de bec.",
+       "composition": "low angle shot",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of a dense star field pressing down over a bare ridge. Low angle shot. A switchback path of loose black cinder and broken basalt up a bare volcanic slope, frost glazing every stone; deep night, a low moon from behind the ridge, the path a pale thread and the rest deep blue shadow; rough porous stone, dry grain and frost."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh6",
+      "shot_type": "Medium wide shot",
+      "description": "Le vent siffle entre les blocs de lave noire.",
+      "image_prompt": {
+       "scene_description": "Le vent siffle entre les blocs de lave noire.",
+       "composition": "medium wide shot",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of wind-carved black lava blocks along a night path. Medium wide shot. Rough porous stone, dry grain and frost; breath steaming white, thin cold air combing dust off the cinder."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh7",
+      "shot_type": "Close-up",
+      "description": "La roche noire, seche et coupante.",
+      "image_prompt": {
+       "scene_description": "La roche noire, seche et coupante.",
+       "composition": "close-up",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of sharp dry black volcanic stone, edges catching faint light. Close-up. Deep night, a low moon from behind the ridge, the path a pale thread and the rest deep blue shadow; rough porous stone, dry grain and frost."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh8",
+      "shot_type": "Full shot",
+      "description": "Gros-Louis peine sur la pente.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis peine sur la pente.",
+       "composition": "full shot",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of a round spiny tenrec labouring up a steep gravel slope. Full shot. A switchback path of loose black cinder and broken basalt up a bare volcanic slope, frost glazing every stone; deep night, a low moon from behind the ridge, the path a pale thread and the rest deep blue shadow; rough porous stone, dry grain and frost."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh9",
+      "shot_type": "Tracking shot",
+      "description": "Ses petites pattes rondes s'enfoncent dans les cailloux.",
+      "image_prompt": {
+       "scene_description": "Ses petites pattes rondes s'enfoncent dans les cailloux.",
+       "composition": "tracking shot",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following small round paws sinking into loose volcanic grit. Tracking shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh10",
+      "shot_type": "Medium close-up",
+      "description": "Il souffle comme une vieille locomotive.",
+      "image_prompt": {
+       "scene_description": "Il souffle comme une vieille locomotive.",
+       "composition": "medium close-up",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a tenrec's face with breath pumping out in white bursts. Medium close-up. Loose black cinder and frost-glazed basalt chips underfoot; deep night, a low moon from behind the ridge, the path a pale thread and the rest deep blue shadow; rough porous stone, dry grain and frost; breath steaming white, thin cold air combing dust off the cinder."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh11",
+      "shot_type": "Insert shot",
+      "description": "Il serre un goyavier a moitie grignote contre son ventre.",
+      "image_prompt": {
+       "scene_description": "Il serre un goyavier a moitie grignote contre son ventre.",
+       "composition": "insert shot",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a half-eaten guava clamped against a round pale belly. Insert shot. Loose black cinder and frost-glazed basalt chips underfoot; deep night, a low moon from behind the ridge, the path a pale thread and the rest deep blue shadow; rough porous stone, dry grain and frost."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh12",
+      "shot_type": "Medium shot",
+      "description": "Pourquoi si tot... encore ?",
+      "image_prompt": {
+       "scene_description": "Pourquoi si tot... encore ?",
+       "composition": "medium shot",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a tenrec stopped on the path, shoulders heaving. Medium shot. A switchback path of loose black cinder and broken basalt up a bare volcanic slope, frost glazing every stone; deep night, a low moon from behind the ridge, the path a pale thread and the rest deep blue shadow; rough porous stone, dry grain and frost."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh13",
+      "shot_type": "Aerial shot",
+      "description": "Zaza trace des cercles impatients dans le ciel etoile.",
+      "image_prompt": {
+       "scene_description": "Zaza trace des cercles impatients dans le ciel etoile.",
+       "composition": "aerial shot",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot of a cream-yellow bird turning tight circles against the stars. Aerial shot. A switchback path of loose black cinder and broken basalt up a bare volcanic slope, frost glazing every stone; deep night, a low moon from behind the ridge, the path a pale thread and the rest deep blue shadow; rough porous stone, dry grain and frost."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh14",
+      "shot_type": "Extreme close-up",
+      "description": "Ses longues plumes caudales laissent une trainee pale.",
+      "image_prompt": {
+       "scene_description": "Ses longues plumes caudales laissent une trainee pale.",
+       "composition": "extreme close-up",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of long pale tail streamers trailing through night air. Extreme close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh15",
+      "shot_type": "High angle shot",
+      "description": "Parce que le jour n'attend pas, Gros-Louis.",
+      "image_prompt": {
+       "scene_description": "Parce que le jour n'attend pas, Gros-Louis.",
+       "composition": "high angle shot",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot from above the bird down onto four small figures on the path. High angle shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh16",
+      "shot_type": "Medium wide shot",
+      "description": "Ti-Jacques avance juste derriere.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques avance juste derriere.",
+       "composition": "medium wide shot",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of a chameleon picking his way up behind the others. Medium wide shot. A switchback path of loose black cinder and broken basalt up a bare volcanic slope, frost glazing every stone; deep night, a low moon from behind the ridge, the path a pale thread and the rest deep blue shadow; rough porous stone, dry grain and frost."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh17",
+      "shot_type": "Extreme close-up",
+      "description": "Chaque pas mesure sur la roche glissante de givre.",
+      "image_prompt": {
+       "scene_description": "Chaque pas mesure sur la roche glissante de givre.",
+       "composition": "extreme close-up",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a clawed foot testing frost-slicked stone before pressing. Extreme close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh18",
+      "shot_type": "Close-up",
+      "description": "Sa peau affiche un bleu-gris pale, la couleur de ses grands froids.",
+      "image_prompt": {
+       "scene_description": "Sa peau affiche un bleu-gris pale, la couleur de ses grands froids.",
+       "composition": "close-up",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of pale blue-grey chameleon skin drawn tight over bony ridges. Close-up. Loose black cinder and frost-glazed basalt chips underfoot; deep night, a low moon from behind the ridge, the path a pale thread and the rest deep blue shadow; rough porous stone, dry grain and frost."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh19",
+      "shot_type": "Full shot",
+      "description": "Devant tout le monde, Dodoli grimpe avec une energie increvable.",
+      "image_prompt": {
+       "scene_description": "Devant tout le monde, Dodoli grimpe avec une energie increvable.",
+       "composition": "full shot",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the round rainbow-swirled chick charging up the slope in front. Full shot. A switchback path of loose black cinder and broken basalt up a bare volcanic slope, frost glazing every stone; deep night, a low moon from behind the ridge, the path a pale thread and the rest deep blue shadow; rough porous stone, dry grain and frost."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh20",
+      "shot_type": "Tracking shot",
+      "description": "Il trebuche sur une plaque de givre.",
+      "image_prompt": {
+       "scene_description": "Il trebuche sur une plaque de givre.",
+       "composition": "tracking shot",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following an orange foot skidding on a sheet of frost. Tracking shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh21",
+      "shot_type": "Medium close-up",
+      "description": "Il se rattrape d'un battement d'ailes maladroit.",
+      "image_prompt": {
+       "scene_description": "Il se rattrape d'un battement d'ailes maladroit.",
+       "composition": "medium close-up",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of two small rounded wings beating hard to stay upright, above the frost-glazed volcanic grit of the path. Medium close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh22",
+      "shot_type": "Low angle shot",
+      "description": "On y est presque. Je le sens.",
+      "image_prompt": {
+       "scene_description": "On y est presque. Je le sens.",
+       "composition": "low angle shot",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of the chick's head thrown back against the star field. Low angle shot. A switchback path of loose black cinder and broken basalt up a bare volcanic slope, frost glazing every stone; deep night, a low moon from behind the ridge, the path a pale thread and the rest deep blue shadow; rough porous stone, dry grain and frost."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh23",
+      "shot_type": "Two shot",
+      "description": "Tu dis toujours ca, la peau un ton plus pale.",
+      "image_prompt": {
+       "scene_description": "Tu dis toujours ca, la peau un ton plus pale.",
+       "composition": "two shot",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of a pale grey chameleon and a bright chick on a frosted path. Two shot. A switchback path of loose black cinder and broken basalt up a bare volcanic slope, frost glazing every stone; deep night, a low moon from behind the ridge, the path a pale thread and the rest deep blue shadow; rough porous stone, dry grain and frost."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh24",
+      "shot_type": "Extreme wide shot",
+      "description": "Quatre petites silhouettes avalees par la nuit et les lacets.",
+      "image_prompt": {
+       "scene_description": "Quatre petites silhouettes avalees par la nuit et les lacets.",
+       "composition": "extreme wide shot",
+       "lighting": "starlight only on a frosted path, breath steaming in the black cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of four tiny shapes lost in a huge black switchback slope. Extreme wide shot. A switchback path of loose black cinder and broken basalt up a bare volcanic slope, frost glazing every stone; deep night, a low moon from behind the ridge, the path a pale thread and the rest deep blue shadow; rough porous stone, dry grain and frost."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s2",
+    "scene_heading": "EXT. SOMMET DU PITON DES NEIGES - AVANT L'AUBE",
+    "description": "Le groupe atteint le sommet nu, balayé par le vent, et s'installe en silence au bord du vide pour attendre le lever du jour au-dessus de la mer de nuages.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "attente silencieuse, vertige sacré",
+    "shots": [
+     {
+      "shot_id": "s2_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Le sentier debouche sur un plateau de roche nue.",
+      "image_prompt": {
+       "scene_description": "Le sentier debouche sur un plateau de roche nue.",
+       "composition": "extreme wide shot",
+       "lighting": "the eastern sky just paling, the cloud sea faintly luminous below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a bare rock plateau opening at the top of the path. Extreme wide shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; moonlight from high behind, the summit rock silver and deep blue, soft shadows stretched far; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh2",
+      "shot_type": "Wide shot",
+      "description": "Un vent que plus rien n'arrete balaie la pierre.",
+      "image_prompt": {
+       "scene_description": "Un vent que plus rien n'arrete balaie la pierre.",
+       "composition": "wide shot",
+       "lighting": "the eastern sky just paling, the cloud sea faintly luminous below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of open stone with nothing standing to break the wind. Wide shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; moonlight from high behind, the summit rock silver and deep blue, soft shadows stretched far; rough porous rock, sharp dry grain; wind lifting cinder dust off the stone, the cloud floor sliding slowly below."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh3",
+      "shot_type": "Aerial shot",
+      "description": "Tout autour, le vide : l'ile entiere plongee dans l'obscurite.",
+      "image_prompt": {
+       "scene_description": "Tout autour, le vide : l'ile entiere plongee dans l'obscurite.",
+       "composition": "aerial shot",
+       "lighting": "the eastern sky just paling, the cloud sea faintly luminous below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot of a dark island spread out far below an isolated summit. Aerial shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; moonlight from high behind, the summit rock silver and deep blue, soft shadows stretched far; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh4",
+      "shot_type": "Extreme wide shot",
+      "description": "Une mer de nuages laiteuse s'etend a perte de vue.",
+      "image_prompt": {
+       "scene_description": "Une mer de nuages laiteuse s'etend a perte de vue.",
+       "composition": "extreme wide shot",
+       "lighting": "the eastern sky just paling, the cloud sea faintly luminous below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a milky unbroken cloud sea filling every valley below. Extreme wide shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; moonlight from high behind, the summit rock silver and deep blue, soft shadows stretched far; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh5",
+      "shot_type": "Insert shot",
+      "description": "Immobile, comme si le monde s'arretait la.",
+      "image_prompt": {
+       "scene_description": "Immobile, comme si le monde s'arretait la.",
+       "composition": "insert shot",
+       "lighting": "the eastern sky just paling, the cloud sea faintly luminous below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a cloud surface holding perfectly flat and still. Insert shot. Bare frost-cracked summit basalt, cinder grit gathered in the hollows; moonlight from high behind, the summit rock silver and deep blue, soft shadows stretched far; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh6",
+      "shot_type": "Medium wide shot",
+      "description": "Les quatre amis s'immobilisent au bord du plateau.",
+      "image_prompt": {
+       "scene_description": "Les quatre amis s'immobilisent au bord du plateau.",
+       "composition": "medium wide shot",
+       "lighting": "the eastern sky just paling, the cloud sea faintly luminous below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of four small figures halted at the rim of bare rock. Medium wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh7",
+      "shot_type": "High angle shot",
+      "description": "Minuscules contre l'immensite du ciel qui palit a l'est.",
+      "image_prompt": {
+       "scene_description": "Minuscules contre l'immensite du ciel qui palit a l'est.",
+       "composition": "high angle shot",
+       "lighting": "the eastern sky just paling, the cloud sea faintly luminous below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of four specks under an enormous sky just going pale. High angle shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; moonlight from high behind, the summit rock silver and deep blue, soft shadows stretched far; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh8",
+      "shot_type": "Full shot",
+      "description": "Gros-Louis se laisse tomber assis et croque son goyavier.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis se laisse tomber assis et croque son goyavier.",
+       "composition": "full shot",
+       "lighting": "the eastern sky just paling, the cloud sea faintly luminous below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of a tenrec sitting down heavily and biting into a guava. Full shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; moonlight from high behind, the summit rock silver and deep blue, soft shadows stretched far; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh9",
+      "shot_type": "Medium shot",
+      "description": "Ti-Jacques se serre contre un rocher.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques se serre contre un rocher.",
+       "composition": "medium shot",
+       "lighting": "the eastern sky just paling, the cloud sea faintly luminous below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a chameleon pressed into the lee of a low boulder. Medium shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; moonlight from high behind, the summit rock silver and deep blue, soft shadows stretched far; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh10",
+      "shot_type": "Close-up",
+      "description": "Cherchant un abri illusoire contre le vent.",
+      "image_prompt": {
+       "scene_description": "Cherchant un abri illusoire contre le vent.",
+       "composition": "close-up",
+       "lighting": "the eastern sky just paling, the cloud sea faintly luminous below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of skin flattened against cold stone, wind combing over it. Close-up. Bare frost-cracked summit basalt, cinder grit gathered in the hollows; moonlight from high behind, the summit rock silver and deep blue, soft shadows stretched far; rough porous rock, sharp dry grain; wind lifting cinder dust off the stone, the cloud floor sliding slowly below."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh11",
+      "shot_type": "Extreme close-up",
+      "description": "Zaza se pose, pattes jaune dore sur la roche froide.",
+      "image_prompt": {
+       "scene_description": "Zaza se pose, pattes jaune dore sur la roche froide.",
+       "composition": "extreme close-up",
+       "lighting": "the eastern sky just paling, the cloud sea faintly luminous below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of golden-yellow bird feet settling onto frozen stone. Extreme close-up. Bare frost-cracked summit basalt, cinder grit gathered in the hollows; moonlight from high behind, the summit rock silver and deep blue, soft shadows stretched far; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh12",
+      "shot_type": "Medium close-up",
+      "description": "Elle regarde l'horizon comme si elle guettait un signal.",
+      "image_prompt": {
+       "scene_description": "Elle regarde l'horizon comme si elle guettait un signal.",
+       "composition": "medium close-up",
+       "lighting": "the eastern sky just paling, the cloud sea faintly luminous below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a cream-yellow head held level, eye fixed east, on bare summit rock above the cloud sea. Medium close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh13",
+      "shot_type": "Low angle shot",
+      "description": "Dodoli debout tout au bord, le vent ebouriffant sa spirale arc-en-ciel.",
+      "image_prompt": {
+       "scene_description": "Dodoli debout tout au bord, le vent ebouriffant sa spirale arc-en-ciel.",
+       "composition": "low angle shot",
+       "lighting": "the eastern sky just paling, the cloud sea faintly luminous below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of a round chick on the rim, rainbow-swirled down blown open. Low angle shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; moonlight from high behind, the summit rock silver and deep blue, soft shadows stretched far; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh14",
+      "shot_type": "Point of view shot",
+      "description": "Le noir qui commence a se creuser de bleu marine.",
+      "image_prompt": {
+       "scene_description": "Le noir qui commence a se creuser de bleu marine.",
+       "composition": "point of view shot",
+       "lighting": "the eastern sky just paling, the cloud sea faintly luminous below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. point of view shot of black sky opening into deep navy along the horizon. Point of view shot."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s3",
+    "scene_heading": "EXT. SOMMET DU PITON DES NEIGES - AUBE",
+    "description": "Le soleil embrase soudain le ciel et la roche rougeoyante du sommet ; au loin, la silhouette de la Roche Écrite se détache au-dessus des nuages dorés.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "émerveillement, aube embrasée",
+    "shots": [
+     {
+      "shot_id": "s3_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Le ciel s'embrase d'un coup, comme une allumette craquee.",
+      "image_prompt": {
+       "scene_description": "Le ciel s'embrase d'un coup, comme une allumette craquee.",
+       "composition": "extreme wide shot",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a horizon catching fire all at once across the cloud sea. Extreme wide shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh2",
+      "shot_type": "Wide shot",
+      "description": "Rose, puis orange.",
+      "image_prompt": {
+       "scene_description": "Rose, puis orange.",
+       "composition": "wide shot",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of pink light flooding into orange across a huge open sky. Wide shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh3",
+      "shot_type": "Medium wide shot",
+      "description": "Puis un rouge profond.",
+      "image_prompt": {
+       "scene_description": "Puis un rouge profond.",
+       "composition": "medium wide shot",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of deep red spreading down towards the summit rocks. Medium wide shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh4",
+      "shot_type": "Close-up",
+      "description": "La lumiere touche enfin la roche du sommet.",
+      "image_prompt": {
+       "scene_description": "La lumiere touche enfin la roche du sommet.",
+       "composition": "close-up",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the first red light striking bare volcanic stone. Close-up. The first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh5",
+      "shot_type": "Extreme close-up",
+      "description": "Chaque pierre rougeoie comme un charbon qui se reveille.",
+      "image_prompt": {
+       "scene_description": "Chaque pierre rougeoie comme un charbon qui se reveille.",
+       "composition": "extreme close-up",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of cold black rock lit red by sunrise, every pore visible. Extreme close-up. Bare frost-cracked summit basalt, cinder grit gathered in the hollows; rough porous rock, sharp dry grain; wind lifting cinder dust off the stone, the cloud floor sliding slowly below."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh6",
+      "shot_type": "High angle shot",
+      "description": "La mer de nuages s'allume a son tour.",
+      "image_prompt": {
+       "scene_description": "La mer de nuages s'allume a son tour.",
+       "composition": "high angle shot",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of a cloud sea taking the light and glowing from above. High angle shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh7",
+      "shot_type": "Extreme wide shot",
+      "description": "Une nappe d'or et de rose a perte de vue.",
+      "image_prompt": {
+       "scene_description": "Une nappe d'or et de rose a perte de vue.",
+       "composition": "extreme wide shot",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of endless gold and pink cloud stretching to the horizon. Extreme wide shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh8",
+      "shot_type": "Aerial shot",
+      "description": "Comme si l'ile entiere flottait sur un nuage de lumiere.",
+      "image_prompt": {
+       "scene_description": "Comme si l'ile entiere flottait sur un nuage de lumiere.",
+       "composition": "aerial shot",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot of a summit standing alone above a floor of glowing cloud. Aerial shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh9",
+      "shot_type": "Insert shot",
+      "description": "La nappe reste parfaitement immobile.",
+      "image_prompt": {
+       "scene_description": "La nappe reste parfaitement immobile.",
+       "composition": "insert shot",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a cloud surface unmoving despite the light pouring over it. Insert shot. Bare frost-cracked summit basalt, cinder grit gathered in the hollows; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh10",
+      "shot_type": "Medium shot",
+      "description": "Ti-Jacques se redresse malgre lui.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques se redresse malgre lui.",
+       "composition": "medium shot",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a chameleon rising up off the rock without meaning to. Medium shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh11",
+      "shot_type": "Extreme close-up",
+      "description": "Sa peau vire lentement du gris au dore.",
+      "image_prompt": {
+       "scene_description": "Sa peau vire lentement du gris au dore.",
+       "composition": "extreme close-up",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of grey scales warming slowly through to a deep gold, against the reddish summit rock taking the sunrise. Extreme close-up. Bare frost-cracked summit basalt, cinder grit gathered in the hollows; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh12",
+      "shot_type": "Medium close-up",
+      "description": "Gros-Louis arrete de macher, la bouche encore pleine.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis arrete de macher, la bouche encore pleine.",
+       "composition": "medium close-up",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a tenrec frozen mid-chew, guava still in his paws. Medium close-up. Bare frost-cracked summit basalt, cinder grit gathered in the hollows; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh13",
+      "shot_type": "Full shot",
+      "description": "Zaza ouvre grand les ailes comme pour boire la lumiere.",
+      "image_prompt": {
+       "scene_description": "Zaza ouvre grand les ailes comme pour boire la lumiere.",
+       "composition": "full shot",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of a bird with both wings thrown wide open into the sunrise. Full shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh14",
+      "shot_type": "Low angle shot",
+      "description": "Ses ailes brun chocolat decoupees dans le brasier.",
+      "image_prompt": {
+       "scene_description": "Ses ailes brun chocolat decoupees dans le brasier.",
+       "composition": "low angle shot",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of chocolate-brown wings black against a burning sky. Low angle shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh15",
+      "shot_type": "Tracking shot",
+      "description": "Dodoli s'avance d'un pas de plus vers le vide.",
+      "image_prompt": {
+       "scene_description": "Dodoli s'avance d'un pas de plus vers le vide.",
+       "composition": "tracking shot",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the chick taking one more step towards the drop. Tracking shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh16",
+      "shot_type": "Wide shot",
+      "description": "Silhouette noire decoupee dans le brasier du ciel.",
+      "image_prompt": {
+       "scene_description": "Silhouette noire decoupee dans le brasier du ciel.",
+       "composition": "wide shot",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a small round silhouette cut out of a blazing red sky. Wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh17",
+      "shot_type": "Medium shot",
+      "description": "Il pointe une aile vers le nord-ouest.",
+      "image_prompt": {
+       "scene_description": "Il pointe une aile vers le nord-ouest.",
+       "composition": "medium shot",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick raising one rounded wing towards the far horizon. Medium shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh18",
+      "shot_type": "Extreme wide shot",
+      "description": "Loin, une arete sombre et familiere se detache.",
+      "image_prompt": {
+       "scene_description": "Loin, une arete sombre et familiere se detache.",
+       "composition": "extreme wide shot",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a dark familiar ridge showing above the gold cloud. Extreme wide shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh19",
+      "shot_type": "Point of view shot",
+      "description": "La Roche Ecrite au-dessus des nuages dores.",
+      "image_prompt": {
+       "scene_description": "La Roche Ecrite au-dessus des nuages dores.",
+       "composition": "point of view shot",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. point of view shot of a distinctive rocky crest standing clear of the cloud. Point of view shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh20",
+      "shot_type": "Close-up",
+      "description": "La Roche Ecrite, murmure.",
+      "image_prompt": {
+       "scene_description": "La Roche Ecrite, murmure.",
+       "composition": "close-up",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the chick's beak barely moving, eyes fixed far away. Close-up. Bare frost-cracked summit basalt, cinder grit gathered in the hollows; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh21",
+      "shot_type": "Two shot",
+      "description": "Ti-Jacques s'approche et se poste a cote de lui.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques s'approche et se poste a cote de lui.",
+       "composition": "two shot",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of a gold-skinned chameleon stepping up beside a round chick. Two shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh22",
+      "shot_type": "Medium wide shot",
+      "description": "Tous deux regardent vers l'endroit ou tout a commence.",
+      "image_prompt": {
+       "scene_description": "Tous deux regardent vers l'endroit ou tout a commence.",
+       "composition": "medium wide shot",
+       "lighting": "sunrise flaring pink then red across summit rock and the whole cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of two small backs at the rim, both facing the same ridge. Medium wide shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s4",
+    "scene_heading": "EXT. ANFRACTUOSITÉ ROCHEUSE - CONTINU",
+    "description": "Un coup de vent glacial force le groupe à se réfugier dans une anfractuosité rocheuse, où le premier rayon de soleil commence à faire fondre le givre sur la paroi.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "urgence, refuge",
+    "shots": [
+     {
+      "shot_id": "s4_sh1",
+      "shot_type": "Wide shot",
+      "description": "Un coup de vent glacial balaie soudain le sommet.",
+      "image_prompt": {
+       "scene_description": "Un coup de vent glacial balaie soudain le sommet.",
+       "composition": "wide shot",
+       "lighting": "the first low sun raking sideways into a crack in the rock face",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a hard gust sweeping grit and frost across the plateau. Wide shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way; melt water beading and running down the stone, a draught drawing dust along the floor."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh2",
+      "shot_type": "Medium shot",
+      "description": "Gros-Louis vacille sur ses pattes.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis vacille sur ses pattes.",
+       "composition": "medium shot",
+       "lighting": "the first low sun raking sideways into a crack in the rock face",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a round tenrec rocking sideways in the blast. Medium shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh3",
+      "shot_type": "Tracking shot",
+      "description": "Ti-Jacques designe une fissure sombre dans la paroi.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques designe une fissure sombre dans la paroi.",
+       "composition": "tracking shot",
+       "lighting": "the first low sun raking sideways into a crack in the rock face",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following a clawed hand pointing at a dark crack in rock. Tracking shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh4",
+      "shot_type": "Insert shot",
+      "description": "Un abri naturel entre deux blocs de basalte.",
+      "image_prompt": {
+       "scene_description": "Un abri naturel entre deux blocs de basalte.",
+       "composition": "insert shot",
+       "lighting": "the first low sun raking sideways into a crack in the rock face",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a narrow gap between two leaning basalt blocks. Insert shot. One low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh5",
+      "shot_type": "Medium close-up",
+      "description": "La ! Vite !",
+      "image_prompt": {
+       "scene_description": "La ! Vite !",
+       "composition": "medium close-up",
+       "lighting": "the first low sun raking sideways into a crack in the rock face",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a chameleon shouting, skin flaring pale with urgency. Medium close-up. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh6",
+      "shot_type": "Full shot",
+      "description": "Les quatre se precipitent dans l'anfractuosite.",
+      "image_prompt": {
+       "scene_description": "Les quatre se precipitent dans l'anfractuosite.",
+       "composition": "full shot",
+       "lighting": "the first low sun raking sideways into a crack in the rock face",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of four small figures crowding into a crack in the rock face. Full shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh7",
+      "shot_type": "High angle shot",
+      "description": "Ils se serrent les uns contre les autres.",
+      "image_prompt": {
+       "scene_description": "Ils se serrent les uns contre les autres.",
+       "composition": "high angle shot",
+       "lighting": "the first low sun raking sideways into a crack in the rock face",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot down into a narrow shelter packed with four bodies. High angle shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh8",
+      "shot_type": "Low angle shot",
+      "description": "Gros-Louis se roule en boule contre l'ouverture.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis se roule en boule contre l'ouverture.",
+       "composition": "low angle shot",
+       "lighting": "the first low sun raking sideways into a crack in the rock face",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of a spiny ball wedged into the mouth of the crevice. Low angle shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh9",
+      "shot_type": "Extreme close-up",
+      "description": "Son corps rond bouche le passage comme un bouchon vivant.",
+      "image_prompt": {
+       "scene_description": "Son corps rond bouche le passage comme un bouchon vivant.",
+       "composition": "extreme close-up",
+       "lighting": "the first low sun raking sideways into a crack in the rock face",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of brown spines packed tight against cold stone edges. Extreme close-up. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way; melt water beading and running down the stone, a draught drawing dust along the floor."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh10",
+      "shot_type": "Close-up",
+      "description": "A l'interieur, la paroi est couverte d'une fine couche de givre.",
+      "image_prompt": {
+       "scene_description": "A l'interieur, la paroi est couverte d'une fine couche de givre.",
+       "composition": "close-up",
+       "lighting": "the first low sun raking sideways into a crack in the rock face",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a thin frost skin covering a dark inner rock wall. Close-up. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh11",
+      "shot_type": "Medium wide shot",
+      "description": "Le premier rayon rasant se glisse par une fente au-dessus.",
+      "image_prompt": {
+       "scene_description": "Le premier rayon rasant se glisse par une fente au-dessus.",
+       "composition": "medium wide shot",
+       "lighting": "the first low sun raking sideways into a crack in the rock face",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of a narrow bar of sunlight entering through a slot above. Medium wide shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh12",
+      "shot_type": "Insert shot",
+      "description": "Le givre commence a fondre, goutte apres goutte.",
+      "image_prompt": {
+       "scene_description": "Le givre commence a fondre, goutte apres goutte.",
+       "composition": "insert shot",
+       "lighting": "the first low sun raking sideways into a crack in the rock face",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of frost beading into water and running down dark stone. Insert shot. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s5",
+    "scene_heading": "EXT. ANFRACTUOSITÉ ROCHEUSE - CONTINU",
+    "description": "Sous le givre fondant apparaissent d'anciennes gravures : trois symboles en cercle autour d'une pierre polie par des générations de mains.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "mystère, découverte retenue",
+    "shots": [
+     {
+      "shot_id": "s5_sh1",
+      "shot_type": "Extreme close-up",
+      "description": "Sous la pellicule d'eau, des lignes apparaissent.",
+      "image_prompt": {
+       "scene_description": "Sous la pellicule d'eau, des lignes apparaissent.",
+       "composition": "extreme close-up",
+       "lighting": "one bright bar of sunlight on wet engraved stone, the rest in shadow",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of carved lines emerging under a film of running meltwater. Extreme close-up. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh2",
+      "shot_type": "Insert shot",
+      "description": "Gravees profondement dans la roche, usees mais nettes.",
+      "image_prompt": {
+       "scene_description": "Gravees profondement dans la roche, usees mais nettes.",
+       "composition": "insert shot",
+       "lighting": "one bright bar of sunlight on wet engraved stone, the rest in shadow",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of deep worn grooves cut into hard dark stone. Insert shot. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh3",
+      "shot_type": "Close-up",
+      "description": "Un triangle pointu comme un sommet.",
+      "image_prompt": {
+       "scene_description": "Un triangle pointu comme un sommet.",
+       "composition": "close-up",
+       "lighting": "one bright bar of sunlight on wet engraved stone, the rest in shadow",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a sharp carved triangle filled with a thread of water. Close-up. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh4",
+      "shot_type": "Medium shot",
+      "description": "Une feuille recourbee comme une fronde de fougere.",
+      "image_prompt": {
+       "scene_description": "Une feuille recourbee comme une fronde de fougere.",
+       "composition": "medium shot",
+       "lighting": "one bright bar of sunlight on wet engraved stone, the rest in shadow",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a curved leaf shape cut into the rock beside the triangle. Medium shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh5",
+      "shot_type": "Extreme close-up",
+      "description": "Une goutte pleine comme une source.",
+      "image_prompt": {
+       "scene_description": "Une goutte pleine comme une source.",
+       "composition": "extreme close-up",
+       "lighting": "one bright bar of sunlight on wet engraved stone, the rest in shadow",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a carved teardrop holding a real bead of water. Extreme close-up. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh6",
+      "shot_type": "High angle shot",
+      "description": "Les trois formes disposees en cercle.",
+      "image_prompt": {
+       "scene_description": "Les trois formes disposees en cercle.",
+       "composition": "high angle shot",
+       "lighting": "one bright bar of sunlight on wet engraved stone, the rest in shadow",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of three carved symbols arranged around a circle. High angle shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh7",
+      "shot_type": "Medium close-up",
+      "description": "Au centre, une pierre plus lisse que le reste.",
+      "image_prompt": {
+       "scene_description": "Au centre, une pierre plus lisse que le reste.",
+       "composition": "medium close-up",
+       "lighting": "one bright bar of sunlight on wet engraved stone, the rest in shadow",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a smooth pale stone set at the centre of the carving. Medium close-up. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh8",
+      "shot_type": "Insert shot",
+      "description": "Polie comme par des generations de mains.",
+      "image_prompt": {
+       "scene_description": "Polie comme par des generations de mains.",
+       "composition": "insert shot",
+       "lighting": "one bright bar of sunlight on wet engraved stone, the rest in shadow",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a stone worn glassy smooth in the middle, rough at the edges. Insert shot. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh9",
+      "shot_type": "Medium wide shot",
+      "description": "Ti-Jacques se penche vers la paroi.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques se penche vers la paroi.",
+       "composition": "medium wide shot",
+       "lighting": "one bright bar of sunlight on wet engraved stone, the rest in shadow",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of a chameleon leaning in close to the carved rock. Medium wide shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh10",
+      "shot_type": "Extreme close-up",
+      "description": "Sa peau hesite entre le jaune et le vert.",
+      "image_prompt": {
+       "scene_description": "Sa peau hesite entre le jaune et le vert.",
+       "composition": "extreme close-up",
+       "lighting": "one bright bar of sunlight on wet engraved stone, the rest in shadow",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of scales flickering between yellow and green, neither settling, beside the old symbols carved around the polished stone. Extreme close-up. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh11",
+      "shot_type": "Tracking shot",
+      "description": "Il tend une patte vers la gravure centrale.",
+      "image_prompt": {
+       "scene_description": "Il tend une patte vers la gravure centrale.",
+       "composition": "tracking shot",
+       "lighting": "one bright bar of sunlight on wet engraved stone, the rest in shadow",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following a clawed hand reaching slowly for the smooth stone. Tracking shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh12",
+      "shot_type": "Close-up",
+      "description": "Il s'arrete a un souffle de la toucher.",
+      "image_prompt": {
+       "scene_description": "Il s'arrete a un souffle de la toucher.",
+       "composition": "close-up",
+       "lighting": "one bright bar of sunlight on wet engraved stone, the rest in shadow",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a claw stopped a hair's width from polished stone. Close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh13",
+      "shot_type": "Two shot",
+      "description": "Ca, ce n'est pas nouveau. C'est... vieux.",
+      "image_prompt": {
+       "scene_description": "Ca, ce n'est pas nouveau. C'est... vieux.",
+       "composition": "two shot",
+       "lighting": "one bright bar of sunlight on wet engraved stone, the rest in shadow",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of a chameleon and a chick facing a carved wall in half darkness. Two shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh14",
+      "shot_type": "Extreme close-up",
+      "description": "Zaza passe le bout d'une aile sur le contour du triangle.",
+      "image_prompt": {
+       "scene_description": "Zaza passe le bout d'une aile sur le contour du triangle.",
+       "composition": "extreme close-up",
+       "lighting": "one bright bar of sunlight on wet engraved stone, the rest in shadow",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a brown wingtip tracing a carved triangular groove. Extreme close-up. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh15",
+      "shot_type": "Medium shot",
+      "description": "Gros-Louis se deroule pour mieux voir.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis se deroule pour mieux voir.",
+       "composition": "medium shot",
+       "lighting": "one bright bar of sunlight on wet engraved stone, the rest in shadow",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a tenrec unrolling from a ball and craning forward. Medium shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh16",
+      "shot_type": "Insert shot",
+      "description": "Son goyavier oublie roule au sol.",
+      "image_prompt": {
+       "scene_description": "Son goyavier oublie roule au sol.",
+       "composition": "insert shot",
+       "lighting": "one bright bar of sunlight on wet engraved stone, the rest in shadow",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a guava rolling away unnoticed across cold rock. Insert shot. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way; melt water beading and running down the stone, a draught drawing dust along the floor."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh17",
+      "shot_type": "Full shot",
+      "description": "Dodoli reste immobile devant la pierre centrale.",
+      "image_prompt": {
+       "scene_description": "Dodoli reste immobile devant la pierre centrale.",
+       "composition": "full shot",
+       "lighting": "one bright bar of sunlight on wet engraved stone, the rest in shadow",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the round chick standing motionless before the carved circle. Full shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh18",
+      "shot_type": "Medium close-up",
+      "description": "Comme s'il la reconnaissait sans l'avoir jamais vue.",
+      "image_prompt": {
+       "scene_description": "Comme s'il la reconnaissait sans l'avoir jamais vue.",
+       "composition": "medium close-up",
+       "lighting": "one bright bar of sunlight on wet engraved stone, the rest in shadow",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick's eyes locked on smooth stone, beak shut. Medium close-up. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh19",
+      "shot_type": "Low angle shot",
+      "description": "La lumiere rasante coupe la fissure en deux.",
+      "image_prompt": {
+       "scene_description": "La lumiere rasante coupe la fissure en deux.",
+       "composition": "low angle shot",
+       "lighting": "one bright bar of sunlight on wet engraved stone, the rest in shadow",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of a hard bar of sunlight splitting the shelter in half. Low angle shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s6",
+    "scene_heading": "EXT. SOMMET DU PITON DES NEIGES - CONTINU",
+    "description": "Mano le Papangue surgit du ciel et se pose sans bruit à l'entrée de l'abri, fixant la gravure d'un œil qui semble la reconnaître.",
+    "characters": [
+     "Mano le Papangue",
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "arrivée solennelle",
+    "shots": [
+     {
+      "shot_id": "s6_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Au-dehors, une ombre glisse sur la roche rougeoyante.",
+      "image_prompt": {
+       "scene_description": "Au-dehors, une ombre glisse sur la roche rougeoyante.",
+       "composition": "extreme wide shot",
+       "lighting": "full early sun on the open plateau, the crevice mouth dark behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a circling shadow sliding across sunlit summit rock. Extreme wide shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh2",
+      "shot_type": "Aerial shot",
+      "description": "Mano plane en un cercle large et silencieux au-dessus du plateau.",
+      "image_prompt": {
+       "scene_description": "Mano plane en un cercle large et silencieux au-dessus du plateau.",
+       "composition": "aerial shot",
+       "lighting": "full early sun on the open plateau, the crevice mouth dark behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot of a small bird turning one wide silent circle above bare rock. Aerial shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain; wind lifting cinder dust off the stone, the cloud floor sliding slowly below."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh3",
+      "shot_type": "Medium wide shot",
+      "description": "Sa calotte bleu ciel et sa face blanche dans la lumiere.",
+      "image_prompt": {
+       "scene_description": "Sa calotte bleu ciel et sa face blanche dans la lumiere.",
+       "composition": "medium wide shot",
+       "lighting": "full early sun on the open plateau, the crevice mouth dark behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of a bird with a sky blue crown and a clean white face. Medium wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh4",
+      "shot_type": "Extreme close-up",
+      "description": "Ses ailes en degrade bleu, lavande, rose.",
+      "image_prompt": {
+       "scene_description": "Ses ailes en degrade bleu, lavande, rose.",
+       "composition": "extreme close-up",
+       "lighting": "full early sun on the open plateau, the crevice mouth dark behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of wing feathers graded from blue through lavender to pink, at the mouth of the rock crevice on bare summit stone. Extreme close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh5",
+      "shot_type": "Tracking shot",
+      "description": "Il se laisse tomber en un pique controle.",
+      "image_prompt": {
+       "scene_description": "Il se laisse tomber en un pique controle.",
+       "composition": "tracking shot",
+       "lighting": "full early sun on the open plateau, the crevice mouth dark behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following a controlled steep descent towards the rock. Tracking shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh6",
+      "shot_type": "Wide shot",
+      "description": "Il se pose sans bruit a l'entree de l'anfractuosite.",
+      "image_prompt": {
+       "scene_description": "Il se pose sans bruit a l'entree de l'anfractuosite.",
+       "composition": "wide shot",
+       "lighting": "full early sun on the open plateau, the crevice mouth dark behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a small bird alighting silently at the mouth of a rock crevice. Wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh7",
+      "shot_type": "Close-up",
+      "description": "Il replie ses ailes dans un froissement sec.",
+      "image_prompt": {
+       "scene_description": "Il replie ses ailes dans un froissement sec.",
+       "composition": "close-up",
+       "lighting": "full early sun on the open plateau, the crevice mouth dark behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of graded wings folding down flat in one crisp movement, on frost-wet rock at the entrance of the shelter. Close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh8",
+      "shot_type": "Medium shot",
+      "description": "Ses pattes orange sur la roche givree.",
+      "image_prompt": {
+       "scene_description": "Ses pattes orange sur la roche givree.",
+       "composition": "medium shot",
+       "lighting": "full early sun on the open plateau, the crevice mouth dark behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of bright orange feet standing on frost-dusted stone. Medium shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh9",
+      "shot_type": "High angle shot",
+      "description": "Il fixe la gravure, de l'autre cote de l'ouverture.",
+      "image_prompt": {
+       "scene_description": "Il fixe la gravure, de l'autre cote de l'ouverture.",
+       "composition": "high angle shot",
+       "lighting": "full early sun on the open plateau, the crevice mouth dark behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of a small bird facing the carved wall from outside the gap. High angle shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh10",
+      "shot_type": "Medium close-up",
+      "description": "Il regarde longtemps, sans rien dire.",
+      "image_prompt": {
+       "scene_description": "Il regarde longtemps, sans rien dire.",
+       "composition": "medium close-up",
+       "lighting": "full early sun on the open plateau, the crevice mouth dark behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a white face and straight orange beak held completely still, above the carved stone in the crevice mouth. Medium close-up. Bare frost-cracked summit basalt, cinder grit gathered in the hollows; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh11",
+      "shot_type": "Point of view shot",
+      "description": "Comme on regarde un vieil ami qu'on n'esperait plus revoir.",
+      "image_prompt": {
+       "scene_description": "Comme on regarde un vieil ami qu'on n'esperait plus revoir.",
+       "composition": "point of view shot",
+       "lighting": "full early sun on the open plateau, the crevice mouth dark behind",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. point of view shot of a wet carved circle glowing in a bar of sunlight. Point of view shot."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s7",
+    "scene_heading": "EXT. ANFRACTUOSITÉ ROCHEUSE - CONTINU",
+    "description": "Mano révèle la légende oubliée des trois Pierres d'Harmonie, une par cirque, gardiennes de l'équilibre entre montagne, forêt et eau.",
+    "characters": [
+     "Mano le Papangue",
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "révélation, transmission",
+    "shots": [
+     {
+      "shot_id": "s7_sh1",
+      "shot_type": "Medium shot",
+      "description": "Je me demandais qui la retrouverait, un jour.",
+      "image_prompt": {
+       "scene_description": "Je me demandais qui la retrouverait, un jour.",
+       "composition": "medium shot",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a small blue-crowned bird speaking at the crevice mouth. Medium shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh2",
+      "shot_type": "Close-up",
+      "description": "Tu la connais ?",
+      "image_prompt": {
+       "scene_description": "Tu la connais ?",
+       "composition": "close-up",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the chick's face turned sharply towards the bird. Close-up. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh3",
+      "shot_type": "Medium wide shot",
+      "description": "Mano s'avance d'un pas lourd et digne vers la paroi.",
+      "image_prompt": {
+       "scene_description": "Mano s'avance d'un pas lourd et digne vers la paroi.",
+       "composition": "medium wide shot",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of a small bird walking in slowly across the shelter floor. Medium wide shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh4",
+      "shot_type": "Extreme close-up",
+      "description": "Son bec orange droit designe le sommet grave.",
+      "image_prompt": {
+       "scene_description": "Son bec orange droit designe le sommet grave.",
+       "composition": "extreme close-up",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a straight orange beak aimed at a carved triangle. Extreme close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh5",
+      "shot_type": "Insert shot",
+      "description": "Puis la fougere.",
+      "image_prompt": {
+       "scene_description": "Puis la fougere.",
+       "composition": "insert shot",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a carved curled frond with water still running in its groove. Insert shot. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh6",
+      "shot_type": "Close-up",
+      "description": "Puis la goutte.",
+      "image_prompt": {
+       "scene_description": "Puis la goutte.",
+       "composition": "close-up",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a carved teardrop shape catching the light along one edge. Close-up. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh7",
+      "shot_type": "Medium close-up",
+      "description": "Les premiers gardiens de l'ile l'ont gravee. Avant meme moi.",
+      "image_prompt": {
+       "scene_description": "Les premiers gardiens de l'ile l'ont gravee. Avant meme moi.",
+       "composition": "medium close-up",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a white bird face lit from the side, beak barely moving. Medium close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh8",
+      "shot_type": "High angle shot",
+      "description": "Le cercle de symboles sous la lumiere rasante.",
+      "image_prompt": {
+       "scene_description": "Le cercle de symboles sous la lumiere rasante.",
+       "composition": "high angle shot",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of the whole carved circle raked by low sunlight. High angle shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh9",
+      "shot_type": "Extreme close-up",
+      "description": "La pierre centrale polie luit faiblement.",
+      "image_prompt": {
+       "scene_description": "La pierre centrale polie luit faiblement.",
+       "composition": "extreme close-up",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a smooth central stone holding a dull wet sheen. Extreme close-up. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh10",
+      "shot_type": "Medium shot",
+      "description": "Trois pierres d'harmonie. Une par cirque.",
+      "image_prompt": {
+       "scene_description": "Trois pierres d'harmonie. Une par cirque.",
+       "composition": "medium shot",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a bird beside carved rock with three shapes visible behind. Medium shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh11",
+      "shot_type": "Insert shot",
+      "description": "Trois entailles distinctes autour du cercle.",
+      "image_prompt": {
+       "scene_description": "Trois entailles distinctes autour du cercle.",
+       "composition": "insert shot",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of three separate deep notches spaced around a carved ring. Insert shot. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh12",
+      "shot_type": "Wide shot",
+      "description": "Salazie. Cilaos. Mafate.",
+      "image_prompt": {
+       "scene_description": "Salazie. Cilaos. Mafate.",
+       "composition": "wide shot",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of four listeners ranged along a carved wall in half light. Wide shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh13",
+      "shot_type": "Low angle shot",
+      "description": "Cachees depuis des generations.",
+      "image_prompt": {
+       "scene_description": "Cachees depuis des generations.",
+       "composition": "low angle shot",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of a carved wall rising above the group into shadow. Low angle shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh14",
+      "shot_type": "Extreme close-up",
+      "description": "Ti-Jacques, la peau jaune vif.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques, la peau jaune vif.",
+       "composition": "extreme close-up",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of scales flared into a hard bright yellow, beside the meltwater shining in the carved symbols. Extreme close-up. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh15",
+      "shot_type": "Medium close-up",
+      "description": "Cachees pourquoi ?",
+      "image_prompt": {
+       "scene_description": "Cachees pourquoi ?",
+       "composition": "medium close-up",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a chameleon's mouth open, both eyes forward at once. Medium close-up. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh16",
+      "shot_type": "Full shot",
+      "description": "Mano se tait un instant.",
+      "image_prompt": {
+       "scene_description": "Mano se tait un instant.",
+       "composition": "full shot",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of a small bird standing perfectly still in the middle of the shelter. Full shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh17",
+      "shot_type": "Close-up",
+      "description": "L'oeil toujours fixe sur la pierre centrale polie.",
+      "image_prompt": {
+       "scene_description": "L'oeil toujours fixe sur la pierre centrale polie.",
+       "composition": "close-up",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a bright unblinking bird eye reflecting a pale smooth stone. Close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh18",
+      "shot_type": "Two shot",
+      "description": "Mano et Dodoli de part et d'autre de la gravure.",
+      "image_prompt": {
+       "scene_description": "Mano et Dodoli de part et d'autre de la gravure.",
+       "composition": "two shot",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of a blue-crowned bird and a round chick either side of a carving. Two shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh19",
+      "shot_type": "Medium wide shot",
+      "description": "Chacune garde l'equilibre de son cirque.",
+      "image_prompt": {
+       "scene_description": "Chacune garde l'equilibre de son cirque.",
+       "composition": "medium wide shot",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the group gathered around three carved symbols. Medium wide shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh20",
+      "shot_type": "Insert shot",
+      "description": "Montagne, foret, eau : les trois symboles alignes par la lumiere.",
+      "image_prompt": {
+       "scene_description": "Montagne, foret, eau : les trois symboles alignes par la lumiere.",
+       "composition": "insert shot",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of three carvings caught in one narrow strip of sunlight. Insert shot. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh21",
+      "shot_type": "High angle shot",
+      "description": "Le groupe serre dans la penombre de l'abri.",
+      "image_prompt": {
+       "scene_description": "Le groupe serre dans la penombre de l'abri.",
+       "composition": "high angle shot",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of four bodies packed into a small dim rock shelter. High angle shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh22",
+      "shot_type": "Extreme close-up",
+      "description": "Le givre fond encore, goutte a goutte.",
+      "image_prompt": {
+       "scene_description": "Le givre fond encore, goutte a goutte.",
+       "composition": "extreme close-up",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a single meltwater drop swelling on cold stone. Extreme close-up. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way; melt water beading and running down the stone, a draught drawing dust along the floor."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh23",
+      "shot_type": "Medium shot",
+      "description": "Personne ne les cherche plus. Depuis tres longtemps.",
+      "image_prompt": {
+       "scene_description": "Personne ne les cherche plus. Depuis tres longtemps.",
+       "composition": "medium shot",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a bird turning away from the wall, wings still folded. Medium shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh24",
+      "shot_type": "Tracking shot",
+      "description": "Une goutte glisse le long d'une entaille gravee.",
+      "image_prompt": {
+       "scene_description": "Une goutte glisse le long d'une entaille gravee.",
+       "composition": "tracking shot",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following one drop running the full length of a carved groove. Tracking shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh25",
+      "shot_type": "Low angle shot",
+      "description": "La fente de lumiere au-dessus d'eux s'elargit.",
+      "image_prompt": {
+       "scene_description": "La fente de lumiere au-dessus d'eux s'elargit.",
+       "composition": "low angle shot",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of a slot of sky widening bright above four small heads. Low angle shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh26",
+      "shot_type": "Point of view shot",
+      "description": "La paroi entiere, vue d'en bas, couverte de traits.",
+      "image_prompt": {
+       "scene_description": "La paroi entiere, vue d'en bas, couverte de traits.",
+       "composition": "point of view shot",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. point of view shot up a carved rock wall covered in worn lines. Point of view shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh27",
+      "shot_type": "Medium close-up",
+      "description": "Dodoli fixe la pierre polie sans ciller.",
+      "image_prompt": {
+       "scene_description": "Dodoli fixe la pierre polie sans ciller.",
+       "composition": "medium close-up",
+       "lighting": "warm reflected light inside the shelter, meltwater shining in the carvings",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick's round eyes wide open on smooth pale stone. Medium close-up. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s8",
+    "scene_heading": "EXT. ANFRACTUOSITÉ ROCHEUSE - VISION",
+    "description": "Le temps semble se suspendre : une vision fugace montre d'anciens gardiens portant les pierres vers les trois cirques, avant de s'effacer dans la brume.",
+    "characters": [],
+    "mood": "hors du temps, rêverie dorée",
+    "shots": [
+     {
+      "shot_id": "s8_sh1",
+      "shot_type": "Extreme close-up",
+      "description": "La lumiere doree du givre fondant danse sur la paroi.",
+      "image_prompt": {
+       "scene_description": "La lumiere doree du givre fondant danse sur la paroi.",
+       "composition": "extreme close-up",
+       "lighting": "gold light off dripping frost throwing moving shadows across the wall",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of gold light rippling on wet rock as water runs over it. Extreme close-up. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh2",
+      "shot_type": "Insert shot",
+      "description": "Des ombres mouvantes prennent forme.",
+      "image_prompt": {
+       "scene_description": "Des ombres mouvantes prennent forme.",
+       "composition": "insert shot",
+       "lighting": "gold light off dripping frost throwing moving shadows across the wall",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of moving shadows resolving into shapes on a stone wall. Insert shot. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh3",
+      "shot_type": "Wide shot",
+      "description": "Des silhouettes anciennes, indistinctes.",
+      "image_prompt": {
+       "scene_description": "Des silhouettes anciennes, indistinctes.",
+       "composition": "wide shot",
+       "lighting": "gold light off dripping frost throwing moving shadows across the wall",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of blurred ancient figures walking through shifting shadow. Wide shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh4",
+      "shot_type": "Medium shot",
+      "description": "Chacune porte une pierre luisante.",
+      "image_prompt": {
+       "scene_description": "Chacune porte une pierre luisante.",
+       "composition": "medium shot",
+       "lighting": "gold light off dripping frost throwing moving shadows across the wall",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a shadow figure carrying a single glowing stone. Medium shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh5",
+      "shot_type": "Extreme wide shot",
+      "description": "L'une vers des remparts verdoyants.",
+      "image_prompt": {
+       "scene_description": "L'une vers des remparts verdoyants.",
+       "composition": "extreme wide shot",
+       "lighting": "gold light off dripping frost throwing moving shadows across the wall",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a figure moving towards immense green cliff walls. Extreme wide shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh6",
+      "shot_type": "High angle shot",
+      "description": "L'une vers des sommets rocheux.",
+      "image_prompt": {
+       "scene_description": "L'une vers des sommets rocheux.",
+       "composition": "high angle shot",
+       "lighting": "gold light off dripping frost throwing moving shadows across the wall",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of a figure crossing towards bare grey rocky peaks. High angle shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh7",
+      "shot_type": "Low angle shot",
+      "description": "L'une vers des ravines profondes.",
+      "image_prompt": {
+       "scene_description": "L'une vers des ravines profondes.",
+       "composition": "low angle shot",
+       "lighting": "gold light off dripping frost throwing moving shadows across the wall",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of a figure descending into deep shadowed gorges. Low angle shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh8",
+      "shot_type": "Tracking shot",
+      "description": "Elles s'effacent, avalees par la brume et le temps.",
+      "image_prompt": {
+       "scene_description": "Elles s'effacent, avalees par la brume et le temps.",
+       "composition": "tracking shot",
+       "lighting": "gold light off dripping frost throwing moving shadows across the wall",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following shapes dissolving into thick drifting mist. Tracking shot. A shelter split into the summit basalt, walls of columnar fracture, red laterite grit drifted over the stone floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh9",
+      "shot_type": "Medium close-up",
+      "description": "L'image se dissout aussi vite qu'elle est apparue.",
+      "image_prompt": {
+       "scene_description": "L'image se dissout aussi vite qu'elle est apparue.",
+       "composition": "medium close-up",
+       "lighting": "gold light off dripping frost throwing moving shadows across the wall",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of shadow shapes flattening back into plain wet rock. Medium close-up. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh10",
+      "shot_type": "Close-up",
+      "description": "Il ne reste que la roche et le givre qui goutte.",
+      "image_prompt": {
+       "scene_description": "Il ne reste que la roche et le givre qui goutte.",
+       "composition": "close-up",
+       "lighting": "gold light off dripping frost throwing moving shadows across the wall",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of bare dark stone with one drop of meltwater falling. Close-up. Columnar basalt close on both sides, red laterite grit and melting frost on the floor; one low dawn sunbeam entering from the east mouth, a bright bar across the floor, the rest cool shadow; rough porous rock, wet where the frost gives way."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s9",
+    "scene_heading": "EXT. SOMMET DU PITON DES NEIGES - CONTINU",
+    "description": "Le groupe ressort dans la lumière du matin et prend, chacun à sa manière, la décision de partir : direction Salazie, le premier cirque.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "élan, décision",
+    "shots": [
+     {
+      "shot_id": "s9_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Le groupe ressort dans la lumiere deja plus haute du matin.",
+      "image_prompt": {
+       "scene_description": "Le groupe ressort dans la lumiere deja plus haute du matin.",
+       "composition": "extreme wide shot",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of four figures coming out onto a sunlit summit plateau. Extreme wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh2",
+      "shot_type": "Wide shot",
+      "description": "Le plateau baigne de soleil.",
+      "image_prompt": {
+       "scene_description": "Le plateau baigne de soleil.",
+       "composition": "wide shot",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of bare rock flooded with clean high morning light. Wide shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh3",
+      "shot_type": "Full shot",
+      "description": "Zaza est la premiere dehors, ailes deja a moitie deployees.",
+      "image_prompt": {
+       "scene_description": "Zaza est la premiere dehors, ailes deja a moitie deployees.",
+       "composition": "full shot",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of a cream-yellow bird outside first, wings half opened. Full shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh4",
+      "shot_type": "Aerial shot",
+      "description": "Tournee vers l'horizon vert qui se devine au nord.",
+      "image_prompt": {
+       "scene_description": "Tournee vers l'horizon vert qui se devine au nord.",
+       "composition": "aerial shot",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot over the bird's back towards a distant green horizon. Aerial shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh5",
+      "shot_type": "Point of view shot",
+      "description": "Une ligne verte tres loin sous les nuages.",
+      "image_prompt": {
+       "scene_description": "Une ligne verte tres loin sous les nuages.",
+       "composition": "point of view shot",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. point of view shot of a thin band of deep green far beneath cloud. Point of view shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh6",
+      "shot_type": "Medium close-up",
+      "description": "Salazie, c'est par la. On y va ?",
+      "image_prompt": {
+       "scene_description": "Salazie, c'est par la. On y va ?",
+       "composition": "medium close-up",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a cream-yellow face turned back over her shoulder, on bare summit rock with the cloud sea behind. Medium close-up. Bare frost-cracked summit basalt, cinder grit gathered in the hollows; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh7",
+      "shot_type": "Medium shot",
+      "description": "Ti-Jacques hesite sur le seuil.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques hesite sur le seuil.",
+       "composition": "medium shot",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a chameleon stopped at the edge of the crevice mouth. Medium shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh8",
+      "shot_type": "Extreme close-up",
+      "description": "Sa peau passe du jaune au vert et retour.",
+      "image_prompt": {
+       "scene_description": "Sa peau passe du jaune au vert et retour.",
+       "composition": "extreme close-up",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of colour running back and forth across scaled skin, against the pale summit rock in clean morning light. Extreme close-up. Bare frost-cracked summit basalt, cinder grit gathered in the hollows."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh9",
+      "shot_type": "Insert shot",
+      "description": "Ses griffes serrees sur le rebord de pierre.",
+      "image_prompt": {
+       "scene_description": "Ses griffes serrees sur le rebord de pierre.",
+       "composition": "insert shot",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of small claws gripping the lip of a rock threshold. Insert shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh10",
+      "shot_type": "Low angle shot",
+      "description": "Pour la premiere fois, il ne recule pas d'un pas.",
+      "image_prompt": {
+       "scene_description": "Pour la premiere fois, il ne recule pas d'un pas.",
+       "composition": "low angle shot",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of a chameleon standing his ground against a bright sky. Low angle shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh11",
+      "shot_type": "Close-up",
+      "description": "Il expire longuement, un petit nuage blanc devant son museau.",
+      "image_prompt": {
+       "scene_description": "Il expire longuement, un petit nuage blanc devant son museau.",
+       "composition": "close-up",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a long breath steaming out in front of a scaled snout, in the cold air over frost-shattered summit rock. Close-up. Bare frost-cracked summit basalt, cinder grit gathered in the hollows; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; wind lifting cinder dust off the stone, the cloud floor sliding slowly below."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh12",
+      "shot_type": "Extreme close-up",
+      "description": "Sa peau se stabilise sur un vert decide.",
+      "image_prompt": {
+       "scene_description": "Sa peau se stabilise sur un vert decide.",
+       "composition": "extreme close-up",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of scales settling into one firm even green, above the bare cinder gravel of the summit. Extreme close-up. Bare frost-cracked summit basalt, cinder grit gathered in the hollows; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh13",
+      "shot_type": "Medium close-up",
+      "description": "D'accord. On y va.",
+      "image_prompt": {
+       "scene_description": "D'accord. On y va.",
+       "composition": "medium close-up",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a chameleon's face, calm green, both eyes forward. Medium close-up. Bare frost-cracked summit basalt, cinder grit gathered in the hollows; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh14",
+      "shot_type": "Full shot",
+      "description": "Gros-Louis se met debout, la bouche pleine.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis se met debout, la bouche pleine.",
+       "composition": "full shot",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of a tenrec standing up with his cheeks visibly full. Full shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh15",
+      "shot_type": "Tracking shot",
+      "description": "J'apporte des goyaviers pour la route.",
+      "image_prompt": {
+       "scene_description": "J'apporte des goyaviers pour la route.",
+       "composition": "tracking shot",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following a tenrec scuttling about gathering fallen guavas. Tracking shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh16",
+      "shot_type": "Insert shot",
+      "description": "Il fourre des goyaviers dans les plis de son ventre rond.",
+      "image_prompt": {
+       "scene_description": "Il fourre des goyaviers dans les plis de son ventre rond.",
+       "composition": "insert shot",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of guavas pushed into folds of skin above short round legs. Insert shot. Bare frost-cracked summit basalt, cinder grit gathered in the hollows; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh17",
+      "shot_type": "High angle shot",
+      "description": "Il en laisse echapper la moitie sur la roche.",
+      "image_prompt": {
+       "scene_description": "Il en laisse echapper la moitie sur la roche.",
+       "composition": "high angle shot",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of guavas bouncing away across bare stone. High angle shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh18",
+      "shot_type": "Medium wide shot",
+      "description": "Sans jamais cesser de sourire.",
+      "image_prompt": {
+       "scene_description": "Sans jamais cesser de sourire.",
+       "composition": "medium wide shot",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of a grinning tenrec surrounded by dropped fruit. Medium wide shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh19",
+      "shot_type": "Two shot",
+      "description": "Dodoli regarde une derniere fois vers la Roche Ecrite.",
+      "image_prompt": {
+       "scene_description": "Dodoli regarde une derniere fois vers la Roche Ecrite.",
+       "composition": "two shot",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of a chick and a chameleon both facing the same far ridge. Two shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh20",
+      "shot_type": "Extreme wide shot",
+      "description": "L'arete lointaine au-dessus de la mer de nuages.",
+      "image_prompt": {
+       "scene_description": "L'arete lointaine au-dessus de la mer de nuages.",
+       "composition": "extreme wide shot",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a distant crest standing above a bright cloud floor. Extreme wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh21",
+      "shot_type": "Medium shot",
+      "description": "On part chercher la premiere pierre.",
+      "image_prompt": {
+       "scene_description": "On part chercher la premiere pierre.",
+       "composition": "medium shot",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick turning back to the group, beak set. Medium shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh22",
+      "shot_type": "Wide shot",
+      "description": "Les quatre au bord du plateau, prets.",
+      "image_prompt": {
+       "scene_description": "Les quatre au bord du plateau, prets.",
+       "composition": "wide shot",
+       "lighting": "the sun properly up, hard clean light on bare summit rock",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of four small figures lined up at the edge of the summit. Wide shot."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s10",
+    "scene_heading": "EXT. SOMMET DU PITON DES NEIGES - CONTINU",
+    "description": "Mano choisit de rester en haut, gardien comme toujours, et laisse le groupe partir seul affronter la route qui est désormais la leur.",
+    "characters": [
+     "Mano le Papangue",
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "tendresse, passage de relais",
+    "shots": [
+     {
+      "shot_id": "s10_sh1",
+      "shot_type": "Medium wide shot",
+      "description": "Mano ne bouge pas de son rocher.",
+      "image_prompt": {
+       "scene_description": "Mano ne bouge pas de son rocher.",
+       "composition": "medium wide shot",
+       "lighting": "high morning light on the summit, pale rock under a deep blue sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of a small bird settled unmoving on a summit boulder. Medium wide shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh2",
+      "shot_type": "Medium shot",
+      "description": "Dodoli se tourne vers lui.",
+      "image_prompt": {
+       "scene_description": "Dodoli se tourne vers lui.",
+       "composition": "medium shot",
+       "lighting": "high morning light on the summit, pale rock under a deep blue sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the round chick turning to face the perched bird. Medium shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh3",
+      "shot_type": "Extreme close-up",
+      "description": "Une question silencieuse dans son regard.",
+      "image_prompt": {
+       "scene_description": "Une question silencieuse dans son regard.",
+       "composition": "extreme close-up",
+       "lighting": "high morning light on the summit, pale rock under a deep blue sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of the chick's round eyes lifted, beak closed tight. Extreme close-up. Bare frost-cracked summit basalt, cinder grit gathered in the hollows; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh4",
+      "shot_type": "Two shot",
+      "description": "Viens-tu avec nous ?",
+      "image_prompt": {
+       "scene_description": "Viens-tu avec nous ?",
+       "composition": "two shot",
+       "lighting": "high morning light on the summit, pale rock under a deep blue sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of a chick below and a blue-crowned bird above on a rock. Two shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh5",
+      "shot_type": "Close-up",
+      "description": "Cette route, c'est la votre a marcher.",
+      "image_prompt": {
+       "scene_description": "Cette route, c'est la votre a marcher.",
+       "composition": "close-up",
+       "lighting": "high morning light on the summit, pale rock under a deep blue sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a white face and straight orange beak against bright sky. Close-up. Bare frost-cracked summit basalt, cinder grit gathered in the hollows; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh6",
+      "shot_type": "Low angle shot",
+      "description": "Mano dresse sur la pierre, calotte bleue contre le ciel.",
+      "image_prompt": {
+       "scene_description": "Mano dresse sur la pierre, calotte bleue contre le ciel.",
+       "composition": "low angle shot",
+       "lighting": "high morning light on the summit, pale rock under a deep blue sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of a blue crown outlined against deep morning blue, perched on a bare summit boulder. Low angle shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh7",
+      "shot_type": "Wide shot",
+      "description": "Je veillerai, comme toujours, d'en haut.",
+      "image_prompt": {
+       "scene_description": "Je veillerai, comme toujours, d'en haut.",
+       "composition": "wide shot",
+       "lighting": "high morning light on the summit, pale rock under a deep blue sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of one small bird alone on a boulder above an empty plateau. Wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh8",
+      "shot_type": "Aerial shot",
+      "description": "Le plateau vu d'en haut, minuscule.",
+      "image_prompt": {
+       "scene_description": "Le plateau vu d'en haut, minuscule.",
+       "composition": "aerial shot",
+       "lighting": "high morning light on the summit, pale rock under a deep blue sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot looking straight down on a tiny summit and four small figures. Aerial shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh9",
+      "shot_type": "Medium close-up",
+      "description": "Dodoli hoche la tete.",
+      "image_prompt": {
+       "scene_description": "Dodoli hoche la tete.",
+       "composition": "medium close-up",
+       "lighting": "high morning light on the summit, pale rock under a deep blue sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick nodding once, slowly. Medium close-up. Bare frost-cracked summit basalt, cinder grit gathered in the hollows; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh10",
+      "shot_type": "Extreme close-up",
+      "description": "Un respect neuf, sans besoin d'explication.",
+      "image_prompt": {
+       "scene_description": "Un respect neuf, sans besoin d'explication.",
+       "composition": "extreme close-up",
+       "lighting": "high morning light on the summit, pale rock under a deep blue sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a small orange beak closing and a head dipping, above the bare pale rock of the summit plateau. Extreme close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh11",
+      "shot_type": "Insert shot",
+      "description": "Merci, Mano.",
+      "image_prompt": {
+       "scene_description": "Merci, Mano.",
+       "composition": "insert shot",
+       "lighting": "high morning light on the summit, pale rock under a deep blue sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of two orange feet planted still on bare stone. Insert shot. Bare frost-cracked summit basalt, cinder grit gathered in the hollows; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh12",
+      "shot_type": "High angle shot",
+      "description": "Mano incline la tete une fraction de seconde.",
+      "image_prompt": {
+       "scene_description": "Mano incline la tete une fraction de seconde.",
+       "composition": "high angle shot",
+       "lighting": "high morning light on the summit, pale rock under a deep blue sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of a small bird's head tipping briefly forward. High angle shot. The bare frost-shattered summit dome of black basalt and cinder gravel, the sea of clouds spread far below; the first sunrise light striking level from the east, rock rimlit orange, cool shadows stretched far to the west; rough porous rock, sharp dry grain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh13",
+      "shot_type": "Full shot",
+      "description": "Puis reporte son regard vers le nord.",
+      "image_prompt": {
+       "scene_description": "Puis reporte son regard vers le nord.",
+       "composition": "full shot",
+       "lighting": "high morning light on the summit, pale rock under a deep blue sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of a bird turning his whole body north on his rock. Full shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh14",
+      "shot_type": "Point of view shot",
+      "description": "Salazie, quelque part sous les nuages.",
+      "image_prompt": {
+       "scene_description": "Salazie, quelque part sous les nuages.",
+       "composition": "point of view shot",
+       "lighting": "high morning light on the summit, pale rock under a deep blue sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. point of view shot of green country half hidden under a broken cloud floor. Point of view shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh15",
+      "shot_type": "Tracking shot",
+      "description": "Le vent lisse ses plumes degradees.",
+      "image_prompt": {
+       "scene_description": "Le vent lisse ses plumes degradees.",
+       "composition": "tracking shot",
+       "lighting": "high morning light on the summit, pale rock under a deep blue sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following wind combing along blue, lavender and pink feathers, on the open summit plateau of bare pale rock. Tracking shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh16",
+      "shot_type": "Extreme wide shot",
+      "description": "Une petite silhouette immobile sur un sommet immense.",
+      "image_prompt": {
+       "scene_description": "Une petite silhouette immobile sur un sommet immense.",
+       "composition": "extreme wide shot",
+       "lighting": "high morning light on the summit, pale rock under a deep blue sky",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of one tiny motionless bird on a vast bare summit. Extreme wide shot."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s11",
+    "scene_heading": "EXT. BORD DU PLATEAU - CONTINU",
+    "description": "Au moment de partir, Dodoli trébuche comme au premier jour — mais cette fois, Ti-Jacques le rattrape sans la moindre panique.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "complicité amusée, tendresse",
+    "shots": [
+     {
+      "shot_id": "s11_sh1",
+      "shot_type": "Wide shot",
+      "description": "Le groupe s'apprete a redescendre.",
+      "image_prompt": {
+       "scene_description": "Le groupe s'apprete a redescendre.",
+       "composition": "wide shot",
+       "lighting": "bright morning sun along the plateau edge, shadows short and sharp",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of four figures gathering at the head of the downward path. Wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh2",
+      "shot_type": "Tracking shot",
+      "description": "Dodoli part le premier vers le sentier.",
+      "image_prompt": {
+       "scene_description": "Dodoli part le premier vers le sentier.",
+       "composition": "tracking shot",
+       "lighting": "bright morning sun along the plateau edge, shadows short and sharp",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the chick hurrying ahead onto loose lava gravel. Tracking shot. Low dawn light raking from the east, shadows reaching far to the west over the stone; rough dry stone, loose grit."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh3",
+      "shot_type": "Extreme close-up",
+      "description": "Il trebuche sur une arete de lave.",
+      "image_prompt": {
+       "scene_description": "Il trebuche sur une arete de lave.",
+       "composition": "extreme close-up",
+       "lighting": "bright morning sun along the plateau edge, shadows short and sharp",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of an orange foot catching on a sharp lava ridge. Extreme close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh4",
+      "shot_type": "Medium shot",
+      "description": "Ti-Jacques est deja la, une patte tendue.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques est deja la, une patte tendue.",
+       "composition": "medium shot",
+       "lighting": "bright morning sun along the plateau edge, shadows short and sharp",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a chameleon braced on the black rock, one green foreleg stretched out. Medium shot. The lip of a bare basalt plateau, cinder gravel and low wind-flattened scrub, the drop falling into cloud; low dawn light raking from the east, shadows reaching far to the west over the stone; rough dry stone, loose grit."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh5",
+      "shot_type": "Insert shot",
+      "description": "Il le rattrape sans un sursaut.",
+      "image_prompt": {
+       "scene_description": "Il le rattrape sans un sursaut.",
+       "composition": "insert shot",
+       "lighting": "bright morning sun along the plateau edge, shadows short and sharp",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a clawed hand closing steadily on a small rounded wing, at the plateau edge above loose lava gravel. Insert shot. Low dawn light raking from the east, shadows reaching far to the west over the stone; rough dry stone, loose grit."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh6",
+      "shot_type": "Close-up",
+      "description": "Sa peau reste d'un vert parfaitement calme.",
+      "image_prompt": {
+       "scene_description": "Sa peau reste d'un vert parfaitement calme.",
+       "composition": "close-up",
+       "lighting": "bright morning sun along the plateau edge, shadows short and sharp",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of scales holding one steady untroubled green, against the sunlit black rock of the plateau edge. Close-up. Cinder gravel and cracked basalt right at the edge; rough dry stone, loose grit."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh7",
+      "shot_type": "Two shot",
+      "description": "Toujours pareil, toi.",
+      "image_prompt": {
+       "scene_description": "Toujours pareil, toi.",
+       "composition": "two shot",
+       "lighting": "bright morning sun along the plateau edge, shadows short and sharp",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of a green chameleon steadying a sprawling round chick. Two shot. The lip of a bare basalt plateau, cinder gravel and low wind-flattened scrub, the drop falling into cloud; low dawn light raking from the east, shadows reaching far to the west over the stone; rough dry stone, loose grit."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh8",
+      "shot_type": "Medium close-up",
+      "description": "Toujours la, toi. Sourire large.",
+      "image_prompt": {
+       "scene_description": "Toujours la, toi. Sourire large.",
+       "composition": "medium close-up",
+       "lighting": "bright morning sun along the plateau edge, shadows short and sharp",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a wide grin spreading across a small orange beak, on the bright plateau edge above the lava gravel. Medium close-up. Low dawn light raking from the east, shadows reaching far to the west over the stone; rough dry stone, loose grit."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh9",
+      "shot_type": "Aerial shot",
+      "description": "Zaza s'elance en un grand cercle joyeux.",
+      "image_prompt": {
+       "scene_description": "Zaza s'elance en un grand cercle joyeux.",
+       "composition": "aerial shot",
+       "lighting": "bright morning sun along the plateau edge, shadows short and sharp",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot of a bird sweeping into a wide loop over the descending path. Aerial shot. The lip of a bare basalt plateau, cinder gravel and low wind-flattened scrub, the drop falling into cloud; low dawn light raking from the east, shadows reaching far to the west over the stone; rough dry stone, loose grit."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh10",
+      "shot_type": "Low angle shot",
+      "description": "Elle invite les autres a la suivre.",
+      "image_prompt": {
+       "scene_description": "Elle invite les autres a la suivre.",
+       "composition": "low angle shot",
+       "lighting": "bright morning sun along the plateau edge, shadows short and sharp",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of a bird banking overhead with both wings fully spread. Low angle shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh11",
+      "shot_type": "Full shot",
+      "description": "Gros-Louis s'engage sur le sentier en dandinant.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis s'engage sur le sentier en dandinant.",
+       "composition": "full shot",
+       "lighting": "bright morning sun along the plateau edge, shadows short and sharp",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of a tenrec waddling onto the downhill track, spines swaying. Full shot. The lip of a bare basalt plateau, cinder gravel and low wind-flattened scrub, the drop falling into cloud; low dawn light raking from the east, shadows reaching far to the west over the stone; rough dry stone, loose grit."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh12",
+      "shot_type": "High angle shot",
+      "description": "Le ventre gonfle de goyaviers.",
+      "image_prompt": {
+       "scene_description": "Le ventre gonfle de goyaviers.",
+       "composition": "high angle shot",
+       "lighting": "bright morning sun along the plateau edge, shadows short and sharp",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of a bulging belly packed with fruit above short legs. High angle shot."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s12",
+    "scene_heading": "EXT. DESCENTE DU PITON DES NEIGES - MATIN",
+    "description": "Les quatre amis redescendent vers la mer de nuages qui se déchire, laissant deviner au loin les remparts verdoyants de Salazie : la quête commence.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "épique, départ, espoir",
+    "shots": [
+     {
+      "shot_id": "s12_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Les quatre redescendent le sentier de lave.",
+      "image_prompt": {
+       "scene_description": "Les quatre redescendent le sentier de lave.",
+       "composition": "extreme wide shot",
+       "lighting": "wide golden morning light over the descent and the breaking cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of four tiny figures descending a black lava switchback. Extreme wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh2",
+      "shot_type": "Wide shot",
+      "description": "Minuscules contre l'immensite du sommet qui rapetisse.",
+      "image_prompt": {
+       "scene_description": "Minuscules contre l'immensite du sommet qui rapetisse.",
+       "composition": "wide shot",
+       "lighting": "wide golden morning light over the descent and the breaking cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a huge summit mass shrinking behind four small walkers. Wide shot. A steep scree slope of black cinder and broken basalt giving way to the first tussock grass, the sea of clouds tearing open below; clear morning light from the left, crisp small shadows, air washed and transparent; rough loose stone, dusty and dry."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh3",
+      "shot_type": "High angle shot",
+      "description": "La roche rougeoyante derriere eux.",
+      "image_prompt": {
+       "scene_description": "La roche rougeoyante derriere eux.",
+       "composition": "high angle shot",
+       "lighting": "wide golden morning light over the descent and the breaking cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of sunlit red-lit rock falling away behind the group. High angle shot. A steep scree slope of black cinder and broken basalt giving way to the first tussock grass, the sea of clouds tearing open below; rough loose stone, dusty and dry."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh4",
+      "shot_type": "Medium wide shot",
+      "description": "Devant, la mer de nuages commence a se dechirer.",
+      "image_prompt": {
+       "scene_description": "Devant, la mer de nuages commence a se dechirer.",
+       "composition": "medium wide shot",
+       "lighting": "wide golden morning light over the descent and the breaking cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of a cloud floor beginning to open into ragged holes. Medium wide shot. A steep scree slope of black cinder and broken basalt giving way to the first tussock grass, the sea of clouds tearing open below; clear morning light from the left, crisp small shadows, air washed and transparent; rough loose stone, dusty and dry."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh5",
+      "shot_type": "Insert shot",
+      "description": "Des trouees s'ouvrent dans la nappe blanche.",
+      "image_prompt": {
+       "scene_description": "Des trouees s'ouvrent dans la nappe blanche.",
+       "composition": "insert shot",
+       "lighting": "wide golden morning light over the descent and the breaking cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a gap tearing open in a white cloud surface. Insert shot. Black cinder and basalt scree shifting underfoot, first tufts of dry highland grass; clear morning light from the left, crisp small shadows, air washed and transparent; rough loose stone, dusty and dry."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh6",
+      "shot_type": "Extreme wide shot",
+      "description": "Tres loin au nord, des remparts d'un vert profond.",
+      "image_prompt": {
+       "scene_description": "Tres loin au nord, des remparts d'un vert profond.",
+       "composition": "extreme wide shot",
+       "lighting": "wide golden morning light over the descent and the breaking cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of enormous deep green cliff walls far to the north. Extreme wide shot. A steep scree slope of black cinder and broken basalt giving way to the first tussock grass, the sea of clouds tearing open below; clear morning light from the left, crisp small shadows, air washed and transparent; rough loose stone, dusty and dry."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh7",
+      "shot_type": "Point of view shot",
+      "description": "Un vert qui n'existe nulle part ailleurs sur l'ile.",
+      "image_prompt": {
+       "scene_description": "Un vert qui n'existe nulle part ailleurs sur l'ile.",
+       "composition": "point of view shot",
+       "lighting": "wide golden morning light over the descent and the breaking cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. point of view shot of a green so saturated it separates from every other slope. Point of view shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh8",
+      "shot_type": "Aerial shot",
+      "description": "Zaza ouvre la marche dans les airs.",
+      "image_prompt": {
+       "scene_description": "Zaza ouvre la marche dans les airs.",
+       "composition": "aerial shot",
+       "lighting": "wide golden morning light over the descent and the breaking cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. aerial shot of a bird leading out ahead and below the summit. Aerial shot. A steep scree slope of black cinder and broken basalt giving way to the first tussock grass, the sea of clouds tearing open below; clear morning light from the left, crisp small shadows, air washed and transparent; rough loose stone, dusty and dry."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh9",
+      "shot_type": "Medium shot",
+      "description": "Ti-Jacques et Gros-Louis suivent au sol, cote a cote.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques et Gros-Louis suivent au sol, cote a cote.",
+       "composition": "medium shot",
+       "lighting": "wide golden morning light over the descent and the breaking cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a chameleon and a tenrec walking together on the gravel. Medium shot. A steep scree slope of black cinder and broken basalt giving way to the first tussock grass, the sea of clouds tearing open below; clear morning light from the left, crisp small shadows, air washed and transparent; rough loose stone, dusty and dry."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh10",
+      "shot_type": "Tracking shot",
+      "description": "Leurs pas sur les cailloux de lave.",
+      "image_prompt": {
+       "scene_description": "Leurs pas sur les cailloux de lave.",
+       "composition": "tracking shot",
+       "lighting": "wide golden morning light over the descent and the breaking cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following clawed feet and round paws on loose black stones. Tracking shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh11",
+      "shot_type": "Full shot",
+      "description": "Dodoli ferme la marche un instant.",
+      "image_prompt": {
+       "scene_description": "Dodoli ferme la marche un instant.",
+       "composition": "full shot",
+       "lighting": "wide golden morning light over the descent and the breaking cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the round chick alone at the back of the line. Full shot. A steep scree slope of black cinder and broken basalt giving way to the first tussock grass, the sea of clouds tearing open below; clear morning light from the left, crisp small shadows, air washed and transparent; rough loose stone, dusty and dry."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh12",
+      "shot_type": "Medium close-up",
+      "description": "Il se retourne une derniere fois vers le sommet.",
+      "image_prompt": {
+       "scene_description": "Il se retourne une derniere fois vers le sommet.",
+       "composition": "medium close-up",
+       "lighting": "wide golden morning light over the descent and the breaking cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick looking back over one rounded wing. Medium close-up. Black cinder and basalt scree shifting underfoot, first tufts of dry highland grass; clear morning light from the left, crisp small shadows, air washed and transparent; rough loose stone, dusty and dry."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh13",
+      "shot_type": "Extreme close-up",
+      "description": "La silhouette immobile de Mano, tout en haut.",
+      "image_prompt": {
+       "scene_description": "La silhouette immobile de Mano, tout en haut.",
+       "composition": "extreme close-up",
+       "lighting": "wide golden morning light over the descent and the breaking cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of one small still bird shape on a distant summit rock. Extreme close-up. Black cinder and basalt scree shifting underfoot, first tufts of dry highland grass; clear morning light from the left, crisp small shadows, air washed and transparent; rough loose stone, dusty and dry."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh14",
+      "shot_type": "Close-up",
+      "description": "Dodoli repart vers l'avant.",
+      "image_prompt": {
+       "scene_description": "Dodoli repart vers l'avant.",
+       "composition": "close-up",
+       "lighting": "wide golden morning light over the descent and the breaking cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a small orange beak swinging forward down the trail. Close-up. Black cinder and basalt scree shifting underfoot, first tufts of dry highland grass; clear morning light from the left, crisp small shadows, air washed and transparent; rough loose stone, dusty and dry."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh15",
+      "shot_type": "Low angle shot",
+      "description": "Le ciel dore s'ouvre au-dessus du sentier.",
+      "image_prompt": {
+       "scene_description": "Le ciel dore s'ouvre au-dessus du sentier.",
+       "composition": "low angle shot",
+       "lighting": "wide golden morning light over the descent and the breaking cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of a wide gold morning sky above a descending path. Low angle shot. A steep scree slope of black cinder and broken basalt giving way to the first tussock grass, the sea of clouds tearing open below; rough loose stone, dusty and dry."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh16",
+      "shot_type": "Two shot",
+      "description": "Vers l'inconnu vert qui les attend.",
+      "image_prompt": {
+       "scene_description": "Vers l'inconnu vert qui les attend.",
+       "composition": "two shot",
+       "lighting": "wide golden morning light over the descent and the breaking cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of a chick and a chameleon walking towards distant green cliffs. Two shot. A steep scree slope of black cinder and broken basalt giving way to the first tussock grass, the sea of clouds tearing open below; clear morning light from the left, crisp small shadows, air washed and transparent; rough loose stone, dusty and dry."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh17",
+      "shot_type": "Medium wide shot",
+      "description": "Trois pierres. Trois cirques.",
+      "image_prompt": {
+       "scene_description": "Trois pierres. Trois cirques.",
+       "composition": "medium wide shot",
+       "lighting": "wide golden morning light over the descent and the breaking cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of four walkers strung along a bright downhill trail. Medium wide shot. A steep scree slope of black cinder and broken basalt giving way to the first tussock grass, the sea of clouds tearing open below; clear morning light from the left, crisp small shadows, air washed and transparent; rough loose stone, dusty and dry."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh18",
+      "shot_type": "Insert shot",
+      "description": "Une seule route.",
+      "image_prompt": {
+       "scene_description": "Une seule route.",
+       "composition": "insert shot",
+       "lighting": "wide golden morning light over the descent and the breaking cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a single narrow track running on down through black rock. Insert shot. Black cinder and basalt scree shifting underfoot, first tufts of dry highland grass; clear morning light from the left, crisp small shadows, air washed and transparent; rough loose stone, dusty and dry."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh19",
+      "shot_type": "Wide shot",
+      "description": "L'image s'elargit encore.",
+      "image_prompt": {
+       "scene_description": "L'image s'elargit encore.",
+       "composition": "wide shot",
+       "lighting": "wide golden morning light over the descent and the breaking cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the whole mountainside opening out around four small shapes. Wide shot. A steep scree slope of black cinder and broken basalt giving way to the first tussock grass, the sea of clouds tearing open below; clear morning light from the left, crisp small shadows, air washed and transparent; rough loose stone, dusty and dry."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh20",
+      "shot_type": "Extreme wide shot",
+      "description": "Quatre silhouettes avalees par l'immensite doree du matin.",
+      "image_prompt": {
+       "scene_description": "Quatre silhouettes avalees par l'immensite doree du matin.",
+       "composition": "extreme wide shot",
+       "lighting": "wide golden morning light over the descent and the breaking cloud sea",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of four specks lost in an enormous gold morning landscape. Extreme wide shot. A steep scree slope of black cinder and broken basalt giving way to the first tussock grass, the sea of clouds tearing open below; rough loose stone, dusty and dry."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   }
+  ],
+  "revision_requested": false,
+  "revision_target": null
+ }
+}

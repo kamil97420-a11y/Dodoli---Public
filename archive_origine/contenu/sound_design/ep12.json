@@ -1,0 +1,218 @@
+{
+ "episode_num": 12,
+ "episode_id": "ep_626253ac13a7",
+ "titre": "Le trésor du Trou de Fer",
+ "plans": 0,
+ "sha256": "6dcb789a9b6aec091f32d7d025f94d36b70d09c548aa090b23a8e6b9d2c2c38d",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "vent"
+     ],
+     "tone": "suspendu, curieux",
+     "timing_note": "monte en intensité avec le grondement qui se rapproche"
+    },
+    "sfx": [
+     "gouttes de rosée",
+     "pas étouffés dans la mousse",
+     "grondement sourd lointain"
+    ],
+    "ambiance": "forêt humide, silence feutré percé par un grondement régulier",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "kayamb"
+     ],
+     "tone": "ample, vertigineux, émerveillé",
+     "timing_note": "silence bref exactement au moment de la révélation du gouffre, puis montée orchestrale"
+    },
+    "sfx": [
+     "vacarme des cascades",
+     "embruns qui sifflent",
+     "cri étranglé de Ti-Jacques"
+    ],
+    "ambiance": "grondement continu des chutes, embruns qui crépitent",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "flûte suspendue"
+     ],
+     "tone": "émerveillement discret",
+     "timing_note": "note tenue et fragile sur le premier gros plan de la fleur"
+    },
+    "sfx": [
+     "embruns fins",
+     "murmure du vent"
+    ],
+    "ambiance": "cascades assourdies par la distance, calme tendu",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "rouler grave",
+      "vent de crête"
+     ],
+     "tone": "digne, ancien",
+     "timing_note": "une seule note grave de rouler à l'entrée en scène de Tec-Tec royal, puis silence"
+    },
+    "sfx": [
+     "froissement d'ailes",
+     "vent sifflant sur l'aiguille de roche"
+    ],
+    "ambiance": "vent d'altitude, cascades en fond lointain",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "kayamb nerveux",
+      "cordes tendues"
+     ],
+     "tone": "tendu, vertigineux",
+     "timing_note": "rythme qui s'accélère à chaque pas hésitant de Ti-Jacques"
+    },
+    "sfx": [
+     "mousse qui s'égoutte",
+     "craquement du tronc",
+     "souffle tremblant de Ti-Jacques"
+    ],
+    "ambiance": "vacarme des cascades juste en dessous, vent qui forcit",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "cordes douces"
+     ],
+     "tone": "émerveillement fragile",
+     "timing_note": "la musique se retient presque au moment où Dodoli tend la patte vers la tige"
+    },
+    "sfx": [
+     "gouttes qui explosent en micro arcs-en-ciel",
+     "souffle d'embruns"
+    ],
+    "ambiance": "calme relatif sur la corniche, cascades assourdies",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "cordes graves"
+     ],
+     "tone": "inquiétude qui monte",
+     "timing_note": "note dissonante discrète synchronisée sur la chute silencieuse du caillou"
+    },
+    "sfx": [
+     "caillou qui roule et disparaît sans bruit d'impact",
+     "craquement de terre détrempée"
+    ],
+    "ambiance": "embruns et vent qui reprennent de la force",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "percussions rouler",
+      "cordes dramatiques"
+     ],
+     "tone": "danger, urgence",
+     "timing_note": "crescendo brutal sur la fissure puis coupure nette sur le cri de Ti-Jacques"
+    },
+    "sfx": [
+     "fissure qui craque",
+     "mousse qui s'effondre dans le vide",
+     "cri de Ti-Jacques",
+     "bruissement d'ailes de Tec-Tec royal en piqué"
+    ],
+    "ambiance": "vacarme maximal des cascades et du vent",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "cordes qui s'apaisent"
+     ],
+     "tone": "effort collectif puis soulagement",
+     "timing_note": "rythme haletant qui ralentit progressivement jusqu'à l'arrêt du tremblement de la corniche"
+    },
+    "sfx": [
+     "tressage de racines de fougère",
+     "pierre calée avec un bruit sourd",
+     "souffle collectif retenu"
+    ],
+    "ambiance": "vent qui retombe peu à peu",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales amples",
+      "bobre"
+     ],
+     "tone": "apaisement, émerveillement paisible",
+     "timing_note": "le thème principal de la série revient en douceur sur le plan de l'arc-en-ciel refermé"
+    },
+    "sfx": [
+     "gouttes qui scintillent",
+     "vent qui s'apaise"
+    ],
+    "ambiance": "cascades en fond, calme retrouvé",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "kayamb léger",
+      "cordes joyeuses"
+     ],
+     "tone": "chaleureux, complice",
+     "timing_note": "musique qui s'allège à chaque pas vers la forêt, callback comique sur la chute finale de Dodoli"
+    },
+    "sfx": [
+     "fougères qui bruissent",
+     "petit bruit de chute amortie",
+     "rire étouffé de Ti-Jacques"
+    ],
+    "ambiance": "grondement des cascades qui s'éloigne, forêt qui s'éveille",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Ti-Jacques - langage des couleurs",
+    "description": "Chaque virage de couleur de peau est souligné par un timbre distinct : cordes tendues sur le rouge panique, bobre grave sur le vert calme, flûte claire sur le jaune curieux, cordes amples sur le bleu serein."
+   },
+   {
+    "character_or_theme": "Tec-Tec royal - motif du gardien",
+    "description": "Une seule note de rouler grave, tenue longtemps, accompagne chacune de ses apparitions et disparitions — jamais de mélodie complète, comme s'il n'avait besoin que d'un seul mot musical."
+   },
+   {
+    "character_or_theme": "La fleur du Trou de Fer",
+    "description": "Un thème fragile de bobre et cordes hautes, qui n'éclot en mélodie complète qu'au moment où la fleur est enfin en sécurité, scène 10 — jamais avant."
+   }
+  ]
+ }
+}

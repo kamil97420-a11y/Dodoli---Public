@@ -1,0 +1,271 @@
+{
+ "domain": "architecture_creole",
+ "title": "Architecture créole de l'Île de la Réunion",
+ "keywords": [
+  "Creole case",
+  "varangue veranda",
+  "lambrequins wooden lace",
+  "corrugated iron roof",
+  "guétali pavilion",
+  "colourful facades"
+ ],
+ "entries": [
+  {
+   "id": "case_creole",
+   "name": "Case créole",
+   "aliases": [
+    "case créole",
+    "kaz",
+    "Creole house",
+    "ti case"
+   ],
+   "keywords": [
+    "single-storey timber house",
+    "raised on a low base",
+    "symmetric facade",
+    "pastel painted boards",
+    "corrugated iron roof",
+    "garden 'kour'"
+   ],
+   "prompt_block": "Case créole — the traditional Réunion house: a low symmetric timber dwelling raised slightly off the ground, painted in soft pastels (sky blue, pale green, ochre, white), a corrugated-iron roof, a small planted front garden ('kour') behind a fence, fruit trees and flowers all around. Warm, human-scaled, colourful.",
+   "location_tags": [
+    "case",
+    "village",
+    "jardin",
+    "ville",
+    "campagne",
+    "rue"
+   ],
+   "default": true,
+   "staging": "foreground: the planted front garden and its fence, flowers and fruit trees | midground: the pastel timber house, symmetric facade, corrugated roof | background: the slope or village behind, green and warm | motion: leaves and washing stirring, light moving across the boards"
+  },
+  {
+   "id": "varangue",
+   "name": "Varangue",
+   "aliases": [
+    "varangue",
+    "veranda",
+    "galerie"
+   ],
+   "keywords": [
+    "shaded front veranda",
+    "timber posts",
+    "the social heart of the case",
+    "rocking chair",
+    "open to the garden"
+   ],
+   "prompt_block": "Varangue — the shaded front veranda that runs along the Creole case, slender turned timber posts, a cool threshold between house and garden where life happens: a rocking chair, potted plants, someone shelling grains in the shade.",
+   "location_tags": [
+    "case",
+    "maison",
+    "jardin",
+    "intérieur"
+   ],
+   "default": false
+  },
+  {
+   "id": "lambrequins",
+   "name": "Lambrequins",
+   "aliases": [
+    "lambrequins",
+    "wooden lace",
+    "fretwork trim",
+    "dentelle de bois"
+   ],
+   "keywords": [
+    "carved wooden lace trim",
+    "along eaves and veranda",
+    "white fretwork",
+    "lace-like scalloped border",
+    "signature Creole ornament"
+   ],
+   "prompt_block": "Lambrequins — the delicate carved wooden lace that fringes the eaves, veranda and door surrounds of the Creole case: intricate white fretwork borders, scalloped and pierced like lace, the most iconic decorative signature of Réunion architecture.",
+   "location_tags": [
+    "case",
+    "maison",
+    "façade",
+    "varangue",
+    "ville"
+   ],
+   "default": false
+  },
+  {
+   "id": "toit_tole",
+   "name": "Toit en tôle",
+   "aliases": [
+    "tôle ondulée",
+    "corrugated iron roof",
+    "toiture"
+   ],
+   "keywords": [
+    "corrugated iron roof",
+    "often painted red green or grey",
+    "rusting warm patina",
+    "steep pitch for tropical rain"
+   ],
+   "prompt_block": "Toit en tôle — the corrugated-iron roof that crowns nearly every case, steeply pitched to throw off tropical downpours, painted brick-red, forest-green or grey and weathering to a warm rusted patina; drumming loudly under heavy rain.",
+   "location_tags": [
+    "case",
+    "village",
+    "ville",
+    "toit"
+   ],
+   "default": false
+  },
+  {
+   "id": "guetali",
+   "name": "Guétali",
+   "aliases": [
+    "guétali",
+    "garden pavilion",
+    "kiosque"
+   ],
+   "keywords": [
+    "small corner garden pavilion",
+    "at the street wall",
+    "to watch passers-by",
+    "lace-trimmed roof",
+    "bourgeois Creole gardens"
+   ],
+   "prompt_block": "Guétali — the little ornamental garden pavilion set at the corner of a bourgeois Creole property's street wall, roofed and trimmed with wooden lace, built so the family could sit and watch the street go by; a charming small folly.",
+   "location_tags": [
+    "jardin",
+    "ville",
+    "case",
+    "rue",
+    "Saint-Denis"
+   ],
+   "default": false
+  },
+  {
+   "id": "boutik",
+   "name": "Boutik chinois",
+   "aliases": [
+    "boutik",
+    "boutique chinoise",
+    "corner shop",
+    "épicerie de quartier"
+   ],
+   "keywords": [
+    "corner grocery shop",
+    "wooden counter",
+    "shelves of tins and sweets",
+    "heart of village life",
+    "hand-painted sign"
+   ],
+   "prompt_block": "Boutik — the Chinese-run corner grocery of every Réunion neighbourhood, a small shop with a worn wooden counter, shelves crammed with tins, rice sacks, sweets and 'bonbon' jars, a hand-painted sign; the everyday social hub of the village.",
+   "location_tags": [
+    "village",
+    "rue",
+    "ville",
+    "quartier"
+   ],
+   "default": false
+  },
+  {
+   "id": "temple_tamoul",
+   "name": "Temple tamoul",
+   "aliases": [
+    "temple tamoul",
+    "Tamil temple",
+    "kovil"
+   ],
+   "keywords": [
+    "vividly colourful Hindu temple",
+    "sculpted gopuram tower",
+    "painted deities",
+    "red and white flags",
+    "Malbar heritage"
+   ],
+   "prompt_block": "Temple tamoul — a vividly colourful Tamil (Malbar) Hindu temple, its gopuram tower crowded with brightly painted sculpted deities, red-and-white striped walls, fluttering flags; a dazzling marker of Réunion's Indian heritage in the sugarcane landscape.",
+   "location_tags": [
+    "village",
+    "campagne",
+    "est",
+    "nord",
+    "plaine",
+    "ville"
+   ],
+   "default": false
+  },
+  {
+   "id": "moulin_sucre",
+   "name": "Ruines de moulin à sucre",
+   "aliases": [
+    "moulin à sucre",
+    "old sugar mill",
+    "usine sucrière",
+    "cheminée d'usine"
+   ],
+   "keywords": [
+    "old stone sugar-mill ruin",
+    "tall brick chimney overgrown with vines",
+    "rusting cast-iron gears",
+    "reclaimed by cane fields",
+    "quiet historic relic"
+   ],
+   "prompt_block": "Moulin à sucre — the roofless stone ruin of an old sugar mill standing amid the cane fields, a tall brick chimney climbing through a tangle of vines, rusting cast-iron gears half-swallowed by grass; a quiet, slightly melancholy relic of the island's sugar-plantation history.",
+   "location_tags": [
+    "campagne",
+    "plaine",
+    "canne",
+    "village",
+    "ruine"
+   ],
+   "default": false
+  },
+  {
+   "id": "hotel_thermal",
+   "name": "Hôtel thermal (Hell-Bourg / Cilaos)",
+   "aliases": [
+    "hôtel thermal",
+    "thermal spa hotel",
+    "établissement thermal"
+   ],
+   "keywords": [
+    "grand faded colonial spa hotel",
+    "wide shaded verandas",
+    "wrought-iron balconies",
+    "thermal spring water",
+    "genteel 19th-century charm"
+   ],
+   "prompt_block": "Hôtel thermal — a grand, gently faded colonial-era spa hotel (Hell-Bourg, Cilaos), wide shaded verandas with fine wrought-iron balustrades, tall shuttered windows, built around the mountain's thermal spring water; a genteel echo of 19th-century 'ville d'eau' charm.",
+   "location_tags": [
+    "Hell-Bourg",
+    "Cilaos",
+    "cirque",
+    "hauts",
+    "thermal",
+    "village"
+   ],
+   "default": false
+  },
+  {
+   "id": "phare_bel_air",
+   "name": "Phare de Bel-Air",
+   "aliases": [
+    "phare",
+    "Phare de Bel-Air",
+    "lighthouse"
+   ],
+   "keywords": [
+    "the only lighthouse of Réunion",
+    "slender white tower on the windward coast",
+    "lantern room and outside gallery",
+    "sugarcane right up to its base",
+    "basalt shore below"
+   ],
+   "prompt_block": "Phare de Bel-Air (Sainte-Suzanne) — the ONLY lighthouse on Réunion: a slender white masonry tower on the windward east coast, a glazed lantern room ringed by an outside gallery at the top, keeper's buildings at its foot, sugarcane growing right up to the base and black basalt shore below. Modest and isolated, a slender tower among the cane.",
+   "location_tags": [
+    "phare",
+    "littoral",
+    "est",
+    "Sainte-Suzanne",
+    "mer",
+    "canne"
+   ],
+   "default": false,
+   "staging": "foreground: sugarcane growing right up to the tower's base | midground: the slender white tower and its keeper's buildings | background: black basalt shore and the windward sea | motion: cane rippling in the trade wind, swell breaking below"
+  }
+ ]
+}

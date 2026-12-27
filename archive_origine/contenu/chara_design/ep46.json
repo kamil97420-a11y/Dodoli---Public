@@ -1,0 +1,66 @@
+{
+ "episode_num": 46,
+ "episode_id": "ep_b924e13fa083",
+ "titre": "L'énigme du Cap Méchant",
+ "plans": 0,
+ "sha256": "b1b5ef79affad5c2d1bca0d75f7fc43d4a293549d92e3fd62264caeabc0b239d",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Petit dodo (Raphus cucullatus stylisé) au corps rond et ventru, tête petite sur cou modérément incurvé, bec crochu épais à la base et pointu au bout, peau nue plissée autour de chaque œil, ailes vestigiales minuscules plaquées sur les flancs, pattes courtes et robustes, petite touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "duvet bleu ciel dominant sur tête/cou/dos/ailes",
+     "poitrine et ventre blancs à texture plumeuse écaillée",
+     "bec crochu et peau nue péri-oculaire orange chaud (jamais gris/brun)",
+     "grands yeux bruns ronds, sourcils bleu foncé subtils"
+    ],
+    "proportions": "Bébé/chibi : tête et yeux surdimensionnés, corps potelé plus rond qu'un dodo adulte, mais anatomie du dodo (bec crochu, peau nue, ailes vestigiales, touffe caudale) toujours clairement lisible.",
+    "expression_range": "Émerveillement constant en toile de fond ; bascule rapide vers l'urgence physique (s3-s8) sans jamais perdre son optimisme foncier ; joie pure et non filtrée dans les scènes de résolution.",
+    "consistency_prompt": "A baby dodo bird character for a children's animated series — anatomy must clearly read as a real dodo (Raphus cucullatus): large downward-hooked beak, bare wrinkled skin patch around each eye, big rounded potbellied body, tiny vestigial flightless wings, short sturdy legs, small curly tail tuft. 3D Pixar/DreamWorks-style CGI render, hyper-detailed, vivid rainbow-saturated colors (vivid throughout or muted). Bright sky-blue downy plumage on head/neck/back/wings, bright white scalloped-feather chest and belly, warm orange-peach hooked beak, bare eye-patch skin, legs and feet. Big round dark brown eyes with bright catchlights. Here shown gripping a weathered vacoa liana with determined effort on the wind-blasted black basalt shelf of Cap Méchant, sea-spray geysers exploding in the background, cinematic hard midday light, shallow depth of field on the action, adorable and appealing (kawaii) character design, clean single-character studio-quality render, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Paille-en-queue (tropicbird) stylisé au corps compact et tête surdimensionnée, capuchon de duvet bleu ciel sur la calotte, face blanche immaculée, bec robuste orange légèrement incurvé, longues plumes caudales en éventail dégradé bleu-violet-magenta, pattes orange.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "capuchon bleu ciel net, aucune bande/masque sombre sur le visage",
+     "petite marque rosée sur chaque joue blanche",
+     "plumes caudales en dégradé bleu -> violet -> magenta, jamais unies",
+     "posture poitrine bombée, port de tête assuré (leader)"
+    ],
+    "proportions": "Bébé/chibi : tête surdimensionnée, corps compact, mais silhouette de vol reconnaissable (ailes longues et effilées, éventail caudal) même au repos.",
+    "expression_range": "Confiance joueuse en vol libre (s2) ; concentration analytique tendue face au danger (s4-s8) ; tendresse discrète et fierté dans la résolution (s10-s11), jamais démonstrative.",
+    "consistency_prompt": "A bold baby paille-en-queue (red-tailed tropicbird) character for a children's animated series, 3D Pixar/DreamWorks-style CGI render — joyful stylized reinvention, not a literal field-guide bird. Soft sky-blue downy plumage capping the crown, snow-white face with NO dark eye-mask, small rosy cheek blush, stout warm-orange beak gently curved at the tip, white scalloped-feather chest/belly, wings folded in a vivid gradient from sky-blue at the shoulder through violet to vibrant magenta at the longest outer feathers, sturdy orange legs. Here shown diving along a wind-whipped liana into a wave-battered volcanic tide pool at Cap Méchant, spray and foam geysers around her, dramatic low hard sunlight, dynamic low-angle action camera, vivid rainbow-saturated colors, adorable and appealing (kawaii) character design, clean single-character studio-quality render, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Jeune Fouquet",
+    "silhouette": "Oisillon de puffin/fouquet (Ardenna pacifica) proche de l'envol : corps rond et dodu couvert de duvet sombre en cours de mue vers un plumage lisse, ailes longues et étroites repliées, bec fin légèrement crochu à narine tubulaire, pattes palmées, silhouette encore maladroite au sol.",
+    "palette": [
+     "#8A7864",
+     "#FCF8F1",
+     "#2A2622"
+    ],
+    "signature_traits": [
+     "duvet gris-brun chaud sur le dos et les ailes (jamais terne/sale, saturé et chaud)",
+     "poitrine et gorge crème très pâle",
+     "calotte et masque autour de l'œil brun très sombre, presque noir",
+     "narine tubulaire discrète sur le bec, détail signature du puffin"
+    ],
+    "proportions": "Oisillon rondouillard, tête proportionnellement grande, ailes déjà longues par rapport au corps (signe qu'il est proche de son premier envol) mais encore mal coordonnées.",
+    "expression_range": "Panique et épuisement (s3-s9, ailes trempées, tête rejetée en arrière, sifflements) ; apaisement progressif blotti au sec (s10) ; élan hésitant puis triomphant au premier envol (s11).",
+    "consistency_prompt": "A young fledgling shearwater seabird (fouquet, Ardenna pacifica) character for a children's animated series, 3D Pixar/DreamWorks-style CGI render. Round plump downy body, warm sooty grey-brown plumage on back and wings, pale creamy-white throat and belly, near-black cap and eye-mask, a slender hooked bill with a tiny tube-nose, webbed feet, long narrow wings already adult-length but still uncoordinated. First shown drenched and clinging to slick black basalt inside a wave-carved tide pool at Cap Méchant, wings beating helplessly, head thrown back mid-distress-call, sea spray all around; later shown dry and calm nestled against its rescuers, and finally mid-first-flight low over the rocks, wobbly but real. Extremely vivid, bright, rainbow-saturated colors — stylised animation render, richly saturated, perfectly suited for very young children (ages 4-9) — cinematic soft-to-dramatic lighting depending on the beat, shallow depth of field, adorable and appealing (kawaii) character design, clean single-character studio-quality render, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Dodoli et Zaza reprennent strictement leurs fiches canon (silhouette, palette primary/secondary/accent, traits signature) sans aucune variation — seule la mise en situation (rochers noirs, embruns, liane) change. Le Jeune Fouquet est un personnage ponctuel sans entrée canon : sa palette grise-brune/crème/noir doit rester identique sur les trois états du récit (trempé/paniqué -> sec/apaisé -> en vol) — seule la texture du plumage (plaqué puis sec et duveteux) change, jamais la teinte de base."
+ }
+}

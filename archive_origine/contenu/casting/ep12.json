@@ -1,0 +1,48 @@
+{
+ "episode_num": 12,
+ "episode_id": "ep_626253ac13a7",
+ "titre": "Le trésor du Trou de Fer",
+ "plans": 0,
+ "sha256": "4ab9fc687b36152a6f28935b0a9e00f6ccfc7f2083f143c3afd4bc503952f56c",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant claire et vive, légèrement voilée d'enthousiasme",
+    "age_range": "5-7 ans (équivalent humain)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement enfantin sans filtre",
+     "élan physique, jamais peureux même au bord du vide"
+    ],
+    "direction_notes": "Toujours en mouvement, débit rapide, ne baisse jamais le volume dans le danger — c'est Ti-Jacques qui porte l'inquiétude, jamais lui. La ligne finale de la scène 10 doit sonner posée, presque adulte, en contraste avec son énergie habituelle.",
+    "tts_hint": "pitch enfantin, débit rapide, légère aspiration joyeuse en fin de phrase, ralentir nettement sur la ligne 's10'."
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et aiguë qui s'assourdit et ralentit dans le calme",
+    "age_range": "6-8 ans (équivalent humain)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence tendue au bord du gouffre",
+     "soulagement chaud une fois la peau redevenue verte ou bleue"
+    ],
+    "direction_notes": "Le débit s'accélère et la voix monte dans la peur (scène du passage suspendu, scène 5), jusqu'au cri sec de la scène 8 ('Dodoli !') — puis ralentit et s'adoucit progressivement à mesure que sa peau redevient verte puis bleue en fin d'épisode.",
+    "tts_hint": "pitch moyen-aigu, tremblement léger dans la peur, respiration audible entre les mots dans les scènes de vertige, très posé sur la dernière ligne."
+   },
+   {
+    "character": "Tec-Tec royal",
+    "voice_type": "voix grave et posée pour un petit oiseau, comme portée par le vent d'altitude",
+    "age_range": "doyen légendaire (équivalent humain : très âgé, serein)",
+    "accent": "créole réunionnais léger, très sobre",
+    "tone_references": [
+     "sagesse de montagne",
+     "économie de mots absolue, même dans l'urgence"
+    ],
+    "direction_notes": "Chaque phrase est courte et pesée, jamais pressée, même pendant le sauvetage (scène 8 : 'Tenez bon !' reste maîtrisé, jamais crié dans la panique). Ne hausse jamais le ton.",
+    "tts_hint": "pitch grave pour sa taille, débit lent et régulier, légère résonance comme portée par le vent, silences marqués entre les phrases."
+   }
+  ],
+  "recording_notes": "Les silences pèsent autant que les répliques : laisser le grondement des cascades respirer pleinement avant et après chaque ligne de dialogue, surtout scènes 2, 4 et 10 (silences intentionnels du sound design). Tec-Tec royal ne doit jamais paraître pressé, y compris dans les cris de la scène 8 — sa gravité est ce qui rassure les deux jeunes amis."
+ }
+}

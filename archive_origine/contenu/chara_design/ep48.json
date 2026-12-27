@@ -1,0 +1,98 @@
+{
+ "episode_num": 48,
+ "episode_id": "ep_840db5856ce7",
+ "titre": "Le retour vers les Hauts",
+ "plans": 0,
+ "sha256": "b74bc6dc21a026381e0bef750359964db5f83c6f98131dade7982ebcc960b16a",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Petit dodo trapu, ventre rond, gros bec crochu, ailes vestigiales collées au corps, pattes courtes robustes, petite touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "bec crochu et peau nue orange-pêche autour des yeux",
+     "touffe de plumes bouclées à l'arrière",
+     "démarche encore un peu maladroite"
+    ],
+    "proportions": "Silhouette bébé/chibi : tête et yeux surdimensionnés, corps rond et potelé, jambes courtes — anatomie de dodo réelle conservée, jamais un poussin générique.",
+    "expression_range": "émerveillement grand ouvert, détermination naïve mais grandissante, tendresse silencieuse",
+    "consistency_prompt": "Respecter strictement l'anatomie canon du dodo (Raphus cucullatus) : gros bec crochu épais à la base, peau nue et ridée autour de chaque œil, corps rond et ventru, ailes vestigiales minuscules non fonctionnelles, pattes courtes robustes, petite touffe de plumes bouclées en guise de queue. Plumage bleu ciel #4FC3E8 sur tête/cou/dos/ailes, poitrine et ventre blancs #FAFAF5 en plumes écaillées superposées, bec et peau nue orange-pêche #F2924A, pattes assorties. Grands yeux bruns à reflets blancs."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Caméléon compact, corps rond, yeux globuleux indépendants, queue préhensile enroulée, petites mains griffues.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau qui change de couleur avec l'émotion (rouge=panique, bleu=sérénité, jaune=inquiétude)",
+     "yeux qui pivotent chacun indépendamment",
+     "queue toujours en mouvement nerveux"
+    ],
+    "proportions": "Corps rond et compact, tête légèrement surdimensionnée, yeux très grands proportionnellement.",
+    "expression_range": "inquiétude contenue, panique passagère, calme retrouvé — pour la première fois dans cet épisode, un mélange bleu-doré inédit",
+    "consistency_prompt": "Peau lisse qui change de couleur avec l'émotion : base vert vif #7CB342, ombres vert foncé #558B2F, jaune #FFD54F en accent d'inquiétude, virages ponctuels vers le rouge (panique) ou le turquoise-bleu (sérénité) selon la scène — jamais figé sur une seule teinte dans un épisode à forte charge émotionnelle comme celui-ci. Yeux globuleux pivotant indépendamment, queue préhensile enroulée, petites mains griffues."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Paille-en-queue élancé, capuchon bleu ciel, visage blanc sans masque, longues plumes de queue dégradées bleu-violet-magenta.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "bec orange robuste légèrement courbé",
+     "plumes de queue en éventail dégradé",
+     "posture fière, poitrine bombée"
+    ],
+    "proportions": "Corps compact aérodynamique, tête légèrement surdimensionnée, longues plumes de queue proportionnellement démesurées.",
+    "expression_range": "assurance, énergie du vol, tendresse discrète dans le regard tourné vers l'intérieur des terres",
+    "consistency_prompt": "Capuchon bleu ciel #57C8EC lissé sur la tête et la nuque, visage blanc sans aucun masque ni bande sombre autour de l'œil, bec robuste orange #F5923E légèrement courbé, plumes de queue en éventail dégradées du bleu ciel au violet puis au magenta #FF6FA5 sur les longues plumes externes, poitrine blanche en écailles superposées, posture fière poitrine bombée."
+   },
+   {
+    "name": "Gros-Louis",
+    "silhouette": "Tangue rond, corps couvert de piquants doux en peluche (jamais pointus), petit museau pointu, pattes trapues.",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#8BC34A"
+    ],
+    "signature_traits": [
+     "capacité à se rouler en boule protectrice",
+     "toujours une goyave à portée de patte",
+     "yeux mi-clos somnolents jusqu'à ce que l'héroïsme s'impose"
+    ],
+    "proportions": "Corps très rond et potelé, tête légèrement surdimensionnée, pattes courtes et trapues.",
+    "expression_range": "somnolence débonnaire, vertige sincère face au départ, loyauté chaleureuse sans emphase",
+    "consistency_prompt": "Corps très rond couvert de piquants doux façon peluche (jamais pointus ni menaçants), petit museau pointu, pattes courtes trapues, capable de se rouler en boule parfaite. Couleur brun chaud #A1887F, ombres brun foncé #6D4C41, accent vert #8BC34A sur la goyave qu'il tient presque toujours contre lui. Dans cet épisode : porte délicatement Dèl calée dans un nid de feuille de vacoa sur son dos à partir de la scène s10."
+   },
+   {
+    "name": "Dèl",
+    "silhouette": "Petite hirondelle véloce — Hirondelle de Bourbon (Phedina borbonica) — corps fuselé aérodynamique, ailes longues et pointues, queue nettement fourchue, gorge marquée d'une tache chaude.",
+    "palette": [
+     "#5C7A8A",
+     "#26323C",
+     "#F2A65A"
+    ],
+    "signature_traits": [
+     "vol en piqués et virages ultra-rapides",
+     "queue fourchue frangée de petites taches pâles",
+     "gorge orange chaude qui semble palpiter quand elle est essoufflée",
+     "plumes du dos en désordre après un long vol"
+    ],
+    "proportions": "Corps compact et aérodynamique, tête et yeux légèrement surdimensionnés façon « bébé » cohérente avec le reste du casting, ailes proportionnellement longues pour suggérer la vitesse.",
+    "expression_range": "épuisement haletant et vulnérabilité (scènes s3-s6), inquiétude persistante mais apaisée (s7-s10), soulagement reconnaissant, regard tourné vers les sommets (s11-s12)",
+    "consistency_prompt": "Hirondelle de Bourbon stylisée, corps fuselé aérodynamique, longues ailes pointues, queue nettement fourchue frangée de petites taches pâles. Dos et ailes gris-bleu orage #5C7A8A, calotte et longue queue fourchue bleu-nuit profond #26323C, gorge et fine bande d'aile orange chaud #F2A65A — marque distinctive qui semble presque palpiter quand elle est essoufflée. Dans cet épisode : plumes du dos hérissées et en désordre dans les scènes s3-s6 (épuisement du vol), progressivement lissées et apaisées à partir de la scène s10. Espèce inventée pour cet épisode, cohérente avec un vrai messager rapide — aucune source canon antérieure à contredire."
+   }
+  ],
+  "turnaround_notes": "Garder les cinq personnages visuellement identifiables même en silhouette ou à contre-jour (contours et proportions canon jamais altérés). Dèl doit rester reconnaissable à sa queue fourchue et sa gorge orange même repliée, épuisée, sur le dos de Gros-Louis. Aucune nouvelle couleur inventée pour Dodoli/Ti-Jacques/Zaza/Gros-Louis au-delà des teintes d'humeur déjà canon de Ti-Jacques (rouge=panique, bleu=sérénité, jaune=inquiétude, et pour la première fois dans cet épisode un mélange bleu-doré inédit en scène finale)."
+ }
+}

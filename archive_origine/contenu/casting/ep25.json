@@ -1,0 +1,64 @@
+{
+ "episode_num": 25,
+ "episode_id": "ep_d4e7ef7799b9",
+ "titre": "L'arrivée au lagon",
+ "plans": 0,
+ "sha256": "d89790021ed32ab752170c7887680067f74f921df84bd1f26f7738df340ac10d",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant, medium-aigu, timbre rond et chaleureux",
+    "age_range": "5-7 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité sans filtre",
+     "enthousiasme jamais découragé",
+     "naïveté attachante"
+    ],
+    "direction_notes": "Garder l'énergie positive même dans l'échec répété — chaque \"encore\" doit sonner comme une victoire annoncée, jamais comme une plainte.",
+    "tts_hint": "voix enfant garçon, pitch élevé, débit vif, léger sourire audible même en phrase courte"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse, registre moyen, légers trémolos",
+    "age_range": "voix pré-adolescente, plus posée que Dodoli",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "hésitation permanente",
+     "sincérité sous la peur",
+     "tendresse mal cachée"
+    ],
+    "direction_notes": "Les répliques sont courtes et souvent suspendues (points de suspension) — laisser l'air passer, ne jamais précipiter le débit même dans la panique.",
+    "tts_hint": "voix enfant/ado légère, micro-pauses avant chaque réplique, inflexion montante sur les phrases hésitantes"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix claire, assurée, projetée comme depuis les airs",
+    "age_range": "voix jeune adulte légère",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "autorité naturelle et bienveillante",
+     "énergie de meneuse",
+     "rire facile"
+    ],
+    "direction_notes": "Toujours en mouvement dans la voix — même les encouragements doivent sonner comme lancés en plein vol, jamais posés ni professoraux.",
+    "tts_hint": "voix féminine jeune, débit rapide et net, fin de phrase légèrement montante (invitation, jamais ordre)"
+   },
+   {
+    "character": "Poisson-chirurgien",
+    "voice_type": "voix chantante, grave-médium, comme parlée à travers des bulles",
+    "age_range": "voix adulte, ton bon enfant",
+    "accent": "créole réunionnais léger, non stéréotypé — rythme plus que phonétique",
+    "tone_references": [
+     "moniteur de plage patient",
+     "taquinerie jamais blessante",
+     "fierté discrète du pédagogue"
+    ],
+    "direction_notes": "La moquerie doit toujours atterrir avec un sourire dans la voix — jamais de sarcasme sec. Prévoir un léger effet de bulles/reverb en post-production sur ses répliques immergées.",
+    "tts_hint": "voix masculine adulte chaleureuse, légère texture bouillonnante en post-traitement, tempo lent et posé, jamais pressé"
+   }
+  ],
+  "recording_notes": "Épisode d'ouverture de Saison 2 : première apparition du Poisson-chirurgien, à enregistrer avec un vrai plaisir de la taquinerie sans jamais franchir vers la moquerie blessante — même registre que l'Oiseau moqueur déjà établi. Les prises de Ti-Jacques doivent rester distinctement plus tendues que d'habitude : il est sur un territoire (l'eau) qui n'est pas plus le sien que celui de Dodoli. Les répliques immergées du poisson (s6 à s11) prévoient un traitement post-son léger (bulles, filtre passe-bas discret) sans jamais rendre les dialogues incompréhensibles pour un jeune public."
+ }
+}

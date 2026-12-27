@@ -1,0 +1,51 @@
+{
+ "episode_num": 2,
+ "episode_id": "ep_cf3c8d09666d",
+ "titre": "La traversée du Volcan",
+ "plans": 0,
+ "sha256": "4f7cde8d12526fdc9f7c9c7dd25cef1b8ab8b3644debb11a50fc633e6969ba81",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant claire et directe, légèrement flûtée",
+    "age_range": "5-7 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité sincère",
+     "enthousiasme sans filtre",
+     "empathie immédiate"
+    ],
+    "direction_notes": "Toujours au présent de l'action, jamais dans l'hésitation — même paniqué (scène s8, « Où on se cache ?! »), la voix reste celle d'un enfant qui cherche une solution, pas qui s'effondre. Garder les phrases courtes, l'articulation nette malgré l'urgence.",
+    "tts_hint": "pitch médium-aigu, débit vif, légère montée mélodique en fin de phrase interrogative"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse, timbre fin, toujours un ton en dessous de l'assurance",
+    "age_range": "6-8 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "analyse anxieuse à voix basse",
+     "alerte franche quand le danger est réel",
+     "pointe d'humour timide en fin d'épisode"
+    ],
+    "direction_notes": "La couleur de peau porte l'essentiel de l'émotion — le jeu vocal doit rester en retrait, jamais démonstratif, sauf au sommet de la tension (s6, cri « Ça tremble ! »). Le trait d'humour final (s10) doit sonner comme une surprise pour lui-même autant que pour l'auditeur, pas comme une blague préparée.",
+    "tts_hint": "pitch aigu instable, micro-hésitations avant les répliques d'alerte, ralenti sur les phrases de constat"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave et lente, jamais pressée, chaleur bourrue",
+    "age_range": "adulte jeune (voix, personnage introduit à 10 ans dans le canon)",
+    "accent": "créole réunionnais léger, plus prononcé et posé que Dodoli/Ti-Jacques",
+    "tone_references": [
+     "dignité tranquille même coincé entre deux roches",
+     "calme absolu au moment héroïque (« Sous moi. »)",
+     "humour pince-sans-rire jamais appuyé"
+    ],
+    "direction_notes": "Ne JAMAIS jouer la panique, même dans la crise — c'est tout le comique et toute la force du personnage : sa voix ne s'accélère pas, même quand la situation s'aggrave. Sa réplique clé (« Si. J'ai juste décidé d'avoir peur plus tard. ») doit être dite avec la même placidité que « Bonjour, vous tombez bien » en ouverture — c'est la ligne directrice de toute sa performance vocale.",
+    "tts_hint": "pitch grave, débit lent et régulier, quasi aucune variation de rythme entre les répliques calmes et les répliques d'action"
+   }
+  ],
+  "recording_notes": "Épisode d'introduction pour Gros-Louis : sa toute première réplique (s3) doit poser immédiatement sa marque de fabrique vocale (lenteur, dignité, calme) pour que le contraste avec l'urgence environnante (vapeur, tremblement, cendres) fonctionne dès la première écoute. Prévoir une passe de contrôle qualité sur les changements de peau de Ti-Jacques (s1 vert->jaune->rouge->vert, s4 jaune vif, s6 rouge vif, s9 bleu profond, s10 doré) pour vérifier leur cohérence avec le ton vocal joué à chaque scène — le doublage doit toujours suivre la couleur, jamais la contredire."
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "episode_num": 35,
+ "episode_id": "ep_449c47ff43c4",
+ "titre": "Le voyage de l'Anguille",
+ "plans": 0,
+ "sha256": "dbd7951ca3e09843e29ca673a9ff5a7486a2ca7552baada7d75e816072ee9acc",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant claire, timbre haut et rond",
+    "age_range": "5-7 ans (apparence enfantine)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité tenace",
+     "enthousiasme physique",
+     "tendresse maladroite"
+    ],
+    "direction_notes": "Toujours un temps d'avance sur la réflexion — chaque réplique part avant que l'idée ne soit complète (« Fermée ? Une porte, dans l'eau ? »), jamais calculée. Le tic verbal « Encore ! » (s4) doit sonner comme un réflexe affectueux et familier, pas comme une redite forcée — c'est un running gag assumé du personnage depuis l'Épisode 1. Dans le climax (s9), sa précipitation habituelle doit au contraire sonner juste et efficace, presque héroïque.",
+    "tts_hint": "pitch élevé, débit vif et un peu pressé, légère toux/crachotement sableuse en s4, urgence contrôlée en s9"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix claire et incisive, légèrement stridente comme un cri d'oiseau maîtrisé",
+    "age_range": "9 ans (apparence juvénile, la plus âgée du trio)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "audace tranquille",
+     "instinct de meneuse",
+     "tendresse pudique sous l'aplomb"
+    ],
+    "direction_notes": "Sa voix doit toujours sonner comme si elle avait déjà trois coups d'avance — brève, directe, jamais hésitante (fidèle à son profil canon 'audacieuse, rapide, leader'). Deux exceptions volontaires révèlent sa tendresse sous l'indépendance : le murmure protecteur de s6 (« Chut. Ne bouge plus. ») et la fermeté douce de s7 (« La mer a son heure. Patience. ») — seuls moments où le débit ralentit franchement.",
+    "tts_hint": "pitch clair et perçant, débit rapide et précis par défaut, chute en murmure sur s6, douceur ferme sur s7"
+   },
+   {
+    "character": "Anguille",
+    "voice_type": "voix fine et fluide, presque liquide",
+    "age_range": "jeune (équivalent adolescente), voix non genrée marquée",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "détermination argentée",
+     "gratitude discrète",
+     "vertige du grand large"
+    ],
+    "direction_notes": "Continuité directe avec l'Épisode 8 : sa voix de base doit partir d'un cran plus assurée que lors de sa toute première apparition là-bas (elle n'est plus 'à peine un souffle' mais une voix posée, quoique encore fatiguée par le voyage). Un bref accroc sincère doit néanmoins fissurer cette assurance sur la réplique du seuil (s10, « L'eau... elle pique. Mais j'y vais. ») avant de se stabiliser une dernière fois, lointaine et apaisée, pour l'adieu de s11. Recommandé : la comédienne/le comédien réécoute l'enregistrement de l'Épisode 8 avant la session, pour ancrer la continuité vocale du personnage.",
+    "tts_hint": "pitch clair, débit posé et confiant par défaut, tremblement bref et sincère sur s10, résonance aquatique légère sur les syllabes finales, voix qui s'éloigne progressivement en s11"
+   }
+  ],
+  "recording_notes": "Épisode à dialogue rare (20 prises de parole sur 12 scènes, dont plusieurs scènes sans aucune réplique) : chaque ligne doit être enregistrée en solo, avec un long silence ambiant (eau, ressac, roseaux) avant et après, pour laisser le montage sonore respirer. Prévoir un mixage dynamique pour le fracas de vague de s9 (surge sonore soudaine après un silence quasi total en s6/s8) — c'est l'un des seuls pics sonores violents de tout l'épisode, il doit surprendre. Voix de l'Anguille à enregistrer en dernier, après réécoute de l'Épisode 8, pour garantir la continuité de timbre d'un épisode à l'autre."
+ }
+}

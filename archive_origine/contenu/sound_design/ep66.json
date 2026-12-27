@@ -1,0 +1,282 @@
+{
+ "episode_num": 66,
+ "episode_id": "ep_f7aa9a3584a5",
+ "titre": "Les caprices du lit de la rivière",
+ "plans": 0,
+ "sha256": "4138216b7388ea94d0cc53afad11ce06423d373013a360a50b87ef5bccc72ec4",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "ample, chaleureux, plein d'anticipation",
+     "timing_note": "montée douce du thème principal à mesure que la vallée se révèle"
+    },
+    "sfx": [
+     "vent léger dans les fanjans",
+     "chant de tec-tec lointain",
+     "pas sur la terre sèche"
+    ],
+    "ambiance": "murmure diffus de la rivière en contrebas, encore lointain",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "curieux, suspendu",
+     "timing_note": "musique s'efface presque totalement quand Ti-Jacques découvre la marque d'eau"
+    },
+    "sfx": [
+     "clapotis d'eau basse sur les galets",
+     "raclement d'une patte sur la pierre humide"
+    ],
+    "ambiance": "eau calme et claire, léger écho entre les parois du cirque",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "rouler",
+      "cordes occidentales"
+     ],
+     "tone": "tendu, en accélération",
+     "timing_note": "percussion de rouler qui s'intensifie avec la montée de l'eau"
+    },
+    "sfx": [
+     "clapotis d'eau qui s'amplifie",
+     "petit ruissellement autour des pattes",
+     "feuille emportée par le courant"
+    ],
+    "ambiance": "montée sonore progressive du débit de la rivière",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "kayamb"
+     ],
+     "tone": "inquiet mais résolu",
+     "timing_note": "motif de Dodoli (voir leitmotivs) qui s'installe doucement sous le dialogue"
+    },
+    "sfx": [
+     "froissement d'ailes de Zaza qui se prépare",
+     "rivière en fond, assourdie par le rocher"
+    ],
+    "ambiance": "abri sonore relatif derrière le rocher, contraste avec le grondement de l'eau",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales"
+     ],
+     "tone": "ample, aérien, révélateur",
+     "timing_note": "thème qui s'élargit à mesure que le paysage se déploie, sans percussion — pure ampleur"
+    },
+    "sfx": [
+     "vent dans les plumes en vol",
+     "silence quasi total sur la pluie lointaine (volontairement inaudible)"
+    ],
+    "ambiance": "altitude, air raréfié, quasi-silence contemplatif malgré la pluie visible au loin",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "révélation calme, compréhension",
+     "timing_note": "résolution harmonique douce au moment où Zaza explique la pluie invisible"
+    },
+    "sfx": [
+     "atterrissage léger de Zaza",
+     "respiration essoufflée",
+     "rivière en fond"
+    ],
+    "ambiance": "retour au niveau sonore de la berge, rivière toujours présente mais maîtrisée",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler"
+     ],
+     "tone": "pragmatique, débrouillard",
+     "timing_note": "motif rythmique léger qui accompagne l'inspection du tronc"
+    },
+    "sfx": [
+     "tapotement de patte sur l'écorce",
+     "craquement sourd du bois",
+     "aiguilles de tamarin sous les pattes"
+    ],
+    "ambiance": "lisière de forêt, plus feutrée que la berge, bruissement de feuillage",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "rouler",
+      "kayamb",
+      "cordes occidentales"
+     ],
+     "tone": "effort collectif, pic d'action",
+     "timing_note": "montée rythmique continue jusqu'au coup de rouler sec au moment où Gros-Louis stoppe le tronc"
+    },
+    "sfx": [
+     "grincement du bois qui pivote",
+     "raclement de pierres calées",
+     "éclaboussures",
+     "impact sourd de Gros-Louis contre l'écorce"
+    ],
+    "ambiance": "effort physique bruyant, rivière proche et menaçante",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "bobre"
+     ],
+     "tone": "prudent, en retenue",
+     "timing_note": "musique quasi absente, une seule note tenue sous la réplique de Ti-Jacques"
+    },
+    "sfx": [
+     "courant fort claquant contre l'écorce",
+     "écume et remous"
+    ],
+    "ambiance": "grondement soutenu de l'eau, dominant presque tout le reste",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales"
+     ],
+     "tone": "contemplatif, patient",
+     "timing_note": "thème lent et doux, respiration musicale — pas de percussion, laisser respirer la scène"
+    },
+    "sfx": [
+     "battement d'ailes lointain et régulier de Zaza",
+     "clapotis rythmique de la rivière",
+     "léger ronflement de Gros-Louis"
+    ],
+    "ambiance": "calme relatif, rivière en fond constant mais apaisée",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "certitude retrouvée, élan collectif",
+     "timing_note": "thème principal qui revient franchement au moment où Ti-Jacques annonce l'accalmie"
+    },
+    "sfx": [
+     "pas décidés sur les galets",
+     "vent qui faiblit légèrement"
+    ],
+    "ambiance": "rivière toujours présente mais perçue comme moins menaçante",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "rouler",
+      "cordes occidentales",
+      "kayamb"
+     ],
+     "tone": "climax maîtrisé, tension puis soulagement bref",
+     "timing_note": "rythme suspendu pendant le vacillement de Dodoli, reprise nette dès qu'il retrouve l'équilibre"
+    },
+    "sfx": [
+     "craquement du bois sous les pas",
+     "éclaboussures sous le tronc",
+     "battement d'ailes de Dodoli qui se rattrape",
+     "cri bref de Zaza en vol stationnaire"
+    ],
+    "ambiance": "grondement de l'eau juste sous le tronc, très présent et physique",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s13",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "soulagement chaleureux, joie partagée",
+     "timing_note": "résolution mélodique complète, thème principal en version pleine et chaleureuse"
+    },
+    "sfx": [
+     "éclat de rire collectif",
+     "bois qui tournoie et s'éloigne dans le courant",
+     "égouttement d'eau sur les plumes et le pelage"
+    ],
+    "ambiance": "rivière qui s'éloigne progressivement en fond sonore",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s14",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "doux, satisfait, tourné vers la suite",
+     "timing_note": "thème principal en version calme et lumineuse, s'estompe doucement sur le fondu final"
+    },
+    "sfx": [
+     "pas sur la terre humide",
+     "mastication tranquille de la goyave",
+     "bruissement de feuillage de tamarin"
+    ],
+    "ambiance": "forêt d'altitude, brume légère, rivière presque entièrement effacée en arrière-plan",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Dodoli",
+    "description": "Motif court et ascendant au bobre, toujours associé à ses répliques fédératrices ('Il faut comprendre pourquoi elle fait ça.', 'On a réussi. Tous ensemble.') — l'élan qui rassemble le groupe."
+   },
+   {
+    "character_or_theme": "L'eau capricieuse (thème de l'épisode)",
+    "description": "Motif de rouler en ostinato irrégulier, qui accélère et ralentit sans prévenir pour incarner musicalement le rythme imprévisible de la rivière — présent en filigrane de s3 à s12, résolu en rythme stable et calme dès que l'accalmie est comprise (s11-s13)."
+   },
+   {
+    "character_or_theme": "Ti-Jacques — le compte silencieux",
+    "description": "Motif minimal de trois notes égales au bobre (echo du comptage 'Un... deux... trois...'), qui revient chaque fois que Ti-Jacques observe et analyse un danger avant d'agir."
+   },
+   {
+    "character_or_theme": "Gros-Louis — la force tranquille",
+    "description": "Basse grave et lente de rouler, jamais pressée même dans l'effort — souligne son héroïsme sobre (s3, s8, s11) sans jamais devenir martiale ou spectaculaire."
+   }
+  ]
+ }
+}

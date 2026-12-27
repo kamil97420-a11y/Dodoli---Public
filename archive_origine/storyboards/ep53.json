@@ -1,0 +1,2667 @@
+{
+ "episode_num": 53,
+ "episode_id": "ep_bcd78f479974",
+ "titre": "Le gardien de Hell-Bourg",
+ "plans": 179,
+ "sha256": "dbc764beb6a1a4c6b7996616785262a4bf7e3bab7a2524b552aea186747e8331",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "scene_heading": "EXT. LISIÈRE DE LA FORÊT DE SALAZIE - MATIN",
+    "description": "Le groupe continue de fouiller la forêt de tamarins sans succès ; Dodoli, attiré par un carillon lointain venu du village, s'éloigne seul sans que ses amis, absorbés, ne le remarquent vraiment.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "recherche patiente, quête qui continue",
+    "shots": [
+     {
+      "shot_id": "s1_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "La brume du matin s'accroche aux branches noueuses des tamarins des hauts.",
+      "image_prompt": {
+       "scene_description": "La brume du matin s'accroche aux branches noueuses des tamarins des hauts.",
+       "composition": "extreme wide shot",
+       "lighting": "cool misty morning light filtering between the tamarind branches",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of morning mist caught in the twisted branches of giant highland tamarind trees. Extreme wide shot. Rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh2",
+      "shot_type": "Wide shot",
+      "description": "En contrebas, par une trouee de fougeres, les toits de tole de Hell-Bourg scintillent.",
+      "image_prompt": {
+       "scene_description": "En contrebas, par une trouee de fougeres, les toits de tole de Hell-Bourg scintillent.",
+       "composition": "wide shot",
+       "lighting": "cool misty morning light filtering between the tamarind branches",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot through a gap in tall tree ferns onto tiny red and green tin roofs far below. Wide shot. Clear morning light from the left in shafts through the canopy, dapples on the litter; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh3",
+      "shot_type": "Low angle shot",
+      "description": "Les troncs sombres se tordent comme des candelabres de bois.",
+      "image_prompt": {
+       "scene_description": "Les troncs sombres se tordent comme des candelabres de bois.",
+       "composition": "low angle shot",
+       "lighting": "cool misty morning light filtering between the tamarind branches",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of dark twisted tamarind trunks branching like wooden candelabra against a pale sky. Low angle shot. Clear morning light from the left in shafts through the canopy, dapples on the litter; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh4",
+      "shot_type": "Medium shot",
+      "description": "Zaza vole bas entre les troncs, inspectant chaque base d'arbre.",
+      "image_prompt": {
+       "scene_description": "Zaza vole bas entre les troncs, inspectant chaque base d'arbre.",
+       "composition": "medium shot",
+       "lighting": "cool misty morning light filtering between the tamarind branches",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the cream-yellow bird with chocolate-brown wings gliding low between mossy trunks. Medium shot. Clear morning light from the left in shafts through the canopy, dapples on the litter; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh5",
+      "shot_type": "Close-up",
+      "description": "Son regard passe d'une racine a l'autre, rapide et methodique.",
+      "image_prompt": {
+       "scene_description": "Son regard passe d'une racine a l'autre, rapide et methodique.",
+       "composition": "close-up",
+       "lighting": "cool misty morning light filtering between the tamarind branches",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a golden head tuft and a pale beak turning quickly from one root to the next. Close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh6",
+      "shot_type": "Medium close-up",
+      "description": "Ti-Jacques palpe chaque racine noueuse, la peau d'un vert studieux.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques palpe chaque racine noueuse, la peau d'un vert studieux.",
+       "composition": "medium close-up",
+       "lighting": "cool misty morning light filtering between the tamarind branches",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a small chameleon with studious green skin pressing both hands on a knotted root. Medium close-up. A massive twisted trunk draped in silvery lichen close, moss and leaf litter over black basalt below; clear morning light from the left in shafts through the canopy, dapples on the litter; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh7",
+      "shot_type": "Close-up",
+      "description": "Ses doigts suivent le grain de l'ecorce humide.",
+      "image_prompt": {
+       "scene_description": "Ses doigts suivent le grain de l'ecorce humide.",
+       "composition": "close-up",
+       "lighting": "cool misty morning light filtering between the tamarind branches",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of tiny curled chameleon fingers travelling along wet grooved bark. Close-up. A massive twisted trunk draped in silvery lichen close, moss and leaf litter over black basalt below; clear morning light from the left in shafts through the canopy, dapples on the litter."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh8",
+      "shot_type": "Full shot",
+      "description": "Gros-Louis suit loin derriere, une goyave a moitie mangee a la patte.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis suit loin derriere, une goyave a moitie mangee a la patte.",
+       "composition": "full shot",
+       "lighting": "cool misty morning light filtering between the tamarind branches",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of a round brown-spined tenrec ambling far behind with a half-eaten guava in one paw. Full shot. The forest edge of massive twisted lichen-draped trunks and fine feathery foliage, moss and deep leaf litter over black basalt; clear morning light from the left in shafts through the canopy, dapples on the litter; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh9",
+      "shot_type": "High angle shot",
+      "description": "Dodoli trottine entre eux et s'arrete devant chaque tamarin.",
+      "image_prompt": {
+       "scene_description": "Dodoli trottine entre eux et s'arrete devant chaque tamarin.",
+       "composition": "high angle shot",
+       "lighting": "cool misty morning light filtering between the tamarind branches",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of a small round rainbow-swirled chick trotting between huge roots and stopping at each trunk. High angle shot. The forest edge of massive twisted lichen-draped trunks and fine feathery foliage, moss and deep leaf litter over black basalt; clear morning light from the left in shafts through the canopy, dapples on the litter; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh10",
+      "shot_type": "Medium close-up",
+      "description": "Le meme espoir a chaque arbre, la meme decu au suivant.",
+      "image_prompt": {
+       "scene_description": "Le meme espoir a chaque arbre, la meme decu au suivant.",
+       "composition": "medium close-up",
+       "lighting": "cool misty morning light filtering between the tamarind branches",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick's short orange-peach beak lifting at a trunk then dipping again. Medium close-up. A massive twisted trunk draped in silvery lichen close, moss and leaf litter over black basalt below; clear morning light from the left in shafts through the canopy, dapples on the litter; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh11",
+      "shot_type": "Extreme wide shot",
+      "description": "Un carillon lointain monte du village avec le vent.",
+      "image_prompt": {
+       "scene_description": "Un carillon lointain monte du village avec le vent.",
+       "composition": "extreme wide shot",
+       "lighting": "cool misty morning light filtering between the tamarind branches",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the misty forest edge with fern fronds bending in a passing breeze. Extreme wide shot. Clear morning light from the left in shafts through the canopy, dapples on the litter; rough lichen-crusted bark, moss damp; fine foliage trembling overhead, mist drifting between the trunks."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh12",
+      "shot_type": "Close-up",
+      "description": "Dodoli dresse la tete d'un coup : Je vais voir plus loin.",
+      "image_prompt": {
+       "scene_description": "Dodoli dresse la tete d'un coup : Je vais voir plus loin.",
+       "composition": "close-up",
+       "lighting": "cool misty morning light filtering between the tamarind branches",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the chick's head snapping up, both small round wings held still. Close-up. A massive twisted trunk draped in silvery lichen close, moss and leaf litter over black basalt below; clear morning light from the left in shafts through the canopy, dapples on the litter; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh13",
+      "shot_type": "Two shot",
+      "description": "Personne ne leve les yeux — Zaza scrute, Ti-Jacques hoche sans se retourner.",
+      "image_prompt": {
+       "scene_description": "Personne ne leve les yeux — Zaza scrute, Ti-Jacques hoche sans se retourner.",
+       "composition": "two shot",
+       "lighting": "cool misty morning light filtering between the tamarind branches",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of the cream-yellow bird still searching the roots and the chameleon nodding without turning his head. Two shot. The forest edge of massive twisted lichen-draped trunks and fine feathery foliage, moss and deep leaf litter over black basalt; clear morning light from the left in shafts through the canopy, dapples on the litter; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s1_sh14",
+      "shot_type": "Wide shot",
+      "description": "Il s'eloigne seul vers la trouee et les toits qui brillent.",
+      "image_prompt": {
+       "scene_description": "Il s'eloigne seul vers la trouee et les toits qui brillent.",
+       "composition": "wide shot",
+       "lighting": "cool misty morning light filtering between the tamarind branches",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the small chick walking away alone through ferns towards the bright roofs below. Wide shot. Clear morning light from the left in shafts through the canopy, dapples on the litter; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s2",
+    "scene_heading": "EXT. ENTRÉE DE HELL-BOURG - MATIN",
+    "description": "Dodoli découvre, émerveillé, l'entrée du village aux cases ornées de lambrequins sculptés.",
+    "characters": [
+     "Dodoli"
+    ],
+    "mood": "émerveillement, découverte",
+    "shots": [
+     {
+      "shot_id": "s2_sh1",
+      "shot_type": "Point of view shot",
+      "description": "Le sentier debouche d'un coup sur des ruelles pavees de galets ronds.",
+      "image_prompt": {
+       "scene_description": "Le sentier debouche d'un coup sur des ruelles pavees de galets ronds.",
+       "composition": "point of view shot",
+       "lighting": "early sun striking wet cobbles and painted façades, dew still on the stones",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. point of view shot of a narrow path opening suddenly onto a lane of round wet cobblestones. Point of view shot. The first creole timber houses in pastel boards under corrugated-iron roofs, hedges of flowers, a beaten red laterite road of loose stones; clear morning light from the left, crisp shadows off every eave."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh2",
+      "shot_type": "Extreme wide shot",
+      "description": "Hell-Bourg s'etale au creux du cirque, coiffe de tole rouillee.",
+      "image_prompt": {
+       "scene_description": "Hell-Bourg s'etale au creux du cirque, coiffe de tole rouillee.",
+       "composition": "extreme wide shot",
+       "lighting": "early sun striking wet cobbles and painted façades, dew still on the stones",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a small creole village set among green ramparts, roofs of rusted red tin. Extreme wide shot. Clear morning light from the left, crisp shadows off every eave; painted boards weathered, timber grain showing."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh3",
+      "shot_type": "Medium wide shot",
+      "description": "Des cases creoles bleu pale, vert amande et ocre doux s'alignent.",
+      "image_prompt": {
+       "scene_description": "Des cases creoles bleu pale, vert amande et ocre doux s'alignent.",
+       "composition": "medium wide shot",
+       "lighting": "early sun striking wet cobbles and painted façades, dew still on the stones",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of a row of creole cottages painted pale blue, almond green and soft ochre. Medium wide shot. Clear morning light from the left, crisp shadows off every eave; painted boards weathered, timber grain showing."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh4",
+      "shot_type": "Close-up",
+      "description": "Les hortensias debordent des petits jardins.",
+      "image_prompt": {
+       "scene_description": "Les hortensias debordent des petits jardins.",
+       "composition": "close-up",
+       "lighting": "early sun striking wet cobbles and painted façades, dew still on the stones",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of blue and pink hydrangea heads spilling over a low painted garden fence. Close-up. Pastel-painted timber boards and carved fretwork close, the red laterite road and its loose stones below; clear morning light from the left, crisp shadows off every eave; painted boards weathered, timber grain showing."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh5",
+      "shot_type": "Insert shot",
+      "description": "La rosee brille encore sur les galets.",
+      "image_prompt": {
+       "scene_description": "La rosee brille encore sur les galets.",
+       "composition": "insert shot",
+       "lighting": "early sun striking wet cobbles and painted façades, dew still on the stones",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of dew beading on rounded grey cobblestones. Insert shot. Pastel-painted timber boards and carved fretwork close, the red laterite road and its loose stones below; clear morning light from the left, crisp shadows off every eave; painted boards weathered, timber grain showing."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh6",
+      "shot_type": "Low angle shot",
+      "description": "Une dentelle de bois blanc court sous l'avancee de chaque toit.",
+      "image_prompt": {
+       "scene_description": "Une dentelle de bois blanc court sous l'avancee de chaque toit.",
+       "composition": "low angle shot",
+       "lighting": "early sun striking wet cobbles and painted façades, dew still on the stones",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of white carved wooden lace running along the edge of a rusted tin roof. Low angle shot. The first creole timber houses in pastel boards under corrugated-iron roofs, hedges of flowers, a beaten red laterite road of loose stones; clear morning light from the left, crisp shadows off every eave; painted boards weathered, timber grain showing."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh7",
+      "shot_type": "Extreme close-up",
+      "description": "Une fleur decoupee de part en part dans la planche peinte.",
+      "image_prompt": {
+       "scene_description": "Une fleur decoupee de part en part dans la planche peinte.",
+       "composition": "extreme close-up",
+       "lighting": "early sun striking wet cobbles and painted façades, dew still on the stones",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a flower shape cut clean through a strip of white painted wood. Extreme close-up. Pastel-painted timber boards and carved fretwork close, the red laterite road and its loose stones below; clear morning light from the left, crisp shadows off every eave; painted boards weathered, timber grain showing."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh8",
+      "shot_type": "Wide shot",
+      "description": "Chaque lambrequin differe de celui du voisin.",
+      "image_prompt": {
+       "scene_description": "Chaque lambrequin differe de celui du voisin.",
+       "composition": "wide shot",
+       "lighting": "early sun striking wet cobbles and painted façades, dew still on the stones",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of four neighbouring verandas, each hung with a different pattern of white wooden fretwork. Wide shot. The first creole timber houses in pastel boards under corrugated-iron roofs, hedges of flowers, a beaten red laterite road of loose stones; clear morning light from the left, crisp shadows off every eave; painted boards weathered, timber grain showing."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh9",
+      "shot_type": "Medium shot",
+      "description": "Plus loin, la facade fanee du grand hotel thermal et ses balcons de fer.",
+      "image_prompt": {
+       "scene_description": "Plus loin, la facade fanee du grand hotel thermal et ses balcons de fer.",
+       "composition": "medium shot",
+       "lighting": "early sun striking wet cobbles and painted façades, dew still on the stones",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a large faded hotel façade with wrought iron balconies at the end of the street. Medium shot. The first creole timber houses in pastel boards under corrugated-iron roofs, hedges of flowers, a beaten red laterite road of loose stones; clear morning light from the left, crisp shadows off every eave; painted boards weathered, timber grain showing."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh10",
+      "shot_type": "Full shot",
+      "description": "Dodoli s'arrete net a l'entree du village.",
+      "image_prompt": {
+       "scene_description": "Dodoli s'arrete net a l'entree du village.",
+       "composition": "full shot",
+       "lighting": "early sun striking wet cobbles and painted façades, dew still on the stones",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the small rainbow-swirled chick stopping dead at the entrance to the lane. Full shot. The first creole timber houses in pastel boards under corrugated-iron roofs, hedges of flowers, a beaten red laterite road of loose stones; clear morning light from the left, crisp shadows off every eave; painted boards weathered, timber grain showing."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh11",
+      "shot_type": "Medium close-up",
+      "description": "Bouche entrouverte, tete levee vers la dentelle.",
+      "image_prompt": {
+       "scene_description": "Bouche entrouverte, tete levee vers la dentelle.",
+       "composition": "medium close-up",
+       "lighting": "early sun striking wet cobbles and painted façades, dew still on the stones",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick's short orange-peach beak hanging open, head tilted right back. Medium close-up. Pastel-painted timber boards and carved fretwork close, the red laterite road and its loose stones below; clear morning light from the left, crisp shadows off every eave; painted boards weathered, timber grain showing."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s2_sh12",
+      "shot_type": "High angle shot",
+      "description": "Minuscule sous la longue course de bois ajoure.",
+      "image_prompt": {
+       "scene_description": "Minuscule sous la longue course de bois ajoure.",
+       "composition": "high angle shot",
+       "lighting": "early sun striking wet cobbles and painted façades, dew still on the stones",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of a tiny round chick standing under a long run of white wooden lace. High angle shot. The first creole timber houses in pastel boards under corrugated-iron roofs, hedges of flowers, a beaten red laterite road of loose stones; clear morning light from the left, crisp shadows off every eave; painted boards weathered, timber grain showing."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s3",
+    "scene_heading": "EXT. RUE PRINCIPALE DE HELL-BOURG - MATIN",
+    "description": "Dodoli traverse la rue animée du village, fasciné par les lambrequins, et rattrape spontanément une mangue qui roule d'un étal sans se faire remarquer.",
+    "characters": [
+     "Dodoli",
+     "Habitants"
+    ],
+    "mood": "vie de village, gentillesse discrète",
+    "shots": [
+     {
+      "shot_id": "s3_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "La rue principale s'eveille entre les cases peintes.",
+      "image_prompt": {
+       "scene_description": "La rue principale s'eveille entre les cases peintes.",
+       "composition": "extreme wide shot",
+       "lighting": "bright clear morning light down the street, long soft shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a cobbled village street coming awake between painted creole cottages. Extreme wide shot. Clear morning light from the left down the street, hard shadows under the roofs; packed earth dusty, painted boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh2",
+      "shot_type": "Medium shot",
+      "description": "Une vanniere agee tresse un panier de vacoa sur sa varangue.",
+      "image_prompt": {
+       "scene_description": "Une vanniere agee tresse un panier de vacoa sur sa varangue.",
+       "composition": "medium shot",
+       "lighting": "bright clear morning light down the street, long soft shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of an elderly basket weaver on a veranda, pale vacoa strips crossing between quick hands. Medium shot. A creole village street of pastel timber facades and corrugated-iron roofs, gardens of flowers behind low fences, a red laterite road of loose stones; clear morning light from the left down the street, hard shadows under the roofs; packed earth dusty, painted boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh3",
+      "shot_type": "Close-up",
+      "description": "Ses mains vont vite, comme si elles savaient le chemin par coeur.",
+      "image_prompt": {
+       "scene_description": "Ses mains vont vite, comme si elles savaient le chemin par coeur.",
+       "composition": "close-up",
+       "lighting": "bright clear morning light down the street, long soft shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of quick hands turning a half-finished vacoa basket, strips tightening at the rim. Close-up. The red laterite road, its loose stones and a low garden fence close, pastel timber boards behind; clear morning light from the left down the street, hard shadows under the roofs; packed earth dusty, painted boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh4",
+      "shot_type": "Medium wide shot",
+      "description": "Deux jeunes tangues jouent a la marelle a la craie.",
+      "image_prompt": {
+       "scene_description": "Deux jeunes tangues jouent a la marelle a la craie.",
+       "composition": "medium wide shot",
+       "lighting": "bright clear morning light down the street, long soft shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of two young tenrecs hopping through chalk squares drawn on wet cobbles. Medium wide shot. A creole village street of pastel timber facades and corrugated-iron roofs, gardens of flowers behind low fences, a red laterite road of loose stones; clear morning light from the left down the street, hard shadows under the roofs."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh5",
+      "shot_type": "Insert shot",
+      "description": "Les cases blanches tracees sur les galets.",
+      "image_prompt": {
+       "scene_description": "Les cases blanches tracees sur les galets.",
+       "composition": "insert shot",
+       "lighting": "bright clear morning light down the street, long soft shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of white chalk squares drawn over rounded grey cobblestones. Insert shot. The red laterite road, its loose stones and a low garden fence close, pastel timber boards behind; clear morning light from the left down the street, hard shadows under the roofs; packed earth dusty, painted boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh6",
+      "shot_type": "Full shot",
+      "description": "Un marchand empile mangues et letchis en pyramide, sifflotant.",
+      "image_prompt": {
+       "scene_description": "Un marchand empile mangues et letchis en pyramide, sifflotant.",
+       "composition": "full shot",
+       "lighting": "bright clear morning light down the street, long soft shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of a fruit seller stacking green-gold mangoes and red lychees into a tall pyramid. Full shot. A creole village street of pastel timber facades and corrugated-iron roofs, gardens of flowers behind low fences, a red laterite road of loose stones; clear morning light from the left down the street, hard shadows under the roofs; packed earth dusty, painted boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh7",
+      "shot_type": "Extreme close-up",
+      "description": "Les peaux rugueuses des letchis contre la joue lisse des mangues.",
+      "image_prompt": {
+       "scene_description": "Les peaux rugueuses des letchis contre la joue lisse des mangues.",
+       "composition": "extreme close-up",
+       "lighting": "bright clear morning light down the street, long soft shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of rough red lychee skins piled against smooth mango cheeks. Extreme close-up. The red laterite road, its loose stones and a low garden fence close, pastel timber boards behind; clear morning light from the left down the street, hard shadows under the roofs."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh8",
+      "shot_type": "Tracking shot",
+      "description": "Dodoli avance parmi eux, minuscule et captive.",
+      "image_prompt": {
+       "scene_description": "Dodoli avance parmi eux, minuscule et captive.",
+       "composition": "tracking shot",
+       "lighting": "bright clear morning light down the street, long soft shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the tiny chick threading between market baskets and busy feet. Tracking shot. A creole village street of pastel timber facades and corrugated-iron roofs, gardens of flowers behind low fences, a red laterite road of loose stones; clear morning light from the left down the street, hard shadows under the roofs; packed earth dusty, painted boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh9",
+      "shot_type": "Low angle shot",
+      "description": "Il s'arrete devant une facade pour suivre un motif du regard.",
+      "image_prompt": {
+       "scene_description": "Il s'arrete devant une facade pour suivre un motif du regard.",
+       "composition": "low angle shot",
+       "lighting": "bright clear morning light down the street, long soft shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of the chick's head tipped back under a white fretwork flower motif. Low angle shot. A creole village street of pastel timber facades and corrugated-iron roofs, gardens of flowers behind low fences, a red laterite road of loose stones; clear morning light from the left down the street, hard shadows under the roofs; packed earth dusty, painted boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh10",
+      "shot_type": "Extreme close-up",
+      "description": "Une etoile decoupee dans le bois chauffe de soleil.",
+      "image_prompt": {
+       "scene_description": "Une etoile decoupee dans le bois chauffe de soleil.",
+       "composition": "extreme close-up",
+       "lighting": "bright clear morning light down the street, long soft shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a star shape cut into a strip of sun-warmed white wood. Extreme close-up. The red laterite road, its loose stones and a low garden fence close, pastel timber boards behind; clear morning light from the left down the street, hard shadows under the roofs; packed earth dusty, painted boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh11",
+      "shot_type": "Close-up",
+      "description": "Puis une vague de bois qui court tout le long d'une varangue.",
+      "image_prompt": {
+       "scene_description": "Puis une vague de bois qui court tout le long d'une varangue.",
+       "composition": "close-up",
+       "lighting": "bright clear morning light down the street, long soft shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a carved wooden wave running the length of a veranda edge. Close-up. The red laterite road, its loose stones and a low garden fence close, pastel timber boards behind; clear morning light from the left down the street, hard shadows under the roofs; packed earth dusty, painted boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh12",
+      "shot_type": "Medium close-up",
+      "description": "Une mangue bascule du haut de la pyramide.",
+      "image_prompt": {
+       "scene_description": "Une mangue bascule du haut de la pyramide.",
+       "composition": "medium close-up",
+       "lighting": "bright clear morning light down the street, long soft shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of one mango tipping off the top of the pyramid and rolling away. Medium close-up. The red laterite road, its loose stones and a low garden fence close, pastel timber boards behind; clear morning light from the left down the street, hard shadows under the roofs; packed earth dusty, painted boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh13",
+      "shot_type": "High angle shot",
+      "description": "Elle roule droit vers le caniveau.",
+      "image_prompt": {
+       "scene_description": "Elle roule droit vers le caniveau.",
+       "composition": "high angle shot",
+       "lighting": "bright clear morning light down the street, long soft shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of a mango rolling across wet cobbles towards an open stone gutter. High angle shot. A creole village street of pastel timber facades and corrugated-iron roofs, gardens of flowers behind low fences, a red laterite road of loose stones; clear morning light from the left down the street, hard shadows under the roofs."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh14",
+      "shot_type": "Insert shot",
+      "description": "Une petite aile ronde l'arrete au bord.",
+      "image_prompt": {
+       "scene_description": "Une petite aile ronde l'arrete au bord.",
+       "composition": "insert shot",
+       "lighting": "bright clear morning light down the street, long soft shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a small rounded wing with a pink-tipped edge blocking the rolling mango. Insert shot. The red laterite road, its loose stones and a low garden fence close, pastel timber boards behind; clear morning light from the left down the street, hard shadows under the roofs; packed earth dusty, painted boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh15",
+      "shot_type": "Medium shot",
+      "description": "Il la remet au sommet de la pile et repart deja.",
+      "image_prompt": {
+       "scene_description": "Il la remet au sommet de la pile et repart deja.",
+       "composition": "medium shot",
+       "lighting": "bright clear morning light down the street, long soft shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick setting the mango back on the pyramid and turning away at once. Medium shot. A creole village street of pastel timber facades and corrugated-iron roofs, gardens of flowers behind low fences, a red laterite road of loose stones; clear morning light from the left down the street, hard shadows under the roofs; packed earth dusty, painted boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s3_sh16",
+      "shot_type": "Wide shot",
+      "description": "Le marchand n'a rien vu et continue de siffloter.",
+      "image_prompt": {
+       "scene_description": "Le marchand n'a rien vu et continue de siffloter.",
+       "composition": "wide shot",
+       "lighting": "bright clear morning light down the street, long soft shadows",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the fruit seller whistling over his stall, head down, having seen nothing. Wide shot. A creole village street of pastel timber facades and corrugated-iron roofs, gardens of flowers behind low fences, a red laterite road of loose stones; clear morning light from the left down the street, hard shadows under the roofs; packed earth dusty, painted boards weathered."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s4",
+    "scene_heading": "EXT. PLACETTE DES SOURCES THERMALES - MATIN",
+    "description": "Dodoli rencontre le vieil oiseau, qui vient de renverser (en apparence par accident) son panier de feuilles de citronnelle près de la vasque des sources thermales.",
+    "characters": [
+     "Dodoli",
+     "Vieil oiseau (Wilfrid)"
+    ],
+    "mood": "premier contact, test qui commence",
+    "shots": [
+     {
+      "shot_id": "s4_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "Une petite place pavee s'ouvre au bout de la rue.",
+      "image_prompt": {
+       "scene_description": "Une petite place pavee s'ouvre au bout de la rue.",
+       "composition": "extreme wide shot",
+       "lighting": "morning sun through rising sulphur steam, the air still cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a small paved square opening at the end of the village street. Extreme wide shot. A small creole square paved with fitted basalt stones around a stone spring basin, timber houses and green valley walls beyond; morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh2",
+      "shot_type": "Medium shot",
+      "description": "Une vasque de pierre en occupe le centre.",
+      "image_prompt": {
+       "scene_description": "Une vasque de pierre en occupe le centre.",
+       "composition": "medium shot",
+       "lighting": "morning sun through rising sulphur steam, the air still cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a round stone basin at the centre, a thin thread of water spilling from its lip. Medium shot. A small creole square paved with fitted basalt stones around a stone spring basin, timber houses and green valley walls beyond; morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh3",
+      "shot_type": "Extreme close-up",
+      "description": "L'eau chaude et soufree sourd en un mince filet.",
+      "image_prompt": {
+       "scene_description": "L'eau chaude et soufree sourd en un mince filet.",
+       "composition": "extreme close-up",
+       "lighting": "morning sun through rising sulphur steam, the air still cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of hot water threading over pale stone stained yellow with sulphur. Extreme close-up. Fitted basalt paving stones close, damp around the spring basin; morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh4",
+      "shot_type": "Close-up",
+      "description": "La vapeur monte doucement dans l'air frais.",
+      "image_prompt": {
+       "scene_description": "La vapeur monte doucement dans l'air frais.",
+       "composition": "close-up",
+       "lighting": "morning sun through rising sulphur steam, the air still cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of steam curling up off warm water into cold morning air. Close-up. Fitted basalt paving stones close, damp around the spring basin; smooth worn stone, damp at the joints; steam lifting off the spring, leaves stirring at the square's edge."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh5",
+      "shot_type": "Medium wide shot",
+      "description": "Un vieil oiseau gris tourterelle est perche sur le rebord.",
+      "image_prompt": {
+       "scene_description": "Un vieil oiseau gris tourterelle est perche sur le rebord.",
+       "composition": "medium wide shot",
+       "lighting": "morning sun through rising sulphur steam, the air still cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of a dove-grey bird with ruffled feathers perched on the basin rim. Medium wide shot. A small creole square paved with fitted basalt stones around a stone spring basin, timber houses and green valley walls beyond; morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh6",
+      "shot_type": "Medium close-up",
+      "description": "Bec et pattes orange corail, oeil rouge rubis.",
+      "image_prompt": {
+       "scene_description": "Bec et pattes orange corail, oeil rouge rubis.",
+       "composition": "medium close-up",
+       "lighting": "morning sun through rising sulphur steam, the air still cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a ruffled grey head with a coral-orange beak and one bright ruby eye, on the rim of the old stone basin steaming in the cold air. Medium close-up. Morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints; steam lifting off the spring, leaves stirring at the square's edge."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh7",
+      "shot_type": "High angle shot",
+      "description": "Un panier renverse a repandu des feuilles de citronnelle sechees.",
+      "image_prompt": {
+       "scene_description": "Un panier renverse a repandu des feuilles de citronnelle sechees.",
+       "composition": "high angle shot",
+       "lighting": "morning sun through rising sulphur steam, the air still cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of an upturned basket with dried lemongrass leaves scattered over wet paving stones. High angle shot. A small creole square paved with fitted basalt stones around a stone spring basin, timber houses and green valley walls beyond; morning light from the left across the paving, the steam lit bright against shadow."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh8",
+      "shot_type": "Insert shot",
+      "description": "Les brins pales coinces entre les paves.",
+      "image_prompt": {
+       "scene_description": "Les brins pales coinces entre les paves.",
+       "composition": "insert shot",
+       "lighting": "morning sun through rising sulphur steam, the air still cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of pale dry lemongrass blades caught between rounded paving stones. Insert shot. Fitted basalt paving stones close, damp around the spring basin; morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh9",
+      "shot_type": "Full shot",
+      "description": "Il grommelle, les ailes croisees, sans faire mine de ramasser.",
+      "image_prompt": {
+       "scene_description": "Il grommelle, les ailes croisees, sans faire mine de ramasser.",
+       "composition": "full shot",
+       "lighting": "morning sun through rising sulphur steam, the air still cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the grey bird sitting with both wings crossed, making no move towards the mess. Full shot. A small creole square paved with fitted basalt stones around a stone spring basin, timber houses and green valley walls beyond; morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh10",
+      "shot_type": "Wide shot",
+      "description": "Dodoli, qui passait, s'arrete net.",
+      "image_prompt": {
+       "scene_description": "Dodoli, qui passait, s'arrete net.",
+       "composition": "wide shot",
+       "lighting": "morning sun through rising sulphur steam, the air still cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the small chick crossing the square and stopping short beside the basin. Wide shot. A small creole square paved with fitted basalt stones around a stone spring basin, timber houses and green valley walls beyond; morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh11",
+      "shot_type": "Medium shot",
+      "description": "Il se penche aussitot : Attendez, je vous aide.",
+      "image_prompt": {
+       "scene_description": "Il se penche aussitot : Attendez, je vous aide.",
+       "composition": "medium shot",
+       "lighting": "morning sun through rising sulphur steam, the air still cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick bending straight down over the scattered leaves. Medium shot. A small creole square paved with fitted basalt stones around a stone spring basin, timber houses and green valley walls beyond; morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh12",
+      "shot_type": "Extreme close-up",
+      "description": "L'oeil rubis se leve vers lui, vif, et l'evalue en une fraction de seconde.",
+      "image_prompt": {
+       "scene_description": "L'oeil rubis se leve vers lui, vif, et l'evalue en une fraction de seconde.",
+       "composition": "extreme close-up",
+       "lighting": "morning sun through rising sulphur steam, the air still cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a ruby-red eye turning up sharply towards the chick. Extreme close-up. Fitted basalt paving stones close, damp around the spring basin; morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh13",
+      "shot_type": "Medium close-up",
+      "description": "Une aile grise le chasse avec une impatience feinte.",
+      "image_prompt": {
+       "scene_description": "Une aile grise le chasse avec une impatience feinte.",
+       "composition": "medium close-up",
+       "lighting": "morning sun through rising sulphur steam, the air still cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a grey wing flicked outward in a brushing-away gesture, above the spilled lemongrass leaves on the wet paving. Medium close-up. Fitted basalt paving stones close, damp around the spring basin; morning light from the left across the paving, the steam lit bright against shadow."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s4_sh14",
+      "shot_type": "Two shot",
+      "description": "Laisse, p'tit. Je gere ca.",
+      "image_prompt": {
+       "scene_description": "Laisse, p'tit. Je gere ca.",
+       "composition": "two shot",
+       "lighting": "morning sun through rising sulphur steam, the air still cold",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of the crouched chick and the perched grey bird on either side of the basin rim. Two shot. A small creole square paved with fitted basalt stones around a stone spring basin, timber houses and green valley walls beyond; morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s5",
+    "scene_heading": "EXT. PLACETTE DES SOURCES THERMALES - MATIN (CONTINU)",
+    "description": "Dodoli persiste à aider sans un mot malgré le refus feint, gagnant peu à peu la surprise silencieuse du vieil oiseau.",
+    "characters": [
+     "Dodoli",
+     "Vieil oiseau (Wilfrid)"
+    ],
+    "mood": "persévérance douce, confiance naissante",
+    "shots": [
+     {
+      "shot_id": "s5_sh1",
+      "shot_type": "Medium shot",
+      "description": "Dodoli ne s'en va pas. Il ramasse une feuille.",
+      "image_prompt": {
+       "scene_description": "Dodoli ne s'en va pas. Il ramasse une feuille.",
+       "composition": "medium shot",
+       "lighting": "risen sun warming the paving, the steam thinning over the basin",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick lifting a single dry blade from between the stones. Medium shot. A small creole square paved with fitted basalt stones around a stone spring basin, timber houses and green valley walls beyond; morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh2",
+      "shot_type": "Extreme close-up",
+      "description": "Ses doigts orange-peche se referment sur un brin roule.",
+      "image_prompt": {
+       "scene_description": "Ses doigts orange-peche se referment sur un brin roule.",
+       "composition": "extreme close-up",
+       "lighting": "risen sun warming the paving, the steam thinning over the basin",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of small orange-peach toes closing around a curled dry blade. Extreme close-up. Fitted basalt paving stones close, damp around the spring basin; morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh3",
+      "shot_type": "Insert shot",
+      "description": "Une pile nette grandit sur le rebord de la vasque.",
+      "image_prompt": {
+       "scene_description": "Une pile nette grandit sur le rebord de la vasque.",
+       "composition": "insert shot",
+       "lighting": "risen sun warming the paving, the steam thinning over the basin",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a small neat stack of lemongrass growing along the stone rim. Insert shot. Fitted basalt paving stones close, damp around the spring basin; morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh4",
+      "shot_type": "High angle shot",
+      "description": "Il travaille en ligne, methodique, sans un mot de plus.",
+      "image_prompt": {
+       "scene_description": "Il travaille en ligne, methodique, sans un mot de plus.",
+       "composition": "high angle shot",
+       "lighting": "risen sun warming the paving, the steam thinning over the basin",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of the chick working across the paving in a slow steady line. High angle shot. A small creole square paved with fitted basalt stones around a stone spring basin, timber houses and green valley walls beyond; morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh5",
+      "shot_type": "Medium close-up",
+      "description": "Le vieil oiseau le suit du coin de l'oeil, ailes toujours croisees.",
+      "image_prompt": {
+       "scene_description": "Le vieil oiseau le suit du coin de l'oeil, ailes toujours croisees.",
+       "composition": "medium close-up",
+       "lighting": "risen sun warming the paving, the steam thinning over the basin",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the grey bird's crossed wings and one eye following the chick. Medium close-up. Fitted basalt paving stones close, damp around the spring basin; morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh6",
+      "shot_type": "Full shot",
+      "description": "De mauvaise grace, il descend et s'y met aussi.",
+      "image_prompt": {
+       "scene_description": "De mauvaise grace, il descend et s'y met aussi.",
+       "composition": "full shot",
+       "lighting": "risen sun warming the paving, the steam thinning over the basin",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the grey bird hopping down onto the paving and bending to a leaf. Full shot. A small creole square paved with fitted basalt stones around a stone spring basin, timber houses and green valley walls beyond; morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh7",
+      "shot_type": "Two shot",
+      "description": "Ils ramassent cote a cote.",
+      "image_prompt": {
+       "scene_description": "Ils ramassent cote a cote.",
+       "composition": "two shot",
+       "lighting": "risen sun warming the paving, the steam thinning over the basin",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of a small chick and a ruffled grey bird gathering leaves side by side. Two shot. A small creole square paved with fitted basalt stones around a stone spring basin, timber houses and green valley walls beyond; morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh8",
+      "shot_type": "Extreme close-up",
+      "description": "Leurs pattes se croisent au-dessus de la meme feuille.",
+      "image_prompt": {
+       "scene_description": "Leurs pattes se croisent au-dessus de la meme feuille.",
+       "composition": "extreme close-up",
+       "lighting": "risen sun warming the paving, the steam thinning over the basin",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of one orange-peach foot and one coral-orange foot meeting on the same blade. Extreme close-up. Morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh9",
+      "shot_type": "Close-up",
+      "description": "L'oeil rubis, de biais, ne le lache pas.",
+      "image_prompt": {
+       "scene_description": "L'oeil rubis, de biais, ne le lache pas.",
+       "composition": "close-up",
+       "lighting": "risen sun warming the paving, the steam thinning over the basin",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a ruby-red eye angled sideways, half hidden behind grey feathers, beside the steaming stone basin on wet paving. Close-up. Fitted basalt paving stones close, damp around the spring basin; morning light from the left across the paving, the steam lit bright against shadow."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh10",
+      "shot_type": "Medium shot",
+      "description": "Dodoli continue sans se lasser ni rien reclamer.",
+      "image_prompt": {
+       "scene_description": "Dodoli continue sans se lasser ni rien reclamer.",
+       "composition": "medium shot",
+       "lighting": "risen sun warming the paving, the steam thinning over the basin",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick reaching for another leaf without looking up. Medium shot. A small creole square paved with fitted basalt stones around a stone spring basin, timber houses and green valley walls beyond; morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s5_sh11",
+      "shot_type": "Medium close-up",
+      "description": "Le bec corail se detend, a peine.",
+      "image_prompt": {
+       "scene_description": "Le bec corail se detend, a peine.",
+       "composition": "medium close-up",
+       "lighting": "risen sun warming the paving, the steam thinning over the basin",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a coral-orange beak easing very slightly open, over the scattered lemongrass blades on the paving stones. Medium close-up. Morning light from the left across the paving, the steam lit bright against shadow; smooth worn stone, damp at the joints."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s6",
+    "scene_heading": "EXT. RUELLES DE HELL-BOURG - MILIEU DE MATINÉE",
+    "description": "Le vieil oiseau prolonge le test en prétendant ne plus savoir où il habite ; Dodoli accepte sans hésiter de l'accompagner, tandis que les habitants les saluent en passant.",
+    "characters": [
+     "Dodoli",
+     "Vieil oiseau (Wilfrid)",
+     "Habitants"
+    ],
+    "mood": "chemin partagé, village qui accueille",
+    "shots": [
+     {
+      "shot_id": "s6_sh1",
+      "shot_type": "Full shot",
+      "description": "Panier de nouveau plein, le vieil oiseau se met en route sans un merci.",
+      "image_prompt": {
+       "scene_description": "Panier de nouveau plein, le vieil oiseau se met en route sans un merci.",
+       "composition": "full shot",
+       "lighting": "mid-morning light cut into lace by the carved fretwork overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the grey bird setting off down the lane with a refilled basket wedged between his feet. Full shot. Narrow creole lanes between pastel timber walls and hedges, red laterite and loose stones underfoot, green valley slopes closing above; mid-morning light from the left, one wall lit and the other in cool shadow; packed earth dusty, boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh2",
+      "shot_type": "Medium close-up",
+      "description": "Tete droite devant, bec ferme.",
+      "image_prompt": {
+       "scene_description": "Tete droite devant, bec ferme.",
+       "composition": "medium close-up",
+       "lighting": "mid-morning light cut into lace by the carved fretwork overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a grey head facing straight ahead, coral beak shut tight. Medium close-up. Mid-morning light from the left, one wall lit and the other in cool shadow; packed earth dusty, boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh3",
+      "shot_type": "Tracking shot",
+      "description": "Dodoli lui emboite le pas sans qu'on le lui demande.",
+      "image_prompt": {
+       "scene_description": "Dodoli lui emboite le pas sans qu'on le lui demande.",
+       "composition": "tracking shot",
+       "lighting": "mid-morning light cut into lace by the carved fretwork overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the small chick trotting into step behind the grey bird. Tracking shot. Narrow creole lanes between pastel timber walls and hedges, red laterite and loose stones underfoot, green valley slopes closing above; mid-morning light from the left, one wall lit and the other in cool shadow; packed earth dusty, boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh4",
+      "shot_type": "Medium shot",
+      "description": "Il soupire, les ailes tombantes : Je ne sais plus ou j'habite.",
+      "image_prompt": {
+       "scene_description": "Il soupire, les ailes tombantes : Je ne sais plus ou j'habite.",
+       "composition": "medium shot",
+       "lighting": "mid-morning light cut into lace by the carved fretwork overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the grey bird's wings drooping low as he walks. Medium shot. Narrow creole lanes between pastel timber walls and hedges, red laterite and loose stones underfoot, green valley slopes closing above; mid-morning light from the left, one wall lit and the other in cool shadow; packed earth dusty, boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh5",
+      "shot_type": "Close-up",
+      "description": "On va trouver. Ensemble.",
+      "image_prompt": {
+       "scene_description": "On va trouver. Ensemble.",
+       "composition": "close-up",
+       "lighting": "mid-morning light cut into lace by the carved fretwork overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the chick looking up, short orange-peach beak open mid-word. Close-up. Red laterite lane with loose stones, a pastel timber wall close on one side; mid-morning light from the left, one wall lit and the other in cool shadow; packed earth dusty, boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh6",
+      "shot_type": "Two shot",
+      "description": "Ils avancent cote a cote sur les paves.",
+      "image_prompt": {
+       "scene_description": "Ils avancent cote a cote sur les paves.",
+       "composition": "two shot",
+       "lighting": "mid-morning light cut into lace by the carved fretwork overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of a small chick and a grey bird walking side by side over round cobbles. Two shot. Narrow creole lanes between pastel timber walls and hedges, red laterite and loose stones underfoot, green valley slopes closing above; mid-morning light from the left, one wall lit and the other in cool shadow; packed earth dusty, boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh7",
+      "shot_type": "Wide shot",
+      "description": "Les lambrequins decoupent des ombres de dentelle sur le sol.",
+      "image_prompt": {
+       "scene_description": "Les lambrequins decoupent des ombres de dentelle sur le sol.",
+       "composition": "wide shot",
+       "lighting": "mid-morning light cut into lace by the carved fretwork overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of lace-shaped shadows thrown across a cobbled lane by carved white fretwork. Wide shot. Narrow creole lanes between pastel timber walls and hedges, red laterite and loose stones underfoot, green valley slopes closing above; mid-morning light from the left, one wall lit and the other in cool shadow; packed earth dusty, boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh8",
+      "shot_type": "Insert shot",
+      "description": "Une ombre en forme de fleur glisse sur leurs pattes.",
+      "image_prompt": {
+       "scene_description": "Une ombre en forme de fleur glisse sur leurs pattes.",
+       "composition": "insert shot",
+       "lighting": "mid-morning light cut into lace by the carved fretwork overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a flower-shaped patch of shadow sliding over two pairs of walking feet, on the cobbles under the carved white lambrequins. Insert shot. Red laterite lane with loose stones, a pastel timber wall close on one side; mid-morning light from the left, one wall lit and the other in cool shadow; packed earth dusty, boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh9",
+      "shot_type": "Medium wide shot",
+      "description": "A un coin de rue, la vanniere leve la tete de son tressage.",
+      "image_prompt": {
+       "scene_description": "A un coin de rue, la vanniere leve la tete de son tressage.",
+       "composition": "medium wide shot",
+       "lighting": "mid-morning light cut into lace by the carved fretwork overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the basket weaver lifting her head from her work as they pass a corner. Medium wide shot. Narrow creole lanes between pastel timber walls and hedges, red laterite and loose stones underfoot, green valley slopes closing above; mid-morning light from the left, one wall lit and the other in cool shadow; packed earth dusty, boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh10",
+      "shot_type": "Medium close-up",
+      "description": "Elle adresse au vieil oiseau un signe familier.",
+      "image_prompt": {
+       "scene_description": "Elle adresse au vieil oiseau un signe familier.",
+       "composition": "medium close-up",
+       "lighting": "mid-morning light cut into lace by the carved fretwork overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a raised hand and a warm nod aimed at the grey bird. Medium close-up. Red laterite lane with loose stones, a pastel timber wall close on one side; mid-morning light from the left, one wall lit and the other in cool shadow; packed earth dusty, boards weathered; hedge leaves stirring, shade travelling along the lane."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh11",
+      "shot_type": "Full shot",
+      "description": "Les jeunes tangues interrompent leur marelle pour agiter la patte.",
+      "image_prompt": {
+       "scene_description": "Les jeunes tangues interrompent leur marelle pour agiter la patte.",
+       "composition": "full shot",
+       "lighting": "mid-morning light cut into lace by the carved fretwork overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of two young tenrecs stopping mid-hop to wave both paws. Full shot. Narrow creole lanes between pastel timber walls and hedges, red laterite and loose stones underfoot, green valley slopes closing above; mid-morning light from the left, one wall lit and the other in cool shadow; packed earth dusty, boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh12",
+      "shot_type": "Low angle shot",
+      "description": "Le marchand de fruits incline son chapeau.",
+      "image_prompt": {
+       "scene_description": "Le marchand de fruits incline son chapeau.",
+       "composition": "low angle shot",
+       "lighting": "mid-morning light cut into lace by the carved fretwork overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of a straw hat tipped forward over a smiling face. Low angle shot. Narrow creole lanes between pastel timber walls and hedges, red laterite and loose stones underfoot, green valley slopes closing above; mid-morning light from the left, one wall lit and the other in cool shadow; packed earth dusty, boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh13",
+      "shot_type": "Medium shot",
+      "description": "Le vieil oiseau repond d'un bref hochement, habitue.",
+      "image_prompt": {
+       "scene_description": "Le vieil oiseau repond d'un bref hochement, habitue.",
+       "composition": "medium shot",
+       "lighting": "mid-morning light cut into lace by the carved fretwork overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the grey bird answering with a short familiar dip of the head. Medium shot. Narrow creole lanes between pastel timber walls and hedges, red laterite and loose stones underfoot, green valley slopes closing above; mid-morning light from the left, one wall lit and the other in cool shadow; packed earth dusty, boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh14",
+      "shot_type": "High angle shot",
+      "description": "Dodoli ne remarque rien, tete levee vers les facades.",
+      "image_prompt": {
+       "scene_description": "Dodoli ne remarque rien, tete levee vers les facades.",
+       "composition": "high angle shot",
+       "lighting": "mid-morning light cut into lace by the carved fretwork overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of the chick walking with his head tipped up at the painted façades. High angle shot. Narrow creole lanes between pastel timber walls and hedges, red laterite and loose stones underfoot, green valley slopes closing above; mid-morning light from the left, one wall lit and the other in cool shadow; packed earth dusty, boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh15",
+      "shot_type": "Extreme close-up",
+      "description": "Son oeil suit une nouvelle liane sculptee.",
+      "image_prompt": {
+       "scene_description": "Son oeil suit une nouvelle liane sculptee.",
+       "composition": "extreme close-up",
+       "lighting": "mid-morning light cut into lace by the carved fretwork overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a round dark eye tracking a carved wooden vine along a roof edge. Extreme close-up. Red laterite lane with loose stones, a pastel timber wall close on one side; mid-morning light from the left, one wall lit and the other in cool shadow; packed earth dusty, boards weathered."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s6_sh16",
+      "shot_type": "Extreme wide shot",
+      "description": "Les deux petites silhouettes montent la ruelle entre les jardins.",
+      "image_prompt": {
+       "scene_description": "Les deux petites silhouettes montent la ruelle entre les jardins.",
+       "composition": "extreme wide shot",
+       "lighting": "mid-morning light cut into lace by the carved fretwork overhead",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of two small figures climbing a narrow lane between hydrangea gardens. Extreme wide shot. Narrow creole lanes between pastel timber walls and hedges, red laterite and loose stones underfoot, green valley slopes closing above; mid-morning light from the left, one wall lit and the other in cool shadow; packed earth dusty, boards weathered."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s7",
+    "scene_heading": "EXT. RUELLE SOUS LES LAMBREQUINS - MILIEU DE MATINÉE",
+    "description": "Une pluie fine et soudaine tombe ; Dodoli abrite le vieil oiseau sous une feuille de bananier sans une hésitation, se laissant tremper lui-même.",
+    "characters": [
+     "Dodoli",
+     "Vieil oiseau (Wilfrid)"
+    ],
+    "mood": "geste de tendresse, masque qui commence à fondre",
+    "shots": [
+     {
+      "shot_id": "s7_sh1",
+      "shot_type": "Wide shot",
+      "description": "Un nuage bas s'echappe du rempart et couvre le ciel.",
+      "image_prompt": {
+       "scene_description": "Un nuage bas s'echappe du rempart et couvre le ciel.",
+       "composition": "wide shot",
+       "lighting": "flat grey light under a low rain cloud, tin roofs streaming",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a low grey cloud spilling over a green rampart and sinking into the lane. Wide shot. A creole lane under the carved timber fretwork of an overhanging eave, red laterite underfoot running wet; grey mid-morning rain-light from above, shadows soft, the wet earth reflecting the sky; timber grain wet, earth dark with rain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh2",
+      "shot_type": "Insert shot",
+      "description": "Les premieres gouttes tambourinent sur la tole.",
+      "image_prompt": {
+       "scene_description": "Les premieres gouttes tambourinent sur la tole.",
+       "composition": "insert shot",
+       "lighting": "flat grey light under a low rain cloud, tin roofs streaming",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of the first fat raindrops striking a sheet of rusted red tin. Insert shot. Carved timber fretwork close overhead, wet red laterite running below; grey mid-morning rain-light from above, shadows soft, the wet earth reflecting the sky; timber grain wet, earth dark with rain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh3",
+      "shot_type": "Extreme wide shot",
+      "description": "Une pluie fine balaie toute la rue.",
+      "image_prompt": {
+       "scene_description": "Une pluie fine balaie toute la rue.",
+       "composition": "extreme wide shot",
+       "lighting": "flat grey light under a low rain cloud, tin roofs streaming",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of fine rain sweeping down a village street of tin roofs. Extreme wide shot. A creole lane under the carved timber fretwork of an overhanging eave, red laterite underfoot running wet; grey mid-morning rain-light from above, shadows soft, the wet earth reflecting the sky; timber grain wet, earth dark with rain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh4",
+      "shot_type": "Medium close-up",
+      "description": "Le vieil oiseau serre son panier, plumes deja plaquees.",
+      "image_prompt": {
+       "scene_description": "Le vieil oiseau serre son panier, plumes deja plaquees.",
+       "composition": "medium close-up",
+       "lighting": "flat grey light under a low rain cloud, tin roofs streaming",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of grey feathers flattened wet against a body hugging a basket. Medium close-up. Carved timber fretwork close overhead, wet red laterite running below; grey mid-morning rain-light from above, shadows soft, the wet earth reflecting the sky."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh5",
+      "shot_type": "Tracking shot",
+      "description": "Il presse le pas en grommelant sur les paves ruisselants.",
+      "image_prompt": {
+       "scene_description": "Il presse le pas en grommelant sur les paves ruisselants.",
+       "composition": "tracking shot",
+       "lighting": "flat grey light under a low rain cloud, tin roofs streaming",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the grey bird hurrying along streaming cobblestones. Tracking shot. A creole lane under the carved timber fretwork of an overhanging eave, red laterite underfoot running wet; grey mid-morning rain-light from above, shadows soft, the wet earth reflecting the sky; timber grain wet, earth dark with rain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh6",
+      "shot_type": "Close-up",
+      "description": "Dodoli arrache une large feuille de bananier au jardinet.",
+      "image_prompt": {
+       "scene_description": "Dodoli arrache une large feuille de bananier au jardinet.",
+       "composition": "close-up",
+       "lighting": "flat grey light under a low rain cloud, tin roofs streaming",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a small rounded wing tugging a broad green banana leaf off its stem. Close-up. Carved timber fretwork close overhead, wet red laterite running below; grey mid-morning rain-light from above, shadows soft, the wet earth reflecting the sky; timber grain wet, earth dark with rain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh7",
+      "shot_type": "Full shot",
+      "description": "Il la brandit au-dessus du vieil oiseau comme un toit.",
+      "image_prompt": {
+       "scene_description": "Il la brandit au-dessus du vieil oiseau comme un toit.",
+       "composition": "full shot",
+       "lighting": "flat grey light under a low rain cloud, tin roofs streaming",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the chick holding a wide banana leaf above the grey bird like a roof. Full shot. A creole lane under the carved timber fretwork of an overhanging eave, red laterite underfoot running wet; grey mid-morning rain-light from above, shadows soft, the wet earth reflecting the sky; timber grain wet, earth dark with rain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh8",
+      "shot_type": "Two shot",
+      "description": "Ils marchent ainsi, lui courbe, une aile tendue.",
+      "image_prompt": {
+       "scene_description": "Ils marchent ainsi, lui courbe, une aile tendue.",
+       "composition": "two shot",
+       "lighting": "flat grey light under a low rain cloud, tin roofs streaming",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of a bent chick and a dry grey bird moving together under one green leaf. Two shot. A creole lane under the carved timber fretwork of an overhanging eave, red laterite underfoot running wet; grey mid-morning rain-light from above, shadows soft, the wet earth reflecting the sky; timber grain wet, earth dark with rain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh9",
+      "shot_type": "High angle shot",
+      "description": "La pluie coule librement sur le dos de Dodoli.",
+      "image_prompt": {
+       "scene_description": "La pluie coule librement sur le dos de Dodoli.",
+       "composition": "high angle shot",
+       "lighting": "flat grey light under a low rain cloud, tin roofs streaming",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of rain running off the rainbow-swirled back of the chick outside the leaf's shade. High angle shot. A creole lane under the carved timber fretwork of an overhanging eave, red laterite underfoot running wet; grey mid-morning rain-light from above, shadows soft, the wet earth reflecting the sky; timber grain wet, earth dark with rain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh10",
+      "shot_type": "Insert shot",
+      "description": "Un filet de gouttes tombe du bord nervure.",
+      "image_prompt": {
+       "scene_description": "Un filet de gouttes tombe du bord nervure.",
+       "composition": "insert shot",
+       "lighting": "flat grey light under a low rain cloud, tin roofs streaming",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a steady line of drips falling from the ribbed edge of a banana leaf. Insert shot. Carved timber fretwork close overhead, wet red laterite running below; grey mid-morning rain-light from above, shadows soft, the wet earth reflecting the sky; timber grain wet, earth dark with rain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh11",
+      "shot_type": "Medium shot",
+      "description": "Le vieil oiseau leve les yeux vers la feuille.",
+      "image_prompt": {
+       "scene_description": "Le vieil oiseau leve les yeux vers la feuille.",
+       "composition": "medium shot",
+       "lighting": "flat grey light under a low rain cloud, tin roofs streaming",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the grey bird tilting his head back to look up at the green leaf. Medium shot. A creole lane under the carved timber fretwork of an overhanging eave, red laterite underfoot running wet; grey mid-morning rain-light from above, shadows soft, the wet earth reflecting the sky; timber grain wet, earth dark with rain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh12",
+      "shot_type": "Medium close-up",
+      "description": "Puis vers Dodoli, trempe, souriant sous l'effort.",
+      "image_prompt": {
+       "scene_description": "Puis vers Dodoli, trempe, souriant sous l'effort.",
+       "composition": "medium close-up",
+       "lighting": "flat grey light under a low rain cloud, tin roofs streaming",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the soaked chick grinning with one wing braced high. Medium close-up. Carved timber fretwork close overhead, wet red laterite running below; grey mid-morning rain-light from above, shadows soft, the wet earth reflecting the sky; timber grain wet, earth dark with rain."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s7_sh13",
+      "shot_type": "Extreme close-up",
+      "description": "Un vrai sourire lui echappe, sans bougonnerie.",
+      "image_prompt": {
+       "scene_description": "Un vrai sourire lui echappe, sans bougonnerie.",
+       "composition": "extreme close-up",
+       "lighting": "flat grey light under a low rain cloud, tin roofs streaming",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a coral-orange beak curving into a real smile, water on grey feathers. Extreme close-up. Grey mid-morning rain-light from above, shadows soft, the wet earth reflecting the sky; timber grain wet, earth dark with rain."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s8",
+    "scene_heading": "EXT. DEVANT UNE CASE À LAMBREQUINS SCULPTÉS - MIDI",
+    "description": "Ils arrivent devant la case du vieil oiseau ; le masque tombe, il révèle avec tendresse qu'il n'était jamais perdu.",
+    "characters": [
+     "Dodoli",
+     "Vieil oiseau (Wilfrid)"
+    ],
+    "mood": "révélation tendre, confiance scellée",
+    "shots": [
+     {
+      "shot_id": "s8_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "L'averse cesse aussi vite qu'elle est venue.",
+      "image_prompt": {
+       "scene_description": "L'averse cesse aussi vite qu'elle est venue.",
+       "composition": "extreme wide shot",
+       "lighting": "hard noon sun returning on wet stone, steam rising fast",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the last rain clearing off a village street under sudden bright sun. Extreme wide shot. A creole timber house raised on a low stone base, pastel boards, carved fretwork along the eaves, a front garden of flowers on red laterite; vertical noon sun, hard light on the facade, shadow pinched tight under the eaves; boards weathered, carved grain crisp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh2",
+      "shot_type": "Insert shot",
+      "description": "Les paves mouilles se mettent a fumer.",
+      "image_prompt": {
+       "scene_description": "Les paves mouilles se mettent a fumer.",
+       "composition": "insert shot",
+       "lighting": "hard noon sun returning on wet stone, steam rising fast",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of thin steam lifting off wet rounded cobblestones in hot sunlight. Insert shot. Pastel timber boards and carved fretwork close, red laterite garden path below."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh3",
+      "shot_type": "Wide shot",
+      "description": "Ils s'arretent devant une case modeste peinte d'un vert tendre.",
+      "image_prompt": {
+       "scene_description": "Ils s'arretent devant une case modeste peinte d'un vert tendre.",
+       "composition": "wide shot",
+       "lighting": "hard noon sun returning on wet stone, steam rising fast",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a modest cottage painted tender green at the end of a quiet lane. Wide shot. A creole timber house raised on a low stone base, pastel boards, carved fretwork along the eaves, a front garden of flowers on red laterite; vertical noon sun, hard light on the facade, shadow pinched tight under the eaves; boards weathered, carved grain crisp; garden leaves and a hanging flower stirring, light moving across the boards."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh4",
+      "shot_type": "Low angle shot",
+      "description": "Sa varangue porte la dentelle la plus fine du village.",
+      "image_prompt": {
+       "scene_description": "Sa varangue porte la dentelle la plus fine du village.",
+       "composition": "low angle shot",
+       "lighting": "hard noon sun returning on wet stone, steam rising fast",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of a veranda edge hung with the finest white wooden lace in the village. Low angle shot. A creole timber house raised on a low stone base, pastel boards, carved fretwork along the eaves, a front garden of flowers on red laterite; vertical noon sun, hard light on the facade, shadow pinched tight under the eaves; boards weathered, carved grain crisp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh5",
+      "shot_type": "Extreme close-up",
+      "description": "Des fleurs de tamarin sculptees avec un soin d'orfevre.",
+      "image_prompt": {
+       "scene_description": "Des fleurs de tamarin sculptees avec un soin d'orfevre.",
+       "composition": "extreme close-up",
+       "lighting": "hard noon sun returning on wet stone, steam rising fast",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of tiny tamarind flowers cut clean through white painted wood. Extreme close-up. Vertical noon sun, hard light on the facade, shadow pinched tight under the eaves; boards weathered, carved grain crisp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh6",
+      "shot_type": "Medium shot",
+      "description": "Le vieil oiseau s'arrete pile devant la porte.",
+      "image_prompt": {
+       "scene_description": "Le vieil oiseau s'arrete pile devant la porte.",
+       "composition": "medium shot",
+       "lighting": "hard noon sun returning on wet stone, steam rising fast",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the grey bird stopping square in front of a green wooden door. Medium shot. A creole timber house raised on a low stone base, pastel boards, carved fretwork along the eaves, a front garden of flowers on red laterite; vertical noon sun, hard light on the facade, shadow pinched tight under the eaves; boards weathered, carved grain crisp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh7",
+      "shot_type": "Medium close-up",
+      "description": "Il regarde la porte, sans la moindre hesitation.",
+      "image_prompt": {
+       "scene_description": "Il regarde la porte, sans la moindre hesitation.",
+       "composition": "medium close-up",
+       "lighting": "hard noon sun returning on wet stone, steam rising fast",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a ruffled grey head held level, ruby eye on the door latch. Medium close-up. Pastel timber boards and carved fretwork close, red laterite garden path below; vertical noon sun, hard light on the facade, shadow pinched tight under the eaves; boards weathered, carved grain crisp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh8",
+      "shot_type": "Point of view shot",
+      "description": "Puis la dentelle de bois juste au-dessus.",
+      "image_prompt": {
+       "scene_description": "Puis la dentelle de bois juste au-dessus.",
+       "composition": "point of view shot",
+       "lighting": "hard noon sun returning on wet stone, steam rising fast",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. point of view shot travelling up the door frame to the carved lace under the roof. Point of view shot. A creole timber house raised on a low stone base, pastel boards, carved fretwork along the eaves, a front garden of flowers on red laterite; vertical noon sun, hard light on the facade, shadow pinched tight under the eaves; boards weathered, carved grain crisp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh9",
+      "shot_type": "Close-up",
+      "description": "Tiens donc. Ma case.",
+      "image_prompt": {
+       "scene_description": "Tiens donc. Ma case.",
+       "composition": "close-up",
+       "lighting": "hard noon sun returning on wet stone, steam rising fast",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a coral-orange beak parting slowly, grey throat feathers moving, in front of the pastel case and its carved lambrequins. Close-up. Vertical noon sun, hard light on the facade, shadow pinched tight under the eaves; boards weathered, carved grain crisp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh10",
+      "shot_type": "Full shot",
+      "description": "Dodoli reste immobile sur le chemin fumant.",
+      "image_prompt": {
+       "scene_description": "Dodoli reste immobile sur le chemin fumant.",
+       "composition": "full shot",
+       "lighting": "hard noon sun returning on wet stone, steam rising fast",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the small chick standing very still on the steaming path. Full shot. A creole timber house raised on a low stone base, pastel boards, carved fretwork along the eaves, a front garden of flowers on red laterite; vertical noon sun, hard light on the facade, shadow pinched tight under the eaves; boards weathered, carved grain crisp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh11",
+      "shot_type": "Medium close-up",
+      "description": "Ses sourcils se creusent : Vous n'etiez pas perdu du tout.",
+      "image_prompt": {
+       "scene_description": "Ses sourcils se creusent : Vous n'etiez pas perdu du tout.",
+       "composition": "medium close-up",
+       "lighting": "hard noon sun returning on wet stone, steam rising fast",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick's brow creasing, both eyes narrowing at the grey bird. Medium close-up. Pastel timber boards and carved fretwork close, red laterite garden path below; vertical noon sun, hard light on the facade, shadow pinched tight under the eaves; boards weathered, carved grain crisp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh12",
+      "shot_type": "Two shot",
+      "description": "Pas une seconde.",
+      "image_prompt": {
+       "scene_description": "Pas une seconde.",
+       "composition": "two shot",
+       "lighting": "hard noon sun returning on wet stone, steam rising fast",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of a calm grey bird and a wide-eyed chick facing each other before the green door. Two shot. A creole timber house raised on a low stone base, pastel boards, carved fretwork along the eaves, a front garden of flowers on red laterite; vertical noon sun, hard light on the facade, shadow pinched tight under the eaves; boards weathered, carved grain crisp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh13",
+      "shot_type": "High angle shot",
+      "description": "Mais toi, tu ne le savais pas.",
+      "image_prompt": {
+       "scene_description": "Mais toi, tu ne le savais pas.",
+       "composition": "high angle shot",
+       "lighting": "hard noon sun returning on wet stone, steam rising fast",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of a tiny chick and a grey bird on a sunlit path before a green veranda. High angle shot. A creole timber house raised on a low stone base, pastel boards, carved fretwork along the eaves, a front garden of flowers on red laterite; boards weathered, carved grain crisp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s8_sh14",
+      "shot_type": "Extreme close-up",
+      "description": "L'oeil rubis, clair et fixe, en plein soleil de midi.",
+      "image_prompt": {
+       "scene_description": "L'oeil rubis, clair et fixe, en plein soleil de midi.",
+       "composition": "extreme close-up",
+       "lighting": "hard noon sun returning on wet stone, steam rising fast",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a ruby-red eye, bright and unblinking in the noon light, against the pastel timber boards of the case. Extreme close-up. Pastel timber boards and carved fretwork close, red laterite garden path below; boards weathered, carved grain crisp."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s9",
+    "scene_heading": "EXT. VARANGUE DE LA CASE DU VIEIL OISEAU - MIDI",
+    "description": "Sur sa varangue-atelier de sculpteur, le vieil oiseau accueille Dodoli avec une tisane et lui montre les lambrequins qu'il façonne.",
+    "characters": [
+     "Dodoli",
+     "Vieil oiseau (Wilfrid)"
+    ],
+    "mood": "accueil chaleureux, transmission",
+    "shots": [
+     {
+      "shot_id": "s9_sh1",
+      "shot_type": "Wide shot",
+      "description": "La varangue est encombree d'outils et de bois clair.",
+      "image_prompt": {
+       "scene_description": "La varangue est encombree d'outils et de bois clair.",
+       "composition": "wide shot",
+       "lighting": "deep shade under the veranda roof with hot white light beyond",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a shaded veranda crowded with tools, planks and unfinished white woodwork. Wide shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; vertical noon light outside, the veranda in warm shade, one hard bright band at its edge; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh2",
+      "shot_type": "Insert shot",
+      "description": "Des copeaux pales roules sur les planches.",
+      "image_prompt": {
+       "scene_description": "Des copeaux pales roules sur les planches.",
+       "composition": "insert shot",
+       "lighting": "deep shade under the veranda roof with hot white light beyond",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of pale curled wood shavings scattered over worn veranda boards. Insert shot. The creole veranda plank floor and pale wood shavings close, a carved timber post and the garden leaves beyond; vertical noon light outside, the veranda in warm shade, one hard bright band at its edge; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh3",
+      "shot_type": "Close-up",
+      "description": "Des ciseaux a bois alignes, manches uses.",
+      "image_prompt": {
+       "scene_description": "Des ciseaux a bois alignes, manches uses.",
+       "composition": "close-up",
+       "lighting": "deep shade under the veranda roof with hot white light beyond",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a row of worn chisels and gouges resting on a scarred workbench. Close-up. The creole veranda plank floor and pale wood shavings close, a carved timber post and the garden leaves beyond; vertical noon light outside, the veranda in warm shade, one hard bright band at its edge; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh4",
+      "shot_type": "Medium wide shot",
+      "description": "Des lambrequins inacheves appuyes contre le mur.",
+      "image_prompt": {
+       "scene_description": "Des lambrequins inacheves appuyes contre le mur.",
+       "composition": "medium wide shot",
+       "lighting": "deep shade under the veranda roof with hot white light beyond",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of unfinished fretwork panels leaning in a row against a green plank wall. Medium wide shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; vertical noon light outside, the veranda in warm shade, one hard bright band at its edge; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh5",
+      "shot_type": "Extreme close-up",
+      "description": "Une etoile a demi degagee, encore tenue au bois brut.",
+      "image_prompt": {
+       "scene_description": "Une etoile a demi degagee, encore tenue au bois brut.",
+       "composition": "extreme close-up",
+       "lighting": "deep shade under the veranda roof with hot white light beyond",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a half-cut star still joined to the raw grain around it. Extreme close-up. The creole veranda plank floor and pale wood shavings close, a carved timber post and the garden leaves beyond; vertical noon light outside, the veranda in warm shade, one hard bright band at its edge."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh6",
+      "shot_type": "Medium shot",
+      "description": "Une vague qui porte encore ses traits de crayon.",
+      "image_prompt": {
+       "scene_description": "Une vague qui porte encore ses traits de crayon.",
+       "composition": "medium shot",
+       "lighting": "deep shade under the veranda roof with hot white light beyond",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of a carved wave panel with grey pencil guide lines still showing. Medium shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; vertical noon light outside, the veranda in warm shade, one hard bright band at its edge; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh7",
+      "shot_type": "High angle shot",
+      "description": "Le vieil oiseau pousse vers lui une timbale fumante.",
+      "image_prompt": {
+       "scene_description": "Le vieil oiseau pousse vers lui une timbale fumante.",
+       "composition": "high angle shot",
+       "lighting": "deep shade under the veranda roof with hot white light beyond",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of a battered tin cup steaming as it slides across veranda boards. High angle shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; vertical noon light outside, the veranda in warm shade, one hard bright band at its edge; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh8",
+      "shot_type": "Full shot",
+      "description": "Assieds-toi. Goute ca.",
+      "image_prompt": {
+       "scene_description": "Assieds-toi. Goute ca.",
+       "composition": "full shot",
+       "lighting": "deep shade under the veranda roof with hot white light beyond",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the small chick settling onto the boards facing the grey bird. Full shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; vertical noon light outside, the veranda in warm shade, one hard bright band at its edge; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh9",
+      "shot_type": "Extreme close-up",
+      "description": "Ses ailes rondes enserrent la timbale avec precaution.",
+      "image_prompt": {
+       "scene_description": "Ses ailes rondes enserrent la timbale avec precaution.",
+       "composition": "extreme close-up",
+       "lighting": "deep shade under the veranda roof with hot white light beyond",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of two small rounded wings cradling a hot tin cup. Extreme close-up. The creole veranda plank floor and pale wood shavings close, a carved timber post and the garden leaves beyond; vertical noon light outside, the veranda in warm shade, one hard bright band at its edge; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh10",
+      "shot_type": "Medium close-up",
+      "description": "Il hume la vapeur parfumee.",
+      "image_prompt": {
+       "scene_description": "Il hume la vapeur parfumee.",
+       "composition": "medium close-up",
+       "lighting": "deep shade under the veranda roof with hot white light beyond",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick's short orange-peach beak dipped into rising steam. Medium close-up. The creole veranda plank floor and pale wood shavings close, a carved timber post and the garden leaves beyond; vertical noon light outside, the veranda in warm shade, one hard bright band at its edge; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh11",
+      "shot_type": "Insert shot",
+      "description": "Un ruban de vapeur passe devant son oeil.",
+      "image_prompt": {
+       "scene_description": "Un ruban de vapeur passe devant son oeil.",
+       "composition": "insert shot",
+       "lighting": "deep shade under the veranda roof with hot white light beyond",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a thin ribbon of steam curling past a round dark eye. Insert shot. The creole veranda plank floor and pale wood shavings close, a carved timber post and the garden leaves beyond; vertical noon light outside, the veranda in warm shade, one hard bright band at its edge; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh12",
+      "shot_type": "Point of view shot",
+      "description": "Son regard va d'un panneau a l'autre.",
+      "image_prompt": {
+       "scene_description": "Son regard va d'un panneau a l'autre.",
+       "composition": "point of view shot",
+       "lighting": "deep shade under the veranda roof with hot white light beyond",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. point of view shot sweeping slowly along a row of half-finished carved panels. Point of view shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; vertical noon light outside, the veranda in warm shade, one hard bright band at its edge; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh13",
+      "shot_type": "Close-up",
+      "description": "Une fleur a peine sortie du bois brut.",
+      "image_prompt": {
+       "scene_description": "Une fleur a peine sortie du bois brut.",
+       "composition": "close-up",
+       "lighting": "deep shade under the veranda roof with hot white light beyond",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a flower shape only half freed from a block of pale raw wood. Close-up. The creole veranda plank floor and pale wood shavings close, a carved timber post and the garden leaves beyond; vertical noon light outside, the veranda in warm shade, one hard bright band at its edge; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh14",
+      "shot_type": "Medium shot",
+      "description": "C'est quoi, tout ca ?",
+      "image_prompt": {
+       "scene_description": "C'est quoi, tout ca ?",
+       "composition": "medium shot",
+       "lighting": "deep shade under the veranda roof with hot white light beyond",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick lowering the cup, beak open on a question. Medium shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; vertical noon light outside, the veranda in warm shade, one hard bright band at its edge; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh15",
+      "shot_type": "Two shot",
+      "description": "Le vieil oiseau designe d'un geste large.",
+      "image_prompt": {
+       "scene_description": "Le vieil oiseau designe d'un geste large.",
+       "composition": "two shot",
+       "lighting": "deep shade under the veranda roof with hot white light beyond",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of the grey bird sweeping one wing wide beside the seated chick. Two shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; vertical noon light outside, the veranda in warm shade, one hard bright band at its edge; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh16",
+      "shot_type": "Low angle shot",
+      "description": "La dentelle qui borde sa propre varangue.",
+      "image_prompt": {
+       "scene_description": "La dentelle qui borde sa propre varangue.",
+       "composition": "low angle shot",
+       "lighting": "deep shade under the veranda roof with hot white light beyond",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of white carved lace running the length of the veranda above them. Low angle shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; vertical noon light outside, the veranda in warm shade, one hard bright band at its edge; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh17",
+      "shot_type": "Extreme wide shot",
+      "description": "Puis celle des toits voisins, de proche en proche.",
+      "image_prompt": {
+       "scene_description": "Puis celle des toits voisins, de proche en proche.",
+       "composition": "extreme wide shot",
+       "lighting": "deep shade under the veranda roof with hot white light beyond",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the same white lace repeating along roof after roof down the valley. Extreme wide shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; vertical noon light outside, the veranda in warm shade, one hard bright band at its edge; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s9_sh18",
+      "shot_type": "Medium close-up",
+      "description": "Ce que le temps ne doit pas emporter.",
+      "image_prompt": {
+       "scene_description": "Ce que le temps ne doit pas emporter.",
+       "composition": "medium close-up",
+       "lighting": "deep shade under the veranda roof with hot white light beyond",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a coral beak closing, ruby eye resting on the carved wood. Medium close-up. Vertical noon light outside, the veranda in warm shade, one hard bright band at its edge; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s10",
+    "scene_heading": "EXT. VARANGUE DE LA CASE DU VIEIL OISEAU - APRÈS-MIDI",
+    "description": "En racontant un souvenir d'enfance, le vieil oiseau mentionne sans le savoir le vieux tamarin aux racines enserrant une pierre — l'indice décisif que cherche le groupe.",
+    "characters": [
+     "Dodoli",
+     "Vieil oiseau (Wilfrid)"
+    ],
+    "mood": "mémoire, indice qui affleure",
+    "shots": [
+     {
+      "shot_id": "s10_sh1",
+      "shot_type": "Wide shot",
+      "description": "L'ombre a tourne sur la varangue.",
+      "image_prompt": {
+       "scene_description": "L'ombre a tourne sur la varangue.",
+       "composition": "wide shot",
+       "lighting": "afternoon light swung round, long shadows across the veranda boards",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of a long shadow lying diagonally across sunlit veranda boards. Wide shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh2",
+      "shot_type": "Insert shot",
+      "description": "Un ciseau a bois oublie entre ses pattes.",
+      "image_prompt": {
+       "scene_description": "Un ciseau a bois oublie entre ses pattes.",
+       "composition": "insert shot",
+       "lighting": "afternoon light swung round, long shadows across the veranda boards",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a wooden-handled chisel lying forgotten between coral-orange feet. Insert shot. Low warm afternoon light entering from the west under the eave, shadows drawn far across the boards; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh3",
+      "shot_type": "Medium close-up",
+      "description": "Le vieil oiseau raconte, le regard tourne vers les hauteurs.",
+      "image_prompt": {
+       "scene_description": "Le vieil oiseau raconte, le regard tourne vers les hauteurs.",
+       "composition": "medium close-up",
+       "lighting": "afternoon light swung round, long shadows across the veranda boards",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the grey bird facing outward, ruby eye fixed on the far heights. Medium close-up. The creole veranda plank floor and pale wood shavings close, a carved timber post and the garden leaves beyond; low warm afternoon light entering from the west under the eave, shadows drawn far across the boards; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh4",
+      "shot_type": "Point of view shot",
+      "description": "Par-dessus les derniers toits, la lisiere sombre de la foret.",
+      "image_prompt": {
+       "scene_description": "Par-dessus les derniers toits, la lisiere sombre de la foret.",
+       "composition": "point of view shot",
+       "lighting": "afternoon light swung round, long shadows across the veranda boards",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. point of view shot over the last tin roofs to a dark line of forest on the cirque wall. Point of view shot. Low warm afternoon light entering from the west under the eave, shadows drawn far across the boards; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh5",
+      "shot_type": "Extreme wide shot",
+      "description": "Les remparts du cirque dominent le village.",
+      "image_prompt": {
+       "scene_description": "Les remparts du cirque dominent le village.",
+       "composition": "extreme wide shot",
+       "lighting": "afternoon light swung round, long shadows across the veranda boards",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of towering green ramparts rising behind a small village of red roofs. Extreme wide shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; low warm afternoon light entering from the west under the eave, shadows drawn far across the boards; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh6",
+      "shot_type": "Close-up",
+      "description": "Enfant, je jouais sous un vieux tamarin.",
+      "image_prompt": {
+       "scene_description": "Enfant, je jouais sous un vieux tamarin.",
+       "composition": "close-up",
+       "lighting": "afternoon light swung round, long shadows across the veranda boards",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a coral-orange beak moving slowly, grey feathers utterly still, on the varangue boards between the turned timber posts. Close-up. Low warm afternoon light entering from the west under the eave, shadows drawn far across the boards; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh7",
+      "shot_type": "Medium shot",
+      "description": "Dodoli ecoute, la timbale calee contre lui.",
+      "image_prompt": {
+       "scene_description": "Dodoli ecoute, la timbale calee contre lui.",
+       "composition": "medium shot",
+       "lighting": "afternoon light swung round, long shadows across the veranda boards",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick seated with a tin cup resting against his round belly. Medium shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; low warm afternoon light entering from the west under the eave, shadows drawn far across the boards; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh8",
+      "shot_type": "High angle shot",
+      "description": "Deux petites silhouettes au milieu des copeaux.",
+      "image_prompt": {
+       "scene_description": "Deux petites silhouettes au milieu des copeaux.",
+       "composition": "high angle shot",
+       "lighting": "afternoon light swung round, long shadows across the veranda boards",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of two small figures on a cluttered veranda, wood shavings all around. High angle shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; low warm afternoon light entering from the west under the eave, shadows drawn far across the boards; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh9",
+      "shot_type": "Medium close-up",
+      "description": "Pres de la grotte, a la lisiere.",
+      "image_prompt": {
+       "scene_description": "Pres de la grotte, a la lisiere.",
+       "composition": "medium close-up",
+       "lighting": "afternoon light swung round, long shadows across the veranda boards",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a ruffled grey head held perfectly still against the bright valley. Medium close-up. The creole veranda plank floor and pale wood shavings close, a carved timber post and the garden leaves beyond; low warm afternoon light entering from the west under the eave, shadows drawn far across the boards; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh10",
+      "shot_type": "Extreme wide shot",
+      "description": "Un creux sombre s'ouvre sous les racines, tout la-haut.",
+      "image_prompt": {
+       "scene_description": "Un creux sombre s'ouvre sous les racines, tout la-haut.",
+       "composition": "extreme wide shot",
+       "lighting": "afternoon light swung round, long shadows across the veranda boards",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a dark hollow half hidden under the roots at the forest edge. Extreme wide shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; low warm afternoon light entering from the west under the eave, shadows drawn far across the boards; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh11",
+      "shot_type": "Insert shot",
+      "description": "Ses racines serraient une pierre ronde.",
+      "image_prompt": {
+       "scene_description": "Ses racines serraient une pierre ronde.",
+       "composition": "insert shot",
+       "lighting": "afternoon light swung round, long shadows across the veranda boards",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a rounded stone held tight in a cage of thick tamarind roots. Insert shot. Low warm afternoon light entering from the west under the eave, shadows drawn far across the boards; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh12",
+      "shot_type": "Extreme close-up",
+      "description": "Les yeux de Dodoli s'ecarquillent.",
+      "image_prompt": {
+       "scene_description": "Les yeux de Dodoli s'ecarquillent.",
+       "composition": "extreme close-up",
+       "lighting": "afternoon light swung round, long shadows across the veranda boards",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of the chick's round eyes opening very wide. Extreme close-up. The creole veranda plank floor and pale wood shavings close, a carved timber post and the garden leaves beyond; low warm afternoon light entering from the west under the eave, shadows drawn far across the boards; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh13",
+      "shot_type": "Full shot",
+      "description": "Il se redresse d'un coup, la timbale manquant de lui echapper.",
+      "image_prompt": {
+       "scene_description": "Il se redresse d'un coup, la timbale manquant de lui echapper.",
+       "composition": "full shot",
+       "lighting": "afternoon light swung round, long shadows across the veranda boards",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the chick snapping upright, the tin cup tilting in his wings. Full shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; low warm afternoon light entering from the west under the eave, shadows drawn far across the boards; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh14",
+      "shot_type": "Close-up",
+      "description": "Une goutte deborde du rebord de fer-blanc.",
+      "image_prompt": {
+       "scene_description": "Une goutte deborde du rebord de fer-blanc.",
+       "composition": "close-up",
+       "lighting": "afternoon light swung round, long shadows across the veranda boards",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of dark liquid slopping over the rim of a tilted tin cup. Close-up. The creole veranda plank floor and pale wood shavings close, a carved timber post and the garden leaves beyond; low warm afternoon light entering from the west under the eave, shadows drawn far across the boards; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh15",
+      "shot_type": "Medium close-up",
+      "description": "Il retient son souffle, bec ferme.",
+      "image_prompt": {
+       "scene_description": "Il retient son souffle, bec ferme.",
+       "composition": "medium close-up",
+       "lighting": "afternoon light swung round, long shadows across the veranda boards",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the chick's beak clamped shut, chest held motionless. Medium close-up. The creole veranda plank floor and pale wood shavings close, a carved timber post and the garden leaves beyond; low warm afternoon light entering from the west under the eave, shadows drawn far across the boards; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh16",
+      "shot_type": "Two shot",
+      "description": "Le vieil oiseau, tourne vers le large, ne remarque rien.",
+      "image_prompt": {
+       "scene_description": "Le vieil oiseau, tourne vers le large, ne remarque rien.",
+       "composition": "two shot",
+       "lighting": "afternoon light swung round, long shadows across the veranda boards",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of a grey bird gazing outward and a rigid chick beside him, neither moving. Two shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; low warm afternoon light entering from the west under the eave, shadows drawn far across the boards; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh17",
+      "shot_type": "Low angle shot",
+      "description": "La dentelle de bois se decoupe sur le ciel d'apres-midi.",
+      "image_prompt": {
+       "scene_description": "La dentelle de bois se decoupe sur le ciel d'apres-midi.",
+       "composition": "low angle shot",
+       "lighting": "afternoon light swung round, long shadows across the veranda boards",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of white carved lace cut against a bright afternoon sky. Low angle shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh18",
+      "shot_type": "Medium wide shot",
+      "description": "Il continue de parler aux hauteurs.",
+      "image_prompt": {
+       "scene_description": "Il continue de parler aux hauteurs.",
+       "composition": "medium wide shot",
+       "lighting": "afternoon light swung round, long shadows across the veranda boards",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of the grey bird speaking towards the ramparts, back to the chick. Medium wide shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; low warm afternoon light entering from the west under the eave, shadows drawn far across the boards; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh19",
+      "shot_type": "Insert shot",
+      "description": "Ses pattes reposent a plat sur les planches tiedes.",
+      "image_prompt": {
+       "scene_description": "Ses pattes reposent a plat sur les planches tiedes.",
+       "composition": "insert shot",
+       "lighting": "afternoon light swung round, long shadows across the veranda boards",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of two coral-orange feet resting flat and unmoving on warm boards. Insert shot. Low warm afternoon light entering from the west under the eave, shadows drawn far across the boards; timber grain rough with shavings, boards worn smooth; shavings stirring on the floor, light shifting across the boards."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s10_sh20",
+      "shot_type": "Extreme wide shot",
+      "description": "La ligne sombre de la foret sous le soleil haut.",
+      "image_prompt": {
+       "scene_description": "La ligne sombre de la foret sous le soleil haut.",
+       "composition": "extreme wide shot",
+       "lighting": "afternoon light swung round, long shadows across the veranda boards",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of a dark forest line under a high afternoon sun above the cirque. Extreme wide shot. Timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s11",
+    "scene_heading": "EXT. VARANGUE DE LA CASE DU VIEIL OISEAU - FIN D'APRÈS-MIDI",
+    "description": "Dodoli demande enfin le nom du vieil oiseau, qui le lui offre — Wilfrid — avant de retourner, ému, à son ouvrage.",
+    "characters": [
+     "Dodoli",
+     "Vieil oiseau (Wilfrid)"
+    ],
+    "mood": "confiance scellée, adieu chaleureux",
+    "shots": [
+     {
+      "shot_id": "s11_sh1",
+      "shot_type": "Medium wide shot",
+      "description": "Le soleil declinant dore la dentelle au-dessus d'eux.",
+      "image_prompt": {
+       "scene_description": "Le soleil declinant dore la dentelle au-dessus d'eux.",
+       "composition": "medium wide shot",
+       "lighting": "low golden late-afternoon sun gilding the carved lace",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of low golden sun striking the carved lace along the veranda edge. Medium wide shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; golden late-afternoon light raking in from the west, every carved edge picked out, shadows stretched far; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh2",
+      "shot_type": "Insert shot",
+      "description": "La timbale vide posee a ses pattes.",
+      "image_prompt": {
+       "scene_description": "La timbale vide posee a ses pattes.",
+       "composition": "insert shot",
+       "lighting": "low golden late-afternoon sun gilding the carved lace",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of an empty tin cup standing on the boards beside orange-peach feet. Insert shot. The creole veranda plank floor and pale wood shavings close, a carved timber post and the garden leaves beyond; golden late-afternoon light raking in from the west, every carved edge picked out, shadows stretched far; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh3",
+      "shot_type": "Full shot",
+      "description": "Dodoli se leve enfin.",
+      "image_prompt": {
+       "scene_description": "Dodoli se leve enfin.",
+       "composition": "full shot",
+       "lighting": "low golden late-afternoon sun gilding the carved lace",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the chick pushing himself upright on the warm veranda boards. Full shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; golden late-afternoon light raking in from the west, every carved edge picked out, shadows stretched far; timber grain rough with shavings, boards worn smooth; shavings stirring on the floor, light shifting across the boards."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh4",
+      "shot_type": "Medium close-up",
+      "description": "Il retient sa hate par politesse, pattes qui piaffent.",
+      "image_prompt": {
+       "scene_description": "Il retient sa hate par politesse, pattes qui piaffent.",
+       "composition": "medium close-up",
+       "lighting": "low golden late-afternoon sun gilding the carved lace",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of small feet shifting on the spot and round wings twitching, on the warm varangue boards beside the tin cup. Medium close-up. The creole veranda plank floor and pale wood shavings close, a carved timber post and the garden leaves beyond; golden late-afternoon light raking in from the west, every carved edge picked out, shadows stretched far; timber grain rough with shavings, boards worn smooth; shavings stirring on the floor, light shifting across the boards."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh5",
+      "shot_type": "Close-up",
+      "description": "Comment vous appelez-vous ?",
+      "image_prompt": {
+       "scene_description": "Comment vous appelez-vous ?",
+       "composition": "close-up",
+       "lighting": "low golden late-afternoon sun gilding the carved lace",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of the chick's head tipped up, beak open on a short question. Close-up. The creole veranda plank floor and pale wood shavings close, a carved timber post and the garden leaves beyond; golden late-afternoon light raking in from the west, every carved edge picked out, shadows stretched far; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh6",
+      "shot_type": "Medium shot",
+      "description": "Le vieil oiseau le regarde un long moment.",
+      "image_prompt": {
+       "scene_description": "Le vieil oiseau le regarde un long moment.",
+       "composition": "medium shot",
+       "lighting": "low golden late-afternoon sun gilding the carved lace",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the grey bird turning to face the chick, chisel still in his feet. Medium shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; golden late-afternoon light raking in from the west, every carved edge picked out, shadows stretched far; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh7",
+      "shot_type": "Extreme close-up",
+      "description": "L'oeil rubis ne cille pas, cerne d'or.",
+      "image_prompt": {
+       "scene_description": "L'oeil rubis ne cille pas, cerne d'or.",
+       "composition": "extreme close-up",
+       "lighting": "low golden late-afternoon sun gilding the carved lace",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a ruby-red eye holding steady, gold light along the feather edges, against the carved white lambrequins of the varangue. Extreme close-up. The creole veranda plank floor and pale wood shavings close, a carved timber post and the garden leaves beyond; golden late-afternoon light raking in from the west, every carved edge picked out, shadows stretched far; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh8",
+      "shot_type": "Two shot",
+      "description": "Wilfrid.",
+      "image_prompt": {
+       "scene_description": "Wilfrid.",
+       "composition": "two shot",
+       "lighting": "low golden late-afternoon sun gilding the carved lace",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of a grey bird and a small chick facing each other in low gold light. Two shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; golden late-afternoon light raking in from the west, every carved edge picked out, shadows stretched far; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh9",
+      "shot_type": "Medium close-up",
+      "description": "Il incline la tete, bref, presque solennel.",
+      "image_prompt": {
+       "scene_description": "Il incline la tete, bref, presque solennel.",
+       "composition": "medium close-up",
+       "lighting": "low golden late-afternoon sun gilding the carved lace",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of a grey head dipping once in a short formal bow, under the carved wooden lace of the varangue eaves. Medium close-up. The creole veranda plank floor and pale wood shavings close, a carved timber post and the garden leaves beyond; golden late-afternoon light raking in from the west, every carved edge picked out, shadows stretched far; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh10",
+      "shot_type": "Low angle shot",
+      "description": "La dentelle doree brille sur le ciel du soir.",
+      "image_prompt": {
+       "scene_description": "La dentelle doree brille sur le ciel du soir.",
+       "composition": "low angle shot",
+       "lighting": "low golden late-afternoon sun gilding the carved lace",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of gilded fretwork flowers glowing against a warm evening sky. Low angle shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; timber grain rough with shavings, boards worn smooth; shavings stirring on the floor, light shifting across the boards."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh11",
+      "shot_type": "Insert shot",
+      "description": "Ses pattes se referment sur le ciseau a bois.",
+      "image_prompt": {
+       "scene_description": "Ses pattes se referment sur le ciseau a bois.",
+       "composition": "insert shot",
+       "lighting": "low golden late-afternoon sun gilding the carved lace",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of coral-orange feet closing again around a wooden chisel handle. Insert shot. Golden late-afternoon light raking in from the west, every carved edge picked out, shadows stretched far; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh12",
+      "shot_type": "High angle shot",
+      "description": "Il tire vers lui un lambrequin inacheve.",
+      "image_prompt": {
+       "scene_description": "Il tire vers lui un lambrequin inacheve.",
+       "composition": "high angle shot",
+       "lighting": "low golden late-afternoon sun gilding the carved lace",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. high angle shot of an unfinished carved panel pulled across the boards into the light. High angle shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; golden late-afternoon light raking in from the west, every carved edge picked out, shadows stretched far; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh13",
+      "shot_type": "Extreme close-up",
+      "description": "Un copeau se souleve sous la lame.",
+      "image_prompt": {
+       "scene_description": "Un copeau se souleve sous la lame.",
+       "composition": "extreme close-up",
+       "lighting": "low golden late-afternoon sun gilding the carved lace",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of a pale curl of wood lifting away under a bright steel blade. Extreme close-up. The creole veranda plank floor and pale wood shavings close, a carved timber post and the garden leaves beyond; golden late-afternoon light raking in from the west, every carved edge picked out, shadows stretched far; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s11_sh14",
+      "shot_type": "Wide shot",
+      "description": "Dodoli recule hors de la varangue, dans la ruelle doree.",
+      "image_prompt": {
+       "scene_description": "Dodoli recule hors de la varangue, dans la ruelle doree.",
+       "composition": "wide shot",
+       "lighting": "low golden late-afternoon sun gilding the carved lace",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of the chick stepping backwards off the veranda into a gold-lit lane. Wide shot. A shaded creole veranda of timber posts and carved fretwork, a plank floor strewn with pale wood shavings, the green valley slope beyond; golden late-afternoon light raking in from the west, every carved edge picked out, shadows stretched far; timber grain rough with shavings, boards worn smooth."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   },
+   {
+    "scene_id": "s12",
+    "scene_heading": "EXT. LISIÈRE DE LA FORÊT DE SALAZIE - SOIR",
+    "description": "Dodoli retrouve ses amis au crépuscule et leur annonce, radieux, qu'il sait désormais où chercher — clôture qui relance directement l'Épisode 54.",
+    "characters": [
+     "Dodoli",
+     "Ti-Jacques",
+     "Zaza",
+     "Gros-Louis"
+    ],
+    "mood": "retrouvailles, quête relancée",
+    "shots": [
+     {
+      "shot_id": "s12_sh1",
+      "shot_type": "Extreme wide shot",
+      "description": "La lumiere du soir dore les tamarins de la lisiere.",
+      "image_prompt": {
+       "scene_description": "La lumiere du soir dore les tamarins de la lisiere.",
+       "composition": "extreme wide shot",
+       "lighting": "warm evening gold on the tamarinds, first lamps in the valley below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of low evening light gilding the twisted crowns of highland tamarind trees. Extreme wide shot. Rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh2",
+      "shot_type": "Medium wide shot",
+      "description": "Les trois amis sont assis en cercle contre un tronc noueux.",
+      "image_prompt": {
+       "scene_description": "Les trois amis sont assis en cercle contre un tronc noueux.",
+       "composition": "medium wide shot",
+       "lighting": "warm evening gold on the tamarinds, first lamps in the valley below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium wide shot of three small friends sitting in a circle against a knotted trunk. Medium wide shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh3",
+      "shot_type": "Medium close-up",
+      "description": "Zaza, les plumes tombantes, n'a rien trouve de la journee.",
+      "image_prompt": {
+       "scene_description": "Zaza, les plumes tombantes, n'a rien trouve de la journee.",
+       "composition": "medium close-up",
+       "lighting": "warm evening gold on the tamarinds, first lamps in the valley below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of the cream-yellow bird with chocolate-brown wings, feathers hanging limp. Medium close-up. A massive twisted trunk draped in silvery lichen close, moss and leaf litter over black basalt below; deep blue evening light, the last warmth low from the west between the trunks, soft shadows stretched far; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh4",
+      "shot_type": "Close-up",
+      "description": "Ti-Jacques a viré au gris terne de fatigue.",
+      "image_prompt": {
+       "scene_description": "Ti-Jacques a viré au gris terne de fatigue.",
+       "composition": "close-up",
+       "lighting": "warm evening gold on the tamarinds, first lamps in the valley below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of a chameleon's skin gone dull grey, eyes half lowered. Close-up. A massive twisted trunk draped in silvery lichen close, moss and leaf litter over black basalt below; deep blue evening light, the last warmth low from the west between the trunks, soft shadows stretched far; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh5",
+      "shot_type": "Insert shot",
+      "description": "Gros-Louis dort contre l'ecorce, piquants aplatis.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis dort contre l'ecorce, piquants aplatis.",
+       "composition": "insert shot",
+       "lighting": "warm evening gold on the tamarinds, first lamps in the valley below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a round tenrec asleep against rough bark, brown spines flattened. Insert shot. A massive twisted trunk draped in silvery lichen close, moss and leaf litter over black basalt below; deep blue evening light, the last warmth low from the west between the trunks, soft shadows stretched far."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh6",
+      "shot_type": "Tracking shot",
+      "description": "Dodoli surgit de la trouee de fougeres en courant.",
+      "image_prompt": {
+       "scene_description": "Dodoli surgit de la trouee de fougeres en courant.",
+       "composition": "tracking shot",
+       "lighting": "warm evening gold on the tamarinds, first lamps in the valley below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. tracking shot following the chick bursting out of the ferns at a full run. Tracking shot. Deep blue evening light, the last warmth low from the west between the trunks, soft shadows stretched far; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh7",
+      "shot_type": "Full shot",
+      "description": "Il manque deux fois de trebucher sur les racines.",
+      "image_prompt": {
+       "scene_description": "Il manque deux fois de trebucher sur les racines.",
+       "composition": "full shot",
+       "lighting": "warm evening gold on the tamarinds, first lamps in the valley below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. full shot of the chick stumbling over two raised roots and catching himself. Full shot. The forest edge of massive twisted lichen-draped trunks and fine feathery foliage, moss and deep leaf litter over black basalt; deep blue evening light, the last warmth low from the west between the trunks, soft shadows stretched far; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh8",
+      "shot_type": "Medium shot",
+      "description": "Il s'arrete devant eux, essouffle.",
+      "image_prompt": {
+       "scene_description": "Il s'arrete devant eux, essouffle.",
+       "composition": "medium shot",
+       "lighting": "warm evening gold on the tamarinds, first lamps in the valley below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium shot of the chick pulling up in front of his friends, chest heaving. Medium shot. The forest edge of massive twisted lichen-draped trunks and fine feathery foliage, moss and deep leaf litter over black basalt; deep blue evening light, the last warmth low from the west between the trunks, soft shadows stretched far; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh9",
+      "shot_type": "Extreme close-up",
+      "description": "Le regard brillant : Je sais ou chercher, maintenant.",
+      "image_prompt": {
+       "scene_description": "Le regard brillant : Je sais ou chercher, maintenant.",
+       "composition": "extreme close-up",
+       "lighting": "warm evening gold on the tamarinds, first lamps in the valley below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme close-up of two round eyes shining, gold evening light across the beak, at the forest edge under the tamarind branches. Extreme close-up."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh10",
+      "shot_type": "Low angle shot",
+      "description": "Zaza se redresse d'un bond, ailes grandes ouvertes.",
+      "image_prompt": {
+       "scene_description": "Zaza se redresse d'un bond, ailes grandes ouvertes.",
+       "composition": "low angle shot",
+       "lighting": "warm evening gold on the tamarinds, first lamps in the valley below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. low angle shot of the cream-yellow bird springing upright with both wings thrown wide. Low angle shot. The forest edge of massive twisted lichen-draped trunks and fine feathery foliage, moss and deep leaf litter over black basalt; deep blue evening light, the last warmth low from the west between the trunks, soft shadows stretched far; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh11",
+      "shot_type": "Medium close-up",
+      "description": "La peau de Ti-Jacques passe du gris au jaune vif.",
+      "image_prompt": {
+       "scene_description": "La peau de Ti-Jacques passe du gris au jaune vif.",
+       "composition": "medium close-up",
+       "lighting": "warm evening gold on the tamarinds, first lamps in the valley below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. medium close-up of dull grey chameleon skin flooding to bright lemon yellow. Medium close-up. A massive twisted trunk draped in silvery lichen close, moss and leaf litter over black basalt below; deep blue evening light, the last warmth low from the west between the trunks, soft shadows stretched far; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh12",
+      "shot_type": "Close-up",
+      "description": "Gros-Louis ouvre un oeil, puis les deux.",
+      "image_prompt": {
+       "scene_description": "Gros-Louis ouvre un oeil, puis les deux.",
+       "composition": "close-up",
+       "lighting": "warm evening gold on the tamarinds, first lamps in the valley below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. close-up of one tenrec eye opening, then the second, above a pointed snout. Close-up. A massive twisted trunk draped in silvery lichen close, moss and leaf litter over black basalt below; deep blue evening light, the last warmth low from the west between the trunks, soft shadows stretched far; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh13",
+      "shot_type": "Two shot",
+      "description": "Dodoli leve une aile vers la lisiere sombre.",
+      "image_prompt": {
+       "scene_description": "Dodoli leve une aile vers la lisiere sombre.",
+       "composition": "two shot",
+       "lighting": "warm evening gold on the tamarinds, first lamps in the valley below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. two shot of the chick lifting one rounded wing towards a dark line of trees. Two shot. The forest edge of massive twisted lichen-draped trunks and fine feathery foliage, moss and deep leaf litter over black basalt; deep blue evening light, the last warmth low from the west between the trunks, soft shadows stretched far; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh14",
+      "shot_type": "Point of view shot",
+      "description": "Les derniers tamarins se perdent dans l'ombre du soir.",
+      "image_prompt": {
+       "scene_description": "Les derniers tamarins se perdent dans l'ombre du soir.",
+       "composition": "point of view shot",
+       "lighting": "warm evening gold on the tamarinds, first lamps in the valley below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. point of view shot of the last tamarind trunks fading into deep evening shadow. Point of view shot."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh15",
+      "shot_type": "Extreme wide shot",
+      "description": "En contrebas, les premieres lumieres de Hell-Bourg s'allument.",
+      "image_prompt": {
+       "scene_description": "En contrebas, les premieres lumieres de Hell-Bourg s'allument.",
+       "composition": "extreme wide shot",
+       "lighting": "warm evening gold on the tamarinds, first lamps in the valley below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. extreme wide shot of the first small lights coming on among red tin roofs far below. Extreme wide shot. The forest edge of massive twisted lichen-draped trunks and fine feathery foliage, moss and deep leaf litter over black basalt; deep blue evening light, the last warmth low from the west between the trunks, soft shadows stretched far; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh16",
+      "shot_type": "Insert shot",
+      "description": "Quelque part, une timbale fumante attend deja sur une varangue.",
+      "image_prompt": {
+       "scene_description": "Quelque part, une timbale fumante attend deja sur une varangue.",
+       "composition": "insert shot",
+       "lighting": "warm evening gold on the tamarinds, first lamps in the valley below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. insert shot of a steaming tin cup standing alone on a dim veranda rail. Insert shot. A massive twisted trunk draped in silvery lichen close, moss and leaf litter over black basalt below; deep blue evening light, the last warmth low from the west between the trunks, soft shadows stretched far; rough lichen-crusted bark, moss damp."
+      },
+      "duration_sec": 5.0
+     },
+     {
+      "shot_id": "s12_sh17",
+      "shot_type": "Wide shot",
+      "description": "Les quatre amis tournes vers la foret, la vallee doree derriere eux.",
+      "image_prompt": {
+       "scene_description": "Les quatre amis tournes vers la foret, la vallee doree derriere eux.",
+       "composition": "wide shot",
+       "lighting": "warm evening gold on the tamarinds, first lamps in the valley below",
+       "color_direction": "",
+       "style_reference": "",
+       "full_text_prompt": "Stylised 3D CGI render in the Pixar/DreamWorks tradition, bright fully saturated colour, hard clean shading, crisp readable silhouettes. wide shot of four small friends turned towards the dark forest, the gold valley behind them. Wide shot."
+      },
+      "duration_sec": 5.0
+     }
+    ]
+   }
+  ],
+  "revision_requested": false,
+  "revision_target": null
+ }
+}

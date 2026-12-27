@@ -1,0 +1,234 @@
+{
+ "episode_num": 16,
+ "episode_id": "ep_4029b7adf84b",
+ "titre": "Le murmure des Bambous",
+ "plans": 0,
+ "sha256": "592b4f37eb7b3b488df010ddfcd7befd44a7a856866ad22880f011bff8485539",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "vent dans les bambous (bourdon naturel)"
+     ],
+     "tone": "mystérieux, envoûtant",
+     "timing_note": "le motif du vent s'installe seul, avant même l'arrivée des personnages sur le sentier"
+    },
+    "sfx": [
+     "craquement lointain de tiges de bambou",
+     "froissement de feuilles sèches sous les pas",
+     "chant lointain de mainate"
+    ],
+    "ambiance": "air chaud et humide de la ravine est, brise montante",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "kayamb léger sous le vent"
+     ],
+     "tone": "curieux, tension douce",
+     "timing_note": "le kayamb entre discrètement sous le chœur naturel des bambous"
+    },
+    "sfx": [
+     "entrechoquement sourd de tiges en hauteur",
+     "froissement de duvet (Dodoli)",
+     "pas prudents et hésitants de Ti-Jacques"
+    ],
+    "ambiance": "tunnel vert résonnant, vent canalisé entre les cannes",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "bambou (note de flûte naturelle)"
+     ],
+     "tone": "émerveillement, pureté",
+     "timing_note": "toute première note volontairement produite par un personnage dans l'épisode — moment charnière du sound design"
+    },
+    "sfx": [
+     "souffle de Dodoli dans la tige creuse",
+     "résonance qui roule et revient en écho entre les tuyaux voisins"
+    ],
+    "ambiance": "clairière calme, vent modéré et régulier",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "bambou (percussion naturelle — clac)"
+     ],
+     "tone": "hésitant puis joyeux",
+     "timing_note": "un clac isolé, un silence d'incertitude, puis un rythme qui commence à se répéter"
+    },
+    "sfx": [
+     "roulement d'une canne sur le sol",
+     "premier CLAC net et sec",
+     "second CLAC plus assuré"
+    ],
+    "ambiance": "clairière ensoleillée, souffle de Dodoli en fond continu",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales aériennes (motif de Zaza)"
+     ],
+     "tone": "libre, léger",
+     "timing_note": "le motif de Zaza entre porté par le vent, avant même qu'elle n'entende la musique en contrebas"
+    },
+    "sfx": [
+     "sifflement du vent dans ses longues plumes de queue",
+     "mélange lointain de notes et de clacs qui monte du feuillage"
+    ],
+    "ambiance": "altitude, ciel dégagé, grand vent",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bambou",
+      "cordes occidentales"
+     ],
+     "tone": "chaleureux, complice, ludique",
+     "timing_note": "les trois motifs déjà présents se superposent pour la première fois, encore désordonnés, en attente d'être organisés"
+    },
+    "sfx": [
+     "atterrissage soyeux de Zaza",
+     "premier rire partagé",
+     "froissement de fougères et de feuilles de bambou"
+    ],
+    "ambiance": "clairière, plein après-midi, lumière tamisée",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "bambou (gamme de hauteurs différentes)"
+     ],
+     "tone": "joueur, pédagogique par le son",
+     "timing_note": "chaque tuyau testé par Dodoli ajoute une note isolée qui commence, par accumulation, à former une suite reconnaissable"
+    },
+    "sfx": [
+     "souffle contre chaque ouverture de tuyau",
+     "clac régulier de Ti-Jacques en fond, rythme stable"
+    ],
+    "ambiance": "clairière, lumière dorée tamisée par la voûte de bambous",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "bambou aigu (hautes tiges frôlées par la queue de Zaza)"
+     ],
+     "tone": "aérien, scintillant",
+     "timing_note": "le motif de vol libre de Zaza se transforme en frappe rythmique précise, calée sur le tempo de Ti-Jacques en contrebas"
+    },
+    "sfx": [
+     "froissement d'ailes en plein virage",
+     "tintement clair et argenté à chaque frôlement de tige"
+    ],
+    "ambiance": "voûte haute de bambous, lumière tachetée",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "bambou grave (Dodoli)",
+      "bambou percussion (Ti-Jacques)",
+      "bambou aigu (Zaza)",
+      "vent (bourdon d'ensemble)"
+     ],
+     "tone": "joyeux, ample, pleine harmonie",
+     "timing_note": "point culminant sonore de tout l'épisode : les trois motifs séparés fusionnent enfin en une seule pièce, portée par un unique long crescendo continu du vent"
+    },
+    "sfx": [
+     "feuilles sèches qui tremblent au sol sous la vibration",
+     "toute la clairière semblant résonner à l'unisson"
+    ],
+    "ambiance": "rafale continue et forte, plénitude sonore totale",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "bambou (dernière note qui s'éteint)"
+     ],
+     "tone": "apaisé, rieur",
+     "timing_note": "chute brutale du vent, la musique s'arrête net puis le rire des trois amis remplit le vide laissé par le silence soudain"
+    },
+    "sfx": [
+     "dernier écho de note qui roule puis s'éteint entre les tiges",
+     "atterrissage bancal de Zaza",
+     "rire partagé, franc et sincère"
+    ],
+    "ambiance": "calme soudain après la tempête sonore",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "vent (murmure seul, sans performance volontaire)"
+     ],
+     "tone": "contemplatif, tendre",
+     "timing_note": "aucune musique jouée activement ici — seulement le vent qui continue doucement, seul, révélant qu'il était depuis toujours le vrai compositeur de cette clairière"
+    },
+    "sfx": [
+     "souffle léger et continu dans les feuilles hautes",
+     "une dernière tige isolée qui vibre d'une note pure et longue"
+    ],
+    "ambiance": "lumière dorée du crépuscule, calme quasi total",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "kayamb",
+      "bambou lointain"
+     ],
+     "tone": "doux, ouvert, plein de promesse",
+     "timing_note": "thème final qui résume les trois motifs sans les rejouer ensemble activement — clôture en douceur, le bambou continue seul son murmure une fois les trois amis partis"
+    },
+    "sfx": [
+     "pas décidés sur le sentier de sortie",
+     "froissement d'ailes de Zaza qui s'envole",
+     "murmure du bambou qui continue en fond jusqu'au silence final"
+    ],
+    "ambiance": "crépuscule mauve et orange, sentier de sortie",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Dodoli - le tuyau naturel",
+    "description": "Notes de flûte pures et rondes tirées des tiges de bambou brisées, de plus en plus assurées et variées au fil de l'épisode — la ligne mélodique principale, née d'un simple souffle curieux."
+   },
+   {
+    "character_or_theme": "Ti-Jacques - le battement retrouvé",
+    "description": "Percussion sèche et nette de deux cannes entrechoquées, hésitante et craintive au départ, puis ferme et joyeuse — le rythme qui porte tout l'ensemble, révélé par accident avant d'être choisi."
+   },
+   {
+    "character_or_theme": "Zaza - le tintement aérien",
+    "description": "Cordes occidentales aériennes en vol libre, puis tintements clairs et argentés des hautes tiges frôlées en plein vol — la ligne la plus haute et la plus libre, seule capable de toucher le sommet de la voûte de bambous."
+   },
+   {
+    "character_or_theme": "Le vent - compositeur invisible",
+    "description": "Bourdon continu qui traverse tout l'épisode, seul au tout début (s1-s2) et à la toute fin (s11), révélant qu'il était depuis toujours le véritable chef d'orchestre de cette forêt — les trois amis ne font que rejoindre une chanson qui existait déjà avant eux."
+   }
+  ]
+ }
+}

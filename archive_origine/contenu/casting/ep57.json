@@ -1,0 +1,73 @@
+{
+ "episode_num": 57,
+ "episode_id": "ep_ab31edc554e3",
+ "titre": "Les brodeuses de nuages",
+ "plans": 0,
+ "sha256": "16c94fe9e2a344a0b8deea1a79086ac0906360a3d0cd4ba596e0059b3ff1b603",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix enfantine claire et directe, timbre haut mais assuré",
+    "age_range": "enfant (équivalence narrative 5 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement impulsif qui se mue peu à peu en concentration silencieuse",
+     "impatience enfantine sincère, jamais boudeuse"
+    ],
+    "direction_notes": "L'arc vocal de Dodoli doit suivre son apaisement physique : voix rapide et excitée en s3, soupir sincère en s5, murmure concentré en s7-s8, gravité douce et appliquée en s9-s10, calme radieux en s12 — sans qu'aucune réplique ne nomme jamais explicitement la leçon de patience apprise, portée uniquement par le ton.",
+    "tts_hint": "pitch enfantin, débit qui ralentit progressivement de scène en scène, quasi murmuré en s10"
+   },
+   {
+    "character": "Brodeuses",
+    "voice_type": "chuchotement à l'unisson, régulier comme le cliquetis d'un métier à tisser",
+    "age_range": "intemporelles, gardiennes ancestrales des motifs de Cilaos",
+    "accent": "créole réunionnais très léger, presque effacé par le murmure",
+    "tone_references": [
+     "répétition hypnotique, jamais pressée",
+     "chaleur discrète sous une rigueur de façade",
+     "voix commune, comme si les deux araignées partageaient un seul souffle"
+    ],
+    "direction_notes": "Les deux Brodeuses parlent comme une seule voix dédoublée — chuchotement synchronisé, sans montée de ton ni éclat, même pour poser une règle (s3). Une infime aspérité (l'une legèrement en écho de l'autre) peut suggérer qu'elles sont bien deux, sans jamais rompre l'unisson. La seule variation de tout l'épisode est la ligne finale (s10), où une tendresse rare doit affleurer sous le murmure sans jamais devenir démonstrative.",
+    "tts_hint": "chuchotement double-tracké très légèrement désynchronisé (quelques millisecondes), volume bas et constant sur tout l'épisode, aucune inflexion appuyée"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fine, hésitante mais chaleureuse",
+    "age_range": "enfant/pré-ado (équivalence narrative 6 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "concentration studieuse sur la carte du campement",
+     "curiosité qui s'allume au retour de Dodoli"
+    ],
+    "direction_notes": "Non-parlant dans cet épisode — présence physique uniquement (s1, s12). Son arc se joue entièrement dans le changement de couleur de peau, du vert concentré au jaune curieux en s12, sans une ligne de dialogue.",
+    "tts_hint": "sans réplique — prévoir uniquement un souffle surpris ou un petit bruit de gorge curieux en s12 si sonorisation nécessaire"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix claire, rapide, assurée",
+    "age_range": "jeune adulte (équivalence narrative 9 ans)",
+    "accent": "créole réunionnais léger, plus affirmé",
+    "tone_references": [
+     "vigilance méthodique en poste de guet",
+     "attention immédiate au retour de Dodoli"
+    ],
+    "direction_notes": "Non-parlante dans cet épisode — présence physique uniquement (s1, s12), portée par le langage corporel (posture de guet, puis tête inclinée vers le dessin dans la cendre).",
+    "tts_hint": "sans réplique — prévoir uniquement un léger froissement d'ailes en s12 si sonorisation nécessaire"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave, lente, chaleureuse",
+    "age_range": "adulte débonnaire (équivalence narrative 10 ans)",
+    "accent": "créole réunionnais léger, traînant",
+    "tone_references": [
+     "somnolence gourmande en fond de campement",
+     "réveil attentif au retour de Dodoli"
+    ],
+    "direction_notes": "Non-parlant dans cet épisode — présence physique uniquement (s1, s12), toujours associé à la nourriture (goyave) même sans réplique.",
+    "tts_hint": "sans réplique — prévoir uniquement un léger ronflement en s1 si sonorisation nécessaire"
+   }
+  ],
+  "recording_notes": "Épisode à deux voix dominantes (Dodoli, Brodeuses) — Ti-Jacques, Zaza et Gros-Louis n'ont aucune ligne et ne doivent jamais en recevoir artificiellement en post-production : leur silence fait partie du dispositif narratif qui isole Dodoli pour cet aparté contemplatif. La voix des Brodeuses doit être enregistrée en une seule prise très posée, sans variation de rythme d'une scène à l'autre (à l'exception de s10), afin de renforcer par contraste l'évolution du rythme vocal de Dodoli. Fond sonore de bruissement de fils très présent sur toutes les scènes de la terrasse haute (s3 à s10), y compris pendant les silences intentionnels."
+ }
+}

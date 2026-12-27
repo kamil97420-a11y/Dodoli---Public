@@ -1,0 +1,48 @@
+{
+ "episode_num": 41,
+ "episode_id": "ep_38a9aae7d285",
+ "titre": "Le secret des courants noirs",
+ "plans": 0,
+ "sha256": "53c2d9b5f4d6fbe6be41f3c0c58deb3da08d7cceb26f7f20fd6c72590266745c",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant claire, timbre rond et énergique, légèrement essoufflée",
+    "age_range": "vocalement 5-7 ans",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "héros Pixar/DreamWorks jeune et pur, enthousiasme jamais cynique",
+     "élan physique constant même à bout de souffle"
+    ],
+    "direction_notes": "Dodoli reste enthousiaste même fatigué par l'effort de la digue — jamais plaintif. Sur 'Ça y est. Elle dort.', jouer le soulagement physique avant les mots : souffle court, sourire dans la voix malgré la fatigue.",
+    "tts_hint": "pitch moyen-aigu, débit rapide et direct, quasi aucune pause interne dans les répliques courtes"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix féminine assurée, timbre clair, articulation rapide et nette",
+    "age_range": "vocalement 9-11 ans",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "leader naturelle, jamais autoritaire par la force mais par la clarté",
+     "cadence de commandement doux, presque aérien"
+    ],
+    "direction_notes": "Zaza ne s'affole jamais, même face à la marée qui grandit — sa détermination se joue dans la précision, pas dans le volume. Garder un fond d'indépendance : elle propose des plans, elle ne supplie jamais qu'on la suive.",
+    "tts_hint": "pitch moyen, débit soutenu et régulier, légère accentuation descendante en fin de phrase décisive"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix fluette, nerveuse, un peu aiguë quand la peur monte",
+    "age_range": "vocalement 6-8 ans",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "meilleur ami prudent, l'inquiétude jamais comique aux dépens du personnage",
+     "voix qui se raffermit progressivement à mesure que l'analyse remplace la panique"
+    ],
+    "direction_notes": "Arc vocal de l'épisode : de la panique aiguë ('DODOLI ! RECULE !') à la concentration posée ('On l'a calée trop haut...') jusqu'à la sérénité finale ('J'ai eu moins peur, cette fois.'). Ne jamais jouer sa prudence comme de la lâcheté — c'est de la vigilance qui devient utile.",
+    "tts_hint": "pitch plus aigu que la moyenne, débit hésitant sur les répliques de peur, ralenti et stable sur les répliques d'analyse"
+   }
+  ],
+  "recording_notes": "Épisode d'action à trois voix sans adulte en scène — équilibrer les prises de parole pour qu'aucun personnage n'écrase les deux autres. Prévoir une prise 'sèche' (sans souffle d'effort) et une prise 'essoufflée' pour les répliques de Dodoli et Ti-Jacques pendant la construction de la digue (scènes s7-s9), le montage choisira selon le rythme final. Sur la réplique de Ti-Jacques 'DODOLI ! RECULE !', viser une intensité proche du cri de l'Épisode 1 ('LE BORD !') sans le dépasser — c'est un écho, pas une surenchère."
+ }
+}

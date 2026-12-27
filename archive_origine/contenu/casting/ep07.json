@@ -1,0 +1,48 @@
+{
+ "episode_num": 7,
+ "episode_id": "ep_325b02202cb3",
+ "titre": "Les gardiens du Dimitile",
+ "plans": 0,
+ "sha256": "5821b1026cbc82bf2acf45b6f4cde77dea65de266c60c2e4e24342cd4a2954f9",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant claire et directe, pleine de curiosité et d'assurance tranquille",
+    "age_range": "jeune enfant (équivalent 4-6 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité immédiate et sans détour, jamais boudeuse",
+     "fierté sincère après l'effort collectif, jamais individuelle ou vantarde"
+    ],
+    "direction_notes": "Articulation simple, phrases courtes et franches, comme toujours. Sur « On peut venir avec vous ? » (s4), poser la question tout en marchant déjà — jamais un temps d'arrêt qui suggérerait une hésitation. Sur « ...Merci » (s8), voix toute petite et sincère, sans dramatisation : Dodoli a eu plus de surprise que de peur. Sur « On y veillera. Promis. » (s11), ton d'engagement net, presque solennel pour un enfant — un des rares moments où il pèse ses mots.",
+    "tts_hint": "pitch clair et haut, débit vif partout sauf sur « ...Merci » (s8) où il ralentit nettement et se fait tout petit, et sur « On y veillera. Promis. » (s11) où le débit se stabilise pour marquer la promesse."
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fine, qui se stabilise en fermeté grave dans les moments qui comptent",
+    "age_range": "jeune, légèrement plus âgé d'allure que Dodoli",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence habituelle qui se change en réflexe protecteur immédiat (s8)",
+     "murmure grave quand il perçoit la gravité tranquille du lieu (s5, s6)"
+    ],
+    "direction_notes": "Sur « Elle va tomber. Elle va tomber ! » (s3), chuchoté et alarmé, débit haché. Sur s5-s6, ralentir nettement, presque un murmure — respecter le silence du lieu sans jamais verser dans le lugubre pour un jeune public. Sur « On reviendra chaque saison, s'il le faut. » (s11), voix stable et grave, sincère — bascule définitive de son arc de prudence vers l'engagement, à jouer distinctement de son hésitation du début d'épisode.",
+    "tts_hint": "léger trémolo dans les scènes s2-s4 (prudence habituelle), voix qui se pose et s'approfondit à partir de s5, stable et chaleureuse dès s10-s11."
+   },
+   {
+    "character": "Chèvre marronne",
+    "voice_type": "voix rauque et mesurée, chaleur contenue sous la rugosité, débit lent de doyenne des Hauts",
+    "age_range": "âgée, gardienne solitaire depuis de longues années",
+    "accent": "accent marqué des Hauts, rugueux mais jamais dur",
+    "tone_references": [
+     "fierté tranquille d'une gardienne solitaire habituée au vide",
+     "chaleur qui perce peu à peu sous la méfiance initiale, sans jamais devenir sentimentale"
+    ],
+    "direction_notes": "Elle ne hausse jamais le ton, sauf le cri sec de « Ne bouge plus ! » (s8) qui doit trancher net avec sa mesure habituelle — à enregistrer comme une rupture franche, pas une simple élévation de volume. Sur s5-s6, ralentir nettement le débit, laisser peser chaque mot sans tristesse appuyée : c'est du respect et de la mémoire, pas du chagrin — traiter le sujet du marronage avec justesse, jamais avec de la détresse mise en scène. Sur s11, chaleur sincère mais toujours contenue par la rugosité de la voix, jamais mielleuse.",
+    "tts_hint": "grave, rocailleux, débit lent et mesuré presque partout, pic sec et fort isolé sur le cri de s8, léger adoucissement de timbre à partir de s9."
+   }
+  ],
+  "recording_notes": "Prévoir un enregistrement isolé du cri de la Chèvre marronne « Ne bouge plus ! » (s8) à pleine intensité, à intégrer ensuite au mix — contraste volontaire avec sa voix mesurée du reste de l'épisode. Les scènes de mémoire (s5, s6) s'enregistrent à voix basse, presque en retenue, dans le même esprit contemplatif que les scènes de sommet des épisodes précédents — aucune emphase dramatique sur le sujet historique."
+ }
+}

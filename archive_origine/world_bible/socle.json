@@ -1,0 +1,86 @@
+{
+  "domain": "socle",
+  "title": "Socle global — Île de la Réunion (Île Bourbon)",
+  "keywords": [
+    "Réunion Island",
+    "Île Bourbon",
+    "Indian Ocean volcanic island",
+    "Mascarene archipelago",
+    "tropical",
+    "authentic Reunionese setting"
+  ],
+  "anchor": "Authentic Réunion Island (Île Bourbon) setting — a dramatic volcanic island in the Indian Ocean: soaring basalt remparts and cirques wrapped in tamarin cloud forest, black basalt shores meeting the open sea, red-earth ravines, and colourful Creole cases with corrugated-iron roofs. Lush, saturated, sun-drenched tropical world, geologically real, endemic highland vegetation throughout.",
+  "entries": [
+    {
+      "id": "island_identity",
+      "name": "Identité de l'île",
+      "aliases": [
+        "Réunion",
+        "Bourbon",
+        "La Réunion"
+      ],
+      "keywords": [
+        "young volcanic island",
+        "vertical relief",
+        "cloud forest above the slopes",
+        "basalt and laterite",
+        "red laterite earth",
+        "trade-wind clouds"
+      ],
+      "prompt_block": "Réunion Island landscape logic — a very young, very vertical volcanic island whose relief stacks in one sweep: humid green cloud-forest 'hauts' (highlands) above, sheer basalt cliffs and red-earth ravines below them, sugarcane and Creole villages on the mid-slopes.",
+      "location_tags": [
+        "île",
+        "Réunion",
+        "Bourbon",
+        "island"
+      ],
+      "default": true,
+      "staging": "foreground: whatever the scene stands on, rendered with real island texture | midground: the island's own forms, basalt, cirque, ravine or cane | background: layered ridges receding into haze, giving true geological depth | motion: trade wind and cloud, always moving somewhere in frame"
+    },
+    {
+      "id": "color_key",
+      "name": "Clé chromatique Réunion",
+      "aliases": [
+        "palette",
+        "couleurs"
+      ],
+      "keywords": [
+        "emerald tree-fern green",
+        "turquoise jade where water is present",
+        "black basalt",
+        "red laterite earth",
+        "flamboyant crimson",
+        "saturation held full"
+      ],
+      "prompt_block": "Signature Réunion palette — emerald and moss greens of the tree-fern forest, turquoise and jade only where water is already present in the shot, deep black vesicular basalt, warm red laterite earth, bright flamboyant crimson accents; every colour held at full saturation. Colour reference only; the shot keeps the light written for it.",
+      "location_tags": [
+        "île",
+        "Réunion",
+        "any"
+      ],
+      "default": true
+    }
+  ],
+  "anchor_variants": [
+    {
+      "id": "hauts",
+      "comment": "Ancrage des HAUTS (2026-08-07). L'ancrage global décrit l'île entière — lagons turquoise, plages, cases créoles — et il était injecté tel quel dans les plaques de décor d'une crête à 2 277 m. Mesuré : trois essais de correction par le prompt ont échoué, la plaque rendait toujours une côte à lagon. Une consigne négative n'y pouvait rien, car cet ancrage AFFIRME les lagons dans le même prompt. Cette variante dit le même monde, vu des hauts. Additive : sans correspondance de tag, l'ancrage global s'applique, inchangé.",
+      "tags": [
+        "sommet",
+        "hauts",
+        "hauts de l'ouest",
+        "montagne",
+        "cirque",
+        "rempart",
+        "remparts",
+        "piton des neiges",
+        "col",
+        "plateau",
+        "forêt",
+        "tamarins",
+        "ravine"
+      ],
+      "anchor": "Authentic Réunion Island (Île Bourbon) HIGHLAND setting — the volcanic interior, high above and out of sight of the sea: soaring basalt remparts and vast cirques wrapped in tamarin cloud forest, cold windswept rocky ridges and bare summits, red-earth ravines and laterite scree, the daily sea of clouds welling up the slopes. Lush, saturated, sun-drenched tropical world, geologically real, endemic highland vegetation throughout."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+ "episode_num": 63,
+ "episode_id": "ep_0abd2070dc88",
+ "titre": "Les messagers de la Nouvelle",
+ "plans": 0,
+ "sha256": "215ed6c1c768dbf66e0401f31e87cf4fe8186ad379dc69031d502af6bb43b93d",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant garçon, timbre clair et vif",
+    "age_range": "5 ans (voix enfantine)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "héroïsme candide",
+     "essoufflement crédible en pleine course"
+    ],
+    "direction_notes": "Garder l'énergie physique dans la voix — souffle court pendant les scènes de course et d'action, jamais de peur paralysante, toujours l'élan. La maladresse physique ne doit jamais devenir de la lâcheté vocale.",
+    "tts_hint": "voix enfant, débit rapide dans l'action, articulation claire malgré l'essoufflement."
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix féminine jeune, timbre clair et affirmé",
+    "age_range": "9 ans (juvénile mais assurée)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "leadership naturel",
+     "urgence maîtrisée depuis les airs"
+    ],
+    "direction_notes": "Ton de commandement bienveillant, jamais paniqué même dans le cri d'alerte de la scène s9 — la vitesse et la netteté de la voix doivent évoquer le vol lui-même.",
+    "tts_hint": "voix féminine énergique, articulation nette y compris sur les répliques criées."
+   },
+   {
+    "character": "Habitants",
+    "voice_type": "voix multiples de villageois créoles de Mafate (femme âgée, homme adulte, jeune mère)",
+    "age_range": "variable — de la villageoise âgée à l'adulte robuste",
+    "accent": "créole réunionnais marqué mais clair, jamais caricatural",
+    "tone_references": [
+     "chaleur rurale des Hauts",
+     "sagesse simple et directe de Mafate"
+    ],
+    "direction_notes": "Chaque voix reste ancrée et naturelle, sans stéréotype comique — la vieille villageoise est bourrue mais tendre, l'homme qui remercie est sobre et sincère, la jeune mère est simplement soulagée.",
+    "tts_hint": "plusieurs timbres distincts (voix âgée féminine, voix grave masculine, voix jeune féminine), accent créole discret."
+   }
+  ],
+  "recording_notes": "Prioriser l'essoufflement réel de Dodoli et le tranchant aérien de Zaza pendant les scènes d'action (s6 à s10) ; les voix des habitants doivent sonner comme de vraies personnes de Mafate, jamais exagérées, même dans l'urgence."
+ }
+}

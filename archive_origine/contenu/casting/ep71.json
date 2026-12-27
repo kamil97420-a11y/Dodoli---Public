@@ -1,0 +1,128 @@
+{
+ "episode_num": 71,
+ "episode_id": "ep_babb6d47b2ce",
+ "titre": "La grande cérémonie de l'île",
+ "plans": 0,
+ "sha256": "5deea33fe8884668d2cd58d823fe38b4209f6108988e78be8f583056bd3fa484",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix enfantine claire et posée, empreinte d'une gravité nouvelle",
+    "age_range": "5-7 ans (voix d'enfant)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement contemplatif de l'Épisode 68",
+     "gravité tranquille d'un personnage qui referme enfin une question posée à l'Épisode 1"
+    ],
+    "direction_notes": "Dodoli ne prononce que 3 répliques dans tout l'épisode — chacune doit porter le poids de la quête traversée depuis l'oeuf de la Roche Écrite. Sur « Je crois que je comprends, maintenant », éviter toute emphase : un ton bas, presque en confidence, jamais déclamé. Sur l'adresse à la mer, garder une tendresse simple, sans pathos.",
+    "tts_hint": "débit lent, pauses respirées avant chaque réplique, légère chaleur sur le mot 'merci'"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix mi-aiguë, apaisée, presque plus d'hésitation qu'au début de la série",
+    "age_range": "6-8 ans",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "calme doré final de l'Épisode 68",
+     "tendresse silencieuse plutôt que la peur d'antan"
+    ],
+    "direction_notes": "Deux répliques très courtes — jouer « Regarde-les tous » comme un souffle d'émerveillement partagé, pas une exclamation. Sur « On continue », répondre avec une confiance tranquille, écho direct et mûri de son « On verra » de l'Épisode 1.",
+    "tts_hint": "voix posée, presque murmurée, aucune trace de la nervosité des débuts"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix directe, chaleur retenue, fierté discrète",
+    "age_range": "9-11 ans",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "autorité douce habituelle",
+     "fierté sincère plutôt que triomphante"
+    ],
+    "direction_notes": "Sur « Toute l'île est montée », jouer la surprise sincère d'une aviatrice qui a pourtant déjà tout vu d'en haut. Sur « Regarde-toi, Dodoli », laisser transparaître une affection rare chez elle, sans grande déclaration.",
+    "tts_hint": "articulation nette, une seule respiration par réplique"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave, lente, sincère",
+    "age_range": "10-12 ans",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "loyauté tranquille habituelle",
+     "sincérité totale, sans le comique habituel"
+    ],
+    "direction_notes": "Sur « On est là. Tous ensemble. », jouer au premier degré, sans clin d'oeil comique cette fois — un des rares moments où Gros-Louis est pleinement sérieux, et cela doit se sentir dans la voix.",
+    "tts_hint": "débit lent, grave, chaleur sincère sans emphase"
+   },
+   {
+    "character": "Mano le Papangue",
+    "voice_type": "voix grave et posée, chaque mot pesé — parle pour la première fois depuis très longtemps",
+    "age_range": "adulte (mentor)",
+    "accent": "n/a — voix solennelle, hors accent créole marqué",
+    "tone_references": [
+     "sa toute première réplique à l'Épisode 1 (« Ce dodo n'est pas ordinaire... »)",
+     "sobriété totale, aucune grandiloquence malgré l'enjeu"
+    ],
+    "direction_notes": "Mano ne prononce que deux phrases très courtes dans tout l'épisode — c'est l'événement vocal de la cérémonie. Débit extrêmement lent, un silence avant et après chaque phrase, jamais d'intonation démonstrative : la gravité doit venir du poids du silence autour des mots, pas de la voix elle-même.",
+    "tts_hint": "débit très lent, graves profonds, longue pause avant et après chaque réplique, timbre légèrement rocailleux"
+   },
+   {
+    "character": "Choka & Agave",
+    "voice_type": "duo qui chuchote à l'unisson, pour une fois presque muet",
+    "age_range": "5-6 ans (duo)",
+    "accent": "créole réunionnais léger, savoureux",
+    "tone_references": [
+     "chœur comique habituel, ici volontairement contenu par le poids de la cérémonie"
+    ],
+    "direction_notes": "Unique réplique du duo dans tout l'épisode, chuchotée en un seul souffle partagé — jouer la retenue plutôt que l'humour habituel : un duo bavard qui, pour une fois, se fait discret.",
+    "tts_hint": "chuchotement synchronisé à deux voix, très bref"
+   },
+   {
+    "character": "Goéland",
+    "voice_type": "voix un peu essoufflée, chaleureuse, habituée aux longs voyages",
+    "age_range": "adulte jeune (messager)",
+    "accent": "créole réunionnais léger, teinté d'un léger accent 'du large'",
+    "tone_references": [
+     "conteur des horizons lointains (fiche canon)",
+     "messager fidèle porteur d'une parole qui n'est pas la sienne"
+    ],
+    "direction_notes": "Jouer la fatigue physique de l'ascension dans le souffle avant la première réplique, puis une tendresse grave en rapportant fidèlement les mots de Mémé Marguerite — marquer, par une légère pause avant de les citer, que ce sont SES mots à elle, pas les siens.",
+    "tts_hint": "souffle audible avant la première ligne, ton qui s'adoucit nettement en citant Mémé Marguerite"
+   },
+   {
+    "character": "Kréo",
+    "voice_type": "n'a aucune ligne dans cet épisode — présence purement visuelle, pour une fois sans chercher à se faire remarquer",
+    "age_range": "7 ans",
+    "accent": "n/a — silencieux dans cet épisode",
+    "tone_references": [
+     "retenue inhabituelle du personnage face à la solennité du moment"
+    ],
+    "direction_notes": "Aucune voix à enregistrer — sa présence visuelle sobre, sans acrobatie ni vantardise, suffit à marquer son respect du moment.",
+    "tts_hint": "aucune voix à enregistrer pour cet épisode"
+   },
+   {
+    "character": "Chèvre marronne",
+    "voice_type": "n'a aucune ligne dans cet épisode — présence silencieuse en sentinelle",
+    "age_range": "adulte",
+    "accent": "n/a — silencieuse dans cet épisode",
+    "tone_references": [
+     "fierté farouche habituelle, ici tournée vers la vigilance calme"
+    ],
+    "direction_notes": "Aucune voix à enregistrer — sa posture seule, dressée à la lisière du cercle, suffit à exprimer son rôle de gardienne.",
+    "tts_hint": "aucune voix à enregistrer pour cet épisode"
+   },
+   {
+    "character": "Tec-Tec royal",
+    "voice_type": "n'a aucune ligne dans cet épisode — apparition rare et silencieuse",
+    "age_range": "âgé (doyen)",
+    "accent": "n/a — silencieux dans cet épisode",
+    "tone_references": [
+     "rareté et dignité habituelles du personnage"
+    ],
+    "direction_notes": "Aucune voix à enregistrer — sa simple présence en altitude suffit à souligner l'exceptionnalité de la cérémonie.",
+    "tts_hint": "aucune voix à enregistrer pour cet épisode"
+   }
+  ],
+  "recording_notes": "Séance courte et recueillie : 13 répliques réparties sur 7 voix parlées (Kréo, Chèvre marronne et Tec-Tec royal restent muets, présence purement visuelle). Beaucoup de silence intentionnel à enregistrer en continu (scènes s3, s4, s7, s8) plutôt qu'à couper au montage. Mémé Marguerite elle-même n'a aucune ligne propre dans cet épisode — ses mots sont uniquement rapportés par le Goéland, conformément à l'impossibilité géographique pour une tortue marine de gravir le Piton des Neiges ; aucune voix off ni téléportation ne doit être ajoutée en post-production."
+ }
+}

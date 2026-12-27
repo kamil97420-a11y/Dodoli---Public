@@ -1,0 +1,83 @@
+{
+ "episode_num": 66,
+ "episode_id": "ep_f7aa9a3584a5",
+ "titre": "Les caprices du lit de la rivière",
+ "plans": 0,
+ "sha256": "498f32d774f4f01cba45fbcddd3ab5edaac388a2933a9dc5816c7bdc6932cc99",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Jeune dodo (Raphus cucullatus stylisé) : bec crochu épais et lourd, tête petite sur cou modérément long et courbé, peau nue et ridée autour de chaque œil, corps rond et ventru, ailes vestigiales minuscules non fonctionnelles plaquées le long du corps, pattes courtes et robustes, petite touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "duvet bleu ciel sur tête/cou/dos/ailes",
+     "poitrine et ventre blancs en plumes écaillées superposées",
+     "bec crochu et peau nue péri-oculaire orange-pêche",
+     "démarche encore un peu maladroite, se rattrape toujours"
+    ],
+    "proportions": "chibi enfant : grosse tête, grands yeux, corps potelé plus rond qu'un dodo adulte, mais silhouette anatomique du dodo strictement conservée",
+    "expression_range": "émerveillement direct, détermination frontale (mâchoire serrée en s4/s11), petit vacillement de peur contrôlée sur le tronc (s12), sourire rayonnant final",
+    "consistency_prompt": "Reprendre exactement le design canon de Dodoli (voir backend/canon/storyboard.py::DodoliCharacters.DODOLI) : duvet bleu ciel #4FC3E8 sur tête/cou/dos/ailes, poitrine/ventre blanc #FAFAF5 en plumes écaillées, bec crochu et peau nue péri-oculaire orange-pêche #F2924A, ailes vestigiales minuscules non fonctionnelles, grands yeux bruns cerclés d'un léger trait bleu plus foncé. Ne jamais réinventer une couleur de plumage alternative — toujours ce bleu ciel exact. Pour cet épisode : plumage régulièrement mouillé et plaqué (éclaboussures, gouttes sur le duvet) dans les scènes proches de l'eau (s3, s8, s12, s13)."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Caméléon compact et rond : corps trapu, grands yeux indépendants en dôme, queue préhensile enroulée, petites mains griffues, peau lisse qui change de couleur avec l'émotion.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "vert base #7CB342 (calme), vert foncé #558B2F (ombres/repli), jaune #FFD54F (accent/curiosité)",
+     "yeux en dôme roulant chacun indépendamment de l'autre",
+     "teintes d'humeur additionnelles légitimes cet épisode : rouge vif (panique, s4/s8), gris-bleu pâle (froid/danger extrême, s9), bleu franc (certitude, s11-s12), doré chaleureux (affection/soulagement, s14)"
+    ],
+    "proportions": "chibi enfant : tête large, yeux surdimensionnés, corps rond compact, queue proportionnellement longue et expressive",
+    "expression_range": "de la prudence tendue (queue qui s'enroule/déroule sans arrêt) à l'assurance calme du compte-à-rebours réussi (s10-s11)",
+    "consistency_prompt": "Reprendre exactement le design canon de Ti-Jacques (voir backend/canon/storyboard.py::DodoliCharacters.TI_JACQUES) : peau lisse et brillante, base verte #7CB342, ombres vert foncé #558B2F, accent jaune #FFD54F — jamais une autre couleur de base que ce vert. Les teintes d'humeur (rouge panique, bleu sérénité, gris-bleu froid extrême, doré chaleureux) sont des surcouches temporaires légitimes sur cette base, jamais un remplacement permanent du vert canon. Yeux en dôme indépendants toujours visibles, queue préhensile active dans chaque plan où il apparaît."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Paille-en-queue stylisé : corps rond compact, tête surdimensionnée, capuchon de duvet bleu ciel, face blanche, bec robuste orange légèrement courbé, ailes en dégradé de couleur repliées le long du corps, pattes orange robustes.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "capuchon bleu ciel #57C8EC sur le sommet du crâne et la nuque",
+     "dégradé d'ailes bleu-violet-magenta #FF6FA5 du plus long plumage",
+     "bec orange #F5923E robuste, légèrement courbé vers le bas",
+     "posture de leader, poitrine bombée, aucune touche sombre sur le visage (pas de masque)"
+    ],
+    "proportions": "chibi enfant : tête large, corps compact aérodynamique malgré les proportions rondes, ailes proportionnellement longues et expressives en vol",
+    "expression_range": "vigilance aérienne concentrée (s5), essoufflement joyeux après l'effort de vol (s6), autorité calme en vol stationnaire (s12)",
+    "consistency_prompt": "Reprendre exactement le design canon de Zaza (voir backend/canon/storyboard.py::DodoliCharacters.ZAZA) : capuchon bleu ciel #57C8EC, dégradé d'ailes bleu-violet-magenta #FF6FA5, bec orange #F5923E, face blanche SANS aucun masque ni bande sombre autour des yeux. Toujours montrée en position de mouvement ou de vigilance active, jamais statique au sol dans cet épisode — son rôle est aérien du début à la fin."
+   },
+   {
+    "name": "Gros-Louis",
+    "silhouette": "Tangue très rond et potelé : corps couvert de piquants doux et pelucheux, museau pointu, petits yeux mi-clos, pattes courtes et trapues, capable de se rouler en boule parfaite.",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#8BC34A"
+    ],
+    "signature_traits": [
+     "pelage brun-taupe #A1887F et brun foncé #6D4C41 en camaïeu chaud",
+     "touche verte #8BC34A rare (reflet végétal, goyave qu'il tient toujours contre lui)",
+     "piquants rendus doux et pelucheux, jamais menaçants",
+     "capacité signature à se rouler en boule protectrice (utilisée en s8 pour freiner le tronc)"
+    ],
+    "proportions": "chibi enfant : corps presque parfaitement sphérique, tête petite proportionnellement, pattes courtes à peine visibles sous le corps",
+    "expression_range": "placidité somnolente au repos, effort digne et silencieux (s3, s8, s11), satisfaction tranquille sans emphase (s13)",
+    "consistency_prompt": "Reprendre exactement le design canon de Gros-Louis (voir backend/canon/storyboard.py::DodoliCharacters.GROS_LOUIS) : pelage brun-taupe #A1887F, ombres brun foncé #6D4C41, touche verte #8BC34A en accent rare — jamais de piquants pointus ou agressifs, toujours rendus pelucheux et doux. Sur 's8', montrer clairement la posture de boule roulée qui freine le tronc (pose signature 'curling_into_ball') — silhouette identifiable même recroquevillée."
+   }
+  ],
+  "turnaround_notes": "Les quatre personnages apparaissent trempés/éclaboussés dans la seconde moitié de l'épisode (s8 à s13) — prévoir une variante 'mouillée' cohérente pour chaque palette (plumage/peau/pelage plaqué, reflets d'eau, gouttes) sans jamais assombrir ni désaturer les couleurs canon de base. Aucun nouveau personnage introduit cet épisode — respecter strictement les quatre fiches ci-dessus, déjà alignées sur backend/canon/storyboard.py::DodoliCharacters."
+ }
+}

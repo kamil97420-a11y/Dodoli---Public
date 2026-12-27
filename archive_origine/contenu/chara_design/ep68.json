@@ -1,0 +1,104 @@
+{
+ "episode_num": 68,
+ "episode_id": "ep_177e8c83bae9",
+ "titre": "L'alignement des Cirques",
+ "plans": 0,
+ "sha256": "13b0c0fb709eda6a7cd3e33c347141dd2d021a11a00fb8957edcb94d1ba3b55a",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "petit dodo rondouillard, gros ventre, bec crochu lourd, ailes vestigiales non fonctionnelles, touffe de plumes bouclées en guise de queue",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "duvet bleu ciel vif sur tête/dos/ailes",
+     "poitrine blanche en plumes écaillées superposées",
+     "bec et peau nue péri-oculaire orange-pêche",
+     "grands yeux bruns ronds à reflets"
+    ],
+    "proportions": "silhouette bébé/chibi : tête et yeux surdimensionnés, corps plus rond qu'un dodo adulte, mais bec crochu, peau nue autour des yeux, petites ailes et touffe caudale bouclée toujours clairement visibles — jamais un poussin générique",
+    "expression_range": "émerveillement contemplatif dominant cet épisode ; regard levé vers le faisceau bouche entrouverte ; calme nouveau, sans anxiété, dans les scènes finales",
+    "consistency_prompt": "Baby dodo (Raphus cucullatus) character, anatomy MUST clearly read as a real dodo, not a generic round chick: large heavy downward-hooked beak, bare wrinkled skin patch around each eye, tiny non-functional vestigial wings tucked at the sides, big rounded potbellied body, short sturdy legs, small curly tail-tuft. Bright sky-blue #4FC3E8 downy plumage on head/neck/back/wings, bright white #FAFAF5 chest and belly in layered scalloped feathers, warm orange-peach #F2924A hooked beak, bare eye-patch skin, legs and feet. Big round dark brown eyes with bright catchlights. 3D Pixar/DreamWorks CGI, hyper-detailed photoreal feather texture, extremely vivid rainbow-saturated colors, richly saturated, adorable kawaii character design."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "petit caméléon compact, queue préhensile enroulée, yeux indépendants surdimensionnés, pattes griffues fines",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau lisse et glossy changeant de couleur avec l'émotion",
+     "vert calme de base #7CB342",
+     "vert foncé #558B2F pour les instants graves",
+     "jaune #FFD54F pour la surprise/l'inattendu",
+     "teintes d'humeur additionnelles légitimes : rouge=panique, bleu profond=sérénité/gravité, bleu-gris pâle=froid"
+    ],
+    "proportions": "corps rond et compact, tête légèrement surdimensionnée, yeux immenses roulant chacun indépendamment, queue enroulée en spirale",
+    "expression_range": "de la vigilance frileuse (montée) à la gravité émue (reconnaissance du cercle de pierres, peau bleu profond) à la sérénité dorée finale, avec un sursaut jaune bref et vite maîtrisé en clôture",
+    "consistency_prompt": "Cautious baby chameleon character, round compact plump body, oversized independently-swiveling eyes, curled prehensile tail, tiny clawed fingers. Smooth glossy skin shifting color with emotion: base vivid emerald green #7CB342, deep calm #558B2F for grave/solemn moments, bright yellow #FFD54F flash for surprise, additional legitimate mood tints (alarm-red for panic, deep serene blue for gravity, pale blue-grey for cold) — always keep the #7CB342 green as the resting base. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, never muted, adorable kawaii character design, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "paille-en-queue élancé, corps compact, longues plumes caudales en éventail, port de tête fier",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "capuchon bleu ciel #57C8EC lissé sur la tête",
+     "face blanche sans masque ni bande sombre",
+     "bec orange chaud #F5923E",
+     "plumes caudales en dégradé bleu → violet → magenta #FF6FA5"
+    ],
+    "proportions": "corps rond compact, tête surdimensionnée, longues plumes caudales déployées en éventail derrière elle, poitrine gonflée en posture de leader",
+    "expression_range": "assurance et clarté dominantes, y compris dans l'émerveillement (murmure net, jamais chuchoté à l'excès) ; regard vif, jamais essoufflée même après un vol en altitude",
+    "consistency_prompt": "Bold baby paille-en-queue (red-tailed tropicbird) character, round compact body, oversized head, soft sky-blue #57C8EC downy crown and nape, snow-white face with NO dark mask or eye-stripe, small rosy cheek blush, stout warm orange #F5923E beak gently curved down, white scalloped chest/belly, wings folded in a vivid gradient from sky-blue through violet to vibrant magenta-pink #FF6FA5 at the long outer tail feathers. Confident leader-like posture, chest puffed forward. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, never muted, adorable kawaii character design, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Gros-Louis",
+    "silhouette": "tangue rond et trapu, corps en boule, museau pointu, pattes courtes et robustes",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#8BC34A"
+    ],
+    "signature_traits": [
+     "corps très rond couvert de piquants doux façon peluche (jamais pointus)",
+     "coloris brun-crème chaud #A1887F/#6D4C41",
+     "accent vert mousse #8BC34A",
+     "capable de se rouler en boule protectrice",
+     "toujours une goyave ou un objet précieux serré contre lui"
+    ],
+    "proportions": "très rond et trapu, tête petite par rapport au corps, pattes courtes, silhouette la plus basse et la plus large du groupe",
+    "expression_range": "essoufflement comique à l'effort, tendresse attentive en posant la Pierre du Soleil, satisfaction gourmande et sincère à la fin (goyave)",
+    "consistency_prompt": "Round sleepy-eyed baby tenrec (tangue) character, very round plump body covered in soft plush-looking spines (soft-tipped and rounded), small pointed snout, short stubby legs. Warm brown #A1887F and dark brown #6D4C41 coloring with a mossy-green #8BC34A accent, holding a small woven vacoa-leaf pouch or a ripe guava fondly in tiny paws, content easygoing expression, capable of curling into a perfectly round protective ball. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, never muted, adorable kawaii character design, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Mano le Papangue",
+    "silhouette": "grand rapace au corps rond mais digne, larges ailes déployées, bec crochu",
+    "palette": [
+     "#8D6E63",
+     "#4E342E",
+     "#FFF3E0"
+    ],
+    "signature_traits": [
+     "plumage brun doré #8D6E63/#4E342E strié",
+     "poitrine pâle mouchetée #FFF3E0",
+     "yeux ambrés perçants",
+     "silhouette la plus grande du casting, toujours en hauteur ou en vol"
+    ],
+    "proportions": "corps rond et robuste malgré la stature digne du personnage, larges ailes expressives, tenue verticale calme même perché",
+    "expression_range": "silencieux dans cet épisode — expression réduite au regard perçant, au vol en spirale lent, aux ailes à demi ouvertes ; aucune ligne de dialogue",
+    "consistency_prompt": "Wise majestic baby-faced Réunion harrier (papangue) character, round sturdy body with broad expressive wings, sharp golden-brown #8D6E63 plumage with pale streaked #FFF3E0 chest, dark brown #4E342E wing markings, piercing wise amber eyes, hooked beak held with calm dignity. Silent silhouette circling high above in a slow protective spiral, wings partly spread. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, never muted, adorable yet dignified character design, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Aucun personnage nouveau dans cet épisode — les 5 fiches ci-dessus reprennent strictement les palettes et traits canon déjà établis (backend/canon/storyboard.py::DodoliCharacters, series_bible.json). Point de vigilance spécifique à l'Épisode 68 : les trois Pierres d'Harmonie restent chacune un simple caillou modeste, gris/ocre, tiède, SANS éclat propre — seul le moment d'alignement (scènes s7-s8) autorise un faisceau de lumière doré partagé qui les enveloppe de l'extérieur ; ne jamais faire briller une pierre individuellement en dehors de ce court instant, et jamais donner à Dodoli la moindre capacité de vol, même suggérée par la pose ou le cadrage."
+ }
+}

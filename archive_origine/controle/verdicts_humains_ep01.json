@@ -1,0 +1,662 @@
+{
+ "planche": "exports/dodoli/_revues/tri_ep_5fb244702c65_01.png",
+ "plans": "exports/dodoli/_revues/tri_ep_5fb244702c65_plans.json",
+ "signales": "exports/dodoli/_revues/tri_ep_5fb244702c65_signales.json",
+ "outil_de_tri": "backend/quality/intrusion.py (score sans seuil)",
+ "echelle_de_lecture": "340×192, soit 28% de la taille linéaire du rendu natif 1216×704",
+ "protocole": "docs/47-premiers-verdicts-humains.md",
+ "avertissement": "Ces étiquettes sont celles de l'UTILISATEUR, pas d'un agent. Elles ne se concatènent pas avec verite_terrain_anomalies_ep1.json — voir backend/quality/verdicts_humains.py::REFUS_DE_FUSION. Un NON_MESURE veut dire « regardé, non tranché », JAMAIS « conforme ».",
+ "format": "verdicts_humains",
+ "version": 1,
+ "episode": "ep_5fb244702c65",
+ "verdicts": [
+  {
+   "unite": "s11_sh3",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #1 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Confirme a l'oeil par l'utilisateur : « Ils sont encadres et pas bon, la detection est bien faite. » Les 20 plans encadres par la machine sont tous mauvais.",
+   "rang_de_suspicion": 1,
+   "signale_par_la_machine": true,
+   "machine": {
+    "annotation": "#1 intr +9.04 interieur_europeen",
+    "score": 9.04,
+    "famille": "interieur_europeen",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s10_sh9",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #2 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Confirme a l'oeil par l'utilisateur : « Ils sont encadres et pas bon, la detection est bien faite. » Les 20 plans encadres par la machine sont tous mauvais.",
+   "rang_de_suspicion": 2,
+   "signale_par_la_machine": true,
+   "machine": {
+    "annotation": "#2 intr +6.03 interieur_europeen",
+    "score": 6.03,
+    "famille": "interieur_europeen",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s2_sh16",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #3 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Confirme a l'oeil par l'utilisateur : « Ils sont encadres et pas bon, la detection est bien faite. » Les 20 plans encadres par la machine sont tous mauvais.",
+   "rang_de_suspicion": 3,
+   "signale_par_la_machine": true,
+   "machine": {
+    "annotation": "#3 intr +5.82 humain",
+    "score": 5.82,
+    "famille": "humain",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s6_sh17",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #4 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Confirme a l'oeil par l'utilisateur : « Ils sont encadres et pas bon, la detection est bien faite. » Les 20 plans encadres par la machine sont tous mauvais.",
+   "rang_de_suspicion": 4,
+   "signale_par_la_machine": true,
+   "machine": {
+    "annotation": "#4 intr +4.99 biome_exotique",
+    "score": 4.99,
+    "famille": "biome_exotique",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s8_sh15",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #5 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Confirme a l'oeil par l'utilisateur : « Ils sont encadres et pas bon, la detection est bien faite. » Les 20 plans encadres par la machine sont tous mauvais.",
+   "rang_de_suspicion": 5,
+   "signale_par_la_machine": true,
+   "machine": {
+    "annotation": "#5 intr +4.71 humain",
+    "score": 4.71,
+    "famille": "humain",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s9_sh22",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #6 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Confirme a l'oeil par l'utilisateur : « Ils sont encadres et pas bon, la detection est bien faite. » Les 20 plans encadres par la machine sont tous mauvais.",
+   "rang_de_suspicion": 6,
+   "signale_par_la_machine": true,
+   "machine": {
+    "annotation": "#6 intr +3.91 biome_exotique",
+    "score": 3.91,
+    "famille": "biome_exotique",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s5_sh17",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #7 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Confirme a l'oeil par l'utilisateur : « Ils sont encadres et pas bon, la detection est bien faite. » Les 20 plans encadres par la machine sont tous mauvais.",
+   "rang_de_suspicion": 7,
+   "signale_par_la_machine": true,
+   "machine": {
+    "annotation": "#7 intr +3.66 humanoide",
+    "score": 3.66,
+    "famille": "humanoide",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s11_sh11",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #8 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Confirme a l'oeil par l'utilisateur : « Ils sont encadres et pas bon, la detection est bien faite. » Les 20 plans encadres par la machine sont tous mauvais.",
+   "rang_de_suspicion": 8,
+   "signale_par_la_machine": true,
+   "machine": {
+    "annotation": "#8 intr +3.64 animal_hors_bible",
+    "score": 3.64,
+    "famille": "animal_hors_bible",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s9_sh4",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #9 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Confirme a l'oeil par l'utilisateur : « Ils sont encadres et pas bon, la detection est bien faite. » Les 20 plans encadres par la machine sont tous mauvais.",
+   "rang_de_suspicion": 9,
+   "signale_par_la_machine": true,
+   "machine": {
+    "annotation": "#9 intr +3.62 biome_exotique",
+    "score": 3.62,
+    "famille": "biome_exotique",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s9_sh11",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #10 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Confirme a l'oeil par l'utilisateur : « Ils sont encadres et pas bon, la detection est bien faite. » Les 20 plans encadres par la machine sont tous mauvais.",
+   "rang_de_suspicion": 10,
+   "signale_par_la_machine": true,
+   "machine": {
+    "annotation": "#10 intr +3.19 interieur_europeen",
+    "score": 3.19,
+    "famille": "interieur_europeen",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s6_sh3",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #11 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Confirme a l'oeil par l'utilisateur : « Ils sont encadres et pas bon, la detection est bien faite. » Les 20 plans encadres par la machine sont tous mauvais.",
+   "rang_de_suspicion": 11,
+   "signale_par_la_machine": true,
+   "machine": {
+    "annotation": "#11 intr +3.09 biome_exotique",
+    "score": 3.09,
+    "famille": "biome_exotique",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s11_sh19",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #12 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Confirme a l'oeil par l'utilisateur : « Ils sont encadres et pas bon, la detection est bien faite. » Les 20 plans encadres par la machine sont tous mauvais.",
+   "rang_de_suspicion": 12,
+   "signale_par_la_machine": true,
+   "machine": {
+    "annotation": "#12 intr +3.02 interieur_europeen",
+    "score": 3.02,
+    "famille": "interieur_europeen",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s6_sh14",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #13 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Confirme a l'oeil par l'utilisateur : « Ils sont encadres et pas bon, la detection est bien faite. » Les 20 plans encadres par la machine sont tous mauvais.",
+   "rang_de_suspicion": 13,
+   "signale_par_la_machine": true,
+   "machine": {
+    "annotation": "#13 intr +2.98 biome_exotique",
+    "score": 2.98,
+    "famille": "biome_exotique",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s10_sh12",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #14 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Confirme a l'oeil par l'utilisateur : « Ils sont encadres et pas bon, la detection est bien faite. » Les 20 plans encadres par la machine sont tous mauvais.",
+   "rang_de_suspicion": 14,
+   "signale_par_la_machine": true,
+   "machine": {
+    "annotation": "#14 intr +2.87 animal_hors_bible",
+    "score": 2.87,
+    "famille": "animal_hors_bible",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s11_sh13",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #15 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Confirme a l'oeil par l'utilisateur : « Ils sont encadres et pas bon, la detection est bien faite. » Les 20 plans encadres par la machine sont tous mauvais.",
+   "rang_de_suspicion": 15,
+   "signale_par_la_machine": true,
+   "machine": {
+    "annotation": "#15 intr +2.87 biome_exotique",
+    "score": 2.87,
+    "famille": "biome_exotique",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s6_sh19",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #16 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Confirme a l'oeil par l'utilisateur : « Ils sont encadres et pas bon, la detection est bien faite. » Les 20 plans encadres par la machine sont tous mauvais.",
+   "rang_de_suspicion": 16,
+   "signale_par_la_machine": true,
+   "machine": {
+    "annotation": "#16 intr +2.77 biome_exotique",
+    "score": 2.77,
+    "famille": "biome_exotique",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s12_sh17",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #17 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Confirme a l'oeil par l'utilisateur : « Ils sont encadres et pas bon, la detection est bien faite. » Les 20 plans encadres par la machine sont tous mauvais.",
+   "rang_de_suspicion": 17,
+   "signale_par_la_machine": true,
+   "machine": {
+    "annotation": "#17 intr +2.76 primate",
+    "score": 2.76,
+    "famille": "primate",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s9_sh18",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #18 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Confirme a l'oeil par l'utilisateur : « Ils sont encadres et pas bon, la detection est bien faite. » Les 20 plans encadres par la machine sont tous mauvais.",
+   "rang_de_suspicion": 18,
+   "signale_par_la_machine": true,
+   "machine": {
+    "annotation": "#18 intr +2.72 biome_exotique",
+    "score": 2.72,
+    "famille": "biome_exotique",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s11_sh6",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #19 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Confirme a l'oeil par l'utilisateur : « Ils sont encadres et pas bon, la detection est bien faite. » Les 20 plans encadres par la machine sont tous mauvais.",
+   "rang_de_suspicion": 19,
+   "signale_par_la_machine": true,
+   "machine": {
+    "annotation": "#19 intr +2.68 animal_hors_bible",
+    "score": 2.68,
+    "famille": "animal_hors_bible",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s1_sh1",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #20 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Confirme a l'oeil par l'utilisateur : « Ils sont encadres et pas bon, la detection est bien faite. » Les 20 plans encadres par la machine sont tous mauvais.",
+   "rang_de_suspicion": 20,
+   "signale_par_la_machine": true,
+   "machine": {
+    "annotation": "#20 intr +2.55 primate",
+    "score": 2.55,
+    "famille": "primate",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s6_sh8",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #21 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Croix rouge portee a la main par l'utilisateur sur la planche, sur un plan que la machine n'avait PAS signale. Le constat est « ce plan n'est pas bon » ; sa cause n'est pas nommee, et la famille d'intrusion voisine reste la lecture de la machine, pas la sienne.",
+   "rang_de_suspicion": 21,
+   "signale_par_la_machine": false,
+   "machine": {
+    "annotation": "#21 intr +2.51 biome_exotique",
+    "score": 2.51,
+    "famille": "biome_exotique",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s11_sh10",
+   "type_unite": "image",
+   "etiquette": "NON_MESURE",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #22 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "REGARDÉ, NON TRANCHÉ. Ce plan était sur la planche et n'a pas été marqué. L'absence de marque n'est PAS un acquittement : à cette échelle (340×192, soit 28% de la taille linéaire du rendu natif 1216×704), docs/43 § 4.1 a mesuré qu'au zoom ×2 trois suspicions sur quatre tombent — l'inverse vaut autant, une vignette n'innocente personne. Reste à regarder en pleine résolution.",
+   "rang_de_suspicion": 22,
+   "signale_par_la_machine": false,
+   "machine": {
+    "annotation": "#22 intr +2.49 biome_exotique",
+    "score": 2.49,
+    "famille": "biome_exotique",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s6_sh10",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T17:44:06.547909+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #23 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri (planche-contact)",
+   "motif": "« s6sh10 contient des singes, aucun rapport avec le dessin anime » — motif dicte par l'utilisateur, seconde passe sur la meme planche (2026-08-14). Ce plan etait le SEUL des rangs 21-36 laisse non tranche : le residu de 9 pixels gris de la cellule #23 n'etait pas une croix, et l'utilisateur a tranche de vive voix. La famille annoncee par la machine (biome_exotique) reste la lecture de la MACHINE, jamais la sienne.",
+   "rang_de_suspicion": 23,
+   "signale_par_la_machine": false,
+   "machine": {
+    "annotation": "#23 intr +2.48 biome_exotique",
+    "score": 2.48,
+    "famille": "biome_exotique",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s11_sh8",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #24 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Croix rouge portee a la main par l'utilisateur sur la planche, sur un plan que la machine n'avait PAS signale. Le constat est « ce plan n'est pas bon » ; sa cause n'est pas nommee, et la famille d'intrusion voisine reste la lecture de la machine, pas la sienne.",
+   "rang_de_suspicion": 24,
+   "signale_par_la_machine": false,
+   "machine": {
+    "annotation": "#24 intr +2.46 biome_exotique",
+    "score": 2.46,
+    "famille": "biome_exotique",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s8_sh11",
+   "type_unite": "image",
+   "etiquette": "NON_MESURE",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #25 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "REGARDÉ, NON TRANCHÉ. Ce plan était sur la planche et n'a pas été marqué. L'absence de marque n'est PAS un acquittement : à cette échelle (340×192, soit 28% de la taille linéaire du rendu natif 1216×704), docs/43 § 4.1 a mesuré qu'au zoom ×2 trois suspicions sur quatre tombent — l'inverse vaut autant, une vignette n'innocente personne. Reste à regarder en pleine résolution.",
+   "rang_de_suspicion": 25,
+   "signale_par_la_machine": false,
+   "machine": {
+    "annotation": "#25 intr +2.44 humain",
+    "score": 2.44,
+    "famille": "humain",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s6_sh5",
+   "type_unite": "image",
+   "etiquette": "NON_MESURE",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #26 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "REGARDÉ, NON TRANCHÉ. Ce plan était sur la planche et n'a pas été marqué. L'absence de marque n'est PAS un acquittement : à cette échelle (340×192, soit 28% de la taille linéaire du rendu natif 1216×704), docs/43 § 4.1 a mesuré qu'au zoom ×2 trois suspicions sur quatre tombent — l'inverse vaut autant, une vignette n'innocente personne. Reste à regarder en pleine résolution.",
+   "rang_de_suspicion": 26,
+   "signale_par_la_machine": false,
+   "machine": {
+    "annotation": "#26 intr +2.43 biome_exotique",
+    "score": 2.43,
+    "famille": "biome_exotique",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s6_sh18",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #27 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Croix rouge portee a la main par l'utilisateur sur la planche, sur un plan que la machine n'avait PAS signale. Le constat est « ce plan n'est pas bon » ; sa cause n'est pas nommee, et la famille d'intrusion voisine reste la lecture de la machine, pas la sienne.",
+   "rang_de_suspicion": 27,
+   "signale_par_la_machine": false,
+   "machine": {
+    "annotation": "#27 intr +2.37 biome_exotique",
+    "score": 2.37,
+    "famille": "biome_exotique",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s9_sh3",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #28 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Croix rouge portee a la main par l'utilisateur sur la planche, sur un plan que la machine n'avait PAS signale. Le constat est « ce plan n'est pas bon » ; sa cause n'est pas nommee, et la famille d'intrusion voisine reste la lecture de la machine, pas la sienne.",
+   "rang_de_suspicion": 28,
+   "signale_par_la_machine": false,
+   "machine": {
+    "annotation": "#28 intr +2.36 animal_hors_bible",
+    "score": 2.36,
+    "famille": "animal_hors_bible",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s10_sh2",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #29 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Croix rouge portee a la main par l'utilisateur sur la planche, sur un plan que la machine n'avait PAS signale. Le constat est « ce plan n'est pas bon » ; sa cause n'est pas nommee, et la famille d'intrusion voisine reste la lecture de la machine, pas la sienne.",
+   "rang_de_suspicion": 29,
+   "signale_par_la_machine": false,
+   "machine": {
+    "annotation": "#29 intr +2.31 interieur_europeen",
+    "score": 2.31,
+    "famille": "interieur_europeen",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s6_sh9",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #30 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Croix rouge portee a la main par l'utilisateur sur la planche, sur un plan que la machine n'avait PAS signale. Le constat est « ce plan n'est pas bon » ; sa cause n'est pas nommee, et la famille d'intrusion voisine reste la lecture de la machine, pas la sienne.",
+   "rang_de_suspicion": 30,
+   "signale_par_la_machine": false,
+   "machine": {
+    "annotation": "#30 intr +2.29 biome_exotique",
+    "score": 2.29,
+    "famille": "biome_exotique",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s4_sh10",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #31 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Croix rouge portee a la main par l'utilisateur sur la planche, sur un plan que la machine n'avait PAS signale. Le constat est « ce plan n'est pas bon » ; sa cause n'est pas nommee, et la famille d'intrusion voisine reste la lecture de la machine, pas la sienne.",
+   "rang_de_suspicion": 31,
+   "signale_par_la_machine": false,
+   "machine": {
+    "annotation": "#31 intr +2.29 humain",
+    "score": 2.29,
+    "famille": "humain",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s10_sh14",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #32 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Croix rouge portee a la main par l'utilisateur sur la planche, sur un plan que la machine n'avait PAS signale. Le constat est « ce plan n'est pas bon » ; sa cause n'est pas nommee, et la famille d'intrusion voisine reste la lecture de la machine, pas la sienne.",
+   "rang_de_suspicion": 32,
+   "signale_par_la_machine": false,
+   "machine": {
+    "annotation": "#32 intr +2.23 humain",
+    "score": 2.23,
+    "famille": "humain",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s6_sh16",
+   "type_unite": "image",
+   "etiquette": "NON_MESURE",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #33 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "REGARDÉ, NON TRANCHÉ. Ce plan était sur la planche et n'a pas été marqué. L'absence de marque n'est PAS un acquittement : à cette échelle (340×192, soit 28% de la taille linéaire du rendu natif 1216×704), docs/43 § 4.1 a mesuré qu'au zoom ×2 trois suspicions sur quatre tombent — l'inverse vaut autant, une vignette n'innocente personne. Reste à regarder en pleine résolution.",
+   "rang_de_suspicion": 33,
+   "signale_par_la_machine": false,
+   "machine": {
+    "annotation": "#33 intr +2.21 biome_exotique",
+    "score": 2.21,
+    "famille": "biome_exotique",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s8_sh9",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #34 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Croix rouge portee a la main par l'utilisateur sur la planche, sur un plan que la machine n'avait PAS signale. Le constat est « ce plan n'est pas bon » ; sa cause n'est pas nommee, et la famille d'intrusion voisine reste la lecture de la machine, pas la sienne.",
+   "rang_de_suspicion": 34,
+   "signale_par_la_machine": false,
+   "machine": {
+    "annotation": "#34 intr +2.18 interieur_europeen",
+    "score": 2.18,
+    "famille": "interieur_europeen",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s11_sh5",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #35 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Croix rouge portee a la main par l'utilisateur sur la planche, sur un plan que la machine n'avait PAS signale. Le constat est « ce plan n'est pas bon » ; sa cause n'est pas nommee, et la famille d'intrusion voisine reste la lecture de la machine, pas la sienne.",
+   "rang_de_suspicion": 35,
+   "signale_par_la_machine": false,
+   "machine": {
+    "annotation": "#35 intr +2.16 interieur_europeen",
+    "score": 2.16,
+    "famille": "interieur_europeen",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  },
+  {
+   "unite": "s1_sh13",
+   "type_unite": "image",
+   "etiquette": "NON_CONFORME",
+   "auteur": "Kamil",
+   "horodatage": "2026-08-14T16:45:27.024286+00:00",
+   "sur_quoi": "tri_ep_5fb244702c65_01.png — vignette #36 sur 36 (340×192, soit 28% de la taille linéaire du rendu natif 1216×704)",
+   "outil": "planche de tri regardee a l'ecran, vignette 340x192 (28 % du natif)",
+   "motif": "Croix rouge portee a la main par l'utilisateur sur la planche, sur un plan que la machine n'avait PAS signale. Le constat est « ce plan n'est pas bon » ; sa cause n'est pas nommee, et la famille d'intrusion voisine reste la lecture de la machine, pas la sienne.",
+   "rang_de_suspicion": 36,
+   "signale_par_la_machine": false,
+   "machine": {
+    "annotation": "#36 intr +2.15 interieur_europeen",
+    "score": 2.15,
+    "famille": "interieur_europeen",
+    "outil": "backend/quality/intrusion.py::mesurer_lot"
+   }
+  }
+ ]
+}

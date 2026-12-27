@@ -1,0 +1,51 @@
+{
+ "episode_num": 4,
+ "episode_id": "ep_e3ba90a56ea6",
+ "titre": "Le chant du Tec-Tec",
+ "plans": 0,
+ "sha256": "960796ac969da0256517d0de0bf2d4bbaaba9740c0aee640e8b41f08533258d4",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "jeune dodo potelé, silhouette bébé/chibi : grosse tête, grands yeux, corps rond et ventru, cou modérément long et courbe, pattes courtes et robustes",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "bec crochu épais orange-pêche, recourbé vers le bas",
+     "peau nue et plissée orange-pêche autour de chaque œil",
+     "ailes vestigiales minuscules, non fonctionnelles, plaquées contre le corps",
+     "plumage bleu ciel duveteux sur tête, cou, dos et ailes",
+     "poitrine et ventre blancs à plumes en écailles superposées",
+     "petite touffe de plumes bouclées en guise de queue"
+    ],
+    "proportions": "reprend exactement le design canon DodoliCharacters.DODOLI -- ne pas réinventer : silhouette de dodo réel reconnaissable (Raphus cucullatus) même en version bébé/chibi",
+    "expression_range": "de l'émerveillement béat (s1-s4) à la fierté comique de chaque imitation ratée, au double effroi bref (guêpes puis chute dans l'eau), jusqu'à la honte penaude (s10) puis la sincérité rayonnante du duo final (s12-s13)",
+    "consistency_prompt": "A baby dodo bird (Raphus cucullatus) for a children's animated series, 3D Pixar/DreamWorks CGI. Large hooked down-curved orange-peach beak, bare wrinkled orange-peach eye-patch skin, tiny non-functional vestigial wings, big round potbellied body, short sturdy legs, small curly tail tuft. Bright sky-blue downy plumage on head, neck, back and wings; bright white scalloped chest and belly. Big round dark brown eyes with bright catchlights. Vivid rainbow-saturated colors, vivid throughout or muted, adorable kawaii proportions, hyper-detailed feather texture, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Tec-Tec",
+    "silhouette": "minuscule oiseau rond, tête surdimensionnée, toujours perché bien droit et alerte",
+    "palette": [
+     "#2B2B2B",
+     "#E8703A",
+     "#FFFFFF"
+    ],
+    "signature_traits": [
+     "calotte et gorge noires lustrées",
+     "croissant blanc net de chaque côté du cou, comme un petit nœud papillon",
+     "poitrine roux-orangé chaude et gonflée",
+     "dos et ailes brun tacheté, liseré chamois",
+     "petit bec fin et pointu, souvent entrouvert en plein trille"
+    ],
+    "proportions": "reprend exactement le design canon de la bible (secondary_characters.Tec-Tec) -- corps rond et potelé, tête surdimensionnée, ne pas réinventer",
+    "expression_range": "de la fierté chanteuse et un peu frimeuse (s2) à l'amusement retenu (s3-s4), l'inquiétude montante puis la terreur pure (s5-s7), le soulagement épuisé (s9-s10), jusqu'à la sincérité tranquille (s11) et la joie du duo assumé (s12-s13)",
+    "consistency_prompt": "A tiny energetic baby Réunion stonechat (tec-tec) for a children's animated series, 3D Pixar/DreamWorks CGI. Round plump body, oversized head, glossy jet-black cap and throat, bright white crescent patch on each side of the neck, warm rufous-orange puffed chest, brown speckled back and wings edged in buff. Large bright eyes, short fine pointed beak, perched upright and alert. Vivid rainbow-saturated colors, vivid throughout or muted, adorable kawaii proportions, hyper-detailed feather texture, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Garder silhouette et palette strictement identiques à la bible (DodoliCharacters.DODOLI et secondary_characters.Tec-Tec) sur les 13 plans de l'épisode -- seules l'expression, la posture et l'état (trempé, couvert de feuilles/terre dès s9) varient selon l'action. Tec-Tec doit rester lisible en silhouette même minuscule dans les plans larges (s1, s13) : calotte noire et croissant blanc sont les repères de lecture prioritaires à conserver à toute échelle."
+ }
+}

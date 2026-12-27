@@ -1,0 +1,240 @@
+{
+ "episode_num": 70,
+ "episode_id": "ep_a698e11291c9",
+ "titre": "L'union des animaux",
+ "plans": 0,
+ "sha256": "92a081ad67b5b8a4eaa35afc460c39a7810a3ca4202cc8eb1b2cd52845cb3e55",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "bobre solitaire",
+      "vent synthétique aigu"
+     ],
+     "tone": "calme, un peu froid, promesse d'aventure",
+     "timing_note": "entre en fondu dès les premiers pas du groupe sur le sentier"
+    },
+    "sfx": [
+     "pas sur graviers gelés",
+     "grondement lointain et sourd de la Fournaise qui s'éteint"
+    ],
+    "ambiance": "vent sec d'altitude sifflant dans les branles",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "rouler bref et percussif",
+      "cordes occidentales tendues"
+     ],
+     "tone": "surprise puis comique-lourd",
+     "timing_note": "un accent de rouler exact au moment de l'impact de Gros-Louis contre la roche"
+    },
+    "sfx": [
+     "choc sourd et mou de Gros-Louis contre la roche",
+     "raclement de pierre"
+    ],
+    "ambiance": "silence tendu de l'éboulis frais, aucune vie encore installée",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales, notes tenues aériennes"
+     ],
+     "tone": "ampleur, prise de conscience de l'échelle du problème",
+     "timing_note": "monte en intensité à mesure que le plan s'élargit sur l'étendue réelle du blocage"
+    },
+    "sfx": [
+     "battements d'ailes de Zaza",
+     "sifflement du vent en altitude"
+    ],
+    "ambiance": "vent vif et froid des sommets",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "kayamb léger",
+      "bobre"
+     ],
+     "tone": "espoir naissant, décision partagée",
+     "timing_note": "reprend le motif du bobre de la scène 1, cette fois plus chaud"
+    },
+    "sfx": [
+     "froissement d'ailes de Choka et Agave qui s'envolent ensemble"
+    ],
+    "ambiance": "vent dans les branches de branle",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler",
+      "cordes occidentales en montée progressive"
+     ],
+     "tone": "urgence joyeuse, effet d'écho de crête en crête",
+     "timing_note": "chaque relais d'oiseau ajoute une couche sonore, un instrument de plus dans le mixage"
+    },
+    "sfx": [
+     "cris d'oiseaux relayés au loin, écho de vallée en vallée"
+    ],
+    "ambiance": "grand vent des Hauts, immensité sonore",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "guitare/ukulélé enjoué (motif Kréo)"
+     ],
+     "tone": "théâtral puis soudain déterminé",
+     "timing_note": "coupure nette du motif comique à l'instant précis où Kréo entend l'appel relayé"
+    },
+    "sfx": [
+     "rires de jeunes geckos",
+     "froissement de feuilles mortes de la chute"
+    ],
+    "ambiance": "bruissement des tamarins, ombre feutrée",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "bobre grave, une seule corde tenue"
+     ],
+     "tone": "gravité tranquille, détermination farouche",
+     "timing_note": "un seul accord grave exactement au moment où elle redresse la tête"
+    },
+    "sfx": [
+     "bêlement puissant, écho contre la roche"
+    ],
+    "ambiance": "silence minéral du Dimitile, vent sec",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "kayamb rapide",
+      "percussions légères"
+     ],
+     "tone": "excitation enfantine, urgence joyeuse",
+     "timing_note": "tempo qui accélère à mesure qu'ils dévalent la pente"
+    },
+    "sfx": [
+     "piaillements aigus des tangues",
+     "petits bruits de galopade dans l'herbe"
+    ],
+    "ambiance": "vent dans l'herbe rase des Hauts",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "orchestre créole complet qui s'assemble par couches"
+     ],
+     "tone": "ampleur collective, chaleur",
+     "timing_note": "premier moment où tous les instruments jouent ensemble depuis le début de l'épisode"
+    },
+    "sfx": [
+     "mélange de cris, bêlements, trilles, pattes sur la roche"
+    ],
+    "ambiance": "brouhaha joyeux et disparate autour de l'éboulis",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler",
+      "bobre en dialogue rythmique"
+     ],
+     "tone": "concentration organisée, montée d'énergie posée",
+     "timing_note": "chaque assignation de rôle par Dodoli ponctuée d'un bref motif de l'instrument associé à ce groupe"
+    },
+    "sfx": [
+     "froissement de lianes tressées",
+     "raclement de sabots sur la roche instable"
+    ],
+    "ambiance": "vent d'altitude, tension avant l'effort",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "orchestre créole complet",
+      "rythme martelé du rouler"
+     ],
+     "tone": "épique, solidaire, culmination",
+     "timing_note": "climax rythmique exact sur le décompte de Dodoli, retombe net au moment où le bloc bascule"
+    },
+    "sfx": [
+     "grincement du basalte",
+     "poussée collective, souffle d'effort",
+     "fracas final du bloc qui roule"
+    ],
+    "ambiance": "vent, poussière, tension physique",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "orchestre créole en résolution joyeuse",
+      "motif Kréo assagi"
+     ],
+     "tone": "joie partagée, tendresse",
+     "timing_note": "bref silence total à l'instant où la poussière retombe, puis le motif de Kréo revient, joué plus doucement, sans excès, avant que tout l'orchestre n'explose de joie"
+    },
+    "sfx": [
+     "cris de joie mêlés, trilles, bêlements, rires"
+    ],
+    "ambiance": "poussière retombante, brouhaha heureux",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s13",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales tenues (motif Piton des Neiges)",
+      "bobre chaleureux"
+     ],
+     "tone": "apaisement, promesse, chaleureux crépuscule",
+     "timing_note": "reprise discrète du motif du sommet depuis l'Épisode 49, en sourdine sous la lumière dorée"
+    },
+    "sfx": [
+     "pas multiples sur la roche",
+     "froissement d'ailes repliées"
+    ],
+    "ambiance": "vent doux du soir, lumière dorée",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Thème de l'Union",
+    "description": "Une mélodie qui commence à un seul instrument (bobre solitaire, scène 1) et s'enrichit progressivement d'un instrument par groupe d'animaux qui rejoint l'effort, jusqu'à un plein orchestre créole au moment où le bloc bascule -- la texture sonore incarne littéralement l'union qui grandit."
+   },
+   {
+    "character_or_theme": "Kréo",
+    "description": "Motif guitare/ukulélé enjoué et un peu clownesque qui, pour la première fois, se dépouille de son excès théâtral dans la scène de célébration finale -- même mélodie, jouée plus sobrement, pour marquer qu'il brille désormais en aidant plutôt qu'en frimant."
+   },
+   {
+    "character_or_theme": "Piton des Neiges",
+    "description": "Nappe de cordes occidentales tenues et souffle de vent synthétique aigu, associée au sommet depuis l'Épisode 49, reprise ici en sourdine à chaque plan large vers les cimes."
+   }
+  ]
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "episode_num": 53,
+ "episode_id": "ep_bcd78f479974",
+ "titre": "Le gardien de Hell-Bourg",
+ "plans": 0,
+ "sha256": "659515f86eb12a00d05a7d86bdb4caa1a23fd9e32927e42aec4cebce1bd6db49",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Petit dodo trapu au ventre rond, bec massif recourbé vers le bas, peau nue et plissée autour des yeux, ailes vestigiales minuscules plaquées contre le corps, pattes courtes et robustes, petite touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "bec crochu orange massif",
+     "peau nue orange autour des yeux",
+     "ailes vestigiales non fonctionnelles",
+     "duvet bleu ciel tête/dos/ailes, poitrine blanche à plumes écaillées"
+    ],
+    "proportions": "Proportions bébé chibi : tête et yeux surdimensionnés, corps rond et potelé, silhouette anatomique du dodo strictement conservée (bec, peau nue, ailes, touffe de queue).",
+    "expression_range": "Émerveillement candide devant les lambrequins sculptés, élan spontané et sans calcul pour aider, concentration silencieuse et yeux écarquillés en retenant sa joie à la mention du tamarin, radieux et essoufflé au retour vers ses amis.",
+    "consistency_prompt": "Baby dodo (Raphus cucullatus) character, thick downward-hooked orange beak, bare wrinkled orange skin patch around each eye, tiny vestigial wings tucked at sides, sky-blue downy plumage on head/neck/back/wings, bright white scalloped-feather chest and belly, orange legs and feet, curly tail-tuft, big round dark brown eyes with bright catchlights. Exact palette #4FC3E8 / #FAFAF5 / #F2924A only — never a different plumage color. 3D Pixar/DreamWorks CGI, hyper-detailed feather texture, extremely vivid rainbow-saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Vieil oiseau (Wilfrid)",
+    "silhouette": "Oiseau âgé trapu et rond, plumage un peu ébouriffé sur la crête, posture voûtée typique d'un artisan penché sur son établi, ailes souvent croisées en signe de désapprobation feinte.",
+    "palette": [
+     "#8E8E8E",
+     "#F4914A",
+     "#D6273C"
+    ],
+    "signature_traits": [
+     "plumage gris tourterelle légèrement ébouriffé",
+     "bec et pattes orange corail vif",
+     "œil rouge rubis très observateur",
+     "posture d'artisan penché sur ses outils"
+    ],
+    "proportions": "Corps rond mais plus voûté et anguleux que les personnages plus jeunes, tête légèrement penchée en permanence — posture d'un aîné qui observe plus qu'il ne se montre.",
+    "expression_range": "Bougonnerie de façade avec ailes croisées et œil plissé au début du test, surprise sincère et bec qui se détend en observant la persévérance de Dodoli, sourire chaleureux sans plus aucune feinte une fois le masque tombé, regard nostalgique et perdu dans le souvenir en évoquant le tamarin de son enfance.",
+    "consistency_prompt": "A gruff yet secretly tender elderly baby-faced Réunion bulbul (merle blanc) character for a children's animated series, 3D Pixar/DreamWorks-style CGI render — dignified despite the round, appealing proportions typical of this cast. Round plump body in soft dove-grey plumage with a slightly shaggy, unkempt crest of feathers, a bright coral-orange beak and legs, a sharp ruby-red eye that misses nothing. Exact palette #8E8E8E / #F4914A / #D6273C only. Often shown with wings crossed in mock disapproval or hunched over wood-carving tools on a veranda workshop in Hell-Bourg village, ready to soften into a warm chuckle. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Petit caméléon rond et compact, yeux globuleux indépendants, queue préhensile enroulée, petites mains griffues agrippant une branche ou un rocher.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau qui change de couleur avec l'émotion (base verte)",
+     "yeux qui pivotent indépendamment l'un de l'autre",
+     "queue enroulée en spirale",
+     "posture toujours prête à se figer"
+    ],
+    "proportions": "Corps rond et trapu, tête légèrement plus petite que Dodoli mais yeux tout aussi surdimensionnés ; silhouette compacte, jamais élancée.",
+    "expression_range": "Peau verte studieuse et fatiguée pendant la longue recherche infructueuse, jaune vif de curiosité en un instant au retour de Dodoli — apparition brève, jamais de dialogue dans cet épisode.",
+    "consistency_prompt": "Baby chameleon character, round compact plump body, oversized independently-swiveling eyes, curled prehensile tail, smooth glossy skin visibly shifting color with emotion. Base color vivid green #7CB342, deeper green #558B2F in shadow/calm/concentration states, yellow accent #FFD54F on curiosity. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Paille-en-queue trapu à tête surdimensionnée, capuchon bleu ciel sur la nuque, face blanche, long bec orange incurvé, longues plumes caudales en dégradé qui flottent derrière elle en vol.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "capuchon bleu ciel duveteux",
+     "face blanche sans masque sombre",
+     "plumes de queue en dégradé bleu-violet-magenta",
+     "posture fière, poitrine bombée même après une journée de recherche vaine"
+    ],
+    "proportions": "Corps compact et rond, tête surdimensionnée comme le reste du casting, longues plumes caudales qui rallongent visuellement la silhouette en vol sans jamais l'affiner.",
+    "expression_range": "Concentration méthodique en vol bas pendant la recherche, plumes tombantes de lassitude en fin de journée, redressement plein d'énergie au retour de Dodoli — aucune ligne de dialogue dans cet épisode.",
+    "consistency_prompt": "Baby red-tailed tropicbird (paille-en-queue) character, round compact body with oversized head, sky-blue downy hood over crown and nape, snow-white face with no dark eye-mask, stout orange beak gently curved down, white scalloped chest, wings folded in a gradient from sky-blue through violet to vibrant magenta-pink at the long outer tail feathers, orange legs. Exact palette #57C8EC / #FF6FA5 / #F5923E only. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Gros-Louis",
+    "silhouette": "Tangue très rond, corps couvert de piquants doux et duveteux, museau pointu, pattes courtes et trapues, capable de se rouler en boule parfaite.",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#8BC34A"
+    ],
+    "signature_traits": [
+     "corps rond couvert de piquants jamais piquants au toucher visuel",
+     "petit museau pointu",
+     "aptitude à se rouler en boule protectrice",
+     "toujours une goyave à portée de patte"
+    ],
+    "proportions": "Le plus rond et le plus massif du groupe, tête proportionnellement plus petite par rapport au corps que les autres personnages, pattes très courtes presque invisibles sous le corps.",
+    "expression_range": "Somnolence gourmande pendant la recherche, réveil en alerte douce dès qu'il sent que Dodoli rapporte une nouvelle importante — aucune ligne de dialogue dans cet épisode.",
+    "consistency_prompt": "Baby tenrec (tangue) character, very round plump body covered in soft plush-looking spines (soft-tipped and rounded), small pointed snout, tiny half-closed content eyes, short stubby legs, capable of curling into a perfect protective ball, holding a ripe guava fondly. Palette #A1887F / #6D4C41 with #8BC34A accent (fresh guava-leaf green) only. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Habitants de Hell-Bourg",
+    "silhouette": "Petite communauté animalière hétéroclite du village, chacun vaquant à une occupation artisanale ou ludique propre à Hell-Bourg — tressage, commerce, jeux d'enfants — jamais des silhouettes humaines : le monde de Dodoli est intégralement peuplé d'animaux réunionnais anthropomorphisés.",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#FFC107"
+    ],
+    "signature_traits": [
+     "vannière âgée qui tresse un panier de vacoa sur sa varangue",
+     "jeunes tangues qui jouent à la marelle sur les pavés (même design que le groupe 'Tangues' déjà établi)",
+     "marchand de fruits qui empile mangues et letchis en pyramide",
+     "gestes de salutation familiers adressés à Wilfrid en passant"
+    ],
+    "proportions": "Variées selon l'espèce représentée — cohérent avec la faune réunionnaise déjà établie dans la bible (tangues, oiseaux, geckos) ; jamais de silhouette humaine.",
+    "expression_range": "Vie quotidienne paisible et affairée, sourires en coin et saluts discrets adressés à Wilfrid — aucun habitant ne parle dans cet épisode, tout passe par le geste.",
+    "consistency_prompt": "A warm, bustling little Creole village crowd of anthropomorphic Réunion Island animal characters going about daily life in Hell-Bourg — an elderly weaver character plaiting a pandanus-leaf basket on her veranda, a small trio of baby tenrec pups (same design as the established 'Tangues' characters) playing hopscotch on the cobblestones, a fruit vendor character stacking mangoes and lychees — all rendered in the same 3D Pixar/DreamWorks CGI style as the main cast, extremely vivid rainbow-saturated colors, no human figures anywhere, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Cinq personnages déjà établis (Dodoli, Ti-Jacques, Zaza, Gros-Louis, et Wilfrid — déjà défini dans series_bible.json sous 'Gardien de Hell-Bourg' avec palette et visual_prompt canon repris ici tels quels) : aucune nouvelle création de personnage nommé pour cet épisode, seulement une extension du récit autour de Wilfrid. Les Habitants sont génériques et ne nécessitent aucune fiche de personnage individuelle au-delà du présent bloc collectif — attention à ne jamais leur donner de silhouette humaine, cohérence stricte avec l'univers entièrement animalier de la série."
+ }
+}

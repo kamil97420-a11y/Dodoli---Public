@@ -1,0 +1,48 @@
+{
+ "episode_num": 47,
+ "episode_id": "ep_b2b3f864532b",
+ "titre": "La promesse de l'Océan",
+ "plans": 0,
+ "sha256": "e789bfc8d8c97c8190f405e9677c7f9f8b0717763e477bc1fe5951b1515b50c3",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant claire et directe, timbre chaud",
+    "age_range": "voix d'enfant (4-6 ans vocalement)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement calme",
+     "curiosité posée sans précipitation"
+    ],
+    "direction_notes": "Épisode inhabituel pour Dodoli : pas de maladresse ni de précipitation ici — le jouer apaisé, absorbé, laisser le silence porter son émerveillement plutôt que le remplir de mots.",
+    "tts_hint": "débit lent et régulier, léger souffle audible avant les phrases courtes, pas de sur-articulation"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix de jeune garçon nerveux au naturel, ici détendue",
+    "age_range": "voix pré-adolescente (légère mue)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "soulagement tranquille",
+     "surprise douce, jamais paniquée"
+    ],
+    "direction_notes": "Absence quasi totale de peur, chose rare pour lui — jouer une prudence résiduelle en fond qui se dissout progressivement en calme complet au fil de la leçon de Mémé Marguerite.",
+    "tts_hint": "voix haut perchée mais nettement ralentie par rapport à son débit habituel, pas de saccades"
+   },
+   {
+    "character": "Mémé Marguerite",
+    "voice_type": "voix de grand-mère centenaire, grave et très lente",
+    "age_range": "très âgée (environ 100 ans)",
+    "accent": "créole réunionnais léger, teinté de gravité maritime",
+    "tone_references": [
+     "conteuse du soir au coin du sable",
+     "sagesse océanique jamais pressée"
+    ],
+    "direction_notes": "Chaque mot pesé, longues pauses entre les phrases assumées comme partie intégrante du jeu — ne jamais accélérer même dans les répliques les plus courtes. Le silence après chaque phrase compte autant que la phrase elle-même.",
+    "tts_hint": "débit très lent, graves prononcés, pauses longues entre les phrases, légère résonance suggérant le ressac au loin"
+   }
+  ],
+  "recording_notes": "Épisode presque sans conflit — la direction d'acteurs doit résister à toute tentation de dynamiser artificiellement le rythme. Prévoir des blancs sonores réels (pas de musique ni de dialogue) autour des répliques de Mémé Marguerite, en particulier scènes s4, s6, s10 et s12, pour laisser le geste du tracé dans le sable respirer à l'écran. Ti-Jacques ne doit à aucun moment sonner paniqué dans cet épisode, même dans sa réplique s13 — inquiétude curieuse, pas alarme."
+ }
+}

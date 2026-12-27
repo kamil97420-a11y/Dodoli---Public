@@ -1,0 +1,189 @@
+{
+ "episode_num": 71,
+ "episode_id": "ep_babb6d47b2ce",
+ "titre": "La grande cérémonie de l'île",
+ "plans": 0,
+ "sha256": "f2700b25f67fb82c72d0375d062bcfc42bb3bcf829898452e9a498c00450eb46",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "petit dodo rondouillard, gros ventre, bec crochu lourd, ailes vestigiales non fonctionnelles, touffe de plumes bouclées en guise de queue",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "duvet bleu ciel vif sur tête/dos/ailes",
+     "poitrine blanche en plumes écaillées superposées",
+     "bec et peau nue péri-oculaire orange-pêche",
+     "grands yeux bruns ronds à reflets",
+     "porte désormais une petite coquille de mer contre son duvet, offerte par le Goéland"
+    ],
+    "proportions": "silhouette bébé/chibi : tête et yeux surdimensionnés, corps plus rond qu'un dodo adulte, mais bec crochu, peau nue autour des yeux, petites ailes et touffe caudale bouclée toujours clairement visibles — jamais un poussin générique",
+    "expression_range": "émerveillement contemplatif dominant, gravité paisible face à Mano, tendresse silencieuse tournée vers la mer ; jamais d'anxiété résiduelle dans cet épisode de clôture",
+    "consistency_prompt": "Baby dodo (Raphus cucullatus) character, anatomy MUST clearly read as a real dodo, not a generic round chick: large heavy downward-hooked beak, bare wrinkled skin patch around each eye, tiny non-functional vestigial wings tucked at the sides (NEVER shown flying, even symbolically), big rounded potbellied body, short sturdy legs, small curly tail-tuft. Bright sky-blue #4FC3E8 downy plumage on head/neck/back/wings, bright white #FAFAF5 chest and belly in layered scalloped feathers, warm orange-peach #F2924A hooked beak, bare eye-patch skin, legs and feet. Big round dark brown eyes with bright catchlights. In this episode, a small wave-polished seashell rests tucked against his chest down. 3D Pixar/DreamWorks CGI, hyper-detailed photoreal feather texture, extremely vivid rainbow-saturated colors, richly saturated, adorable kawaii character design."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "petit caméléon compact, queue préhensile enroulée, yeux indépendants surdimensionnés, pattes griffues fines",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau lisse et glossy changeant de couleur avec l'émotion",
+     "vert calme de base #7CB342",
+     "vert foncé/bleu profond #558B2F pour les instants graves",
+     "jaune #FFD54F pour la surprise/l'inattendu"
+    ],
+    "proportions": "corps rond et compact, tête légèrement surdimensionnée, yeux immenses roulant chacun indépendamment, queue enroulée en spirale",
+    "expression_range": "reconnaissance émue et gravité douce dominantes dans cet épisode, peau tendant vers un bleu profond et calme, sursaut jaune bref et vite maîtrisé (Choka & Agave), sérénité totale en clôture",
+    "consistency_prompt": "Cautious baby chameleon character, round compact plump body, oversized independently-swiveling eyes, curled prehensile tail, tiny clawed fingers. Smooth glossy skin shifting color with emotion: base vivid emerald green #7CB342, deep calm blue-green #558B2F undertone for grave/solemn moments, bright yellow #FFD54F flash for surprise — always keep the #7CB342 green as the resting base. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, never muted, adorable kawaii character design, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "paille-en-queue élancé, corps compact, longues plumes caudales en éventail, port de tête fier",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "capuchon bleu ciel #57C8EC lissé sur la tête",
+     "face blanche sans masque ni bande sombre",
+     "bec orange chaud #F5923E",
+     "plumes caudales en dégradé bleu → violet → magenta #FF6FA5"
+    ],
+    "proportions": "corps rond compact, tête surdimensionnée, longues plumes caudales déployées en éventail derrière elle, poitrine gonflée en posture de leader",
+    "expression_range": "assurance et clarté dominantes, surprise sincère à l'ampleur du rassemblement, fierté tranquille et affectueuse envers Dodoli",
+    "consistency_prompt": "Bold baby paille-en-queue (red-tailed tropicbird) character, round compact body, oversized head, soft sky-blue #57C8EC downy crown and nape, snow-white face with NO dark mask or eye-stripe, small rosy cheek blush, stout warm orange #F5923E beak gently curved down, white scalloped chest/belly, wings folded in a vivid gradient from sky-blue through violet to vibrant magenta-pink #FF6FA5 at the long outer tail feathers. Confident leader-like posture. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, never muted, adorable kawaii character design, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Gros-Louis",
+    "silhouette": "tangue rond et trapu, corps en boule, museau pointu, pattes courtes et robustes",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#8BC34A"
+    ],
+    "signature_traits": [
+     "corps très rond couvert de piquants doux façon peluche (jamais pointus)",
+     "coloris brun-crème chaud #A1887F/#6D4C41",
+     "accent vert mousse #8BC34A",
+     "capable de se rouler en boule protectrice"
+    ],
+    "proportions": "très rond et trapu, tête petite par rapport au corps, pattes courtes, silhouette la plus basse et la plus large du groupe",
+    "expression_range": "essoufflement comique léger à l'arrivée, puis sincérité totale et gravité douce dans le moment de communion — pas de comique appuyé dans cet épisode",
+    "consistency_prompt": "Round sleepy-eyed baby tenrec (tangue) character, very round plump body covered in soft plush-looking spines (soft-tipped and rounded), small pointed snout, short stubby legs. Warm brown #A1887F and dark brown #6D4C41 coloring with a mossy-green #8BC34A accent, content easygoing expression turning sincere and solemn in the ceremony scenes, capable of curling into a perfectly round protective ball. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, never muted, adorable kawaii character design, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Mano le Papangue",
+    "silhouette": "grand rapace au corps rond mais digne, larges ailes déployées, bec crochu",
+    "palette": [
+     "#8D6E63",
+     "#4E342E",
+     "#FFF3E0"
+    ],
+    "signature_traits": [
+     "plumage brun doré #8D6E63/#4E342E strié",
+     "poitrine pâle mouchetée #FFF3E0",
+     "yeux ambrés perçants",
+     "silhouette la plus grande du casting, toujours en hauteur ou en vol"
+    ],
+    "proportions": "corps rond et robuste malgré la stature digne du personnage, larges ailes expressives, tenue verticale calme même perché",
+    "expression_range": "silencieux et observateur pendant tout l'épisode jusqu'à sa prise de parole (scène s7) — moment charnière où l'expression se concentre entièrement sur le regard et le poids du silence autour de ses deux seules phrases",
+    "consistency_prompt": "Wise majestic baby-faced Réunion harrier (papangue) character, round sturdy body with broad expressive wings, sharp golden-brown #8D6E63 plumage with pale streaked #FFF3E0 chest, dark brown #4E342E wing markings, piercing wise amber eyes, hooked beak held with calm dignity. Silent silhouette circling in a slow spiral, landing without a sound, or perched with regal stillness. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, never muted, adorable yet dignified character design, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Kréo",
+    "silhouette": "petit gecko vert compact, tête surdimensionnée, doigts à ventouses écartés",
+    "palette": [
+     "#4CAF50",
+     "#2E7D32",
+     "#FFEE58"
+    ],
+    "signature_traits": [
+     "peau vert vif glossy",
+     "grand sourire fanfaron habituel, ici contenu",
+     "doigts collants écartés en équilibre"
+    ],
+    "proportions": "corps rond et compact, tête surdimensionnée, silhouette basse et agile",
+    "expression_range": "retenue inhabituelle du personnage face à la solennité du moment — fierté calme plutôt que vantardise",
+    "consistency_prompt": "Hyperactive baby green gecko character, small round plump body with an oversized head, vivid bright green #4CAF50 glossy skin, dark green #2E7D32 shading, bright yellow #FFEE58 accent, large confident round eyes, tiny sticky-toe-pad fingers, perched calmly for once rather than mid-acrobatic-stunt. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, never muted, adorable kawaii character design, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Choka & Agave",
+    "silhouette": "duo de merles pays inséparables, corps ronds, tête surdimensionnée",
+    "palette": [
+     "#3E2723",
+     "#5D4037",
+     "#FDD835"
+    ],
+    "signature_traits": [
+     "plumage brun-noir glossy",
+     "cerne oculaire et bec jaune vif",
+     "toujours perchés côte à côte"
+    ],
+    "proportions": "corps ronds et plumeux, têtes surdimensionnées, toujours en duo rapproché",
+    "expression_range": "chuchotement complice et retenu, très inhabituel pour ce duo d'ordinaire bavard",
+    "consistency_prompt": "Two small mynah-like baby birds (merles pays) always shown together, round plump bodies with oversized heads, glossy dark brown-black #3E2723/#5D4037 plumage with a bright yellow #FDD835 eye-ring and beak, perched close together on a stunted dwarf tamarin branch, unusually quiet and hushed rather than mid-chatter. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, never muted, adorable kawaii character design, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Chèvre marronne",
+    "silhouette": "chèvre sauvage trapue, cornes courtes recourbées, barbiche touffue",
+    "palette": [
+     "#8B5A2B",
+     "#F4E4C1",
+     "#4A2E1A"
+    ],
+    "signature_traits": [
+     "pelage long en plaques châtain et crème",
+     "cornes courtes recourbées",
+     "posture fière de sentinelle"
+    ],
+    "proportions": "corps robuste et trapu, tête légèrement surdimensionnée, pattes fendues sûres sur la roche",
+    "expression_range": "vigilance farouche tournée en calme protecteur pour la cérémonie, immobile en sentinelle à la lisière du cercle",
+    "consistency_prompt": "Proud weathered baby feral goat (chèvre marronne) character, round sturdy body with an oversized head, shaggy coat in patches of warm chestnut-brown #8B5A2B and cream #F4E4C1, two small curved dark #4A2E1A horns, tufted chin beard, standing proudly and still on a rocky outcrop like a sentinel. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, never muted, adorable kawaii character design, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Tec-Tec royal",
+    "silhouette": "tarier âgé et digne, corps rond mais robuste, plumage frosté d'argent",
+    "palette": [
+     "#2B2B2B",
+     "#C9601E",
+     "#E8E8E8"
+    ],
+    "signature_traits": [
+     "calotte noire glossy frostée de plumes argentées",
+     "poitrine orangée profonde",
+     "petite tache blanche en croissant au cou"
+    ],
+    "proportions": "corps rond et trapu, plus grand et plus robuste qu'un tec-tec ordinaire, posture très droite",
+    "expression_range": "dignité calme, apparition rare qui souligne l'exceptionnalité de la cérémonie",
+    "consistency_prompt": "Dignified elder Réunion stonechat (tec-tec royal) character, larger and sturdier than an ordinary tec-tec, deep glossy black #2B2B2B cap frosted with silvery-white feathers of old age, rich burnt-orange #C9601E chest, pale streaked #E8E8E8 wing markings, calm steady amber eyes, perched very upright on a standing stone at high altitude. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, never muted, adorable yet dignified character design, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Goéland",
+    "silhouette": "goéland voyageur, corps rond plumeux, bec jaune à pointe rouge",
+    "palette": [
+     "#B8BEC4",
+     "#FFFFFF",
+     "#F5C518"
+    ],
+    "signature_traits": [
+     "dos et ailes gris colombe",
+     "tête, poitrine et ventre blanc neige",
+     "bec jaune vif à petite tache rouge",
+     "porte volontiers de petits souvenirs de ses voyages (coquillage, algue) coincés dans ses plumes"
+    ],
+    "proportions": "corps rond et plumeux, tête surdimensionnée, silhouette de voyageur infatigable",
+    "expression_range": "essoufflement sincère après une longue ascension, tendresse grave en rapportant les mots de Mémé Marguerite",
+    "consistency_prompt": "Well-traveled, story-loving baby gull (goéland) character, round plump body with a soft dove-grey #B8BEC4 back and wings, snow-white #FFFFFF head chest and belly, bright yellow #F5C518 beak with a tiny red spot, pale pink legs, carrying a small wave-polished seashell carefully in its beak, landing breathless after a long climbing flight up from the coast. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, never muted, adorable kawaii character design, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Aucun personnage nouveau inventé pour cet épisode — les dix fiches ci-dessus reprennent strictement les palettes et traits canon déjà établis (backend/canon/storyboard.py::DodoliCharacters, series_bible.json characters/secondary_characters). Point de vigilance n°1 : Dodoli ne doit JAMAIS être montré volant, même symboliquement, même dans les plans de communion collective les plus émouvants — ses ailes restent vestigiales et non fonctionnelles, conformément au canon depuis l'Épisode 1. Point de vigilance n°2, spécifique à cet épisode : Mémé Marguerite (tortue marine centenaire, #00897B/#4E342E/#B2DFDB) N'APPARAÎT DANS AUCUN image_prompt de cet épisode — une tortue marine ne peut pas physiquement gravir le Piton des Neiges (3070 m) depuis l'océan, et aucune téléportation ni incohérence géographique n'est acceptable. La solution retenue combine trois éléments honnêtes : (1) un message oral rapporté fidèlement par le Goéland, personnage-messager déjà canon pour ses voyages entre rivages lointains ; (2) un objet symbolique tangible, une simple coquille de mer polie par les vagues, jamais une nouvelle Pierre d'Harmonie ni un artefact magique ; (3) une adresse de Dodoli tournée physiquement vers la mer visible au loin (scène s6), et un léger écho musical de son thème en sous-couche (voir SOUND_DESIGN) — jamais sa silhouette réelle à l'écran."
+ }
+}

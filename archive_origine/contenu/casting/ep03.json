@@ -1,0 +1,51 @@
+{
+ "episode_num": 3,
+ "episode_id": "ep_4714b8df74bf",
+ "titre": "Le secret de la forêt de Bélouve",
+ "plans": 0,
+ "sha256": "eddb20862a598e14696aab587fc14f018703e28daabfce63614df7441b3db194",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "Enfant garçon, timbre clair et rond, jamais nasillard",
+    "age_range": "voix 6-8 ans (personnage nouveau-né de quelques semaines dans la fiction)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement constant",
+     "énergie physique même à l'arrêt",
+     "optimisme désarmant"
+    ],
+    "direction_notes": "Jamais de fatigue ni de plainte dans la voix, même après une chute. Sourire audible sur les répliques courtes. Accélérer légèrement le débit sur l'émerveillement ('C'est... immense.'), ralentir sur l'empathie ('Il est blessé.').",
+    "tts_hint": "pitch légèrement haut, débit vif, micro-pause avant les mots-clés d'émerveillement"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "Voix fluette, un peu aiguë, débit hésitant",
+    "age_range": "voix 9-11 ans",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "nervosité contenue",
+     "hésitation avant chaque décision",
+     "tendresse pudique jamais déclarée"
+    ],
+    "direction_notes": "Le texte prononcé reste toujours en retrait de l'émotion réelle, portée par la couleur de peau à l'image — jouer chaque réplique plus sobre que la situation ne le justifierait. Le cri 'DODOLI !' est la seule exception : franc, paniqué, sans retenue.",
+    "tts_hint": "pitch moyen-aigu, micro-tremblements sur les répliques anxieuses, respiration audible avant de se forcer à agir"
+   },
+   {
+    "character": "Mano le Papangue",
+    "voice_type": "Voix grave, basse, résonnante",
+    "age_range": "adulte mature, intemporel",
+    "accent": "créole réunionnais quasi absent, diction posée et classique",
+    "tone_references": [
+     "sagesse économe en mots",
+     "autorité tranquille jamais autoritaire",
+     "chaleur cachée sous la retenue"
+    ],
+    "direction_notes": "Débit très lent, respiration complète entre chaque phrase, jamais plus de deux phrases d'affilée. Le mot final d'une réplique porte toujours le poids de la scène ('Parce que quelqu'un est resté.').",
+    "tts_hint": "pitch grave, débit lent avec pauses longues, légère réverbération naturelle acceptée au mixage"
+   }
+  ],
+  "recording_notes": "Enregistrer Ti-Jacques en dernier pour caler ses éclats de couleur sur le montage image. Mano toujours en une seule prise par ligne, laisser deux secondes de silence avant et après chaque réplique pour préserver son autorité tranquille. Dodoli toujours enregistré avec une énergie physique même immobile devant le micro (encourager le sourire dans la voix, y compris sur 'Il est blessé.')."
+ }
+}

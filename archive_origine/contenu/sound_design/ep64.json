@@ -1,0 +1,267 @@
+{
+ "episode_num": 64,
+ "episode_id": "ep_c887c8aeef51",
+ "titre": "La brume de Marla",
+ "plans": 0,
+ "sha256": "22353c4b1dfdf5b3d5dc027f3bbee733552d4f5bb3e5cca755473ed3bfe52088",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "cordes occidentales",
+      "flûte douce"
+     ],
+     "tone": "léger, cheminant, ouvert",
+     "timing_note": "thème d'ouverture discret sous les pas sur le sentier, s'efface avant l'entrée dans le village"
+    },
+    "sfx": [
+     "pas sur terre battue et graviers",
+     "froissement de fougères arborescentes",
+     "cri lointain de papangue",
+     "battements d'ailes de Zaza en vol",
+     "petit trébuchement de Dodoli suivi d'un rire étouffé"
+    ],
+    "ambiance": "vent léger de fin d'après-midi dans les tamarins, bourdonnement d'insectes des Hauts, mer de nuages lointaine",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "kayamb"
+     ],
+     "tone": "chaleureux, accueillant, en suspension",
+     "timing_note": "thème très effacé, laisse place aux sons du village dès l'entrée sur la place"
+    },
+    "sfx": [
+     "poules qui picorent et gloussent doucement",
+     "grincement léger d'une porte de case en bois",
+     "crépitement discret du boucan",
+     "voix indistincte d'un habitant qui salue"
+    ],
+    "ambiance": "village du soir calme : cloche de cabri au loin, murmure d'un jardin qu'on arrose, brise dans les toits de tôle",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "nappe de cordes en drone"
+     ],
+     "tone": "suspendu, légèrement étrange sans être inquiétant",
+     "timing_note": "le drone du bobre entre en fondu exactement quand la brume commence à monter — motif de la Brume-Bobre introduit ici"
+    },
+    "sfx": [
+     "bourdonnement sourd et grave de la brume elle-même",
+     "gouttes qui commencent à se détacher des feuilles",
+     "silence soudain des poules et des insectes"
+    ],
+    "ambiance": "la brume avale progressivement l'ambiance du village précédent — tous les sons de fond se feutrent d'un coup, ne laissant que le bourdonnement",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "percussions étouffées"
+     ],
+     "tone": "désorienté, en suspens",
+     "timing_note": "la musique s'interrompt presque totalement après la réplique de Zaza — silence intentionnel pour marquer la bascule vers l'écoute"
+    },
+    "sfx": [
+     "battements d'ailes puissants de Zaza puis atterrissage lourd",
+     "gouttelettes secouées des plumes",
+     "voix étouffées comme à travers un tissu épais",
+     "écho vague et indéfinissable, sans source repérable"
+    ],
+    "ambiance": "brume totale : plus aucun repère visuel, ambiance réduite à une texture sonore floue et cotonneuse",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "kayamb très doux",
+      "bobre"
+     ],
+     "tone": "tendu mais contenu, jamais alarmant",
+     "timing_note": "coupure nette de toute musique sur la réplique de Dodoli 'Chut' — silence total avant que les petits sons ne réapparaissent un à un"
+    },
+    "sfx": [
+     "cri de Ti-Jacques étouffé, absorbé par la brume",
+     "petit choc d'aile sur épaule (Dodoli rassurant Ti-Jacques)",
+     "première apparition, très ténue, des sons qui vont guider la suite (goutte d'eau au loin, froissement)"
+    ],
+    "ambiance": "silence quasi total après le cri, laissant émerger un à un les micro-sons du village dans la brume",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre en fond léger"
+     ],
+     "tone": "concentré, avançant avec confiance",
+     "timing_note": "motif de l'Oreille (kayamb ascendant discret) introduit ici, chaque réussite sonore du groupe le fait légèrement remonter"
+    },
+    "sfx": [
+     "clapotis régulier et grandissant d'un filet d'eau",
+     "pas prudents en file, aile posée sur épaule",
+     "graviers qui roulent sous une patte hésitante"
+    ],
+    "ambiance": "brume dense mais paisible, le clapotis de la source devient le point d'ancrage sonore central de la scène",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales très douces",
+      "flûte"
+     ],
+     "tone": "contemplatif, apaisé",
+     "timing_note": "premier vrai moment mélodique complet de l'épisode, en écho au calme retrouvé de Dodoli"
+    },
+    "sfx": [
+     "gouttes d'eau individuelles tombant dans le bassin de pierre, chacune avec sa propre hauteur de note",
+     "léger clapotis de l'eau qui déborde sur la roche moussue",
+     "respiration calme de Dodoli"
+    ],
+    "ambiance": "havre de calme sonore au cœur de la brume — l'eau du bassin devient presque une petite mélodie naturelle",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "percussion sèche unique"
+     ],
+     "tone": "alerte, vigilant",
+     "timing_note": "un unique coup de percussion sèche souligne l'arrêt net de Ti-Jacques au moment critique"
+    },
+    "sfx": [
+     "bruissement sec et cassant des feuilles de choka",
+     "griffes de Ti-Jacques tâtant le sol",
+     "petit caillou qui tombe et roule dans le vide en contrebas"
+    ],
+    "ambiance": "brume sur les terrasses cultivées, le bruissement des feuilles devient le repère sonore central",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre en réponse en écho"
+     ],
+     "tone": "ludique, léger émerveillement",
+     "timing_note": "le bobre est traité en écho artificiel (delay court) pour épouser littéralement le jeu d'écho de la scène"
+    },
+    "sfx": [
+     "cri joyeux de Dodoli renvoyé en écho net contre la paroi",
+     "second appel de Zaza et son écho",
+     "petit rire de Zaza"
+    ],
+    "ambiance": "proximité massive du rempart perçue uniquement par le retour sonore, brume toujours dense visuellement",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "flûte lointaine",
+      "cordes occidentales en sourdine"
+     ],
+     "tone": "doux-amer, tendre",
+     "timing_note": "motif discret et bref rappelant, sans jamais le souligner, la vulnérabilité de Dodoli — quelques notes seulement, jamais développées"
+    },
+    "sfx": [
+     "chant de tec-tec lointain et aigu, bref",
+     "battements d'ailes de Dodoli qui ne décollent pas",
+     "froissement d'aile de Zaza se posant tout près"
+    ],
+    "ambiance": "brume haute et silencieuse sur le promontoire, le chant d'oiseau semble venir de très loin au-dessus",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "kayamb ascendant",
+      "bobre chaleureux"
+     ],
+     "tone": "soulagement grandissant",
+     "timing_note": "motif de l'Oreille atteint son point culminant discret ici, juste avant le motif comique du ronflement"
+    },
+    "sfx": [
+     "ronflement grave, régulier, presque musical, montant progressivement de volume",
+     "pas pressés des trois amis contournant les rochers"
+    ],
+    "ambiance": "brume qui commence à peine à se tasser, le ronflement devient l'unique repère sonore de la scène",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "cordes occidentales",
+      "touche comique de bobre grave"
+     ],
+     "tone": "tendre et comique à la fois",
+     "timing_note": "la musique se détend pleinement pour la première fois depuis la montée de la brume, motif chaleureux du groupe réuni"
+    },
+    "sfx": [
+     "ronflement final de Gros-Louis qui s'interrompt en bâillement",
+     "petit bruit mou du goyavier tombé qu'on ramasse",
+     "rire soulagé de Dodoli",
+     "brume qui semble s'effilocher (traitement sonore : le bourdonnement de la brume diminue et se dissipe)"
+    ],
+    "ambiance": "la texture sonore cotonneuse de la brume se dissipe progressivement, laissant revenir les sons ordinaires du soir",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s13",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre",
+      "cordes occidentales",
+      "flûte"
+     ],
+     "tone": "apaisé, ample, conclusif",
+     "timing_note": "thème de clôture qui reprend et résout doucement le motif de la Brume-Bobre introduit en s3, sur un accord stable et chaud"
+    },
+    "sfx": [
+     "fumée de boucan qui monte sans un bruit dans l'air immobile",
+     "premier ronflement paisible de Gros-Louis qui reprend",
+     "grillons et sons nocturnes discrets du cirque"
+    ],
+    "ambiance": "nuit claire et calme sur Marla, voile de brume basse silencieuse, village qui reprend vie en douceur autour du groupe",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Motif de la Brume-Bobre",
+    "description": "Drone grave de bobre introduit dès la montée de la brume (s3), traité en écho artificiel lors du jeu contre la paroi (s9), et résolu sur un accord chaud et stable à la scène de clôture (s13) — incarne la brume elle-même comme une présence sonore, jamais menaçante, qui traverse tout l'épisode."
+   },
+   {
+    "character_or_theme": "Motif de l'Oreille",
+    "description": "Courte cellule montante de kayamb qui apparaît à chaque repère sonore trouvé avec succès par le trio (source en s6, échos du mur en s9, ronflement reconnu en s11) — culmine juste avant les retrouvailles avec Gros-Louis, incarnant l'apprentissage progressif de l'écoute."
+   },
+   {
+    "character_or_theme": "Ronflement de Gros-Louis",
+    "description": "Motif comique récurrent, grave et presque musical, qui devient le repère sonore final et le plus chaleureux de l'épisode — clôt l'épisode en reprenant une dernière fois sous les étoiles (s13)."
+   }
+  ]
+ }
+}

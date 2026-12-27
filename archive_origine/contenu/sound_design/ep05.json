@@ -1,0 +1,240 @@
+{
+ "episode_num": 5,
+ "episode_id": "ep_e32412305043",
+ "titre": "La brume de Grand Étang",
+ "plans": 0,
+ "sha256": "bfaebfa5a7410b1117826d3584ac32bca3c498c39f941f1fd91ba56d136de132",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "cordes occidentales"
+     ],
+     "tone": "léger, curieux, avance tranquille",
+     "timing_note": "entre discrètement dès les premiers pas de Dodoli, s'efface à l'arrivée du silence forestier du matin"
+    },
+    "sfx": [
+     "gouttes d'eau tombant des fougères",
+     "sifflement bref d'un martin",
+     "froissement d'ailes de libellule",
+     "craquement de brindille sous le pas de Dodoli"
+    ],
+    "ambiance": "forêt humide du matin, bourdonnement d'insectes discret, écho lointain d'un cours d'eau",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "kayamb"
+     ],
+     "tone": "émerveillement suspendu",
+     "timing_note": "un seul accord de bobre tenu à la découverte du miroir d'eau, puis kayamb léger s'installe"
+    },
+    "sfx": [
+     "clapotis très doux et régulier contre les galets",
+     "vol stationnaire de libellules",
+     "écho creux et lointain contre les troncs noyés"
+    ],
+    "ambiance": "silence quasi total du lac, ponctué du clapotis et d'un souffle d'air occasionnel dans la canopée",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler léger"
+     ],
+     "tone": "joueur, rythmé",
+     "timing_note": "le kayamb marque chaque lancer de caillou comme une petite pulsation rythmique, s'arrête net à chaque 'devine' pour laisser entendre le clapotis seul"
+    },
+    "sfx": [
+     "ploc du caillou qui perce la surface",
+     "cercles de clapotis qui s'élargissent et s'effacent",
+     "petit rire étouffé de Ti-Jacques",
+     "aile qui frotte les galets"
+    ],
+    "ambiance": "lumière sonore du matin qui avance, insectes, souffle d'air léger",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "bobre"
+     ],
+     "tone": "tension qui s'infiltre, presque inaudible",
+     "timing_note": "une seule note de bobre tenue et dissonante monte lentement sous le silence anormal, à peine perceptible avant de s'interrompre net"
+    },
+    "sfx": [
+     "silence soudain des insectes et des oiseaux",
+     "sifflement fin de la vapeur qui se détache de l'eau tiède",
+     "clapotis qui se fait plus sourd, étouffé"
+    ],
+    "ambiance": "calme plat et anormal, absence progressive de tout bruit de vie",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "rouler",
+      "bobre"
+     ],
+     "tone": "choc, déferlement",
+     "timing_note": "un seul coup de rouler sourd au moment exact où la brume avale Ti-Jacques, puis coupure quasi totale de la musique"
+    },
+    "sfx": [
+     "souffle mat de la brume qui déferle",
+     "clapotis soudain assourdi et déformé",
+     "aile de Dodoli qui fend le vide",
+     "voix étouffée de Ti-Jacques traitée en passe-bas"
+    ],
+    "ambiance": "blanc sonore : tout est soudain feutré, les distances et directions sonores deviennent trompeuses",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "bobre"
+     ],
+     "tone": "suspens contenu",
+     "timing_note": "note de bobre tenue très bas en fond, quasi imperceptible, pour ne jamais couvrir la voix de Ti-Jacques"
+    },
+    "sfx": [
+     "clapotis proche indiquant l'eau invisible sous le pied de Dodoli",
+     "souffle court et paniqué de Dodoli",
+     "voix de Ti-Jacques (O.S.) traitée feutrée, direction floue"
+    ],
+    "ambiance": "brume totale, tous les sons semblent venir de partout et nulle part à la fois",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "kayamb léger",
+      "cordes occidentales"
+     ],
+     "tone": "concentration qui s'apaise",
+     "timing_note": "reprise très douce et lente du motif du jeu de l'écho (s3), comme un fil qui se retisse"
+    },
+    "sfx": [
+     "clapotis distinct et creux contre chaque tronc noyé",
+     "souffle régulier et rassurant de Ti-Jacques (O.S.)",
+     "froissement léger de l'aile de Dodoli contre l'écorce mouillée"
+    ],
+    "ambiance": "brume dense mais apprivoisée, le clapotis devient un repère plutôt qu'une menace",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [],
+     "tone": "vide, coupure totale",
+     "timing_note": "silence musical complet dès que la voix de Ti-Jacques s'arrête — aucune note avant le retour du dialogue à la scène suivante"
+    },
+    "sfx": [
+     "clapotis indifférent de l'eau, seul son restant",
+     "appels répétés de Dodoli, voix qui déraille sur la fin"
+    ],
+    "ambiance": "silence quasi absolu, seulement rompu par l'eau — l'absence de réponse est le son le plus fort de la scène",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "rouler très doux"
+     ],
+     "tone": "retenue, puis délivrance douce",
+     "timing_note": "un battement de rouler discret et régulier accompagne le tapotement de la queue de Ti-Jacques jusqu'à ce que Dodoli le localise, puis s'efface pour laisser place à un accord de bobre chaleureux au moment des retrouvailles"
+    },
+    "sfx": [
+     "tapotement sec et régulier du bout de la queue de Ti-Jacques contre la racine",
+     "clapotis étouffé entre les racines immergées",
+     "souffle retenu de Dodoli qui cherche",
+     "froissement de brume qui s'entrouvre"
+    ],
+    "ambiance": "cœur du bosquet noyé, brume la plus dense de l'épisode, tension palpable jusqu'au tapotement salvateur",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "kayamb léger"
+     ],
+     "tone": "soulagement qui se déploie",
+     "timing_note": "les cordes reviennent progressivement, teinte après teinte, calquées sur le retour du bleu sur la peau de Ti-Jacques"
+    },
+    "sfx": [
+     "brume qui se déchire en longs souffles d'air",
+     "clapotis qui redevient clair et net",
+     "pas des deux amis sur les galets"
+    ],
+    "ambiance": "retour progressif des sons de la forêt, libellules, souffle d'air frais",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "joie pleine, complicité",
+     "timing_note": "reprise complète et chaleureuse du motif du jeu de l'écho (s3), cette fois en majeur assumé"
+    },
+    "sfx": [
+     "ploc net du caillou",
+     "clapotis joyeux qui s'élargit",
+     "rire partagé des deux amis"
+    ],
+    "ambiance": "fin d'après-midi dorée, libellules, souffle d'air léger dans la canopée",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "kayamb léger"
+     ],
+     "tone": "apaisé, curieux, ouvert",
+     "timing_note": "le motif du jeu de l'écho se dissout doucement dans le chant des cigales, puis un accord de bobre suspendu marque le son mystérieux final, sans jamais se résoudre"
+    },
+    "sfx": [
+     "montée du chœur des cigales du soir",
+     "pas réguliers et proches des deux amis sur le sentier",
+     "cri grave et bref, inconnu, venu de la forêt profonde"
+    ],
+    "ambiance": "crépuscule sur la forêt humide, mur sonore grandissant des cigales, calme complice",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Le jeu de l'écho (clapotis)",
+    "description": "Motif rythmique simple au kayamb, introduit en s3 pendant le jeu du caillou, absent ou déformé pendant la traversée de la brume, et repris pleinement en s11 quand le jeu redevient possible — la partition suit littéralement l'apprentissage sensoriel de Dodoli."
+   },
+   {
+    "character_or_theme": "La voix de Ti-Jacques dans la brume",
+    "description": "Traitement sonore dédié (léger filtre passe-bas, reverb courte et mate) sur toutes les répliques (O.S.) de s5 à s7, qui s'interrompt brutalement en s8 — le silence qui suit est le véritable leitmotiv de la scène, plus parlant que toute musique."
+   },
+   {
+    "character_or_theme": "Couleurs de Ti-Jacques (langage muet)",
+    "description": "Chaque changement de teinte de la peau de Ti-Jacques est accompagné d'une micro-texture sonore quasi subliminale (un souffle de bobre très bref) — sauf pendant la brume où, privé de ce repère visuel, le spectateur doit s'appuyer sur la voix seule, exactement comme Dodoli."
+   }
+  ]
+ }
+}

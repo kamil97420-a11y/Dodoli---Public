@@ -1,0 +1,65 @@
+{
+ "episode_num": 30,
+ "episode_id": "ep_cb8b5aa60c28",
+ "titre": "Le sauvetage de Ti-Jacques",
+ "plans": 0,
+ "sha256": "04134d670df98788975d4dc4883433a668a74a415cf8a5f229bd84ae87c29c38",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Jeune dodo trapu, tête plus grosse que le corps, bec crochu épais, peau nue autour de chaque oeil, ailes vestigiales minuscules plaquées contre les flancs, pattes courtes et robustes, petite touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "duvet bleu ciel sur la tête, le cou, le dos et les ailes vestigiales",
+     "poitrine et ventre blancs en plumes superposées façon écailles souples",
+     "bec crochu et peau nue péri-oculaire orange chaud",
+     "grands yeux bruns cerclés de blanc, regard direct et curieux"
+    ],
+    "proportions": "Silhouette bébé/chibi : tête et yeux surdimensionnés, corps rond et potelé, mais anatomie de dodo réelle conservée (bec crochu, peau nue, ailes vestigiales, touffe caudale) -- jamais un poussin générique.",
+    "expression_range": "De l'émerveillement enfantin (s2) à la détermination farouche pendant le sauvetage (s5-s8) -- jamais de peur paralysante, plutôt un sourcil froncé de concentration.",
+    "consistency_prompt": "A baby dodo character, hooked orange beak, bare orange eye-patch skin, tiny vestigial wings, sky-blue downy plumage #4FC3E8 transitioning to a bright white scalloped-feather chest #FAFAF5, orange beak and legs #F2924A, big round dark eyes with bright catchlights. In wet-water scenes (s2, s4-s9), plumage clings damp and glossy but keeps its exact base colors and silhouette -- never darkened to a naturalistic wet-grey. 3D Pixar/DreamWorks CGI movie-quality render, extremely vivid rainbow-saturated colors, never muted."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Caméléon rond et compact, yeux globuleux indépendants qui pivotent chacun de leur côté, queue préhensile enroulée, petites mains griffues agrippées à un support.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau qui change de couleur avec l'émotion : vert de base #7CB342/#558B2F, jaune #FFD54F en accent d'hésitation, virant au rouge en panique et au gris-bleu pâle en peur extrême, se stabilisant en bleu turquoise serein une fois rassuré",
+     "yeux indépendants toujours en mouvement, vigilance permanente",
+     "queue en spirale contre le corps au repos"
+    ],
+    "proportions": "Corps rond et trapu, tête presque aussi large que le corps, membres fins et courts, silhouette bébé/chibi jamais menaçante malgré les couleurs vives de panique.",
+    "expression_range": "De la sérénité bleutée du sommeil (s1, s3) à la panique rouge puis gris pâle (s4, s6-s8), jusqu'au bleu apaisé retrouvé par cycles progressifs (s9-s10) -- jamais un rouge comique de gag, la couleur porte ici une vraie peur physique.",
+    "consistency_prompt": "A cautious baby chameleon character, round compact body, oversized independently-swiveling eyes, curled prehensile tail. Base skin color a vivid emerald green #7CB342 with darker green #558B2F markings and a soft yellow #FFD54F accent along the ridge, shifting to alarm-red or pale grey-blue in the fear/danger scenes (s4, s6-s8) and settling to calm turquoise-blue once safe (s9-s10) -- always the same glossy smooth skin texture and silhouette regardless of the mood color shown. 3D Pixar/DreamWorks CGI movie-quality render, extremely vivid rainbow-saturated colors, never muted."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Paille-en-queue trapu, tête surdimensionnée casquée de bleu ciel, visage blanc, longues plumes caudales en dégradé, pattes et bec orange robustes.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "capuchon bleu ciel sur la calotte et la nuque #57C8EC",
+     "visage blanc avec une petite touche rosée sur chaque joue, jamais de masque sombre",
+     "plumes des ailes en dégradé bleu vers violet vers magenta #FF6FA5 sur les longues rectrices",
+     "bec orange robuste légèrement incurvé #F5923E, posture fière poitrine bombée"
+    ],
+    "proportions": "Corps compact aérodynamique, tête surdimensionnée façon chibi, mais silhouette de vol reconnaissable (ailes longues en éventail, rectrices caudales fines) -- jamais alourdie même au repos.",
+    "expression_range": "De la fierté joueuse (s2) à la détermination sans panique pendant tout le sauvetage (s5-s8) -- son sang-froid ne varie jamais, contrairement à son souffle et à ses plumes ébouriffées par l'effort.",
+    "consistency_prompt": "A bold baby tropicbird character, sky-blue downy cap #57C8EC over the crown and nape, snow-white face with a small rosy cheek blush, no dark eye-mask, stout warm-orange beak #F5923E gently curved down, wings folded in a gradient from sky-blue at the shoulder through soft violet to vibrant magenta-pink #FF6FA5 at the longest feathers. Feathers may look wind-tousled and damp with sea spray in the rescue scenes (s6-s8) but keep the exact same gradient colors and silhouette -- never darkened or flattened. 3D Pixar/DreamWorks CGI movie-quality render, extremely vivid rainbow-saturated colors, never muted."
+   }
+  ],
+  "turnaround_notes": "Les trois personnages apparaissent mouillés/éclaboussés dans les scènes s2 et s4-s9 -- toujours rendre l'eau comme un effet de surface (brillance, gouttelettes, mèches ou plumes collées) sans jamais assombrir ni désaturer la palette de base de chacun. Ti-Jacques est le seul dont la couleur de peau elle-même change avec l'émotion (voir signature_traits) -- ce n'est pas une erreur de modèle mais un langage muet canon à préserver dans chaque plan où il apparaît, y compris dans les plans où il ne parle pas."
+ }
+}

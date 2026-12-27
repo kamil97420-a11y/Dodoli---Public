@@ -1,0 +1,38 @@
+{
+ "episode_num": 17,
+ "episode_id": "ep_dbd5497cde9c",
+ "titre": "La légende de la Source Magique",
+ "plans": 0,
+ "sha256": "829dde4e2d1f3f228a93b1a327f88a60310774332ee35007be0658782b9259ed",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "enfant, timbre clair et rond, légèrement rauque à la fatigue en fin d'épisode",
+    "age_range": "5-7 ans (voix d'enfant)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité directe habituelle",
+     "détermination chuchotée et tremblante dans les scènes nocturnes",
+     "épuisement tendre et fier au retour"
+    ],
+    "direction_notes": "Garder la spontanéité enjouée de Dodoli en scène 1, puis laisser transparaître une peur réelle mais jamais paniquée dans les scènes seul en forêt (s4 à s9) — chaque réplique nocturne doit sembler soufflée plus que déclamée, comme s'il se convainquait lui-même. Le retour (s10-s12) retrouve un peu d'énergie mais teintée de fatigue sincère.",
+    "tts_hint": "voix enfant claire, pitch moyen-aigu, débit ralenti et souffle audible sur les répliques de s3 à s9"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix fine et nerveuse habituellement ; ici affaiblie, traînante, presque éteinte au pic de la fièvre",
+    "age_range": "6-8 ans (voix d'enfant, légèrement plus posée que Dodoli)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "hésitation prudente habituelle",
+     "faiblesse fiévreuse chuchotée (s2-s3)",
+     "soulagement tendre et taquin au réveil (s11-s12)"
+    ],
+    "direction_notes": "Aucune réplique de Ti-Jacques malade ne doit sonner dramatique ou inquiétante pour un jeune public : fatigue et frissons dans la voix, jamais de gémissement ni de mots faisant penser à un danger de mort. La reprise de couleur/énergie en s11 doit s'entendre comme un vrai mieux progressif, pas une guérison instantanée.",
+    "tts_hint": "voix enfant fine et un ton plus haut que Dodoli, débit très ralenti et tremblant en s2-s3, retour progressif à un débit normal et chaleureux dès s11"
+   }
+  ],
+  "recording_notes": "Aucune voix adulte nécessaire dans cet épisode (seulement Dodoli et Ti-Jacques). Prévoir une prise de son plus feutrée/proche pour toutes les répliques de nuit (s2 à s9) — effet chuchoté, presque confidentiel, à l'opposé du ton habituellement plus direct de la série en plein jour. Le contraste de dynamique vocale entre la nuit (s2-s9) et l'aube (s11-s12) doit être perceptible à l'oreille même sans image."
+ }
+}

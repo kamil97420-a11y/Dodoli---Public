@@ -1,0 +1,70 @@
+{
+ "episode_num": 7,
+ "episode_id": "ep_325b02202cb3",
+ "titre": "Les gardiens du Dimitile",
+ "plans": 0,
+ "sha256": "63d0c2be937bc6974c432c06ae5508fadd8eccb00833edfc0b6fd6f1b2716f13",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Silhouette ronde et duveteuse de dodo juvénile, corps en forme de poire, tête large surdimensionnée, bec crochu court, ailes vestigiales trop courtes pour voler, trois petites plumes rebelles dressées sur le crâne.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "trois plumes rebelles sur le crâne — invariant, jamais lissées, même couvertes de brindilles (s1, s2)",
+     "duvet bleu ciel éclatant sur tête/cou/dos/ailes, poitrine blanche en écailles duveteuses",
+     "bec crochu proéminent et peau nue orange-pêche autour des yeux (anatomie réelle du dodo)",
+     "maladresse physique constante — trébuche sur chaque racine, jamais découragé",
+     "apprend au fil de l'épisode à tester chaque appui avant d'y poser le poids (visible dès s9-s10, sans perdre sa maladresse de base)"
+    ],
+    "proportions": "Tête et corps arrondis, environ 1,3x la hauteur de Ti-Jacques ; proportions bébé (grosse tête, petit corps, grands yeux) conservées même dans l'effort physique de la montée et du travail de dégagement du sentier.",
+    "expression_range": "De l'émerveillement tête-en-l'air (s1, s10) à la stupeur silencieuse devant la chèvre (s3), au respect silencieux qu'il ne comprend qu'à moitié (s5, s6), jusqu'à la fierté du travail accompli (s9) — jamais de vraie peur, même après sa chute manquée (s8) : plus de surprise que de terreur.",
+    "consistency_prompt": "A young dodo bird character (Dodoli), hero of a children's animated series, 3D Pixar/DreamWorks-style CGI render. Round, pear-shaped huggable juvenile body, bright sky-blue downy plumage on head/neck/back/wings with a soft white scalloped-feather belly, an oversized head with three small rebellious tuft feathers standing up on the crown (always present, never smoothed down, even twig-covered or wind-blown), a short strongly hooked warm orange-peach beak, bare orange-peach skin rings around large expressive round dark brown eyes, vestigial stubby wings visibly too short for flight, sturdy orange legs built for scrambling and tripping over rocks and roots. Caught mid-stumble or mid-wonder, always leaning eagerly toward whatever has caught his attention. Extremely vivid, bright, rainbow-saturated colors — stylised animation render, richly saturated, perfectly suited for very young children (ages 4-9) — cinematic soft lighting, shallow depth of field, adorable and appealing (kawaii) character design, clean single-character studio-quality render, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Petit caméléon trapu et bas sur pattes, yeux ronds indépendants qui roulent chacun de leur côté, queue enroulée en spirale en mouvement quasi constant, pattes griffues aux doigts en pince zygodactyle, crête dorsale basse et arrondie.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F",
+     "#E63946",
+     "#3A6EA5"
+    ],
+    "signature_traits": [
+     "peau changeant de couleur selon l'émotion : vert = calme ordinaire, jaune = curiosité anxieuse (s1, s3, s4, s7), rouge = panique brève (écarlate au sauvetage, s8), bleu = sérénité/détermination (s5 grave, s10-s11 apaisée)",
+     "yeux ronds indépendants, chacun pivote séparément, jamais synchronisés",
+     "queue toujours en mouvement ou enroulée en spirale nerveuse",
+     "prudence gestuelle constante : teste toujours un appui du bout des griffes avant d'y poser son poids — le premier de tous à tester le rideau de lianes (s7)"
+    ],
+    "proportions": "Corps trapu, environ 0,7x la hauteur de Dodoli, silhouette basse et ramassée, toujours proche du sol — se redresse un peu plus droit à partir de s10, une fois le sommet atteint et la peur du passage de lianes retombée.",
+    "expression_range": "Toute la gamme de l'anxiété à la sérénité se lit d'abord dans la couleur de peau avant le visage ; les yeux indépendants accentuent chaque état d'alerte. Le rouge du sauvetage (s8) doit se lire comme un pic isolé et bref, distinct du jaune anxieux plus fréquent du reste de l'épisode.",
+    "consistency_prompt": "A small stocky chameleon character (Ti-Jacques), best friend of Dodoli, 3D Pixar/DreamWorks-style CGI render. Compact round body low to the ground, two independently rotating round eyes that swivel separately, a tightly coiled spiral tail in constant slow motion, zygodactyle grasping toes tipped with tiny claws, a low rounded dorsal crest. Skin capable of shifting fully across a vivid emotional color range — calm sage-green at rest, anxious golden-yellow, brief panicked scarlet-red, and serene deep blue when steady and determined — always shown mid-transition between two of these tones to read as a living mood ring. Cautious stance, one foot always testing the ground before committing weight. Extremely vivid, bright, rainbow-saturated colors — stylised animation render, richly saturated, perfectly suited for very young children (ages 4-9) — cinematic soft lighting, shallow depth of field, adorable and appealing (kawaii) character design, clean single-character studio-quality render, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Chèvre marronne",
+    "silhouette": "Corps rond et robuste de chèvre marronne, tête légèrement surdimensionnée dans le langage visuel de la série, pelage long et hirsute par plaques brun-châtain et crème, deux petites cornes recourbées, barbiche touffue au menton, longues oreilles dressées, pattes fourchues à l'aplomb parfait, bâties pour crapahuter sur les à-pics.",
+    "palette": [
+     "#8B5A2B",
+     "#F4E4C1",
+     "#4A2E1A"
+    ],
+    "signature_traits": [
+     "immobilité parfaite au bord du vide, sans un frisson — sa marque de fabrique visuelle (s3, s12)",
+     "pattes fourchues d'une précision absolue, descend les à-pics comme un escalier familier",
+     "yeux ambrés à pupille horizontale, toujours francs et directs",
+     "marques d'âge assumées (« vieille chèvre marronne ») : léger grisonnement autour du museau, une pointe de corne légèrement ébréchée",
+     "rugosité de façade qui se dissout peu à peu en chaleur tranquille au fil de l'épisode (s4 sèche -> s9 radoucie -> s11 chaleureuse)"
+    ],
+    "proportions": "Corps rond et robuste, hauteur comparable à celle de Ti-Jacques, posture toujours haute et fière même immobile au bord du vide — jamais voûtée malgré son âge, la dignité prime sur la fragilité.",
+    "expression_range": "De la méfiance farouche et mesurée (s3-s4) au recueillement grave et pudique (s5-s6), à l'alarme brève et tranchante (s8), jusqu'à l'estime puis la chaleur assumée mais toujours contenue (s9-s11).",
+    "consistency_prompt": "A proud, weathered elderly feral goat (chèvre marronne) character for a children's animated series, 3D Pixar/DreamWorks-style CGI render — dignified despite the round, appealing proportions typical of this cast. Round sturdy body with an oversized head, shaggy long coat in patches of warm chestnut-brown and cream, a faint grey frosting around the muzzle marking her age, one small chipped horn tip, a tufted chin beard, long upright ears, split-hoofed sure-footed legs built for scrambling cliffs. Fierce, watchful amber eyes with a horizontal pupil, standing proudly and perfectly still on a narrow rocky ledge at the very edge of a sheer drop, chin raised, one hoof planted forward like a sentinel guarding an ancient mountain path. Extremely vivid, bright, rainbow-saturated colors — stylised animation render, richly saturated, perfectly suited for very young children (ages 4-9) — cinematic soft lighting, shallow depth of field, adorable yet dignified character design, clean single-character studio-quality render, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Les trois plumes de Dodoli et les yeux indépendants de Ti-Jacques restent les repères de silhouette identiques sous tous les angles, comme dans tous les épisodes précédents. Pour la Chèvre marronne, cet épisode introduit deux marques d'âge invariantes à conserver si elle réapparaît (le grisonnement du museau et la pointe de corne ébréchée) — un ajout cohérent avec le « vieille chèvre marronne » du synopsis, sans toucher à sa palette canon déjà fixée dans series_bible.json."
+ }
+}

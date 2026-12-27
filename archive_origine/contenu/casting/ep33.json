@@ -1,0 +1,60 @@
+{
+ "episode_num": 33,
+ "episode_id": "ep_edcc88f466dd",
+ "titre": "Le trésor de l'Ermitage",
+ "plans": 0,
+ "sha256": "e6ff822ba41ac3f33468c4fb1d2881e978d02608708ce7de1d92ebd42ccb993c",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "Voix d'enfant claire, timbre rond et chaleureux, légèrement essoufflée par l'enthousiasme",
+    "age_range": "équivalent vocal 5-7 ans",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "héros de long-métrage d'animation familial, curiosité sincère",
+     "énergie physique dans la voix — on entend qu'il court en parlant"
+    ],
+    "direction_notes": "Jamais de sarcasme ni de second degré — Dodoli croit tout ce qu'il dit, à 100%. Sur 'Il n'y a rien.', baisser franchement l'énergie sans pleurer ; sur 'Il était là. Depuis le début.', ton posé, presque murmuré, sans emphase démonstrative.",
+    "tts_hint": "pitch moyen-aigu, débit rapide sauf sur les deux dernières répliques de l'épisode (s11), ralenti et adouci"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "Voix nerveuse, timbre nasillard moyen, monte facilement dans l'aigu sous le stress",
+    "age_range": "équivalent vocal 6-9 ans",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "meilleur ami anxieux mais jamais ridiculisé",
+     "hésitations audibles, micro-pauses avant de se lancer"
+    ],
+    "direction_notes": "Le jeu vocal doit rester sobre — c'est le CHANGEMENT DE COULEUR DE PEAU (indication visuelle, pas vocale) qui porte l'essentiel de l'émotion. La voix ne doit jamais 'jouer' ce que l'image montre déjà. Sur 'Les caméléons ne nagent pas.', débit rapide, presque paniqué, mais sans excès comique.",
+    "tts_hint": "pitch moyen, débit variable (lent quand prudent, précipité quand alarmé), micro-hésitations avant les répliques"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "Voix féminine claire et projetée, comme si elle parlait toujours un peu depuis les airs",
+    "age_range": "équivalent vocal 10-14 ans",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "leader naturelle, jamais autoritaire — elle entraîne plutôt qu'elle n'ordonne",
+     "chaleur dans l'assurance, jamais froide"
+    ],
+    "direction_notes": "Répliques courtes et lancées avec élan, souvent en mouvement (en vol, en piqué). Sur 'Aujourd'hui, si.', ton taquin mais définitif — pas de négociation. Sur 'Regarde autour de toi.', ralentir, laisser un silence après, ne jamais enchaîner sur une explication.",
+    "tts_hint": "pitch moyen-aigu, projection énergique, légère respiration audible simulant l'effort du vol"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "Voix masculine grave, très lente, douce, presque somnolente",
+    "age_range": "équivalent vocal adulte tranquille, timbre posé",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "flegme total même en pleine action héroïque",
+     "chaleur bourrue, jamais sarcastique"
+    ],
+    "direction_notes": "Le contraste comique de 'Je l'ai.' tient entièrement dans le fait qu'il est dit exactement sur le même ton paisible que 'Après ma sieste.' — aucune excitation dans la voix, même juste après un sauvetage spectaculaire.",
+    "tts_hint": "pitch grave, débit très lent, quasi monocorde, légers bâillements implicites en fin de phrase"
+   }
+  ],
+  "recording_notes": "Épisode à dialogue très rare (19 prises de parole) : la direction d'acteur doit protéger le silence — ne jamais combler les scènes s10 (révélation muette) et une large partie de s9 (creux vide) avec de l'improvisation vocale, elles doivent rester portées par la musique et le bruitage marin. Prendre garde à l'ambiance sonore du lagon (clapotis, vent dans les filaos) qui ne doit jamais couvrir les voix, ni l'inverse — l'équilibre doit laisser le silence intentionnel de s10 pleinement audible."
+ }
+}

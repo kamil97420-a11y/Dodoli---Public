@@ -1,0 +1,71 @@
+{
+ "episode_num": 52,
+ "episode_id": "ep_fc0822dd99e2",
+ "titre": "La prophétie du Chouchou",
+ "plans": 0,
+ "sha256": "402aa684e71aaca188999557a21abeef0d07187b623edd3e99341f314f543de2",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix enfantine claire et directe, timbre haut mais assuré",
+    "age_range": "enfant (équivalence narrative 5 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement candide face au labyrinthe de treilles",
+     "confiance immédiate et sans peur devant un inconnu facétieux"
+    ],
+    "direction_notes": "« Aïe ! » doit rester une surprise comique bénigne, jamais une plainte de douleur. « On cherche le bon tamarin. » se dit avec la simplicité désarmante d'un enfant qui parle à un inconnu sans une once de méfiance. La ligne finale « Pas encore l'arbre. Mais un pas de plus. » doit sonner chaleureuse et résolue, en écho direct à la clôture de l'Épisode 51.",
+    "tts_hint": "pitch enfantin, débit vif et joyeux sur les farces, ralenti doux et chaud sur la ligne de clôture"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fine, hésitante mais chaleureuse",
+    "age_range": "enfant/pré-ado (équivalence narrative 6 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence mise à l'épreuve par un farceur imprévisible plutôt que par un vrai danger",
+     "fierté analytique discrète en repérant la marque gravée"
+    ],
+    "direction_notes": "« Attends. Il y a quelque chose là. » doit créer une rupture nette de rythme — premier silence concentré au milieu du chaos comique de l'épisode, à jouer sans précipitation. Son glapissement quand la vrille noue sa queue doit rester léger et vite suivi d'un petit rire malgré lui, jamais une vraie peur.",
+    "tts_hint": "débit hésitant qui se fige net et ralentit sur la découverte de la marque, léger pic aigu comique sur le glapissement"
+   },
+   {
+    "character": "Chouchou",
+    "voice_type": "voix haut perchée, chantante, pleine de rires retenus",
+    "age_range": "esprit ancien à l'énergie d'un enfant espiègle (équivalence narrative indéterminée)",
+    "accent": "créole réunionnais malicieux, jeux de mots légers, jamais caricatural",
+    "tone_references": [
+     "farceur increvable mais jamais méchant ni moqueur envers les enfants",
+     "générosité sincère qui perce sous la blague, surtout dans la scène d'adieu"
+    ],
+    "direction_notes": "Première incarnation à l'écran de ce personnage secondaire du canon (series_bible.json) — établir sa voix dès s5 (comptine invisible) avant son apparition visuelle en s6. La « prophétie du chouchou » (s7) doit sonner comme une comptine ancienne et rythmée, jamais comme une explication ; sa désinvolture sur « Ce vieux poteau ? Toujours été là. » doit rester légère, sans le faire paraître bête — il ne mesure simplement pas ce qu'il garde. « Prenez. Pour la route. » doit sonner sincère avant que la farce finale ne reprenne le dessus.",
+    "tts_hint": "registre chantant et rapide sur les farces et la comptine, léger ralenti plus doux et chaud sur le cadeau d'adieu"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix claire, rapide, assurée",
+    "age_range": "jeune adulte (équivalence narrative 9 ans)",
+    "accent": "créole réunionnais léger, plus affirmé",
+    "tone_references": [
+     "frustration brève d'une recherche aérienne infructueuse, vite digérée sans amertume"
+    ],
+    "direction_notes": "Rôle périphérique dans cet épisode (n'apparaît qu'en ouverture et clôture, conforme au CSV qui ne liste que Dodoli, Ti-Jacques et Chouchou comme personnages-clés) — jouer son « Rien vu, là-haut. » avec calme, sans déception appuyée.",
+    "tts_hint": "débit rapide et énergique au départ, ton neutre et bref au retour"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave, lente, chaleureuse",
+    "age_range": "adulte débonnaire (équivalence narrative 10 ans)",
+    "accent": "créole réunionnais léger, traînant",
+    "tone_references": [
+     "sérieux appliqué et un peu absurde en gardant le camp",
+     "gourmandise tranquille tenant lieu d'aventure du jour"
+    ],
+    "direction_notes": "Rôle périphérique, comme Zaza — « Ils sont bons, ces fruits ! » se dit bouche pleine, pur plaisir gourmand, sans aucune trace de regret d'avoir manqué la rencontre avec Chouchou.",
+    "tts_hint": "pitch grave, débit lent et posé, léger empâtement comique sur la réplique dite bouche pleine"
+   }
+  ],
+  "recording_notes": "Ambiance extérieure simulée avec bruissement de feuilles et pépiements d'oiseaux constants pour toutes les scènes de treilles (s2 à s10) — le grondement lointain de la cascade de l'Épisode 51 doit avoir totalement disparu du mixage, signe qu'on s'est éloigné du Voile de la Mariée. La comptine invisible de Chouchou en s5 doit être enregistrée avec une légère réverbération changeante, comme si la voix se déplaçait réellement entre les feuilles. Le silence bref avant « Attends. Il y a quelque chose là. » (s8) doit être un vrai silence non comblé, contrastant avec le désordre sonore des scènes précédentes. Le cri de Ti-Jacques en s10 (queue nouée) reste un gag sonore bref et léger, jamais un cri de véritable détresse."
+ }
+}

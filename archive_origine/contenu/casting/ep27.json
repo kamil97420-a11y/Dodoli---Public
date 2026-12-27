@@ -1,0 +1,74 @@
+{
+ "episode_num": 27,
+ "episode_id": "ep_9d5105ca6d5d",
+ "titre": "Le secret de la barrière de corail",
+ "plans": 0,
+ "sha256": "a4ca76756fd80c92b3a7bf29375c6efbf0939a1f1aacc083caf891fa03792bc7",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "jeune garçon, timbre clair et enjoué",
+    "age_range": "enfant (équivalent développemental 5-7 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement sincère, jamais blasé",
+     "enthousiasme physique, curiosité immédiate"
+    ],
+    "direction_notes": "L'émerveillement doit sonner neuf à chaque découverte, sans ironie. Sous l'eau, les répliques sont étouffées par des bulles (indication '(bulles)') — jouer la voix légèrement comprimée, jamais paniquée.",
+    "tts_hint": "voix haute, débit vif, léger effet de bulles/étouffement sur les répliques sous-marines"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fine, registre moyen-aigu",
+    "age_range": "enfant (équivalent développemental 6-8 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence tremblante",
+     "pointe d'humour involontaire",
+     "pic de panique bref (scène s7)"
+    ],
+    "direction_notes": "Les couleurs de peau portent l'émotion plus que les mots — quand il parle, chaque mot doit sembler pesé et rare. Monter franchement dans les aigus pour 'UN REQUIN !' puis retomber immédiatement au calme dès la scène suivante.",
+    "tts_hint": "voix étouffée sous l'eau, pic aigu de panique en s7, teinte posée et lente en s13"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix féminine assurée, timbre clair et projeté",
+    "age_range": "équivalent développemental adolescent/jeune adulte",
+    "accent": "créole réunionnais léger, plus posé et aérien",
+    "tone_references": [
+     "assurance naturelle",
+     "chaleur sans mièvrerie",
+     "jamais essoufflée, même face au requin"
+    ],
+    "direction_notes": "Toujours en mouvement dans la voix — elle parle en piquant, en planant, jamais à l'arrêt. Aucune peur perceptible face à l'ombre du requin en s7.",
+    "tts_hint": "débit fluide et clair, légère réverbération aquatique sur les répliques sous l'eau"
+   },
+   {
+    "character": "Poissons-perroquets",
+    "voice_type": "voix duo synchronisée, grave et croquante",
+    "age_range": "adulte (registre indéterminé, choral)",
+    "accent": "créole réunionnais léger, texture rocailleuse",
+    "tone_references": [
+     "fierté modeste",
+     "calme besogneux, imperturbable"
+    ],
+    "direction_notes": "Parlent la bouche presque pleine, sans jamais interrompre le geste de mastication. Une seule phrase suffit (scène s11) — jamais d'explication développée, jamais de ton professoral malgré la révélation qu'ils apportent.",
+    "tts_hint": "texture granuleuse ajoutée à la voix, crissement de fond synchronisé aux syllabes"
+   },
+   {
+    "character": "Requin",
+    "voice_type": "voix grave et timide, quasi murmurée",
+    "age_range": "équivalent développemental jeune adulte",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "gêne polie",
+     "douceur inattendue derrière une silhouette impressionnante"
+    ],
+    "direction_notes": "Ne parle pas dans cet épisode — toute sa présence passe par le regard et le langage corporel (aileron hésitant en s7, nageoire levée comme un signe timide d'appel à l'aide). Garder cette réserve si un dialogue lui est confié dans un épisode futur.",
+    "tts_hint": "réservé pour un usage futur : timbre grave, débit très lent, presque chuchoté"
+   }
+  ],
+  "recording_notes": "Toutes les répliques marquées '(bulles)' dans le script (scènes s2 à s12, sous l'eau) doivent recevoir un traitement de voix étouffée/comprimée en post-production, jamais une voix claire de surface. Le crissement des poissons-perroquets (sfx) ne doit jamais couvrir entièrement leur unique réplique en s11 — équilibrage prioritaire sur l'intelligibilité du mot 'sable', cœur du sous-texte éducatif de l'épisode."
+ }
+}

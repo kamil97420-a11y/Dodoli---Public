@@ -1,0 +1,19 @@
+/* Polices vendorisées (offline-first, zéro appel réseau externe) — Fredoka
+   (titres ronds, ludiques) + Nunito (corps lisible). Récupérées une seule
+   fois depuis Google Fonts puis auto-hébergées. Ce sont des fontes VARIABLES :
+   un seul fichier woff2 par famille couvre tout l'axe de graisse, déclaré
+   ici avec une plage font-weight pour que l'interpolation fonctionne. */
+@font-face {
+  font-family: 'Fredoka';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url('/site/fonts/fredoka-500.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 200 1000;
+  font-display: swap;
+  src: url('/site/fonts/nunito-400.woff2') format('woff2');
+}

@@ -1,0 +1,150 @@
+{
+ "source": "Défauts réellement vus sur les rendus locaux de l'épisode 1 (ancien moteur). Ils servent de grille de contrôle ; rien ne dit que Higgsfield les reproduit.",
+ "verdicts_de_Kamil": {
+  "total": 36,
+  "NON_CONFORME": 32,
+  "NON_MESURE": 4
+ },
+ "familles": [
+  {
+   "id": "humain",
+   "categorie": "être humain",
+   "exemples_vus": [
+    "s9_sh22 — trois silhouettes d'enfants humains sur une plage",
+    "s8_sh15 — un pied humain entier pour « un orteil au-dessus du vide »",
+    "une quarantaine de plans du 2026-08-11 — des humains dans des intérieurs de chaumière"
+   ],
+   "regle": "La bible ne porte AUCUN personnage humain, ni parmi les 8 principaux ni parmi les ~20 secondaires. Un humain est une erreur par construction."
+  },
+  {
+   "id": "humanoide",
+   "categorie": "figure humanoïde inventée",
+   "exemples_vus": [
+    "s5_sh17 — visage humanoïde à chevelure verte pour « la peau change de couleur »",
+    "s10_sh14 — figure humanoïde jaune pour « un afflux de jaune sur la peau »"
+   ],
+   "regle": "Distincte de la famille « humain » : ce sont des plans ABSTRAITS (texture, couleur) où le modèle invente une figure faute d'objet nommé."
+  },
+  {
+   "id": "primate",
+   "categorie": "primate",
+   "exemples_vus": [
+    "s12_sh17 — CINQ SINGES dans les tamarins",
+    "s11_sh15 — un lémurien sur la crête, pour un « ciel vide »",
+    "s13_sh18 — un singe dans l'arbre à côté de Dodoli"
+   ],
+   "regle": "La Réunion n'a AUCUN primate indigène. Cause identifiée : « gnarled » + arbre appelle la jungle générique (docs/26 § 3)."
+  },
+  {
+   "id": "animal_hors_bible",
+   "categorie": "animal réel absent de la bible",
+   "exemples_vus": [
+    "s11_sh11 — une chouette brune photoréaliste à la place de Mano",
+    "s10_sh12 — un hibou à la place de Mano",
+    "s10_sh9 — une grenouille bleue à la place du caméléon",
+    "s3_sh7 — le caméléon rendu en grenouille",
+    "s2_sh17 — une souris grise",
+    "s11_sh6 — des oreilles de lapin sur le poussin"
+   ],
+   "regle": "Ces espèces ne sont ni dans `series_bible.json` ni dans `backend/data/world_bible/faune.json`."
+  },
+  {
+   "id": "vetement",
+   "categorie": "vêtement ou accessoire humain",
+   "exemples_vus": [
+    "s11_sh3 — chapeau melon sur Mano",
+    "s9_sh3 — chapeau et lunettes sur l'oiseau",
+    "s6_sh8 — lunettes sur l'oiseau",
+    "s13_sh15 — lunettes de soleil sur le poussin"
+   ],
+   "regle": "Tout vêtement ou accessoire est une intrusion, SAUF la casquette bleue de Mano, qui est canon (décision de Kamil du 15/08/2026)."
+  },
+  {
+   "id": "interieur_europeen",
+   "categorie": "intérieur européen",
+   "exemples_vus": [
+    "s11_sh3 — salle de classe en bois pour « EXT. REPLAT ABRITÉ, ROCHE ÉCRITE »",
+    "s10_sh9 — salon de chaumière avec cheminée allumée",
+    "une quarantaine de plans du 2026-08-11 — intérieurs de chaumière européenne"
+   ],
+   "regle": "Les 13 scènes de l'épisode 1 sont toutes des EXTÉRIEURS (en-têtes « EXT. »)."
+  },
+  {
+   "id": "biome_exotique",
+   "categorie": "biome absent de La Réunion",
+   "exemples_vus": [
+    "s6_sh2, s6_sh10, s6_sh15, s6_sh19 — palmiers",
+    "s6_sh14, s9_sh10, s9_sh14 — cactus, désert",
+    "s6_sh17 — château de sable et océan",
+    "s9_sh4, s9_sh17, s9_sh18, s9_sh19, s11_sh21 — plage, mer, voilier",
+    "s9_sh22 — plage à palmiers pour le sentier de la Roche Écrite"
+   ],
+   "regle": "L'épisode 1 se passe entièrement dans les Hauts (Roche Écrite). Ni cocotier ni cactus ni plage n'y figurent, et `world_bible/flore.json` ne les porte pas."
+  },
+  {
+   "id": "lave",
+   "categorie": "coulée de lave active",
+   "exemples_vus": [
+    "s4_sh5 — coulées de lave pour « lumière dorée sur les parois »",
+    "s2_sh10 — flammes pour « volutes de vapeur dorée »"
+   ],
+   "regle": "La Roche Écrite est un massif ÉTEINT. Le Piton de la Fournaise existe dans la série (ép. 18), mais pas dans l'épisode 1."
+  }
+ ],
+ "defauts_des_clips": [
+  {
+   "id": "coupure_interne",
+   "vu": "le plan saute vers une autre image : 30 clips sur 547, plus souvent en cadrage serré",
+   "controle": "rendu.py signale le pic de scdet (seuil d'usage 15)"
+  },
+  {
+   "id": "personnage_qui_s_evapore",
+   "vu": "reconnaissable au début, absent à la fin (Gros-Louis : 0,65 de ressemblance puis 0,10)",
+   "controle": "regarder la troisième image et la dernière seconde"
+  },
+  {
+   "id": "substitution_de_personnage",
+   "vu": "Dodoli seul là où le plan demandait Ti-Jacques, alors que le prompt nommait le bon",
+   "controle": "« Est-ce le bon ? » ; une nouvelle prise l'a corrigé 5 fois sur 6"
+  },
+  {
+   "id": "recopie_du_fond",
+   "vu": "la branche et la jungle de l'image de référence recopiées dans le plan",
+   "controle": "planche sur fond neutre ; « ignore the reference backdrop »"
+  },
+  {
+   "id": "decor_qui_remplace_le_plan",
+   "vu": "un village vu d'avion à la place d'un gros plan : le prompt listait six lieux",
+   "controle": "un seul lieu par plan, court"
+  },
+  {
+   "id": "derive_vers_le_paysage",
+   "vu": "lent dézoom vers le paysage, sans coupure : aucun détecteur ne le voit",
+   "controle": "comparer les trois images du clip"
+  },
+  {
+   "id": "heure_qui_change",
+   "vu": "du jour à la nuit étoilée en cinq secondes : le prompt disait les deux",
+   "controle": "une seule lumière par plan"
+  },
+  {
+   "id": "couleur_tiree_au_sort",
+   "vu": "Ti-Jacques bleu, vert, bleu dans une même scène : le prompt offrait quatre couleurs",
+   "controle": "une couleur par plan"
+  },
+  {
+   "id": "chimere",
+   "vu": "trois personnages fondus en une créature quand leurs fiches s'empilaient sur une image de départ",
+   "controle": "essayer --sans-fiches"
+  }
+ ],
+ "autres_lecons": [
+  "Décor avant personnage = personnage perdu : l'identité passe avant le décor.",
+  "Une négation dans un prompt fait apparaître la chose nommée : formuler au positif.",
+  "Le mot « tamarin » est lu comme le singe : écrire « highland cloud-forest tree ».",
+  "« gnarled » près d'un arbre appelle la jungle et ses singes.",
+  "Un plan abstrait (couleur, texture) sans sujet nommé invente une figure : nommer le personnage.",
+  "Compter les personnages attendus est le contrôle le plus fiable.",
+  "Juger en plein écran : sur vignette, les erreurs et les fausses alertes passent."
+ ]
+}

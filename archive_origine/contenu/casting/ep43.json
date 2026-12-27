@@ -1,0 +1,48 @@
+{
+ "episode_num": 43,
+ "episode_id": "ep_68517396b8b9",
+ "titre": "Le vol du Goéland",
+ "plans": 0,
+ "sha256": "0839584f361ffa07e11e79fd1823baa8e084b066a3928dc2d296b11ae75e6cc5",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "enfant, timbre clair et rond",
+    "age_range": "5-7 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité pétillante",
+     "émerveillement sincère"
+    ],
+    "direction_notes": "Garder les répliques courtes et directes, jamais démonstratives ; l'émerveillement passe par le souffle et le débit, pas par le volume. Aucune scène de danger ici : registre tout en douceur, contemplatif, très différent des épisodes d'action.",
+    "tts_hint": "voix enfant claire, débit vif mais chaleureux, légère montée mélodique en fin de question"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "jeune fille, timbre vif et assuré",
+    "age_range": "8-10 ans (voix)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "assurance de leader",
+     "brève vulnérabilité assumée"
+    ],
+    "direction_notes": "Directe et encourageante comme toujours, mais prévoir une couleur plus intime et retenue sur les scènes s7-s8 (le manque du grand large) : premier aperçu de sa vulnérabilité derrière l'audace habituelle, à jouer bas et sans emphase.",
+    "tts_hint": "voix jeune assurée, articulation nette, ralentir et adoucir sur les lignes s8"
+   },
+   {
+    "character": "Goéland",
+    "voice_type": "adulte, timbre rocailleux et grave, voix de grand voyageur",
+    "age_range": "adulte (voix)",
+    "accent": "neutre, légèrement salé, sans marqueur réunionnais (personnage de passage)",
+    "tone_references": [
+     "conteur fatigué mais habité",
+     "sagesse tranquille, jamais pompeuse"
+    ],
+    "direction_notes": "Voix éraillée par le sel et le vent en début d'épisode (scènes s3-s4), qui se détend et s'éclaircit légèrement à mesure qu'il récupère (s7 à s11) sans jamais perdre sa gravité de fond. Chaque réplique de récit doit sembler regarder très loin, au-delà de la scène — jamais adressée frontalement comme une leçon.",
+    "tts_hint": "voix adulte grave et légèrement éraillée, débit lent, pauses longues avant les lignes de récit"
+   }
+  ],
+  "recording_notes": "Épisode très peu dialogué (20 prises de parole) porté par le silence et l'ambiance sonore autant que par les voix : laisser de l'air avant et après chaque réplique du Goéland, en particulier sur s5/s7/s9 où le son cède la place aux visions d'embruns. Éviter tout surjeu emphatique sur les lignes de Zaza en s8 : la retenue est le point."
+ }
+}

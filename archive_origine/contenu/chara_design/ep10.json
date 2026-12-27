@@ -1,0 +1,104 @@
+{
+ "episode_num": 10,
+ "episode_id": "ep_e57323c1006b",
+ "titre": "Le mystère de la Plaine des Palmistes",
+ "plans": 0,
+ "sha256": "3c028d6d850c6e72138e448e8a1e7f4f58dba3157ae2dea8fde25bf96610dee9",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Jeune dodo (Raphus cucullatus) au corps rond et potelé, bec crochu massif, peau nue et plissée autour des yeux, ailes vestigiales minuscules plaquées contre le corps, pattes courtes et robustes, petite touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "duvet bleu ciel éclatant sur tête/dos/ailes",
+     "poitrine blanche en écailles duveteuses superposées",
+     "bec et peau nue orange-pêche",
+     "grands yeux marron foncé au regard direct et curieux",
+     "maladresse physique constante, y compris en pleine glissade (s10)",
+     "tient une tige sèche en travers du bec comme accessoire de « détective » (s2-s4)"
+    ],
+    "proportions": "chibi/bébé : tête surdimensionnée, corps rond, jambes courtes — silhouette stable, canon Ép.1, non modifiée",
+    "expression_range": "émerveillement devant les traces (s1) ; sérieux comique de détective (s2-s4) ; excitation à l'aperçu du 'monstre' (s6) ; surprise apaisée à la révélation (s7) ; joie débordante en pleine glissade (s10) ; tendresse simple en clôture (s11)",
+    "consistency_prompt": "A baby dodo bird character, anatomy clearly reading as a real dodo (Raphus cucullatus): large downward-hooked beak, bare wrinkled eye-patch skin, tiny vestigial wings, big rounded potbellied body, short sturdy legs, small curly tail tuft. Bright sky-blue downy plumage on head/neck/back/wings, bright white scalloped-feather chest and belly, warm orange-peach beak/eye-patch/legs, big round dark brown eyes with white catchlights. In this episode, playfully holding a long dry grass blade sideways in his beak like a detective's prop (s2-s4), later dusted with grass and damp earth after tumbling down a grassy slide (s10), without altering the base palette underneath. 3D Pixar/DreamWorks-style CGI render, hyper-detailed feather texture, extremely vivid rainbow-saturated colors, richly saturated, soft cinematic lighting, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Caméléon compact et trapu, yeux globuleux indépendants, queue préhensile enroulée, petites mains griffues.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau qui change de couleur avec l'émotion (vert=calme/curiosité, jaune=inquiétude, rouge=panique, doré=rire sincère)",
+     "queue qui s'enroule autour d'une tige de fougère quand nerveux",
+     "yeux qui bougent indépendamment, toujours en scan du danger",
+     "jamais de longues tirades — la couleur de peau porte l'émotion"
+    ],
+    "proportions": "corps rond et compact, tête proportionnellement grande, yeux surdimensionnés — identique au canon Ép.1, non modifié",
+    "expression_range": "vert paisible (s1, matin frais) ; jaune pâle puis jaune vif (inquiétude croissante, s1-s3) ; orange-rouge (fausse piste du piège, s4) ; rouge vif (panique au sommet de la fausse piste, s6) ; vert perplexe (révélation, s7) ; calme retrouvé (s9-s10) ; doré (rire sincère, s11)",
+    "consistency_prompt": "A cautious baby chameleon character, round compact plump body, oversized independently-swiveling eyes, curled prehensile tail, tiny clawed hands. Smooth glossy skin shifting color with emotion across this episode: base vivid emerald green, pale-to-vivid anxious yellow, alarmed orange-red for a mistaken theory, flashing alarm-red panic, and a warm golden hue for genuine laughter in the closing scene. Tail kept nervously curled around a dry fern stem through much of the episode. 3D Pixar/DreamWorks-style CGI render, extremely vivid rainbow-saturated colors, richly saturated, soft cinematic lighting, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Rikiki",
+    "silhouette": "Jeune tangue (tenrec) tout rond, plus petit et plus vif que Gros-Louis, corps couvert de piquants doux et pelucheux, petit museau pointu, pattes courtes toujours prêtes à détaler.",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#FFC107"
+    ],
+    "signature_traits": [
+     "touche de corail vif sur le bout des oreilles pour le distinguer au premier coup d'œil",
+     "toujours le premier à s'élancer sur la pente",
+     "se roule en boule parfaite pour glisser, jamais pour se protéger",
+     "parle vite, une réplique chasse l'autre"
+    ],
+    "proportions": "corps presque sphérique, plus petit et plus léger que Gros-Louis (Ép.2), pattes courtes conçues pour le sprint et le roulé-boulé",
+    "expression_range": "excitation permanente (introduction, s6-s7 hors-champ) ; panique comique bref (s8) ; fierté du plus rapide (s9-s10)",
+    "consistency_prompt": "A small, quick baby tenrec pup (tangue), cousin of the same round spiny-furred species as Gros-Louis but noticeably smaller, lighter and faster, never a copy of him. Round plump body covered in soft plush spines (soft-tipped and rounded, rendered like fuzzy quills), a small pointed snout, bright round eyes wide with mischievous excitement, short stubby legs mid-scamper. Warm brown and cream coloring like Gros-Louis, with a distinctive blush of bright coral on his ear-tips to tell him apart at a glance. Always first to dash up the grassy slide and curl into a ball to race down it. 3D Pixar/DreamWorks-style CGI render, extremely vivid rainbow-saturated colors, richly saturated, soft cinematic lighting, adorable and appealing (kawaii) character design, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Dodine",
+    "silhouette": "Jeune tangue tout rond, un peu plus potelée que Rikiki, corps couvert de piquants doux et pelucheux, toujours secouée d'un petit rire retenu.",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#FFC107"
+    ],
+    "signature_traits": [
+     "touche de teal (bleu-vert) sur le bout des oreilles",
+     "manque régulièrement de trahir le groupe en riant trop fort",
+     "rate volontiers ses virages en glissant, ce qui creuse les petits trous ronds dans l'herbe",
+     "rire contagieux, jamais moqueur"
+    ],
+    "proportions": "corps rond, légèrement plus potelé que Rikiki, pattes courtes, silhouette pensée pour rester lisible même roulée en boule tremblante de rire",
+    "expression_range": "fou rire à peine contenu depuis sa cachette (s3, hors-champ) ; panique comique (s8) ; fausse indignation joueuse (s9) ; insistance affectueuse (s10)",
+    "consistency_prompt": "A small, giggly baby tenrec pup (tangue), cousin of the same round spiny-furred species as Gros-Louis but smaller and plumper, never a copy of him. Round plump body covered in soft plush spines (soft-tipped and rounded, rendered like fuzzy quills), a small pointed snout, bright round eyes creased with barely-contained laughter, short stubby legs. Warm brown and cream coloring like Gros-Louis, with a distinctive dab of soft teal on her ear-tips to tell her apart at a glance. Caught mid-slide with a wobbly, joyful curve as she deliberately misses a turn, carving a little round dimple in the grassy track. 3D Pixar/DreamWorks-style CGI render, extremely vivid rainbow-saturated colors, richly saturated, soft cinematic lighting, adorable and appealing (kawaii) character design, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Velours",
+    "silhouette": "Jeune tangue tout rond, posture plus droite et plus digne que ses deux camarades, corps couvert de piquants doux et pelucheux, regard calme et évaluateur.",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#FFC107"
+    ],
+    "signature_traits": [
+     "touche de jaune doré sur le bout des oreilles",
+     "tient un décompte imaginaire des scores de glissade avec un sérieux absolu",
+     "ne panique jamais, même quand Rikiki et Dodine s'affolent",
+     "humour pince-sans-rire involontaire"
+    ],
+    "proportions": "corps rond, posture légèrement plus droite et immobile que Rikiki/Dodine, pattes courtes, silhouette pensée pour rester digne même en boule",
+    "expression_range": "flegme total en pleine panique du groupe (s8) ; sérieux de faux juge officiel (s9) ; calme inchangé du début à la fin",
+    "consistency_prompt": "A small baby tenrec pup (tangue), cousin of the same round spiny-furred species as Gros-Louis but smaller, holding himself with an unusually upright, dignified poise for his age, never a copy of Gros-Louis. Round plump body covered in soft plush spines (soft-tipped and rounded, rendered like fuzzy quills), a small pointed snout, calm evaluating round eyes, short stubby legs planted steady even while his friends panic around him. Warm brown and cream coloring like Gros-Louis, with a distinctive touch of golden-yellow on his ear-tips to tell him apart at a glance. Composed posture, unbothered even mid-chaos, quietly self-appointed referee of the group's sliding games. 3D Pixar/DreamWorks-style CGI render, extremely vivid rainbow-saturated colors, richly saturated, soft cinematic lighting, adorable and appealing (kawaii) character design, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Rikiki, Dodine et Velours sont des personnages NOUVEAUX (introduction canon Ép.10, distincts de Gros-Louis introduit à l'Ép.2) : produire une planche de tournage commune aux trois montrant l'état « en boule pour glisser » comme pose clé distincte de l'état « debout, dépliés », les trois devant rester reconnaissables comme la même espèce à distance (même silhouette générale, mêmes piquants brun-crème) et individuellement lisibles de près grâce à leur seule touche de couleur d'oreilles (corail=Rikiki, teal=Dodine, jaune doré=Velours). Dodoli et Ti-Jacques gardent leur design canon intact des Épisodes 1-2 — seules additions temporaires : la tige de détective au bec de Dodoli (s2-s4) et l'herbe/terre après glissade (s10-s11), jamais des modifications de palette de base."
+ }
+}

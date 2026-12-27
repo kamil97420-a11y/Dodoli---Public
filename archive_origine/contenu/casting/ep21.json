@@ -1,0 +1,37 @@
+{
+ "episode_num": 21,
+ "episode_id": "ep_ac878e217033",
+ "titre": "Le gardien des Lataniers",
+ "plans": 0,
+ "sha256": "8b8bad065dd400bf8d4a19178bd582d2fc7da79f917fc8a48694c979c33437d3",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "Voix d'enfant claire et ronde, timbre aigu mais chaleureux",
+    "age_range": "5-7 ans (voix d'enfant)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "essoufflement sincère et non surjoué sous la chaleur, jamais théâtral",
+     "curiosité désarmée face à un inconnu haut en couleur, sans once de méfiance"
+    ],
+    "direction_notes": "Dodoli reste toujours le naïf empressé canon, mais cet épisode le montre aussi physiquement éprouvé par la chaleur — sa voix doit porter une fatigue réelle et croissante entre s1 et s8 (débit plus lent, souffle plus court), avant de retrouver toute son énergie dès qu'il obtient la palme sèche en s10-s11. Sur 'Moi, je remarque. Vraiment.' (s9), ralentir nettement le débit et baisser le volume : c'est le moment le plus sincère de tout l'épisode, il ne doit jamais sonner comme une leçon récitée.",
+    "tts_hint": "pitch haut, débit qui ralentit progressivement de s1 à s8 pour simuler l'essoufflement, puis regain d'énergie net à partir de s10 ; pause avant 'Vraiment.' en s9"
+   },
+   {
+    "character": "Kréo",
+    "voice_type": "Voix vive et perchée, débit rapide et syncopé, léger grain nasillard sur les envolées fanfaronnes",
+    "age_range": "7-9 ans (voix piaillante, haut perchée)",
+    "accent": "créole réunionnais léger, plus chantant et pressé que celui de Dodoli",
+    "tone_references": [
+     "fanfaronnade joyeuse et rapide, jamais méchante ni condescendante",
+     "rire facile sur ses propres exploits, y compris quand ils ratent",
+     "chute brutale de registre en s9 — murmure vulnérable, presque à lui-même"
+    ],
+    "direction_notes": "Personnage introduit dans cet épisode : établir dès 'STOP ! Pas cette feuille-là !' (s4) un débit précipité et un timbre haut, presque piaillant — l'énergie d'un gecko qui parle plus vite qu'il ne pense. Le contraste avec 'Personne ne remarque jamais le gardien.' (s9) doit être total : voix basse, débit ralenti à l'extrême, aucun numéro. Remonter en flèche dès 'Suis-moi. J'ai une meilleure idée.' (s10), mais avec une fierté plus posée, moins criarde qu'au début de l'épisode — la frime a mûri en confiance réelle.",
+    "tts_hint": "pitch très haut et débit rapide par défaut ; chute nette de pitch et de volume, débit très lent, sur la réplique de vulnérabilité en s9 ; retour progressif à l'énergie de départ ensuite, avec un fond de calme nouveau"
+   }
+  ],
+  "recording_notes": "Épisode en tête-à-tête (Dodoli/Kréo uniquement) : prioriser une session commune pour s4 à s11 afin que les comédiens réagissent en direct l'un à l'autre — l'entrée explosive de Kréo (s4) et le rire partagé de s11 gagnent énormément à être enregistrés avec interaction réelle plutôt qu'en pistes séparées. Le virage de s9 (bascule fanfaron -> vulnérable) est le moment le plus délicat de la performance de Kréo dans cette introduction : prévoir plusieurs prises isolées, sans la pression du dialogue en direct, pour trouver le juste dosage entre pudeur et sincérité sans sombrer dans le pathos."
+ }
+}

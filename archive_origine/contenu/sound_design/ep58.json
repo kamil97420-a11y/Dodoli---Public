@@ -1,0 +1,237 @@
+{
+ "episode_num": 58,
+ "episode_id": "ep_a3dd60117a54",
+ "titre": "Le mystère des sources thermales",
+ "plans": 0,
+ "sha256": "afd40a1baf98e871cfc78ae457db3cbe0d94c83529a83aff3a01fc1bf8c11892",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre"
+     ],
+     "tone": "matinal, doux, curieux",
+     "timing_note": "entre en douceur sous la découverte du galet gravé, s'anime légèrement sur la décision de descendre"
+    },
+    "sfx": [
+     "crépitement des braises",
+     "bruissement des feuilles de lentilles",
+     "vent léger sur les remparts"
+    ],
+    "ambiance": "cirque de Cilaos à l'aube, calme et frais",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler léger"
+     ],
+     "tone": "avancée légère, curiosité en mouvement",
+     "timing_note": "rythme qui suit le pas pressé du trio"
+    },
+    "sfx": [
+     "pas sur la roche minérale",
+     "sifflement doux de vapeur",
+     "cri d'exploration de Zaza en vol"
+    ],
+    "ambiance": "sentier minéral, air chaud et légèrement soufré",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "une seule corde tenue"
+     ],
+     "tone": "suspens doux, jamais inquiétant",
+     "timing_note": "s'arrête net sur la réplique 'Ça correspond.'"
+    },
+    "sfx": [
+     "souffle rythmique de la fissure",
+     "crissement du galet contre la roche"
+    ],
+    "ambiance": "paroi de basalte qui respire, air chaud pulsé",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales (nappe grave)"
+     ],
+     "tone": "immersion, mystère chaleureux",
+     "timing_note": "nappe continue et discrète sous toute la descente"
+    },
+    "sfx": [
+     "goutte d'eau et son écho lointain",
+     "pas étouffés sur la roche humide"
+    ],
+    "ambiance": "premier boyau, lumière filtrée, air confiné",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "rouler sourd",
+      "quasi-silence"
+     ],
+     "tone": "tension brève et contenue",
+     "timing_note": "coupe presque totalement la musique juste avant le cri de Zaza, pour que l'écho qui suit frappe plus fort"
+    },
+    "sfx": [
+     "cri clair de Zaza",
+     "écho qui roule et s'amplifie",
+     "respirations retenues"
+    ],
+    "ambiance": "obscurité momentanée, silence pesant puis résolu",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales amples",
+      "kayamb discret"
+     ],
+     "tone": "émerveillement, ouverture soudaine",
+     "timing_note": "montée orchestrale au moment exact de la révélation de la cavité"
+    },
+    "sfx": [
+     "clapot de l'eau thermale",
+     "sifflement doux de la vapeur",
+     "écho ample de la cavité"
+    ],
+    "ambiance": "grande cavité thermale, vapeur dorée",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "bobre seul"
+     ],
+     "tone": "repos, chaleur, contemplation",
+     "timing_note": "très épuré, presque suspendu -- laisser respirer la scène"
+    },
+    "sfx": [
+     "clapot léger",
+     "souffle de vapeur régulier"
+    ],
+    "ambiance": "bassin chaud, calme quasi total",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "kayamb enjoué",
+      "rouler rythmé"
+     ],
+     "tone": "jeu, joie franche",
+     "timing_note": "rythme qui rebondit comme les échos eux-mêmes"
+    },
+    "sfx": [
+     "cris et rires multipliés en écho",
+     "battements d'ailes courts de Dodoli"
+    ],
+    "ambiance": "galerie de calcite résonnante",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "bobre grave"
+     ],
+     "tone": "révélation, confirmation",
+     "timing_note": "accord tenu au moment où le galet se superpose à la spirale de pierre"
+    },
+    "sfx": [
+     "écho profond de la grande cavité",
+     "raclement léger du galet contre la pierre"
+    ],
+    "ambiance": "cavité vaste, résonance minérale",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales aiguës et lointaines"
+     ],
+     "tone": "limite acceptée, détermination",
+     "timing_note": "s'éloigne et s'amenuise à mesure que Zaza redescend sans avoir atteint le sommet"
+    },
+    "sfx": [
+     "battements d'ailes de Zaza en montée",
+     "écho qui se perd vers le haut"
+    ],
+    "ambiance": "puits vertical, colonne de lumière lointaine",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "kayamb doux",
+      "bobre"
+     ],
+     "tone": "soulagement, satisfaction tranquille",
+     "timing_note": "thème simple et apaisé, sans dialogue pour le porter"
+    },
+    "sfx": [
+     "vent extérieur",
+     "pas dans la poussière"
+    ],
+    "ambiance": "sortie de grotte, lumière dorée de fin d'après-midi",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler",
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "clôture chaleureuse, ouverture vers la suite de la quête",
+     "timing_note": "l'ensemble instrumental se reforme progressivement, thème complet sur la dernière réplique"
+    },
+    "sfx": [
+     "crépitement du feu",
+     "grillons du soir",
+     "froissement des feuilles de lentilles"
+    ],
+    "ambiance": "campement au crépuscule, ciel étoilé naissant",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Dodoli - curiosité",
+    "description": "Motif ascendant simple au bobre, deux notes qui montent, joué chaque fois que Dodoli découvre quelque chose de nouveau (s6, s9)."
+   },
+   {
+    "character_or_theme": "Cavités thermales - écho de l'eau",
+    "description": "Nappe de cordes occidentales longues et réverbérées, imitant l'écho naturel des galeries, présente dès la première cavité thermale (s6) et jusqu'au puits de lumière (s10)."
+   },
+   {
+    "character_or_theme": "Ti-Jacques - couleur/émotion",
+    "description": "Kayamb joué en trémolo rapide et sec sur les moments de peau rouge (panique contenue, s5), qui ralentit et s'adoucit en rouler grave quand la peau revient au bleu calme (s9, s12)."
+   },
+   {
+    "character_or_theme": "La spirale incomplète",
+    "description": "Courte phrase de bobre qui se termine délibérément sans résolution -- jouée sur le galet gravé (s1) et reprise à l'identique, toujours inachevée, sur la spirale de pierre géante (s9), pour souligner que le mystère reste ouvert jusqu'à l'Épisode 60."
+   }
+  ]
+ }
+}

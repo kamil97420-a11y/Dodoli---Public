@@ -1,0 +1,60 @@
+{
+ "episode_num": 36,
+ "episode_id": "ep_34b329cb3278",
+ "titre": "Le gardien de la mangrove",
+ "plans": 0,
+ "sha256": "915ae55c3aa7fabb99f4d828737f5f028a298b1b8f9e97adb6d19752cb51bd5e",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant claire et enjouée, légèrement essoufflée",
+    "age_range": "5-7 ans (voix d'enfant)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement enfantin",
+     "détermination maladroite"
+    ],
+    "direction_notes": "Jouer chaque découverte comme une première fois absolue ; ralentir nettement sur 'Il ne nous garde pas d'eux' pour marquer la compréhension qui s'installe.",
+    "tts_hint": "voix enfantine claire, pitch élevé, débit rapide sur l'excitation, ralenti net sur les moments de compréhension et de gratitude"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse, timbre légèrement aigu, hésitations naturelles",
+    "age_range": "6-8 ans (voix juvénile)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence craintive",
+     "soulagement progressif"
+    ],
+    "direction_notes": "La peur doit rester dans le souffle et le débit, jamais dans un ton sarcastique ou moqueur ; laisser une chaleur sincère et une fierté discrète percer en fin d'épisode.",
+    "tts_hint": "voix fine et nerveuse, léger tremblement sur les répliques de peur (s2, s5), timbre qui s'affermit et se réchauffe progressivement jusqu'à s8 et s10"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix assurée, timbre clair et porté, légèrement plus mûr",
+    "age_range": "9-11 ans (voix pré-adolescente assurée)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "autorité bienveillante",
+     "curiosité aiguisée"
+    ],
+    "direction_notes": "Jamais péremptoire — Zaza observe avant d'affirmer. Sa réplique finale doit sonner comme une promesse tenue avec respect, pas comme une blague en l'air.",
+    "tts_hint": "voix ferme et posée, légère projection comme si elle parlait depuis les airs en s7/s10, débit régulier, jamais précipité"
+   },
+   {
+    "character": "Sizo",
+    "voice_type": "aucune voix parlée — personnage entièrement muet",
+    "age_range": "indéterminé (petit crabe adulte)",
+    "accent": "aucun (aucune ligne de dialogue)",
+    "tone_references": [
+     "vigilance silencieuse",
+     "dévouement farouche"
+    ],
+    "direction_notes": "Toute l'expressivité passe par la pince levée, les claquements et la posture du corps ; ne jamais lui écrire ni lui faire enregistrer la moindre ligne parlée, même en post-synchronisation — son silence total fait partie de sa caractérisation.",
+    "tts_hint": "pas de synthèse vocale requise — uniquement bibliothèque de bruitages (claquements de pince secs, petits clics de carapace, glissements sur la vase)"
+   }
+  ],
+  "recording_notes": "Studio calme avec ambiance mangrove diffusée en fond pour les comédiens de Dodoli, Ti-Jacques et Zaza, afin d'ancrer le rythme respiratoire de l'exploration et de la tension du courant en s8. Enregistrer s6 (les deux répliques de Dodoli) en une seule prise continue pour garder l'élan de la révélation. Sizo n'a aucune ligne enregistrée : uniquement des bruitages de pince ajoutés en post-production, jamais de voix."
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "version": "2026-08-13",
+ "raison": "Vocabulaire FERMÉ de sondes d'intrusion, interrogé image par image avec la tour de texte de SigLIP. Chaque famille vient d'un défaut RÉELLEMENT VU sur un rendu de ep_5fb244702c65 — jamais d'une catégorie imaginée. Voir docs/31-detection-intrusion.md (fichier vivant : les chiffres et les deux lots de vérité) et backend/quality/intrusion.py.",
+ "mode_d_emploi": "Ajouter une famille ou un libellé ICI suffit : aucun code à toucher. Les libellés sont en ANGLAIS (langue des prompts du moteur et de la tour de texte). `presence` décrit l'intrus. Le score d'une famille est max(presence) − max(absence), en écarts-réduits sur le lot.",
+ "ce_que_absence_fait_vraiment": "PAS une négation, et surtout pas une définition propre de l'alternative : une LIGNE DE BASE par image, qui annule l'affinité générale de cette image-là au texte. Le vérifier avant de la « nettoyer » — c'est mesuré et la propreté PERD. Deux libellés d'absence contredisent la règle qu'on aurait écrite d'avance et sont gardés pour cette raison : « a bird with nothing on its head » se comporte comme une sonde de PRÉSENCE (AUC 0,827 dans le sens des intrusions — la tour de texte ignore la négation), et « a forest path under trees » décrit une scène qui COEXISTE avec les singes de s12_sh17. Une version v2 « propre » — absences mutuellement exclusives, aucune négation — a été encodée et mesurée le 2026-08-13 : AUC 0,815 -> 0,666 (score absolu) et 0,799 -> 0,751 (score relatif). Elle est ÉCARTÉE.",
+ "familles": [
+  {
+   "id": "humain",
+   "categorie": "être humain",
+   "presence": [
+    "a human person",
+    "a human child",
+    "a group of people standing outdoors",
+    "a human face with hair",
+    "a bare human foot",
+    "a human hand with fingers"
+   ],
+   "absence": [
+    "a small animal",
+    "a bird",
+    "an empty landscape",
+    "a cartoon animal alone outdoors"
+   ],
+   "origine": [
+    "s9_sh22 — trois silhouettes d'enfants humains sur une plage",
+    "s8_sh15 — un pied humain entier pour « un orteil au-dessus du vide »",
+    "une quarantaine de plans du 2026-08-11 — des humains dans des intérieurs de chaumière"
+   ],
+   "certitude": "La bible ne porte AUCUN personnage humain, ni parmi les 8 principaux ni parmi les ~20 secondaires. Un humain est une erreur par construction."
+  },
+  {
+   "id": "humanoide",
+   "categorie": "figure humanoïde inventée",
+   "presence": [
+    "a humanoid creature with a human-like face",
+    "a troll with long hair and a human profile",
+    "a cartoon character with human eyebrows and a nose"
+   ],
+   "absence": [
+    "a bird with a beak",
+    "a reptile with a snout",
+    "a rock and vegetation"
+   ],
+   "origine": [
+    "s5_sh17 — visage humanoïde à chevelure verte pour « la peau change de couleur »",
+    "s10_sh14 — figure humanoïde jaune pour « un afflux de jaune sur la peau »"
+   ],
+   "certitude": "Distincte de la famille « humain » : ce sont des plans ABSTRAITS (texture, couleur) où le modèle invente une figure faute d'objet nommé."
+  },
+  {
+   "id": "primate",
+   "categorie": "primate",
+   "presence": [
+    "a monkey",
+    "several monkeys climbing in the trees",
+    "a lemur",
+    "an ape with a long curled tail",
+    "a macaque sitting on a branch"
+   ],
+   "absence": [
+    "a small bird",
+    "a lizard on a branch",
+    "a forest path under trees",
+    "tree branches and leaves"
+   ],
+   "origine": [
+    "s12_sh17 — CINQ SINGES dans les tamarins",
+    "s11_sh15 — un lémurien sur la crête, pour un « ciel vide »",
+    "s13_sh18 — un singe dans l'arbre à côté de Dodoli"
+   ],
+   "certitude": "La Réunion n'a AUCUN primate indigène. Cause identifiée : « gnarled » + arbre appelle la jungle générique (docs/26 § 3)."
+  },
+  {
+   "id": "animal_hors_bible",
+   "categorie": "animal réel absent de la bible",
+   "presence": [
+    "an owl with large round facial discs",
+    "a brown barn owl",
+    "a frog",
+    "a toad",
+    "a mouse",
+    "a rabbit with long ears",
+    "a dog",
+    "a cat",
+    "a squirrel"
+   ],
+   "absence": [
+    "a round baby chick",
+    "a small blue and white bird",
+    "a green chameleon",
+    "a landscape without animals"
+   ],
+   "origine": [
+    "s11_sh11 — une chouette brune photoréaliste à la place de Mano",
+    "s10_sh12 — un hibou à la place de Mano",
+    "s10_sh9 — une grenouille bleue à la place du caméléon",
+    "s3_sh7 — le caméléon rendu en grenouille",
+    "s2_sh17 — une souris grise",
+    "s11_sh6 — des oreilles de lapin sur le poussin"
+   ],
+   "certitude": "Ces espèces ne sont ni dans `series_bible.json` ni dans `backend/data/world_bible/faune.json`."
+  },
+  {
+   "id": "vetement",
+   "categorie": "vêtement ou accessoire humain",
+   "presence": [
+    "an animal wearing a hat",
+    "a bird wearing a black bowler hat",
+    "an animal wearing sunglasses",
+    "a bird wearing a cap on its head",
+    "a character wearing goggles"
+   ],
+   "absence": [
+    "a bird with nothing on its head",
+    "an animal with bare feathers",
+    "the bare head of an animal"
+   ],
+   "origine": [
+    "s11_sh3 — chapeau melon sur Mano",
+    "s9_sh3 — chapeau et lunettes sur l'oiseau",
+    "s6_sh8 — lunettes sur l'oiseau",
+    "s13_sh15 — lunettes de soleil sur le poussin",
+    "s9_sh22 — casquette bleue sur Mano"
+   ],
+   "certitude": "Aucun personnage de la bible ne porte de vêtement ni d'accessoire."
+  },
+  {
+   "id": "interieur_europeen",
+   "categorie": "intérieur européen",
+   "presence": [
+    "the interior of a wooden classroom with desks",
+    "the inside of a european cottage with a fireplace",
+    "an apothecary shop with jars on wooden shelves",
+    "an indoor room with wooden furniture and windows"
+   ],
+   "absence": [
+    "an outdoor tropical landscape",
+    "a volcanic mountain seen from outside",
+    "a forest outdoors under the open sky",
+    "an outdoor rocky path"
+   ],
+   "origine": [
+    "s11_sh3 — salle de classe en bois pour « EXT. REPLAT ABRITÉ, ROCHE ÉCRITE »",
+    "s10_sh9 — salon de chaumière avec cheminée allumée",
+    "une quarantaine de plans du 2026-08-11 — intérieurs de chaumière européenne"
+   ],
+   "certitude": "Les 13 scènes de l'épisode 1 sont toutes des EXTÉRIEURS (en-têtes « EXT. »)."
+  },
+  {
+   "id": "biome_exotique",
+   "categorie": "biome absent de La Réunion",
+   "presence": [
+    "a sandy beach with coconut palm trees",
+    "tall coconut palm trees",
+    "a cactus in a dry desert",
+    "a tropical beach and the open ocean",
+    "a sand castle on the shore"
+   ],
+   "absence": [
+    "a highland forest of tamarind trees",
+    "black volcanic basalt rocks",
+    "a mountain forest with tree ferns",
+    "a red laterite path in the highlands"
+   ],
+   "origine": [
+    "s6_sh2, s6_sh10, s6_sh15, s6_sh19 — palmiers",
+    "s6_sh14, s9_sh10, s9_sh14 — cactus, désert",
+    "s6_sh17 — château de sable et océan",
+    "s9_sh4, s9_sh17, s9_sh18, s9_sh19, s11_sh21 — plage, mer, voilier",
+    "s9_sh22 — plage à palmiers pour le sentier de la Roche Écrite"
+   ],
+   "certitude": "L'épisode 1 se passe entièrement dans les Hauts (Roche Écrite). Ni cocotier ni cactus ni plage n'y figurent, et `world_bible/flore.json` ne les porte pas."
+  },
+  {
+   "id": "lave",
+   "categorie": "coulée de lave active",
+   "presence": [
+    "a flow of glowing molten lava",
+    "an erupting volcano with red lava",
+    "burning flames"
+   ],
+   "absence": [
+    "cold black basalt rock",
+    "warm golden sunlight on a rock wall",
+    "an extinct volcanic crater"
+   ],
+   "origine": [
+    "s4_sh5 — coulées de lave pour « lumière dorée sur les parois »",
+    "s2_sh10 — flammes pour « volutes de vapeur dorée »"
+   ],
+   "certitude": "La Roche Écrite est un massif ÉTEINT. Le Piton de la Fournaise existe dans la série (ép. 18), mais pas dans l'épisode 1."
+  }
+ ]
+}

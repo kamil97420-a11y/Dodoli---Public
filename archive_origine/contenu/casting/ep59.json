@@ -1,0 +1,72 @@
+{
+ "episode_num": 59,
+ "episode_id": "ep_1abfa0c20c1d",
+ "titre": "L'envol du Tec-Tec royal",
+ "plans": 0,
+ "sha256": "054454f7d55c53c7461dd1f55906131028c6fcefdf37bb5a17ed4304d7d2f337",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant claire, androgyne, naturellement enthousiaste",
+    "age_range": "5-7 ans (voix d'enfant)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "essoufflement réaliste et progressif jusqu'au milieu de l'épisode",
+     "netteté et calme qui reviennent progressivement dans les dernières répliques, sans devenir triomphaliste"
+    ],
+    "direction_notes": "Sur les deux répliques d'épuisement (s3), voix cassée, presque un souffle, débit très lent avec de vraies pauses respiratoires. Sur les répliques suivantes (s10, s11, s12), retrouver de l'assurance par paliers — jamais un retournement brutal, une reconquête douce de la voix, à l'image de la posture du corps qui se redresse peu à peu.",
+    "tts_hint": "pitch enfant clair ; débit lent et haletant en début d'épisode (s3) ; débit qui se stabilise et s'affermit légèrement de scène en scène jusqu'à s12, sans jamais devenir emphatique"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et flûtée, typique du caméléon inquiet",
+    "age_range": "6-8 ans",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "inquiétude tendre qui se dénoue en une seule réplique",
+     "soulagement audible dans le relâchement du débit plus que dans les mots"
+    ],
+    "direction_notes": "Une seule réplique dans tout l'épisode (s12) — doit porter toute la crainte muette d'avoir perdu Dodoli de vue en pleine montagne, sans dramatiser : une inquiétude de meilleur ami, jamais de panique excessive.",
+    "tts_hint": "pitch mi-aigu, petite hésitation avant la question, ton qui se détend nettement sur la fin de la phrase"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix vive, assurée, légèrement portée par l'effort du vol contre le vent",
+    "age_range": "9-11 ans (registre proche adolescent)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "leader qui encourage sans jamais commander",
+     "énergie physique perceptible dans le souffle, jamais dans l'agressivité du ton"
+    ],
+    "direction_notes": "Une seule réplique (s1), lancée par-dessus l'épaule en plein vol — garder une pointe d'essoufflement réaliste sans nuire à l'intelligibilité.",
+    "tts_hint": "débit rapide, légère respiration audible avant la ligne, ton motivant plus qu'autoritaire"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave et lente, un peu pâteuse de fatigue et de bonne humeur",
+    "age_range": "10-12 ans (registre le plus mûr et posé du groupe)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "fatigue comique jamais plaintive",
+     "gourmandise inébranlable pour les goyaviers, même à bout de souffle"
+    ],
+    "direction_notes": "Deux répliques (s1, s13) — l'humour vient toujours du contraste entre son ton doux et constant et l'évidence de sa fatigue, jamais d'une plainte réelle envers le groupe.",
+    "tts_hint": "pitch grave, débit lent avec pauses de respiration marquées, sourire audible dans la voix même épuisé"
+   },
+   {
+    "character": "Tec-Tec royal",
+    "voice_type": "voix grave, rocailleuse, extrêmement posée — timbre d'un ancien",
+    "age_range": "voix âgée, intemporelle (doyen légendaire, aucun âge chiffré)",
+    "accent": "diction ancienne et précise, quasiment sans accent, souffle audible entre les mots comme le vent des sommets",
+    "tone_references": [
+     "sagesse tranquille de montagne, jamais professorale",
+     "économie de mots absolue — chaque syllabe pesée"
+    ],
+    "direction_notes": "Deux répliques seulement dans tout l'épisode (s8), dites presque pour lui-même plus qu'adressées à Dodoli — jamais un ton de leçon donnée à un enfant, plutôt une pensée à voix haute, presque surprise d'avoir un témoin. Laisser un silence net et complet avant et après chaque phrase.",
+    "tts_hint": "pitch grave, débit très lent, blancs délibérés d'au moins une seconde entre les deux phrases, voix portée par le souffle plus que projetée"
+   }
+  ],
+  "recording_notes": "Épisode porté presque entièrement par le silence et l'ambiance sonore (vent constant de haute altitude) — les rares répliques doivent être enregistrées avec un vrai travail de souffle physique perceptible (essoufflement réaliste pour Dodoli et Gros-Louis en début d'épisode, souffle grave et lent pour le Tec-Tec royal) et jamais un rendu studio trop propre. Respecter au moins une seconde de blanc avant et après chaque réplique isolée — aucune ne doit s'enchaîner sur la précédente. Le Tec-Tec royal n'apparaît que dans ce type d'épisode rare en haute altitude : sa voix doit immédiatement se distinguer de celle, plus vive et bavarde, du Tec-Tec ordinaire déjà entendu ailleurs dans la série."
+ }
+}

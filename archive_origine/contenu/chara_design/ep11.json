@@ -1,0 +1,66 @@
+{
+ "episode_num": 11,
+ "episode_id": "ep_6657a9e43869",
+ "titre": "Le vol du Papangue",
+ "plans": 0,
+ "sha256": "ead90b458dc1ad78a617129124253cddef0a978adb4c556dc88ccac1a89dda3a",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Petit dodo rond au bec crochu massif, peau nue autour des yeux, ailes vestigiales minuscules plaquées contre le corps, pattes courtes mais visiblement robustes, touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "duvet bleu ciel vif sur tête, dos et petites ailes",
+     "poitrine blanche en plumes superposées façon coquillage",
+     "bec crochu et peau nue autour des yeux orange-pêche",
+     "pattes et pieds orange-pêche, courts mais nettement puissants"
+    ],
+    "proportions": "Silhouette bébé/chibi : tête et yeux surdimensionnés, corps rond et potelé, pattes courtes mais dessinées pour lire comme solides et musclées — jamais graciles ni fines.",
+    "expression_range": "Émerveillement franc, détermination inébranlable même juste après une chute, fierté physique sans retenue, jamais de tristesse prolongée — l'échec se lit comme un tremplin, pas un chagrin.",
+    "consistency_prompt": "A baby dodo bird character (Raphus cucullatus anatomy): large heavy downward-hooked orange-peach beak, bare wrinkled orange-peach skin patch around each big round dark brown eye, bright sky-blue downy plumage on head/neck/back/tiny vestigial wings pinned flat to the sides, bright white chest and belly in layered scalloped feathers, short sturdy orange-peach legs built for running and climbing rather than flying, small curly tail-feather tuft. In this episode, emphasize the powerful, sure-footed stance of the legs during running and jumping through fern undergrowth — his true gift. 3D Pixar/DreamWorks CGI movie-quality render, hyper-detailed photoreal feather texture, extremely vivid rainbow-saturated colors, vivid throughout or muted, soft cinematic lighting, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Paille-en-queue trapu à tête surdimensionnée, capuchon bleu ciel, visage blanc, bec orange robuste légèrement courbé, longues plumes de queue en dégradé bleu-violet-magenta, pattes fines faites pour se percher plutôt que pour marcher.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "capuchon et épaules bleu ciel lissé",
+     "visage blanc avec une petite marque rose sur chaque joue",
+     "longues plumes de queue en dégradé bleu → violet → magenta",
+     "bec et pattes orange, poitrine bombée en posture fière"
+    ],
+    "proportions": "Corps rond compact, tête surdimensionnée comme le reste du cast ; silhouette très élégante et stable en vol, visiblement moins assurée et gracieuse une fois posée au sol sur ses pattes fines — contraste central de son design dans cet épisode.",
+    "expression_range": "Assurance joueuse et rire chaleureux jamais moqueur, brève gêne attendrissante quand elle perd l'équilibre au sol, admiration sincère et sans condescendance envers un talent différent du sien.",
+    "consistency_prompt": "A bold baby paille-en-queue (red-tailed tropicbird) character, stylized reinvention rather than literal field-guide rendering: sky-blue downy hood over crown and nape, snow-white face with round dark eyes and a small rosy blush mark on each cheek (no dark eye-mask), stout warm orange beak gently curved down, white throat/chest/belly in soft scalloped feathers, wings folded in a vivid gradient from sky-blue at the shoulder through violet to vibrant magenta-pink at the long outer tail feathers, sturdy orange legs and feet. In this episode, contrast her perfect aerial elegance with a comically unsteady, wings-out-for-balance gait when walking on uneven rocky ground. 3D Pixar/DreamWorks CGI movie-quality render, hyper-detailed photoreal feather texture, extremely vivid rainbow-saturated colors, vivid throughout or muted, soft cinematic lighting, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Mano le Papangue",
+    "silhouette": "Rapace endémique massif mais au visage rond et juvénile malgré sa dignité, ailes larges, bec crochu, se pose avec un bruissement d'ailes puissant.",
+    "palette": [
+     "#8D6E63",
+     "#4E342E",
+     "#FFF3E0"
+    ],
+    "signature_traits": [
+     "plumage brun doré strié",
+     "poitrine striée pâle",
+     "regard ambre perçant et calme",
+     "silhouette suspendue, presque immobile en vol plané"
+    ],
+    "proportions": "Corps rond et robuste malgré la large envergure, tête proportionnellement plus grande et plus ronde que chez un vrai papangue adulte, pour rester fidèle au design attachant du reste du cast.",
+    "expression_range": "Calme énigmatique quasi permanent, dignité tranquille, très rare éclat de satisfaction discrète — comme à la toute fin de cet épisode.",
+    "consistency_prompt": "A wise, majestic baby-faced Réunion harrier (papangue) character, dignified despite the round, appealing proportions typical of this cast: round sturdy body, broad expressive wings, sharp golden-brown streaked plumage with pale streaked chest, piercing wise amber eyes, hooked beak held with calm dignity. Perched high on a branch or cliff edge, wings partly spread, serene and enigmatic expression. 3D Pixar/DreamWorks CGI movie-quality render, hyper-detailed photoreal feather texture, extremely vivid rainbow-saturated colors, vivid throughout or muted, soft cinematic lighting, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Les trois personnages figurent déjà au catalogue canon (backend/canon/storyboard.py::DodoliCharacters) — palettes et anatomie reprises à l'identique, aucune réinvention. Zaza fait ici sa toute première apparition à l'écran dans la continuité de la série : veiller à ce que son turnaround insiste autant sur son élégance en vol que sur sa maladresse volontaire au sol, contraste qui porte tout le thème de l'épisode."
+ }
+}

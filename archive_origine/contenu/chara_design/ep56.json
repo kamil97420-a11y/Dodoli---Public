@@ -1,0 +1,84 @@
+{
+ "episode_num": 56,
+ "episode_id": "ep_1cd7d8fba6ef",
+ "titre": "Bienvenue à Cilaos",
+ "plans": 0,
+ "sha256": "7ce1cffb9360eec1cba0edd760b5f4c4c33c1fac5e21e9b73c77c7f7b563d66a",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Petit dodo trapu au ventre rond, bec massif recourbé vers le bas, peau nue et plissée autour des yeux, ailes vestigiales minuscules plaquées contre le corps, pattes courtes et robustes, petite touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "bec crochu orange massif",
+     "peau nue orange autour des yeux",
+     "ailes vestigiales non fonctionnelles",
+     "duvet bleu ciel tête/dos/ailes, poitrine blanche à plumes écaillées"
+    ],
+    "proportions": "Proportions bébé chibi : tête et yeux surdimensionnés, corps rond et potelé, plus enfantin qu'un dodo adulte, mais silhouette anatomique du dodo strictement conservée (bec, peau nue, ailes, touffe de queue).",
+    "expression_range": "Dans cet épisode : émerveillement silencieux, bouche entrouverte, regard qui suit lentement l'horizon doré ; tendresse recueillie en tenant la Pierre de la Terre entre ses ailes (s10) ; somnolence paisible dans les dernières scènes.",
+    "consistency_prompt": "Baby dodo (Raphus cucullatus) character, thick downward-hooked orange beak, bare wrinkled orange skin patch around each eye, tiny vestigial wings tucked at sides, sky-blue downy plumage on head/neck/back/wings, bright white scalloped-feather chest and belly, orange legs and feet, curly tail-tuft, big round dark brown eyes with bright catchlights, expression softened into quiet golden-hour wonder rather than his usual energetic enthusiasm. Exact palette #4FC3E8 / #FAFAF5 / #F2924A only — never a different plumage color. 3D Pixar/DreamWorks CGI, hyper-detailed feather texture, extremely vivid rainbow-saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Petit caméléon rond et compact, yeux globuleux indépendants, queue préhensile enroulée, petites mains griffues agrippant une branche ou un rocher.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau qui change de couleur avec l'émotion (base verte)",
+     "yeux qui pivotent indépendamment l'un de l'autre",
+     "queue enroulée en spirale",
+     "posture toujours prête à se figer"
+    ],
+    "proportions": "Corps rond et trapu, tête légèrement plus petite que Dodoli mais yeux tout aussi surdimensionnés ; silhouette compacte, jamais élancée.",
+    "expression_range": "Dans cet épisode : vert doré inédit à la découverte du cirque embrasé (s4), vert calme stable tout au long de la descente et des terrasses, bleu profond et tranquille en fin de soirée (s11) — aucune trace de rouge panique de tout l'épisode.",
+    "consistency_prompt": "Baby chameleon character, round compact plump body, oversized independently-swiveling eyes, curled prehensile tail, smooth glossy skin visibly shifting color with emotion. Base color vivid green #7CB342, deeper green #558B2F in shadow/calm states, golden-yellow accent #FFD54F glowing warmer than usual under the golden-hour light of Cilaos — but the resting base must always read as this green, never a fear-red in this episode. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Paille-en-queue trapu à tête surdimensionnée, capuchon bleu ciel sur la nuque, face blanche, long bec orange incurvé, longues plumes caudales en dégradé qui flottent derrière elle en vol.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "capuchon bleu ciel duveteux",
+     "face blanche sans masque sombre",
+     "plumes de queue en dégradé bleu-violet-magenta",
+     "posture fière, poitrine bombée"
+    ],
+    "proportions": "Corps compact et rond, tête surdimensionnée comme le reste du casting, longues plumes caudales qui rallongent visuellement la silhouette en vol sans jamais l'affiner.",
+    "expression_range": "Dans cet épisode : vol suspendu, ailes figées à mi-battement devant l'immensité (s2) ; posture posée et silencieuse plutôt que fière et affirmée ; geste tendre et rare posée sur l'épaule de Gros-Louis (s8).",
+    "consistency_prompt": "Baby red-tailed tropicbird (paille-en-queue) character, round compact body with oversized head, sky-blue downy hood over crown and nape, snow-white face with no dark eye-mask, stout orange beak gently curved down, white scalloped chest, wings folded in a gradient from sky-blue through violet to vibrant magenta-pink at the long outer tail feathers, orange legs, here shown unusually still and quiet rather than in her usual confident chest-forward stance. Exact palette #57C8EC / #FF6FA5 / #F5923E only. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Gros-Louis",
+    "silhouette": "Tangue très rond, corps couvert de piquants doux et duveteux, museau pointu, pattes courtes et trapues, capable de se rouler en boule parfaite.",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#8BC34A"
+    ],
+    "signature_traits": [
+     "corps rond couvert de piquants jamais piquants au toucher visuel",
+     "petit museau pointu",
+     "aptitude à se rouler en boule protectrice",
+     "porte le petit sac tressé contenant la Pierre d'Harmonie de la Terre dans cet épisode, cogné contre son flanc en marchant"
+    ],
+    "proportions": "Le plus rond et le plus massif du groupe, tête proportionnellement plus petite par rapport au corps que les autres personnages, pattes très courtes presque invisibles sous le corps.",
+    "expression_range": "Dans cet épisode : soulagement physique sincère en fin de corniche (s1), émerveillement gourmand bouche entrouverte devant le cirque et les terrasses, contentement placide en se lovant contre la roche tiède du soir (s9).",
+    "consistency_prompt": "Baby tenrec (tangue) character, very round plump body covered in soft plush-looking spines (soft-tipped and rounded), small pointed snout, tiny half-closed content eyes, short stubby legs, capable of curling into a perfect protective ball, here carrying a small woven pouch bumping against his round flank. Palette #A1887F / #6D4C41 with #8BC34A accent (fresh leaf green) only. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Les quatre personnages sont déjà établis (introduits Épisodes 1, 2 et 13) : reprendre strictement les palettes canon ci-dessus sans variation, y compris dans la lumière dorée et rasante propre à cet épisode — la couleur de peau/plumage ne change jamais, seule la lumière ambiante la teinte. Aucun nouveau personnage introduit dans cet épisode contrairement à l'Épisode 50 (Chouchou) : Cilaos reste pour l'instant inhabité de personnage secondaire nommé, conformément à season3_quest_bible.md qui réserve la découverte de figures locales aux épisodes suivants. Les teintes de peau de Ti-Jacques restent l'unique variable mobile chez les quatre héros, mais sans jamais virer au rouge de panique dans cet épisode sans conflit."
+ }
+}

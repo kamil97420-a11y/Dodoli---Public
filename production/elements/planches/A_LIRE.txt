@@ -1,0 +1,12 @@
+Planches adoptées par Kamil. Un fichier par élément, au nom exact de l'élément (liste : ../elements.json) :
+  TiJacques.png, OeufDore.png, L02.png ...
+  STYLE.png (facultatif) : une image validée qui donne le rendu de la série ; elle part avec chaque plan.
+
+outils/rendu.py prend la planche d'ici si elle existe, sinon l'image officielle (../references/).
+Les essais arrivent dans essais/ (python outils/rendu.py planche --element X --accord "...") : aucun n'est
+utilisé tant que Kamil ne l'a pas copié ici lui-même. Formats : .png, .jpg, .jpeg, .webp.
+Chaque essai payé a sa ligne dans essais/journal.csv, écrite avant l'envoi (prompt exact, image jointe, modèle,
+accord) ; la réponse brute de la commande est dans essais/envois/. Trois essais par élément, puis décision de Kamil
+(--encore). Estimation : --cout. Crédits lus dans Higgsfield : python outils/rendu.py noter --image X_v1.png --credits N.
+Un essai resté sans résultat ne se relance pas : python outils/rendu.py reprendre --image X_v1.png.
+Une planche redessine le personnage : si elle le déforme, ne pas l'adopter, l'image officielle reste.

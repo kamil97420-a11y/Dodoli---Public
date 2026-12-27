@@ -1,0 +1,96 @@
+{
+ "episode_num": 22,
+ "episode_id": "ep_4f2a9b44de4c",
+ "titre": "Le sentier des souvenirs",
+ "plans": 0,
+ "sha256": "5cbd06762b7b5d192e69961fb3f615295efcaf6031fe60ca45377fa442409fe7",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Jeune dodo rond, gros bec crochu orange-pêche, tache de peau nue autour des yeux, ailes vestigiales collées au corps, pattes courtes et robustes, touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "duvet bleu ciel dominant",
+     "poitrine blanche écaillée",
+     "bec et peau nue orange"
+    ],
+    "proportions": "Chibi enfantin : tête et yeux surdimensionnés, corps rond potelé, pattes courtes.",
+    "expression_range": "De la tête basse et pattes plantées au sol (doute, s2) au sourire qui remonte jusqu'aux yeux et au pas assuré (résolution, s16).",
+    "consistency_prompt": "Baby dodo (Raphus cucullatus) character, bright sky-blue downy plumage on head/neck/back, bright white scalloped chest and belly, warm orange-peach hooked beak and bare eye-patch skin, tiny vestigial wings tucked to the sides, short sturdy orange-peach legs, small curly tail-tuft of feathers. Big round dark brown eyes, bright white catchlights. 3D Pixar/DreamWorks CGI quality, vivid non-naturalistic saturated colors, vivid throughout or muted."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Petit caméléon compact, yeux globuleux indépendants, queue préhensile enroulée, petites mains griffues.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau changeante avec l'émotion (vert=calme, jaune=pensif, rouge=panique, bleu=sérénité)",
+     "yeux qui pivotent chacun indépendamment"
+    ],
+    "proportions": "Corps rond compact, tête large, queue enroulée aussi longue que le corps.",
+    "expression_range": "Vert pensif tacheté de jaune pendant les souvenirs (s3, s5) à bleu calme et tranquille en scène finale (s16).",
+    "consistency_prompt": "Baby chameleon character, round compact plump body, oversized independently-swiveling eyes, curled prehensile tail, tiny clawed hands. Smooth glossy skin shifting color with emotion — base vivid emerald green, pensive pale yellow, calming turquoise-blue when reassured. 3D Pixar/DreamWorks CGI quality, vivid rainbow-saturated colors, never muted."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "Paille-en-queue au corps rond, capuche de duvet bleu ciel, face blanche, longues plumes caudales en dégradé bleu-violet-magenta.",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "dégradé de plumes caudales bleu vers magenta",
+     "bec orange incurvé",
+     "posture de leader, poitrine bombée"
+    ],
+    "proportions": "Corps compact rond, tête surdimensionnée, longues plumes caudales fines en éventail.",
+    "expression_range": "Perspicacité directe et affectueuse (s6) à fierté calme posée bien droite en soutien silencieux (s16).",
+    "consistency_prompt": "Baby red-tailed tropicbird (paille-en-queue) character, sky-blue downy hood, snow-white face with no dark mask, stout curved orange beak, white scalloped chest, tail feathers gradient sky-blue to violet to vibrant magenta, confident chest-forward stance. 3D Pixar/DreamWorks CGI quality, vivid rainbow-saturated colors, never muted."
+   },
+   {
+    "name": "Gros-Louis",
+    "silhouette": "Tangue très rond, piquants doux couleur brun-crème, petit museau pointu, pattes courtes.",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#8BC34A"
+    ],
+    "signature_traits": [
+     "capacité à se rouler en boule protectrice",
+     "goyavier toujours à portée de patte",
+     "sourire doux et lent"
+    ],
+    "proportions": "Corps très rond et potelé, tête petite proportionnellement, pattes courtes et trapues.",
+    "expression_range": "Silence somnolent habituel qui cède, dans cet épisode, à une solennité inhabituelle et une fierté tranquille (s9, s11, s13).",
+    "consistency_prompt": "Round plump baby tenrec (tangue) character, soft plush brown-and-cream spines, small pointed snout, short stubby legs, holding a ripe guava, content easygoing expression shifting to unusually solemn warmth. 3D Pixar/DreamWorks CGI quality, vivid rainbow-saturated colors, never muted."
+   },
+   {
+    "name": "Mano le Papangue",
+    "silhouette": "Rapace ample, plumage brun doré strié, œil ambré perçant, bec crochu.",
+    "palette": [
+     "#8D6E63",
+     "#4E342E",
+     "#FFF3E0"
+    ],
+    "signature_traits": [
+     "ailes larges déployées avec dignité",
+     "regard qui semble avoir vu passer des générations",
+     "parle peu, chaque mot pesé"
+    ],
+    "proportions": "Corps rond mais digne, ailes larges proportionnellement au corps, silhouette imposante malgré les proportions enfantines du style.",
+    "expression_range": "Immobilité patiente à l'arrivée (s14) à regard qui s'attarde avec une tendresse contenue avant l'envol final (s16).",
+    "consistency_prompt": "Wise majestic baby-faced Réunion harrier (papangue) character, round sturdy body, broad golden-brown streaked wings, piercing amber eyes, hooked beak held with calm dignity. 3D Pixar/DreamWorks CGI quality, vivid rainbow-saturated colors, never muted, dignified despite round appealing proportions."
+   }
+  ],
+  "turnaround_notes": "Aucun personnage n'a de nouvelle apparence dans cet épisode — reprendre strictement les model-sheets déjà validés (Ép.1, 2, 9, 11, 13, 18). Les flash-backs doivent montrer les mêmes designs, sans variation d'âge ni de proportions, seule la lumière change (teinte dorée de mémoire)."
+ }
+}

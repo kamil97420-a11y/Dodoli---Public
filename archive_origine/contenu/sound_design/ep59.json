@@ -1,0 +1,244 @@
+{
+ "episode_num": 59,
+ "episode_id": "ep_1abfa0c20c1d",
+ "titre": "L'envol du Tec-Tec royal",
+ "plans": 0,
+ "sha256": "f7033c61f11255ba90c09edab89d35ee49aab9aa25073cd33d6cb084639839a4",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales (nappe grave)",
+      "bobre (drone discret)"
+     ],
+     "tone": "tendu, essoufflé, marche lente et lourde",
+     "timing_note": "entre en fondu sous le vent dès les premiers pas, s'efface presque totalement avant la réplique de Zaza"
+    },
+    "sfx": [
+     "vent continu et froid",
+     "pas sur la roche",
+     "souffle court des quatre personnages",
+     "galet lointain qui roule"
+    ],
+    "ambiance": "vent de crête ininterrompu, aucun chant d'oiseau, aucun bruissement végétal — pas d'arbres à cette altitude",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "bobre (une seule note tenue)"
+     ],
+     "tone": "isolement",
+     "timing_note": "la musique se retire presque totalement, ne laisse que le vent porter la scène"
+    },
+    "sfx": [
+     "vent",
+     "pas de Dodoli de plus en plus lents et lourds",
+     "un caillou qui roule sous une patte"
+    ],
+    "ambiance": "vent seul, silence des amis disparus autour de l'éperon rocheux",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [],
+     "tone": "silence",
+     "timing_note": "aucune musique — seul le vent porte la scène jusqu'à la réplique de Dodoli, puis silence total après ses mots"
+    },
+    "sfx": [
+     "vent qui forcit légèrement",
+     "souffle haletant de Dodoli",
+     "un frisson de plumes"
+    ],
+    "ambiance": "silence quasi complet hormis le vent — creux émotionnel du récit",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "bobre (note grave et tenue)",
+      "cordes occidentales (accord suspendu)"
+     ],
+     "tone": "solennel, révérencieux",
+     "timing_note": "entrée discrète de la musique au moment exact où le Tec-Tec royal est révélé, jamais avant"
+    },
+    "sfx": [
+     "vent qui frappe le promontoire de plein fouet",
+     "un cri de tec-tec lointain, unique"
+    ],
+    "ambiance": "vent nettement plus violent sur ce promontoire exposé qu'à l'abri du renfoncement",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales (montée courte puis chute)"
+     ],
+     "tone": "effort, échec",
+     "timing_note": "la musique monte avec l'élan puis retombe brutalement avec la chute, coupe sèche"
+    },
+    "sfx": [
+     "battement d'ailes puissant",
+     "rafale de vent",
+     "impact sourd contre la roche",
+     "froissement de plumes"
+    ],
+    "ambiance": "vent en rafales irrégulières et imprévisibles",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [],
+     "tone": "attention suspendue",
+     "timing_note": "aucune musique, seule la respiration de Dodoli qui se calme peu à peu"
+    },
+    "sfx": [
+     "vent",
+     "souffle de Dodoli qui ralentit"
+    ],
+    "ambiance": "silence habité — la scène retient son souffle",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales (variation plus tendue que s5)",
+      "bobre"
+     ],
+     "tone": "persévérance sous tension",
+     "timing_note": "reprend le motif de s5 mais plus insistant, coupé net à l'impact contre l'arête de pierre"
+    },
+    "sfx": [
+     "battement d'ailes",
+     "rafale violente",
+     "glissade sur la roche plate",
+     "impact contre l'arête de pierre"
+    ],
+    "ambiance": "vent à son plus fort sur le promontoire",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "bobre (note unique tenue très longtemps)"
+     ],
+     "tone": "sagesse tranquille",
+     "timing_note": "un seul son continu sous les deux répliques, sans variation, comme le souffle de la montagne elle-même"
+    },
+    "sfx": [
+     "vent qui semble un instant retenir son souffle",
+     "léger froissement de plumes ébouriffées"
+    ],
+    "ambiance": "accalmie brève et inhabituelle du vent pendant l'échange de regards",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales (montée continue et large)",
+      "bobre",
+      "kayamb (entrée très douce sur l'envol réussi)"
+     ],
+     "tone": "élévation, triomphe calme",
+     "timing_note": "la musique monte avec lui sans jamais devenir triomphale ou grandiloquente, reste aérienne et retenue jusqu'à ce qu'il disparaisse au-dessus des nuages"
+    },
+    "sfx": [
+     "battements d'ailes qui se stabilisent",
+     "vent qui semble porter plutôt que frapper"
+    ],
+    "ambiance": "le même vent, mais perçu différemment — porteur plutôt qu'hostile",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales (note tenue, douce)"
+     ],
+     "tone": "émerveillement",
+     "timing_note": "musique quasi immobile, un seul accord tenu sous la réplique de Dodoli"
+    },
+    "sfx": [
+     "vent qui s'apaise légèrement",
+     "souffle de Dodoli qui se stabilise"
+    ],
+    "ambiance": "instant suspendu",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "cordes occidentales (motif ascendant bref)"
+     ],
+     "tone": "résolution",
+     "timing_note": "reprend discrètement le motif de l'envol du Tec-Tec royal (s9), transposé pour Dodoli — écho musical du lien entre les deux, sans dialogue pour l'expliquer"
+    },
+    "sfx": [
+     "Dodoli qui se relève",
+     "pas plus fermes sur la roche"
+    ],
+    "ambiance": "vent toujours présent mais moins oppressant",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "kayamb (très doux)"
+     ],
+     "tone": "soulagement tendre",
+     "timing_note": "la musique se réchauffe légèrement à l'arrivée de Dodoli, sans excès"
+    },
+    "sfx": [
+     "vent qui faiblit un peu",
+     "pas du groupe qui se remet en marche"
+    ],
+    "ambiance": "moins hostile qu'au début — une accalmie relative",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s13",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales (thème complet, ample)",
+      "bobre",
+      "kayamb (doux)",
+      "rouler (très discret, en clôture)"
+     ],
+     "tone": "espoir, clôture",
+     "timing_note": "le thème du Tec-Tec royal (introduit s4/s9) et celui de la persévérance de Dodoli (s11) se rejoignent brièvement avant que la musique ne s'efface sur le dernier plan"
+    },
+    "sfx": [
+     "vent",
+     "un dernier battement d'ailes lointain qui s'éloigne",
+     "pas du groupe qui reprend son ascension"
+    ],
+    "ambiance": "bref silence du vent au moment de la trouée de lumière, puis vent qui reprend, plus doux",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Le Tec-Tec royal / l'envol",
+    "description": "Motif au bobre et aux cordes occidentales introduit à sa première apparition (s4), qui monte en une ligne mélodique ascendante simple à chaque tentative, culminant sans emphase excessive lors de l'envol réussi (s9) — jamais un thème héroïque plaqué, plutôt une ligne qui semble suivre le souffle du vent lui-même."
+   },
+   {
+    "character_or_theme": "La persévérance de Dodoli",
+    "description": "Reprise discrète et transposée du motif du Tec-Tec royal au moment où Dodoli se relève (s11) — lien musical silencieux entre les deux personnages, sans qu'aucun dialogue n'ait besoin de l'expliquer : la musique montre ce que les mots ne disent pas."
+   }
+  ]
+ }
+}

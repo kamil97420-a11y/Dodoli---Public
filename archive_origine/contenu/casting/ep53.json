@@ -1,0 +1,73 @@
+{
+ "episode_num": 53,
+ "episode_id": "ep_bcd78f479974",
+ "titre": "Le gardien de Hell-Bourg",
+ "plans": 0,
+ "sha256": "e9568f6db6ff05ed66bdbda5c8e336743ed7b57defab3609cf9376107a83a883",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix enfantine claire et directe, timbre haut mais assuré",
+    "age_range": "enfant (équivalence narrative 5 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "gentillesse spontanée, jamais calculée",
+     "émerveillement sincère devant l'artisanat du village"
+    ],
+    "direction_notes": "Chaque geste d'aide de Dodoli doit précéder la réflexion — sa voix ne doit jamais sonner comme s'il attendait une récompense. Sa réaction en s10 (comprendre l'indice du tamarin) doit rester silencieuse à l'écran — c'est la mise en scène et le regard qui portent l'émotion, pas une réplique supplémentaire.",
+    "tts_hint": "pitch enfantin, débit calme et posé pendant les scènes de service à Wilfrid, léger essoufflement joyeux en s12"
+   },
+   {
+    "character": "Vieil oiseau (Wilfrid)",
+    "voice_type": "voix bourrue et grave, craquelée par l'âge, qui se radoucit progressivement",
+    "age_range": "aîné (le doyen du village, bien plus âgé que tous les personnages principaux)",
+    "accent": "créole réunionnais marqué, chaleureux, phrasé de conteur",
+    "tone_references": [
+     "fausse bougonnerie de façade",
+     "tendresse contenue qui affleure peu à peu",
+     "gravité douce de conteur en évoquant le tamarin de son enfance"
+    ],
+    "direction_notes": "Le glissement vocal est la clé du personnage : bougon et sec en s4-s6, un sourire perceptible dans la voix dès s7-s8 malgré le peu de mots, chaleureux et grave sans trace d'ironie en s9-s11. Le souvenir du tamarin (s10) doit sonner comme une digression nostalgique et non comme un indice délivré exprès — Wilfrid ne réalise pas l'importance de ce qu'il vient de donner. Le seul mot « Wilfrid » (s11) doit porter une pointe de surprise émue, comme un nom qu'on n'a plus prononcé depuis longtemps.",
+    "tts_hint": "pitch grave et légèrement rocailleux, débit lent et posé, très peu de variation de volume — la chaleur passe par le timbre, pas par l'intensité"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fine, hésitante mais chaleureuse",
+    "age_range": "enfant/pré-ado (équivalence narrative 6 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "fatigue studieuse d'une recherche infructueuse",
+     "curiosité qui s'allume d'un coup au retour de Dodoli"
+    ],
+    "direction_notes": "Non-parlant dans cet épisode — présence physique uniquement (s1, s12). Son arc se joue entièrement dans le changement de couleur de peau, du vert studieux fatigué au jaune vif de curiosité en s12, sans une ligne de dialogue.",
+    "tts_hint": "sans réplique — prévoir uniquement des vocalises non verbales courtes si besoin en s12 (souffle surpris)"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix claire, rapide, assurée",
+    "age_range": "jeune adulte (équivalence narrative 9 ans)",
+    "accent": "créole réunionnais léger, plus affirmé",
+    "tone_references": [
+     "détermination méthodique de la recherche",
+     "énergie qui repart d'un bond au retour de Dodoli"
+    ],
+    "direction_notes": "Non-parlante dans cet épisode — présence physique uniquement (s1, s12), portée par le langage corporel (vol bas méthodique, puis redressement brusque).",
+    "tts_hint": "sans réplique — prévoir uniquement un battement d'ailes marqué en s12 si sonorisation nécessaire"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave, lente, chaleureuse",
+    "age_range": "adulte débonnaire (équivalence narrative 10 ans)",
+    "accent": "créole réunionnais léger, traînant",
+    "tone_references": [
+     "douceur somnolente en fond de recherche",
+     "réveil attentif au retour de Dodoli"
+    ],
+    "direction_notes": "Non-parlant dans cet épisode — présence physique uniquement (s1, s12), toujours associé à la nourriture (goyave) même sans réplique.",
+    "tts_hint": "sans réplique — prévoir uniquement un ronflement léger en s1 si sonorisation nécessaire"
+   }
+  ],
+  "recording_notes": "Épisode à deux voix dominantes (Dodoli, Wilfrid) — Ti-Jacques, Zaza et Gros-Louis n'ont aucune ligne et ne doivent jamais en recevoir artificiellement en post-production : leur silence fait partie du dispositif narratif qui centre l'épisode sur Dodoli seul. La voix de Wilfrid doit être enregistrée en deux passes distinctes si possible — une passe 'bougonne' pour s4 à s6, une passe 'radoucie' pour s8 à s11 — avant un léger crossfade en post-production pour lisser la transition de s7. Réverbération légère et léger fond de clapotis de source thermale sur toutes les scènes de la placette (s4-s5)."
+ }
+}

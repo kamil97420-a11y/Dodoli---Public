@@ -1,0 +1,102 @@
+{
+ "episode_num": 28,
+ "episode_id": "ep_35ef9e218f2d",
+ "titre": "L'alerte au plastique",
+ "plans": 0,
+ "sha256": "9c0ecf5eaa2cf9d5c2e500a0d695ef8423d880aa941e9d311a72321de42274af",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "petit dodo rond, gros bec crochu, ailes vestigiales, poitrine bombée",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "bec crochu orange",
+     "peau nue autour des yeux",
+     "petites ailes non fonctionnelles",
+     "touffe de plumes bouclées en queue"
+    ],
+    "proportions": "silhouette bébé/chibi -- grosse tête, grands yeux, corps rond et potelé, pattes courtes et robustes",
+    "expression_range": "de l'émerveillement candide à l'inquiétude neuve (front plissé, ailes qui battent nerveusement) en passant par la détermination joyeuse au moment du sauvetage de la tortue",
+    "consistency_prompt": "Baby dodo (Raphus cucullatus) with a large hooked orange-peach beak, bare wrinkled orange-peach eye-patch skin, tiny vestigial wings, round potbellied body, short sturdy orange-peach legs, small curly tail-feather tuft. Bright sky-blue downy plumage (#4FC3E8) on head, neck, back and wings, bright white chest and belly (#FAFAF5) with scalloped feather texture, warm orange-peach beak/eye-patch/legs (#F2924A). Big round dark brown eyes, bright catchlights. 3D Pixar/DreamWorks CGI, vivid saturated colors, never muted, consistent model-sheet turnaround across all shots of this episode."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "petit caméléon compact, yeux indépendants globuleux, queue préhensile enroulée",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "yeux qui pivotent chacun de leur côté",
+     "peau qui change de couleur avec l'émotion",
+     "queue enroulée nerveuse",
+     "petites mains griffues"
+    ],
+    "proportions": "corps rond et compact, tête proportionnellement grande, membres fins mais fermes",
+    "expression_range": "vert paisible (calme du matin) -> jaune pâle (curiosité/doute) -> rouge vif (alarme, s4) -> gris-bleu inédit (dépassé par l'ampleur du problème, s6) -> bleu franc décidé (résolution, s6-s11) ; le langage de couleur PORTE l'émotion, jamais expliqué en mots",
+    "consistency_prompt": "Baby chameleon, round compact plump body, oversized independently-swiveling eyes, curled prehensile tail, tiny clawed hands. Base skin vivid emerald green (#7CB342) shifting to deep green (#558B2F) in shadow/calm states, warm yellow (#FFD54F) accent tones for curiosity, with legitimate mood-driven additional hues in this episode only: alarm red, and an unprecedented dull grey-blue for overwhelmed worry that resolves back to serene turquoise-blue. 3D Pixar/DreamWorks CGI, vivid saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "paille-en-queue au corps rond, capuchon bleu ciel, longues plumes caudales dégradées",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "capuchon bleu ciel",
+     "joues blanches à touche rose",
+     "bec orange incurvé",
+     "plumes caudales en dégradé bleu -> violet -> magenta"
+    ],
+    "proportions": "corps rond compact, tête légèrement surdimensionnée, poitrine bombée en posture de leader",
+    "expression_range": "vol joyeux insouciant (s1) -> alerte tendue en plein vol (s3) -> efficacité électrique et essoufflée (s7) -> vigilance calme tournée vers demain (s11)",
+    "consistency_prompt": "Baby red-tailed tropicbird (paille-en-queue), round compact body, sky-blue downy hood (#57C8EC), snow-white face with small rosy-pink cheek blush (#FF6FA5), no dark eye-mask, stout curved orange beak (#F5923E), wings in gradient sky-blue to magenta-pink along the flanks, sturdy orange legs, confident chest-forward stance. 3D Pixar/DreamWorks CGI, vivid saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Gros-Louis",
+    "silhouette": "tangue rond et trapu, piquants doux, museau pointu, posture affalée",
+    "palette": [
+     "#A1887F",
+     "#6D4C41",
+     "#8BC34A"
+    ],
+    "signature_traits": [
+     "corps très rond couvert de piquants doux non menaçants",
+     "petit museau pointu",
+     "capacité à se rouler en boule protectrice parfaite",
+     "toujours une goyave à portée de patte"
+    ],
+    "proportions": "corps très rond et plein, pattes courtes et trapues, tête petite par rapport au corps",
+    "expression_range": "somnolence content (s1, s7) -> réticence comique douce -> concentration ronde et déterminée pendant la collecte (s8) -> fierté paisible au repos (s11)",
+    "consistency_prompt": "Round plump baby tenrec (tangue), soft plush-looking spines (soft-tipped and rounded/scary), pointed snout, tiny half-closed content eyes, short stubby legs. Warm brown and cream body (#A1887F primary, #6D4C41 deeper shading), fresh guava-leaf green accent (#8BC34A) on the guava it carries. Capable of curling into a perfectly round protective ball used here to gather drifting plastic debris. 3D Pixar/DreamWorks CGI, vivid saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Bernard-l'hermite",
+    "silhouette": "petit corps mou orange-rouge logé dans une coquille en spirale trop grande, portée comme un sac à dos, deux pinces asymétriques",
+    "palette": [
+     "#FF7A59",
+     "#F4E9D8",
+     "#2B6CB0"
+    ],
+    "signature_traits": [
+     "coquille rayée crème et corail (ou, pour un individu en détresse, un bouchon de bouteille rouge trop étroit en substitut)",
+     "deux pinces dépareillées, l'une gesticulant sans arrêt",
+     "yeux ronds en boule au bout de tiges mobiles, toujours en alerte",
+     "démarche pressée en crabe"
+    ],
+    "proportions": "petit corps rond tassé dans la coquille, pinces et pattes fines proportionnellement longues",
+    "expression_range": "anxiété comique du logement (s5) -> effort collectif haletant en chœur (s9) -> émerveillement et soulagement total à l'essayage de la nouvelle coquille (s10)",
+    "consistency_prompt": "Endearingly anxious baby hermit crab (bernard-l'hermite), small round soft orange-red body (#FF7A59) tucked into a spiral seashell striped in cream and coral (#F4E9D8), carried like a backpack, two mismatched pincers, two bright bead-like eyes with a blue-toned catchlight (#2B6CB0) on wobbly stalks. For the distressed individual introduced in this episode only: the same base design but with an ill-fitting bright red plastic bottle cap worn in place of a proper shell, two legs visibly cramped and unable to fold in correctly -- resolved later in the episode when it finds a proper cream-and-coral shell. For the colony scenes, show dozens of these crabs at varied small scales, same design repeated. 3D Pixar/DreamWorks CGI, vivid saturated colors, consistent model-sheet turnaround."
+   }
+  ],
+  "turnaround_notes": "Palettes strictement conformes au canon (series_bible.json secondary_characters pour Bernard-l'hermite, backend/canon/storyboard.py::DodoliCharacters pour les 4 personnages principaux) -- aucune couleur inventée. Le seul écart visuel introduit par cet épisode est temporaire et narrativement motivé : le bouchon de bouteille rouge porté par un bernard-l'hermite en détresse (s5 à s9), qui disparaît dès que l'animal retrouve une coquille propre en s10 ; ne jamais laisser ce détail contaminer le design de base de l'espèce pour les autres individus de la colonie."
+ }
+}

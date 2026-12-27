@@ -1,0 +1,246 @@
+{
+ "episode_num": 46,
+ "episode_id": "ep_b924e13fa083",
+ "titre": "L'énigme du Cap Méchant",
+ "plans": 0,
+ "sha256": "64747dc181b9f9dfe6b3b9da975322a22e11918dbb7be22a7cc60f96691cf0ee",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "thème principal, énergique et lumineux, teinté d'un souffle grave pour annoncer le décor spectaculaire",
+     "timing_note": "monte en puissance sur le premier geyser visible, retombe légèrement à l'arrivée de Dodoli"
+    },
+    "sfx": [
+     "ressac puissant qui roule et grossit",
+     "explosion sourde du geyser d'écume",
+     "vent soutenu dans les vacoas",
+     "pas de course de Dodoli sur le sentier"
+    ],
+    "ambiance": "grondement océanique constant en fond, alizé qui siffle contre la rambarde de bois",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "rouler",
+      "cordes occidentales"
+     ],
+     "tone": "enjoué, rythme rapide qui suit le piqué de Zaza",
+     "timing_note": "accent musical net sur le virage de Zaza au-dessus du geyser"
+    },
+    "sfx": [
+     "sifflement du vol en piqué de Zaza",
+     "battements d'ailes rapides",
+     "clapotis d'écume retombant"
+    ],
+    "ambiance": "ressac en fond, vent qui porte le vol de Zaza",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "bobre"
+     ],
+     "tone": "bascule abrupte vers un motif tendu, deux notes graves répétées",
+     "timing_note": "coupe nette de la musique joyeuse dès que la vague se retire"
+    },
+    "sfx": [
+     "retrait grondant de la vague",
+     "sifflement aigu et paniqué du fouquet",
+     "clapotis d'eau agitée dans la marmite"
+    ],
+    "ambiance": "grondement océanique qui semble se rapprocher, tension palpable",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler"
+     ],
+     "tone": "pulsation rythmique lente qui imite le rythme des vagues, comme un compte à rebours",
+     "timing_note": "s'accélère très légèrement à mesure que la nouvelle houle grossit à l'horizon"
+    },
+    "sfx": [
+     "souffle de Dodoli retenu net",
+     "battement d'aile unique de Zaza qui se pose",
+     "vent qui forcit"
+    ],
+    "ambiance": "grondement lointain de la houle qui monte, presque un silence tendu entre deux vagues",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "rouler"
+     ],
+     "tone": "sursaut musical bref sur l'échec, puis retombée frustrée",
+     "timing_note": "accent fort synchronisé sur la gerbe d'écume qui repousse Zaza"
+    },
+    "sfx": [
+     "éclaboussure violente d'écume",
+     "raclement de serres sur la roche mouillée",
+     "toux/souffle de Zaza trempée"
+    ],
+    "ambiance": "ressac proche et agressif, embruns sifflants",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "motif déterminé, plus posé, qui installe la confiance du plan",
+     "timing_note": "légère montée sur le hochement de tête sérieux de Dodoli"
+    },
+    "sfx": [
+     "grincement de la rambarde de bois dans le vent",
+     "froissement de la liane"
+    ],
+    "ambiance": "vent plus posé sur la plate-forme, ressac en fond plus lointain",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "rouler",
+      "cordes occidentales"
+     ],
+     "tone": "tension qui remonte doucement, pulsation grave en arrière-plan",
+     "timing_note": "synchronisée sur chaque traction de Dodoli testant la liane"
+    },
+    "sfx": [
+     "grincement de la rambarde",
+     "craquement sourd de la liane tendue",
+     "grondement de la houle qui grossit au loin"
+    ],
+    "ambiance": "vent soutenu, ressac qui se rapproche inexorablement",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "rouler",
+      "kayamb",
+      "cordes occidentales"
+     ],
+     "tone": "climax rythmique maximal, percussions pressantes",
+     "timing_note": "arrêt musical brutal une fraction de seconde avant l'impact de la vague (silence dramatique volontaire)"
+    },
+    "sfx": [
+     "battements d'ailes désespérés de Zaza",
+     "cri de Dodoli à l'effort",
+     "grondement croissant du mur d'eau"
+    ],
+    "ambiance": "montée sonore continue de la vague qui approche, écrasant progressivement tout le reste",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "kayamb"
+     ],
+     "tone": "éclat orchestral bref sur l'impact du geyser, puis retombée douce et soulagée",
+     "timing_note": "silence quasi total juste après l'explosion d'écume, seule la pluie fine retombe"
+    },
+    "sfx": [
+     "fracas assourdissant de la vague qui s'écrase",
+     "jaillissement du geyser d'écume",
+     "pluie fine d'embruns retombant sur la roche"
+    ],
+    "ambiance": "silence relatif après le fracas, seule la pluie salée et les souffles essoufflés des trois amis",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "kayamb"
+     ],
+     "tone": "berceuse douce et chaleureuse, très simple",
+     "timing_note": "reste discrète, laisse la place aux pépiements du fouquet"
+    },
+    "sfx": [
+     "petits pépiements réguliers du fouquet qui s'apaise",
+     "froissement de plumes qui sèchent",
+     "vent calme filtré par les rochers"
+    ],
+    "ambiance": "havre de calme protégé du vent, ressac lointain et apaisé",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "kayamb",
+      "rouler"
+     ],
+     "tone": "envolée musicale joyeuse et triomphante, montée progressive",
+     "timing_note": "crescendo exact sur le moment où le fouquet rattrape son vol"
+    },
+    "sfx": [
+     "froissement d'ailes qui se déploient",
+     "battement d'aile puissant du premier envol",
+     "cris ravis de Dodoli"
+    ],
+    "ambiance": "vent qui porte le vol du fouquet, ressac paisible en fond",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "thème principal en version calme et dorée, résolution douce",
+     "timing_note": "s'éteint lentement sur le dernier geyser scintillant, ouverture vers le générique"
+    },
+    "sfx": [
+     "ressac plus calme qu'au matin",
+     "dernier geyser d'écume qui retombe en pluie fine",
+     "pas des deux amis sur le sentier"
+    ],
+    "ambiance": "vent du soir plus doux, lumière dorée, calme retrouvé",
+    "silence_intentionnel": false
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Dodoli",
+    "description": "Motif de cordes occidentales ascendant et enthousiaste, toujours un peu en avance sur le tempo — traduit musicalement sa précipitation et sa joie pure, y compris dans l'effort (s7-s8)."
+   },
+   {
+    "character_or_theme": "Zaza",
+    "description": "Motif de rouler net et syncopé, précis comme ses battements d'ailes — s'adoucit exceptionnellement au kayamb dans s10 quand elle baisse sa garde avec le fouquet."
+   },
+   {
+    "character_or_theme": "Le Cap Méchant (danger/rythme des vagues)",
+    "description": "Pulsation grave et régulière au rouler qui imite le rythme des houles — s'accélère imperceptiblement à chaque scène jusqu'au climax (s8), puis se relâche d'un coup après le sauvetage (s9-s12), incarnant musicalement le compte à rebours de l'épisode."
+   }
+  ]
+ }
+}

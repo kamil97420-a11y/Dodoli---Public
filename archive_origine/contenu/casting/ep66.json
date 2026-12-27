@@ -1,0 +1,64 @@
+{
+ "episode_num": 66,
+ "episode_id": "ep_f7aa9a3584a5",
+ "titre": "Les caprices du lit de la rivière",
+ "plans": 0,
+ "sha256": "c9282f0950b4e6a44c269dfb9c0f15e6ef50e6dcb3681c32d9738f685cd8d257",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix d'enfant claire, timbre vif et légèrement rauque sur les éclats de joie",
+    "age_range": "enfant (5 ans en équivalent narratif)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "curiosité directe",
+     "enthousiasme physique",
+     "fédérateur naïf"
+    ],
+    "direction_notes": "Toujours projeté vers l'avant, jamais plaintif même dans l'urgence ('Il glisse ! Attention !' reste un cri d'alerte factuel, pas de panique geignarde). Sur 's6' et 's11', appuyer la dimension rassembleuse : Dodoli parle POUR le groupe, pas seulement pour lui.",
+    "tts_hint": "pitch médium-haut, débit rapide sur les répliques d'action, léger sourire audible sur 's13' et 's14'"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et fine, qui se stabilise à mesure que la confiance grandit",
+    "age_range": "enfant/pré-adolescent (6 ans en équivalent narratif)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence analytique",
+     "hésitation vaincue par la méthode",
+     "tendresse pudique"
+    ],
+    "direction_notes": "La couleur de peau (indication scénique) doit se lire dans le timbre : plus tendu et syncopé sur 's9' (gris-bleu pâle, danger), plus posé et régulier sur 's11'-'s12' (bleu franc, certitude). Le comptage à voix basse en 's10' doit sonner concentré, presque musical — un rythme, pas une liste.",
+    "tts_hint": "pitch médium, débit hésitant ponctué de pauses courtes, ralentit et s'assure sur les répliques de plan ('Un pas. Juste un pas de plus.')"
+   },
+   {
+    "character": "Zaza",
+    "voice_type": "voix directe et énergique, projetée comme si elle parlait souvent depuis les airs",
+    "age_range": "adolescente (9 ans en équivalent narratif)",
+    "accent": "créole réunionnais léger, plus affirmé et rythmé que les autres",
+    "tone_references": [
+     "leadership naturel",
+     "essoufflement joyeux après le vol",
+     "vigie aérienne"
+    ],
+    "direction_notes": "Sur 's5' Zaza n'a aucune ligne — sa découverte doit passer par le souffle et le silence à l'image, pas par un dialogue. Sur 's6', laisser un vrai essoufflement dans la voix (vol soutenu). Sur 's12', voix légèrement plus forte et détachée, en vol stationnaire au-dessus du courant.",
+    "tts_hint": "pitch médium-haut, débit rapide et assuré, respiration audible après un effort de vol"
+   },
+   {
+    "character": "Gros-Louis",
+    "voice_type": "voix grave, lente et douce, qui ne s'accélère jamais même dans l'effort",
+    "age_range": "grand adolescent/jeune adulte en équivalent narratif (10 ans)",
+    "accent": "créole réunionnais léger, phrasé traînant",
+    "tone_references": [
+     "calme débonnaire",
+     "moment d'héroïsme sobre",
+     "satisfaction tranquille"
+    ],
+    "direction_notes": "Même 'Je le tiens !' (s8) reste un effort digne, jamais un cri paniqué — Gros-Louis grogne d'effort physique, pas de peur. 'Juste à temps.' (s13) doit sonner presque amusé, sans essoufflement excessif malgré l'action qui précède.",
+    "tts_hint": "pitch grave, débit lent et régulier, légère respiration lourde pendant les répliques d'effort physique (s3, s7, s8, s11)"
+   }
+  ],
+  "recording_notes": "Épisode à dominante sonore d'eau (voir SOUND_DESIGN) — toutes les prises de dialogue doivent être enregistrées avec suffisamment de marge dynamique pour se détacher clairement du mix de rivière en arrière-plan, en particulier sur 's8' à 's13' où le courant est fort. Aucune réplique ne doit dépasser 10 mots (règle dialogue_rules de la bible) — vérifié ligne par ligne ci-dessus."
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "episode_num": 12,
+ "episode_id": "ep_626253ac13a7",
+ "titre": "Le trésor du Trou de Fer",
+ "plans": 0,
+ "sha256": "a1c89de37e864fe01e7324db1ceef668ccecfabdbb1b28df6d259c9d8b1b0bd8",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "Jeune dodo potelé à la tête proportionnellement grande, bec crochu épais recourbé vers le bas, peau nue plissée autour des yeux, corps rond et ventru, ailes vestigiales minuscules collées aux flancs, pattes courtes et robustes, petite touffe de plumes bouclées en guise de queue.",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "bec crochu et peau nue orange-pêche autour des yeux",
+     "duvet bleu ciel vif sur la tête, le cou et le dos",
+     "poitrine et ventre blancs en plumes duveteuses superposées",
+     "ailes vestigiales non fonctionnelles collées au corps"
+    ],
+    "proportions": "Grosse tête, corps rond et ventru, ailes minuscules non fonctionnelles, pattes courtes et sûres — anatomie de dodo (Raphus cucullatus) clairement lisible même en version bébé/chibi.",
+    "expression_range": "De l'émerveillement bouche bée face au gouffre et à la fleur, à la détermination frontale du bouclier-ailes en scène 8 — jamais de peur durable, l'inquiétude reste toujours portée par Ti-Jacques.",
+    "consistency_prompt": "A baby dodo bird character, anatomy clearly reading as a real dodo (Raphus cucullatus): large heavy downward-hooked beak, bare wrinkled orange-peach skin around each eye, bright sky-blue downy plumage on head/neck/back, bright white scalloped-feather chest and belly, tiny vestigial wings tucked to the sides, short sturdy orange-peach legs, small curly tail tuft. 3D Pixar/DreamWorks CGI quality, extremely vivid rainbow-saturated colors, richly saturated, consistent model-sheet turnaround — identical to the Episode 1 canon design."
+   },
+   {
+    "name": "Ti-Jacques",
+    "silhouette": "Caméléon rond et compact, yeux globuleux qui pivotent chacun indépendamment, queue préhensile enroulée servant de grappin, petites mains griffues agrippant chaque prise.",
+    "palette": [
+     "#7CB342",
+     "#558B2F",
+     "#FFD54F"
+    ],
+    "signature_traits": [
+     "peau qui change de couleur avec l'émotion (rouge=panique, bleu=sérénité, jaune=curiosité/surprise, doré=chaleur affectueuse)",
+     "yeux indépendants toujours en mouvement",
+     "queue préhensile utilisée comme grappin ou ancrage"
+    ],
+    "proportions": "Corps rond et compact, grosse tête, queue aussi longue que le corps, base de peau verte au repos.",
+    "expression_range": "Toute la gamme émotionnelle passe par la couleur de peau avant les mots : vert prudent de base, rouge panique (scènes 2, 5, 7, 8), jaune curieux (scène 3), doré chaleureux (scènes 6, 11), bleu calme retrouvé (scènes 9, 10).",
+    "consistency_prompt": "A cautious baby chameleon character, round compact plump body, oversized independently-swiveling eyes, curled prehensile tail, tiny clawed hands. Smooth glossy skin shifting color with emotion — base vivid emerald green (#7CB342/#558B2F), flushing alarm-red when panicked, pale yellow when curious, warm golden when fond, serene turquoise-blue when calm, accented with #FFD54F highlights. 3D Pixar/DreamWorks CGI quality, extremely vivid rainbow-saturated colors, richly saturated, consistent model-sheet turnaround — identical to the Episode 1 canon design."
+   },
+   {
+    "name": "Tec-Tec royal",
+    "silhouette": "Petit oiseau trapu au port digne, calotte et gorge noires lustrées frangées de quelques plumes argentées de vieillesse, poitrine orange brûlé, perché très droit, une patte souvent plantée en avant.",
+    "palette": [
+     "#2B2B2B",
+     "#C9601E",
+     "#E8E8E8"
+    ],
+    "signature_traits": [
+     "calotte et gorge noires lustrées frangées d'argent",
+     "poitrine orange brûlé",
+     "petit croissant blanc au cou comme un médaillon",
+     "gabarit plus imposant qu'un tec-tec ordinaire"
+    ],
+    "proportions": "Plus grand et plus massif qu'un tec-tec commun, silhouette ronde mais port digne malgré les proportions rondes typiques de la série.",
+    "expression_range": "Calme et quasi immobile la plupart du temps, regard ambre qui ne s'affole jamais même en plein sauvetage — l'urgence se lit dans l'action (le piqué de la scène 8), jamais dans une agitation de traits.",
+    "consistency_prompt": "A dignified elder Réunion stonechat (tec-tec royal): larger and sturdier than an ordinary tec-tec, deep glossy black cap and throat frosted with silvery-white feathers of old age, rich burnt-orange chest, weathered dark brown wings with pale streaks, tiny white neck crescent patch, calm steady amber eyes. 3D Pixar/DreamWorks CGI quality, extremely vivid rainbow-saturated colors, richly saturated, consistent model-sheet turnaround — identical to the series_bible.json canon design."
+   }
+  ],
+  "turnaround_notes": "Dodoli et Ti-Jacques reprennent exactement les turnarounds validés depuis l'Épisode 1 — ne pas réinventer leurs proportions ni leurs couleurs de base, seules leurs teintes d'humeur varient scène par scène. Tec-Tec royal est un personnage secondaire rare : conserver son gabarit plus imposant qu'un tec-tec ordinaire et ses plumes argentées, pour qu'il reste immédiatement reconnaissable s'il réapparaît dans un épisode futur en altitude."
+ }
+}

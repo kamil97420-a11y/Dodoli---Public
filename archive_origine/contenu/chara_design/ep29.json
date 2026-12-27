@@ -1,0 +1,68 @@
+{
+ "episode_num": 29,
+ "episode_id": "ep_05b93c3db2e6",
+ "titre": "Le chant des Baleines",
+ "plans": 0,
+ "sha256": "d36528a5e2c356fc58c1e7bcdfeacc5c17bf05cef3f8bb0f00b95a5916da9a5a",
+ "content": {
+  "characters": [
+   {
+    "name": "Dodoli",
+    "silhouette": "petit dodo rond, gros bec crochu, ailes vestigiales, poitrine bombée",
+    "palette": [
+     "#4FC3E8",
+     "#FAFAF5",
+     "#F2924A"
+    ],
+    "signature_traits": [
+     "duvet bleu ciel sur tête, dos et ailes",
+     "poitrine et ventre blancs en plumes écaillées superposées",
+     "bec crochu et peau nue orange-pêche autour des yeux",
+     "petites ailes vestigiales non fonctionnelles",
+     "touffe de plumes bouclées en queue"
+    ],
+    "proportions": "silhouette bébé/chibi -- grosse tête, grands yeux, corps rond et potelé, pattes courtes et robustes ; garder bec crochu, tache de peau nue et ailes vestigiales bien visibles.",
+    "expression_range": "de l'émerveillement à bouche grande ouverte face à la baleine (s3) à la concentration douce et posée du chantonnement guide (s5, s8, s9), en passant par l'urgence contrôlée (s8) et la joie explosive (s10) jusqu'au calme contemplatif de la clôture (s12)",
+    "consistency_prompt": "Baby dodo (Raphus cucullatus) with a large hooked orange-peach beak, bare wrinkled orange-peach eye-patch skin, tiny vestigial wings, round potbellied body, short sturdy orange-peach legs, small curly tail-feather tuft. Bright sky-blue downy plumage (#4FC3E8) on head, neck, back and wings, bright white chest and belly (#FAFAF5) with scalloped feather texture, warm orange-peach beak/eye-patch/legs (#F2924A). Big round dark brown eyes, bright catchlights. Wading in shallow reef-flat water in this episode, scale kept clearly tiny next to the whale characters. 3D Pixar/DreamWorks CGI, vivid saturated colors, never muted, consistent model-sheet turnaround across all shots of this episode."
+   },
+   {
+    "name": "Zaza",
+    "silhouette": "paille-en-queue au corps rond, capuchon bleu ciel, longues plumes caudales en dégradé",
+    "palette": [
+     "#57C8EC",
+     "#FF6FA5",
+     "#F5923E"
+    ],
+    "signature_traits": [
+     "capuchon bleu ciel",
+     "joues blanches à touche rose, aucun masque sombre sur le visage",
+     "bec orange incurvé",
+     "plumes caudales en dégradé bleu -> violet -> magenta"
+    ],
+    "proportions": "corps rond compact, tête légèrement surdimensionnée, poitrine bombée en posture de leader",
+    "expression_range": "vol joueur et insouciant (s1) -> alerte concentrée à l'écoute (s2) -> sidération devant l'échelle de la baleine (s3) -> détermination de repéreuse aérienne (s6-s7) -> guidage rythmé et sans panique (s9) -> fierté chaleureuse (s10) -> écoute tendre en clôture (s12)",
+    "consistency_prompt": "Baby red-tailed tropicbird (paille-en-queue), round compact body, sky-blue downy hood (#57C8EC), snow-white face with small rosy-pink cheek blush (#FF6FA5), no dark eye-mask, stout curved orange beak (#F5923E), wings in gradient sky-blue to violet to magenta-pink along the flanks, sturdy orange legs, confident chest-forward stance. Flying low over open water and diving near the whales in this episode, scale kept clearly tiny next to them. 3D Pixar/DreamWorks CGI, vivid saturated colors, consistent model-sheet turnaround."
+   },
+   {
+    "name": "Baleines",
+    "silhouette": "immense corps arrondi de baleine à bosse, mère et baleineau, nageoires pectorales démesurées, tête bosselée de tubercules",
+    "palette": [
+     "#2B4C6B",
+     "#EAF2F5",
+     "#7FB3D5"
+    ],
+    "signature_traits": [
+     "corps rond et massif gris-bleu profond",
+     "ventre pâle marbré de blanc",
+     "longues nageoires pectorales à bord bosselé tenues comme des ailes",
+     "petits tubercules sur la tête et la mâchoire",
+     "queue en éventail (caudale) levée en arc protecteur au-dessus du baleineau"
+    ],
+    "proportions": "la mère est un corps colossal, plus long qu'une dizaine de Dodoli mis bout à bout ; le baleineau est nettement plus petit que sa mère mais reste déjà bien plus imposant que Dodoli ou Zaza, peau encore marquée de plis de nouveau-né, tête proportionnellement plus grande que celle d'un adulte",
+    "expression_range": "de la panique du baleineau (yeux ronds roulants, queue battant sans but, s4) à la confiance grandissante à mesure que le chantonnement de Dodoli l'apaise (s5, s9), jusqu'à la tendresse protectrice de la mère lors des retrouvailles (arc de la queue, chant transformé en berceuse, s11)",
+    "consistency_prompt": "Gentle humpback whale mother and calf duo. Enormous round, huggable bodies in deep blue-grey (#2B4C6B) with a pale mottled white underside (#EAF2F5), long knobbly-edged pectoral fins held out like wings, small bumpy tubercles on the head and jaw, tiny gentle eyes, accent highlights (#7FB3D5) on fin undersides and belly mottling. The calf shares the exact same coloring and proportions but smaller, with visible newborn skin folds and a proportionally larger head. The mother's tail fluke lifts in a slow protective arc above the calf tucked at her flank when reunited. Breaching and swimming through sunlit turquoise-to-deep-blue open ocean south of the reef, water cascading off their backs in glittering droplets. 3D Pixar/DreamWorks CGI, extremely vivid rainbow-saturated colors, stylised animation render or muted, adorable and appealing (kawaii) character design, consistent model-sheet turnaround, colossal scale relative to Dodoli and Zaza maintained in every shot."
+   }
+  ],
+  "turnaround_notes": "Palettes strictement conformes au canon (backend/canon/storyboard.py::DodoliCharacters pour Dodoli et Zaza, backend/data/series_bible.json secondary_characters.Baleines pour la mère et le baleineau) -- aucune couleur inventée. Le seul écart à surveiller est l'échelle : le baleineau, bien que 'petit' dans l'histoire, doit toujours rester visuellement massif comparé à Dodoli et Zaza -- jamais réduit à une taille qui permettrait de croire à un sauvetage par la force physique plutôt que par le guidage vocal et aérien."
+ }
+}

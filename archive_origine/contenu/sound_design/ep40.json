@@ -1,0 +1,244 @@
+{
+ "episode_num": 40,
+ "episode_id": "ep_415ed3b87c8a",
+ "titre": "La chanson du Bernard-l'hermite",
+ "plans": 0,
+ "sha256": "079fb01c7ba515d5aa4e68b9cd6081f691ca9f9c1bbbc412fe7232abf9c47c07",
+ "content": {
+  "scenes": [
+   {
+    "scene_id": "s1",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre",
+      "cordes occidentales légères"
+     ],
+     "tone": "doux, matinal, brumeux",
+     "timing_note": "thème principal léger sous le plan large, puis interruption discrète -- les deux premières notes du motif du bernard-l'hermite se glissent sous le vent, à peine perceptibles"
+    },
+    "sfx": [
+     "clapotis léger du lagon",
+     "froissement des filaos",
+     "petit bruit sec du crabe transparent qui s'échappe",
+     "éclaboussures de Dodoli"
+    ],
+    "ambiance": "ressac lointain, brise de mer, cris d'oiseaux marins épars",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s2",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre"
+     ],
+     "tone": "curiosité enjouée, quête ludique",
+     "timing_note": "le motif du bernard-l'hermite (deux notes) réapparaît par bribes, toujours incomplet, comme un indice qu'on n'arrive pas à saisir"
+    },
+    "sfx": [
+     "clapotis de Dodoli qui patauge",
+     "froissement d'algues écartées",
+     "petit bruit sec du margouillat qui détale"
+    ],
+    "ambiance": "ressac régulier du récif, brise légère",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s3",
+    "music_cue": {
+     "instruments": [
+      "bobre",
+      "kayamb en sourdine"
+     ],
+     "tone": "faux espoir puis redirection",
+     "timing_note": "un sifflement de vent dans la coquille imite presque le motif recherché avant de s'effondrer en simple bruit de vent -- gag musical"
+    },
+    "sfx": [
+     "sifflement du vent dans la coquille vide",
+     "pas légers sur le sable mouillé"
+    ],
+    "ambiance": "ressac régulier, brise sur la plage",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s4",
+    "music_cue": {
+     "instruments": [
+      "voix chantée (bernard-l'hermite)",
+      "bobre discret"
+     ],
+     "tone": "complainte comique-tendre, mineure",
+     "timing_note": "le motif à deux notes trouve enfin sa source -- premier couplet complet du chant, accompagnement instrumental minimal pour laisser la voix porter l'émotion"
+    },
+    "sfx": [
+     "raclement de la coquille trop étroite sur la roche",
+     "petit cognement de la pince contre la paroi intérieure"
+    ],
+    "ambiance": "calme des rochers, ressac amorti",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s5",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "cordes occidentales pincées"
+     ],
+     "tone": "comique, rebondissant",
+     "timing_note": "petit sting musical ludique au moment où le bernard-l'hermite disparaît dans la coquille géante"
+    },
+    "sfx": [
+     "raclement de la grande coquille poussée sur la roche",
+     "bruit mou d'un petit corps qui s'enfonce dans une coquille creuse",
+     "trébuchement comique en ressortant"
+    ],
+    "ambiance": "calme des rochers, ressac amorti",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s6",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "rouler discret",
+      "cordes occidentales"
+     ],
+     "tone": "avancée déterminée, tranquille",
+     "timing_note": "tempo de marche régulier, motif de Ti-Jacques en basse discrète sous la mélodie principale"
+    },
+    "sfx": [
+     "pas du groupe sur le sable et la roche",
+     "froissement des aiguilles de filao",
+     "raclement doux de la coquille contre les plumes de Dodoli"
+    ],
+    "ambiance": "brise du sentier côtier, ressac en fond",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s7",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "kayamb"
+     ],
+     "tone": "espoir qui s'essouffle",
+     "timing_note": "chaque coquille essayée ponctuée d'un petit motif descendant déçu ; le chant du bernard-l'hermite revient entre les essais, un ton plus bas et plus lent à chaque reprise"
+    },
+    "sfx": [
+     "cliquetis de coquilles essayées puis reposées",
+     "soupir sableux de Dodoli qui s'affaisse"
+    ],
+    "ambiance": "bourdonnement discret de la colonie, ressac lointain",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s8",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "kayamb",
+      "rouler"
+     ],
+     "tone": "d'abord songeur, puis lumineux",
+     "timing_note": "silence bref et intentionnel juste avant 'Attends...', puis entrée franche et ascendante du thème de Ti-Jacques sur 'On a besoin d'une chaîne.'"
+    },
+    "sfx": [
+     "cliquetis de petites coquilles échangées en arrière-plan",
+     "raclement de la queue de Ti-Jacques désignant le triton"
+    ],
+    "ambiance": "bourdonnement affairé de la colonie, ressac en fond",
+    "silence_intentionnel": true
+   },
+   {
+    "scene_id": "s9",
+    "music_cue": {
+     "instruments": [
+      "rouler en pulsation rythmique",
+      "kayamb",
+      "cordes occidentales"
+     ],
+     "tone": "effort choral joyeux, montée en puissance",
+     "timing_note": "rythme scandé calé sur 'Suivant ! Suivant !', accélération progressive jusqu'au dernier échange dans la coquille de triton"
+    },
+    "sfx": [
+     "cliquetis synchronisé de dizaines de petites coquilles échangées claw to claw",
+     "petits chocs comiques de crabes qui trébuchent",
+     "raclement sourd de la lourde coquille de triton"
+    ],
+    "ambiance": "ressac des rochers, écho léger",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s10",
+    "music_cue": {
+     "instruments": [
+      "voix chantée (bernard-l'hermite)",
+      "bobre",
+      "kayamb",
+      "cordes occidentales douces"
+     ],
+     "tone": "tendre, résolutoire, dansant",
+     "timing_note": "reprise du motif de s4 renversé en mode majeur, tempo plus vif et dansant, pleinement orchestré cette fois"
+    },
+    "sfx": [
+     "petit raclement de coquille contre coquille lors de l'essayage",
+     "cliquetis joyeux du tour sur lui-même",
+     "battement d'ailes ravi de Dodoli"
+    ],
+    "ambiance": "calme de fin d'après-midi, ressac doux",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s11",
+    "music_cue": {
+     "instruments": [
+      "kayamb",
+      "bobre",
+      "cordes occidentales"
+     ],
+     "tone": "apaisé, complice",
+     "timing_note": "motif du bernard-l'hermite fredonné en filigrane sous le thème principal ralenti, tempo de marche tranquille"
+    },
+    "sfx": [
+     "petit fredonnement du bernard-l'hermite",
+     "pas légers du trio sur le sable",
+     "clapotis paisible du lagon"
+    ],
+    "ambiance": "ressac régulier et apaisé, brise du soir",
+    "silence_intentionnel": false
+   },
+   {
+    "scene_id": "s12",
+    "music_cue": {
+     "instruments": [
+      "cordes occidentales",
+      "kayamb en sourdine"
+     ],
+     "tone": "clôture douce, contentement",
+     "timing_note": "dernière occurrence du motif du bernard-l'hermite, à peine audible, qui se fond dans le ressac avant une coupure nette au noir"
+    },
+    "sfx": [
+     "ressac lointain qui avale peu à peu le fredonnement",
+     "brise du crépuscule"
+    ],
+    "ambiance": "silence du crépuscule ponctué du ressac lointain",
+    "silence_intentionnel": true
+   }
+  ],
+  "leitmotivs": [
+   {
+    "character_or_theme": "Le chant du Bernard-l'hermite",
+    "description": "Motif central de l'épisode : deux notes plaintives introduites à peine audibles en s1, traquées à travers le récif, chantées en clair en mode mineur-essoufflé de s4 à s7, puis renversées en mode majeur dansant à la résolution de s10 -- porte à lui seul l'intégralité de l'arc émotionnel du personnage, sans qu'un seul mot ne soit nécessaire pour l'expliquer."
+   },
+   {
+    "character_or_theme": "Ti-Jacques",
+    "description": "Motif de cordes hésitant qui bascule d'un coup vers une ligne ascendante et claire au moment de l'intuition de la chaîne (s8) -- ici une bascule vers la clarté joyeuse plutôt que vers le courage face à la peur, pour distinguer cet arc de celui de l'Ép.28."
+   },
+   {
+    "character_or_theme": "La chaîne de coquillages",
+    "description": "Motif rythmique de rouler en pulsation accélérée, cascade sonore de cliquetis qui remonte toute la file jusqu'au dernier échange triomphal dans la coquille de triton -- signature collective distincte du motif de halage de l'Ép.28."
+   }
+  ]
+ }
+}

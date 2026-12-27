@@ -1,0 +1,48 @@
+{
+ "episode_num": 65,
+ "episode_id": "ep_e883c3e54349",
+ "titre": "Le secret de Roche Plate",
+ "plans": 0,
+ "sha256": "3181713a88258a55bccd6571693bb5c8ee0d2ee7eabcebd7682289084b0da31d",
+ "content": {
+  "roles": [
+   {
+    "character": "Dodoli",
+    "voice_type": "voix enfantine claire et curieuse, légèrement fluette",
+    "age_range": "jeune enfant (équivalent 6-8 ans)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "émerveillement sincère",
+     "gravité douce et recueillie, inhabituelle chez lui, propre à cet épisode"
+    ],
+    "direction_notes": "Registre plus posé et respectueux que d'habitude — Dodoli chuchote presque face aux Ancêtres, sans jamais perdre sa curiosité naturelle ; ralentir nettement le débit sur les scènes s5 à s12.",
+    "tts_hint": "pitch médium-aigu, débit lent et posé face à la roche, souffle audible sur les répliques chuchotées (s4, s10, s13)"
+   },
+   {
+    "character": "Ti-Jacques",
+    "voice_type": "voix nerveuse et haut perchée, léger vibrato sous la peur",
+    "age_range": "jeune adulte (équivalent)",
+    "accent": "créole réunionnais léger",
+    "tone_references": [
+     "prudence tremblante",
+     "loyauté silencieuse qui l'emporte toujours à la fin"
+    ],
+    "direction_notes": "La peur (peau rouge) doit s'entendre dans un débit plus rapide et saccadé en s8, puis un net ralentissement, voix presque attendrie, quand il se calme en s11-s13.",
+    "tts_hint": "pitch aigu, tremolo léger sur « recule, s'il te plaît », voix basse et calme en fin d'épisode"
+   },
+   {
+    "character": "Ancêtres",
+    "voice_type": "chœur choral grave et lointain, plusieurs voix superposées (timbres jeunes et âgés mêlés), quasi a cappella avec un léger écho de pierre",
+    "age_range": "intemporel",
+    "accent": "diction rituelle et cadencée, aucun accent contemporain marqué",
+    "tone_references": [
+     "chant liturgique créole",
+     "kont du soir (veillée) — la voix des anciens qui racontent"
+    ],
+    "direction_notes": "Ne jamais expliquer frontalement — chaque phrase est un fragment, prononcé lentement, avec un silence net après chaque mot-clé. Reverb de pierre/caverne légère sur toute la piste, même si la scène est en extérieur.",
+    "tts_hint": "traiter comme plusieurs couches de voix légèrement désynchronisées (effet chœur), pitch grave, reverb longue, débit très lent, 1 à 2 secondes de silence avant chaque fragment rituel"
+   }
+  ],
+  "recording_notes": "Isoler les répliques des Ancêtres sur une piste séparée pour appliquer le traitement chœur + reverb en post-production ; laisser au moins 1,5 seconde de blanc avant et après chaque fragment rituel pour respecter le silence du lieu. Aucune réplique de l'épisode ne doit dépasser 10 mots (règle de la bible : max_words_per_line)."
+ }
+}
