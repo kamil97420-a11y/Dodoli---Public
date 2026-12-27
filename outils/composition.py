@@ -127,3 +127,14 @@ def composer(c, jointes=(), image_de_depart=False, image_fixe=False):
         p.append("SPEECH: " + " ".join(c["paroles"]))
     p.append(c["fin"])
     return re.sub(r"\s+", " ", " ".join(p)).replace('"', "'").replace("%", " percent").strip()
+
+
+def composer_local(c):
+    """Le texte pour un petit modèle vidéo local : des phrases qui décrivent, sans sections ni répliques.
+
+    Le modèle local ne connaît aucun nom et ne reçoit que l'image de départ : chaque personnage est donc décrit."""
+    p = [f"{x['nom']} {x['verbe']} {x['etiquette']}." for x in c["personnages"]]
+    p.append(re.sub(r"^SHOT 1, single continuous shot, \d+ s: ", "", c["plan"]))
+    p += [phrase(a["descripteur"]) for a in c["accessoires"]]
+    p += [phrase(c["lieu"]), phrase(c["lumiere"]), c["style"]]
+    return re.sub(r"\s+", " ", " ".join(p)).strip()
