@@ -40,10 +40,10 @@ class Faux(BaseHTTPRequestHandler):
 
 
 class Studio(unittest.TestCase):
-    def test_segments_de_cinq_secondes_au_plus_et_longueurs_admises(self):
+    def test_segments_bornes_et_longueurs_admises(self):
         for duree in (8, 10, 12, 13, 14, 15):
             s = studio.segments(duree)
-            self.assertTrue(all((n - 1) % 4 == 0 and n <= 81 for n in s), s)
+            self.assertTrue(all((n - 1) % 4 == 0 and n <= studio.MAX_IMAGES for n in s), s)
             self.assertGreaterEqual(s[0] + sum(n - 1 for n in s[1:]), duree * 16)
 
     def test_une_adresse_distante_est_refusee(self):
@@ -78,12 +78,12 @@ class Studio(unittest.TestCase):
         avant = (d / "production/ep01/registre.csv").read_bytes()
         r = subprocess.run(cmd, capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
-        self.assertEqual(len(Faux.envois), 4)                       # deux plans de 8 s, deux segments chacun
+        self.assertEqual(len(Faux.envois), 6)                       # deux plans de 8 s, trois segments chacun
         sortie = d / "travail/studio/essai"
         self.assertAlmostEqual(studio.mesurer(sortie / "scene.mp4")["duree_s"], 16, delta=0.2)
         self.assertEqual((d / "production/ep01/registre.csv").read_bytes(), avant)
         self.assertEqual(subprocess.run(cmd, capture_output=True).returncode, 0)
-        self.assertEqual(len(Faux.envois), 4)
+        self.assertEqual(len(Faux.envois), 6)
 
 
 if __name__ == "__main__":

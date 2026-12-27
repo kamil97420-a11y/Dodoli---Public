@@ -19,7 +19,7 @@ from rendu import images_du_plan                                             # n
 
 LOCAL = ("127.0.0.1", "localhost", "::1")
 IPS = 16                                    # images par seconde du modèle ; le montage sort en 24
-MAX_IMAGES = 81                             # un segment : 5 s ; au-delà on repart de sa dernière image
+MAX_IMAGES = 49                             # un segment : 3 s (81 images ont saturé 15 Go) ; --segment le change
 # Licences : Wan 2.1 (1.3B) et Causal Forcing sont en Apache 2.0, usage commercial permis.
 HF = "https://huggingface.co/Comfy-Org/"
 MODELES = [
@@ -122,17 +122,17 @@ def ffmpeg(*args):
         sys.exit("ffmpeg : " + r.stderr[-1500:])
 
 
-def segments(duree_s):
-    """Découpe un plan en segments de 5 s au plus (longueurs 4k+1, imposées par le modèle)."""
+def segments(duree_s, maximum=MAX_IMAGES):
+    """Découpe un plan en segments (longueurs 4k+1, imposées par le modèle)."""
     reste, liste = duree_s * IPS, []
     while reste > 0:
-        neuves = min(reste, MAX_IMAGES - 1)
+        neuves = min(reste, maximum - 1)
         liste.append((neuves + 2) // 4 * 4 + 1)
         reste -= neuves
     return liste
 
 
-def plans(episode, secondes):
+def plans(episode, secondes, maximum=MAX_IMAGES):
     blocs = json.loads((RACINE / f"production/ep{episode:02d}/plans.json").read_text(encoding="utf-8"))["blocs"]
     persos = {p["element"]: p for p in json.loads((RACINE / "canon/personnages.json").read_text(encoding="utf-8"))}
     total = 0
@@ -145,7 +145,7 @@ def plans(episode, secondes):
         if presents:            # l'identité d'abord : on part de l'image du premier personnage cité
             trouvees = dict(images_du_plan(b, persos, False, [r for r in b["references"] if r != presents[0]])[0])
             image = trouvees.get(presents[0]) or sys.exit(f"{b['id']} : {presents[0]} n'a pas d'image de référence.")
-        yield b, image, presents, segments(b["duree_s"])
+        yield b, image, presents, segments(b["duree_s"], maximum)
 
 
 def mesurer(video):
@@ -165,7 +165,7 @@ def scene(a):
     dossier = RACINE / "travail" / "studio" / a.nom
     dossier.mkdir(parents=True, exist_ok=True)
     precedent, rapport = None, []
-    for b, image, presents, longueurs in plans(a.episode, a.secondes):
+    for b, image, presents, longueurs in plans(a.episode, a.secondes, a.segment):
         texte, morceaux, secondes = composer_local(b["composition"]), [], []
         depart = precedent if b["image_de_debut"] and precedent else image
         for i, n in enumerate(longueurs):
@@ -251,6 +251,8 @@ def main():
     ap.add_argument("--secondes", type=int, default=60, help="durée visée (on finit le plan entamé)")
     ap.add_argument("--largeur", type=int, default=640, help="multiple de 16 (832 pour du 480p)")
     ap.add_argument("--hauteur", type=int, default=368, help="multiple de 16 (480 pour du 480p)")
+    ap.add_argument("--segment", type=int, default=MAX_IMAGES, choices=range(17, 82, 4), metavar="N",
+                    help="images par segment (17 à 81, de 4 en 4) : moins = moins de mémoire, plus de raccords")
     ap.add_argument("--graine", type=int, default=20261227)
     ap.add_argument("--nom", default="essai", help="sous-dossier de travail/studio/")
     ap.add_argument("--limite-min", type=float, default=180, help="attente maximale par segment")
@@ -260,7 +262,7 @@ def main():
     if a.action == "scene":
         return scene(a)
     total = 0
-    for b, image, presents, longueurs in plans(a.episode, a.secondes):
+    for b, image, presents, longueurs in plans(a.episode, a.secondes, a.segment):
         total += b["duree_s"]
         print(f"{b['id']} {b['duree_s']:>3} s  segments {longueurs}  "
               f"départ : {image.name if image else 'aucun (texte seul)'}"

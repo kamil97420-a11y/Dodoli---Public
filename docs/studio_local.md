@@ -6,7 +6,7 @@ aux outils Higgsfield, qui restent en place mais ne sont pas utilisés par ce st
 ## Ce qu'il fait, et ne fait pas
 
 - Lit `production/epNN/plans.json`, part de l'image de référence du **premier** personnage d'un plan, rend des segments
-  de 5 s, les raccorde, sort en 1280×720, 24 images/s, sans son.
+  de 3 s (`--segment`), les raccorde, sort en 1280×720, 24 images/s, sans son.
 - Tout va dans `travail/studio/` (hors git). Rien n'est inscrit au registre, rien n'est déclaré conforme.
 - Limites : un seul personnage a son image (les autres sont décrits en mots) ; le décor de l'image de référence
   peut rester à l'écran ; les accessoires et les décors n'ont pas d'image ; un segment qui repart du précédent
@@ -22,7 +22,9 @@ aux outils Higgsfield, qui restent en place mais ne sont pas utilisés par ce st
 | `wan_2.1_vae.safetensors` | 0,25 Go |
 
 ComfyUI est sous GPL-3 : on l'utilise, on ne le recopie pas dans ce dépôt. Essayé avec le commit `3640a9f`.
-Prévoir 16 Go de mémoire vive et 20 Go de disque.
+Prévoir 16 Go de mémoire vive et 20 Go de disque. `--cache-none` libère le lecteur de texte avant le calcul : sans lui,
+un segment de 5 s (81 images) sature 15 Go, même avec ce réglage.
+Avec la version portable Windows, ajouter `--cache-none --offline` à la ligne de lancement du fichier `.bat`.
 
 ## Installer sur ton poste
 
@@ -34,7 +36,7 @@ Linux :
 ```bash
 git clone https://github.com/comfyanonymous/ComfyUI && cd ComfyUI
 python -m venv venv && . venv/bin/activate && pip install -r requirements.txt
-python main.py --listen 127.0.0.1 --offline      # ajouter --cpu sans carte graphique
+python main.py --listen 127.0.0.1 --offline --cache-none      # ajouter --cpu sans carte graphique
 ```
 
 Puis, depuis ce dépôt (il faut aussi `ffmpeg`) :
