@@ -34,6 +34,11 @@ class Faux(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path.startswith("/view"):
             return self.repondre(Faux.clip)
+        if self.path == "/queue":
+            return self.repondre({"queue_running": [], "queue_pending": []})
+        if self.path == "/history":
+            return self.repondre({str(i + 1): {"prompt": [i, str(i + 1), w], "status": {"status_str": "success"}}
+                                  for i, w in enumerate(Faux.envois)})
         n = self.path.rsplit("/", 1)[1]
         self.repondre({n: {"status": {"status_str": "success"},
                            "outputs": {"15": {"images": [{"filename": "a.mp4", "subfolder": "", "type": "output"}]}}}})
@@ -84,6 +89,10 @@ class Studio(unittest.TestCase):
         self.assertEqual((d / "production/ep01/registre.csv").read_bytes(), avant)
         self.assertEqual(subprocess.run(cmd, capture_output=True).returncode, 0)
         self.assertEqual(len(Faux.envois), 6)
+        for segment in sortie.glob("EP01_002_s2_*.mp4"):            # coupure après le calcul, avant le fichier
+            segment.unlink()
+        self.assertEqual(subprocess.run(cmd, capture_output=True).returncode, 0)
+        self.assertEqual(len(Faux.envois), 6)                       # repris dans l'historique, pas renvoyé
 
 
 if __name__ == "__main__":

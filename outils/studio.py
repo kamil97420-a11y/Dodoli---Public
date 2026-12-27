@@ -93,9 +93,21 @@ class Comfy:
             + f'\r\n--{bord}\r\nContent-Disposition: form-data; name="overwrite"\r\n\r\ntrue\r\n--{bord}--\r\n'.encode()
         return self._json("/upload/image", corps, {"Content-Type": f"multipart/form-data; boundary={bord}"})["name"]
 
+    def deja_envoye(self, w):
+        """Le même calcul, encore en file ou déjà fait : une coupure de ce script ne le fait pas recommencer."""
+        file = self._json("/queue")
+        for e in file.get("queue_running", []) + file.get("queue_pending", []):
+            if e[2] == w:
+                return e[1]
+        for travail, h in self._json("/history").items():
+            if h.get("prompt", [None] * 3)[2] == w and h.get("status", {}).get("status_str") != "error":
+                return travail
+
     def rendre(self, w, sortie, limite_s):
-        corps = json.dumps({"prompt": w, "client_id": uuid.uuid4().hex}).encode()
-        travail = self._json("/prompt", corps, {"Content-Type": "application/json"})["prompt_id"]
+        travail = self.deja_envoye(w)
+        if not travail:
+            corps = json.dumps({"prompt": w, "client_id": uuid.uuid4().hex}).encode()
+            travail = self._json("/prompt", corps, {"Content-Type": "application/json"})["prompt_id"]
         fin = time.time() + limite_s
         while time.time() < fin:
             h = self._json(f"/history/{travail}").get(travail)
